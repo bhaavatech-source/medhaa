@@ -771,6 +771,7 @@ function resetQuiz() {
 
 function renderQuiz(stage) {
   if (State.quizIndex >= QuizData.length) {
+    try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(Math.round(State.quizScore / QuizData.length * 100));}catch(e){}
     stage.innerHTML = `
       <h2 class="section-title">Quiz Adventure Complete!</h2>
       <div class="card quiz-box">

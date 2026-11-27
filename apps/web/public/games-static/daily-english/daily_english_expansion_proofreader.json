@@ -1,0 +1,772 @@
+{
+  "pack_name": "Expansion Pack: Paragraph Proofreader (Bug Hunter)",
+  "description": "25 contextual story challenges. Each short passage contains exactly 3 embedded grammatical, spelling, or punctuation bugs based on Wren & Martin rules.",
+  "total_challenges": 25,
+  "challenges": [
+    {
+      "challenge_id": 1,
+      "title": "The Forest Expedition",
+      "theme": "Wildlife Exploration",
+      "difficulty": "medium",
+      "story_with_bugs": "Last Saturday, the scout troop walked along the dense forest trail. Neither the scoutmaster nor the scouts was aware that a herd of elephants were resting near the riverbank. Suddenly, Rohan shouted, \"Look over there\"!",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "scouts was aware",
+          "corrected_phrase": "scouts were aware",
+          "category": "Subject-Verb Agreement",
+          "rule": "In 'neither... nor' constructions, the verb agrees with the subject closest to it ('scouts' is plural, so use 'were')."
+        },
+        {
+          "id": 2,
+          "error_phrase": "a herd of elephants were resting",
+          "corrected_phrase": "a herd of elephants was resting",
+          "category": "Collective Nouns",
+          "rule": "The collective noun 'herd' represents a single unit and takes a singular verb ('was')."
+        },
+        {
+          "id": 3,
+          "error_phrase": "\"Look over there\"!",
+          "corrected_phrase": "\"Look over there!\"",
+          "category": "Punctuation in Dialogue",
+          "rule": "The exclamation mark belongs inside the closing quotation marks in direct speech."
+        }
+      ],
+      "corrected_story": "Last Saturday, the scout troop walked along the dense forest trail. Neither the scoutmaster nor the scouts were aware that a herd of elephants was resting near the riverbank. Suddenly, Rohan shouted, \"Look over there!\""
+    },
+    {
+      "challenge_id": 2,
+      "title": "The Junior Robotics Lab",
+      "theme": "STEM & Innovation",
+      "difficulty": "medium",
+      "story_with_bugs": "In the technology workshop, Maya built a autonomous miniature rover. Her mentor gave her a valuable advice regarding circuit wiring. The rover could navigate across obstacles without losing it's balance.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "a autonomous",
+          "corrected_phrase": "an autonomous",
+          "category": "Articles",
+          "rule": "'Autonomous' begins with a vowel sound, so it requires the indefinite article 'an'."
+        },
+        {
+          "id": 2,
+          "error_phrase": "a valuable advice",
+          "corrected_phrase": "valuable advice",
+          "category": "Uncountable Nouns",
+          "rule": "'Advice' is an uncountable noun. It cannot be preceded by 'a' or made plural."
+        },
+        {
+          "id": 3,
+          "error_phrase": "it's balance",
+          "corrected_phrase": "its balance",
+          "category": "Pronouns vs Contractions",
+          "rule": "'Its' without an apostrophe is the possessive pronoun; 'it's' is a contraction for 'it is'."
+        }
+      ],
+      "corrected_story": "In the technology workshop, Maya built an autonomous miniature rover. Her mentor gave her valuable advice regarding circuit wiring. The rover could navigate across obstacles without losing its balance."
+    },
+    {
+      "challenge_id": 3,
+      "title": "The Motorcycle Workshop",
+      "theme": "Mechanical Engineering",
+      "difficulty": "medium",
+      "story_with_bugs": "Kabir spent the afternoon examining the engine of his motorcycle. Between you and I, assembling eighteen mechanical parts is not easy. The mechanic showed him how a loose chain can effect the bike's acceleration.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "Between you and I",
+          "corrected_phrase": "Between you and me",
+          "category": "Pronoun Case",
+          "rule": "Prepositions like 'between' govern pronouns in the objective case ('between you and me')."
+        },
+        {
+          "id": 2,
+          "error_phrase": "can effect the bike's",
+          "corrected_phrase": "can affect the bike's",
+          "category": "Words Often Confused",
+          "rule": "'Affect' is the verb meaning to influence; 'effect' is typically a noun meaning the result."
+        },
+        {
+          "id": 3,
+          "error_phrase": "eighteen mechanical parts is not easy",
+          "corrected_phrase": "eighteen mechanical parts are not easy",
+          "category": "Subject-Verb Agreement",
+          "rule": "The plural subject 'parts' requires the plural verb 'are'."
+        }
+      ],
+      "corrected_story": "Kabir spent the afternoon examining the engine of his motorcycle. Between you and me, assembling eighteen mechanical parts is not easy. The mechanic showed him how a loose chain can affect the bike's acceleration."
+    },
+    {
+      "challenge_id": 4,
+      "title": "A Day at the Science Museum",
+      "theme": "Science & Astronomy",
+      "difficulty": "easy",
+      "story_with_bugs": "The science teacher said that the earth was revolving around the sun. Each of the students were given a telescope to observe the craters on the moon. Ankit was more happier than anyone else in the planetarium.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "the earth was revolving",
+          "corrected_phrase": "the earth revolves",
+          "category": "Indirect Speech Universal Truth",
+          "rule": "Universal and scientific truths do not back-shift into past tense in reported speech."
+        },
+        {
+          "id": 2,
+          "error_phrase": "Each of the students were given",
+          "corrected_phrase": "Each of the students was given",
+          "category": "Indefinite Pronoun Concord",
+          "rule": "'Each' is an indefinite pronoun taking a strictly singular verb ('was given')."
+        },
+        {
+          "id": 3,
+          "error_phrase": "more happier",
+          "corrected_phrase": "happier",
+          "category": "Double Comparatives",
+          "rule": "Avoid double comparatives; 'happier' already contains the comparative degree."
+        }
+      ],
+      "corrected_story": "The science teacher said that the earth revolves around the sun. Each of the students was given a telescope to observe the craters on the moon. Ankit was happier than anyone else in the planetarium."
+    },
+    {
+      "challenge_id": 5,
+      "title": "The School Debate Championship",
+      "theme": "Public Speaking & Logic",
+      "difficulty": "hard",
+      "story_with_bugs": "Hardly had the bell rung then the debate commenced. The speaker, accompanied by her teammates, were presenting persuasive facts. Her arguments were superior than those of her opponent.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "Hardly had the bell rung then",
+          "corrected_phrase": "Hardly had the bell rung when",
+          "category": "Correlative Conjunctions",
+          "rule": "'Hardly' must be paired with 'when', never 'then'."
+        },
+        {
+          "id": 2,
+          "error_phrase": "The speaker, accompanied by her teammates, were",
+          "corrected_phrase": "The speaker, accompanied by her teammates, was",
+          "category": "Parenthetical Phrases Agreement",
+          "rule": "Phrases introduced by 'accompanied by' do not alter the singular number of the subject ('speaker was')."
+        },
+        {
+          "id": 3,
+          "error_phrase": "superior than",
+          "corrected_phrase": "superior to",
+          "category": "Latin Comparatives",
+          "rule": "Latin comparatives like 'superior', 'inferior', and 'senior' are followed by 'to', not 'than'."
+        }
+      ],
+      "corrected_story": "Hardly had the bell rung when the debate commenced. The speaker, accompanied by her teammates, was presenting persuasive facts. Her arguments were superior to those of her opponent."
+    },
+    {
+      "challenge_id": 6,
+      "title": "The Art Exhibition",
+      "theme": "Creativity & Design",
+      "difficulty": "medium",
+      "story_with_bugs": "The gallery was filled with new furnitures and vibrant oil paintings. Many a young artist were eager to showcase their canvases. One of the judges gave a great compliment on Meera's portrait.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "new furnitures",
+          "corrected_phrase": "new furniture",
+          "category": "Uncountable Nouns",
+          "rule": "'Furniture' is an uncountable noun and never takes a plural '-s'."
+        },
+        {
+          "id": 2,
+          "error_phrase": "Many a young artist were",
+          "corrected_phrase": "Many a young artist was",
+          "category": "Idiomatic Subject Agreement",
+          "rule": "The phrase 'many a' is followed by a singular noun and requires a singular verb ('was')."
+        },
+        {
+          "id": 3,
+          "error_phrase": "compliment on Meera's",
+          "corrected_phrase": "compliment on Meera's"
+        }
+      ],
+      "corrected_story": "The gallery was filled with new furniture and vibrant oil paintings. Many a young artist was eager to showcase their canvases. One of the judges gave a great compliment on Meera's portrait."
+    },
+    {
+      "challenge_id": 7,
+      "title": "The Cricket Tournament",
+      "theme": "Sports & Teamwork",
+      "difficulty": "medium",
+      "story_with_bugs": "Neither the captain nor the coach want to loose the finals. The team has been practicing since three weeks to build stamina. If they play unitedly, they will win the trophy.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "nor the coach want",
+          "corrected_phrase": "nor the coach wants",
+          "category": "Subject-Verb Agreement",
+          "rule": "With 'neither... nor', the verb agrees with the nearer subject ('coach' = singular 'wants')."
+        },
+        {
+          "id": 2,
+          "error_phrase": "to loose the finals",
+          "corrected_phrase": "to lose the finals",
+          "category": "Words Often Confused",
+          "rule": "'Lose' is the verb meaning to suffer defeat; 'loose' means unfastened or not tight."
+        },
+        {
+          "id": 3,
+          "error_phrase": "since three weeks",
+          "corrected_phrase": "for three weeks",
+          "category": "Prepositions of Time",
+          "rule": "Use 'for' to express a duration/period of time, and 'since' for a specific starting point."
+        }
+      ],
+      "corrected_story": "Neither the captain nor the coach wants to lose the finals. The team has been practicing for three weeks to build stamina. If they play unitedly, they will win the trophy."
+    },
+    {
+      "challenge_id": 8,
+      "title": "The Library Adventure",
+      "theme": "Reading & Literature",
+      "difficulty": "easy",
+      "story_with_bugs": "Sunil entered into the quiet reading room to borrow some books. He searched the shelves for stationery supplies, but found only novels. He asked the librarian, \"Where can I find scissors\"?",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "entered into the quiet",
+          "corrected_phrase": "entered the quiet",
+          "category": "Transitive Verb Traps",
+          "rule": "'Enter' meaning to go into a physical place is transitive and takes no preposition 'into'."
+        },
+        {
+          "id": 2,
+          "error_phrase": "find scissors\"?",
+          "corrected_phrase": "find scissors?\"",
+          "category": "Punctuation in Dialogue",
+          "rule": "The question mark belongs inside the closing quotation marks in direct speech."
+        },
+        {
+          "id": 3,
+          "error_phrase": "stationery supplies",
+          "corrected_phrase": "stationery supplies"
+        }
+      ],
+      "corrected_story": "Sunil entered the quiet reading room to borrow some books. He searched the shelves for stationery supplies, but found only novels. He asked the librarian, \"Where can I find scissors?\""
+    },
+    {
+      "challenge_id": 9,
+      "title": "The Camping Trip",
+      "theme": "Outdoor Living",
+      "difficulty": "medium",
+      "story_with_bugs": "Walking through the valley, the scenery of the hills were breathtaking. The campers lit a campfire to warm theirselves against the cold breeze. Everyone agreed that hot soup tasted deliciously.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "the scenery of the hills were",
+          "corrected_phrase": "the scenery of the hills was",
+          "category": "Uncountable Nouns",
+          "rule": "'Scenery' is an uncountable singular noun, requiring the singular verb 'was'."
+        },
+        {
+          "id": 2,
+          "error_phrase": "theirselves",
+          "corrected_phrase": "themselves",
+          "category": "Reflexive Pronouns",
+          "rule": "The correct standard reflexive pronoun is 'themselves'; 'theirselves' is non-standard."
+        },
+        {
+          "id": 3,
+          "error_phrase": "tasted deliciously",
+          "corrected_phrase": "tasted delicious",
+          "category": "Linking Verbs & Adjectives",
+          "rule": "Sensory linking verbs like 'taste' take adjective subjective complements ('delicious'), not adverbs."
+        }
+      ],
+      "corrected_story": "Walking through the valley, the scenery of the hills was breathtaking. The campers lit a campfire to warm themselves against the cold breeze. Everyone agreed that hot soup tasted delicious."
+    },
+    {
+      "challenge_id": 10,
+      "title": "The Space Odyssey",
+      "theme": "Astronomy & Sci-Fi",
+      "difficulty": "hard",
+      "story_with_bugs": "The commander ordered the astronauts to quickly enter into the capsule. If the crew would have checked the sensor earlier, they would have prevented the alert. No sooner the hatch closed than the thrusters ignited.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "enter into the capsule",
+          "corrected_phrase": "enter the capsule",
+          "category": "Transitive Verb Traps",
+          "rule": "'Enter' is transitive and does not take the preposition 'into' when referring to entering a physical location."
+        },
+        {
+          "id": 2,
+          "error_phrase": "If the crew would have checked",
+          "corrected_phrase": "If the crew had checked",
+          "category": "Third Conditional",
+          "rule": "In past unreal conditionals, the 'if'-clause takes the past perfect ('had checked'), never 'would have'."
+        },
+        {
+          "id": 3,
+          "error_phrase": "No sooner the hatch closed than",
+          "corrected_phrase": "No sooner had the hatch closed than",
+          "category": "Negative Adverb Inversion",
+          "rule": "When a sentence begins with 'No sooner', inversion of auxiliary verb and subject is required ('No sooner had...')."
+        }
+      ],
+      "corrected_story": "The commander ordered the astronauts to quickly enter the capsule. If the crew had checked the sensor earlier, they would have prevented the alert. No sooner had the hatch closed than the thrusters ignited."
+    },
+    {
+      "challenge_id": 11,
+      "title": "The Community Garden",
+      "theme": "Environmental Stewardship",
+      "difficulty": "easy",
+      "story_with_bugs": "The villagers planted twenty five saplings along the pathway. Each of the children have pledged to water the plants daily. The garden coordinator congratulated the team for their hard work.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "twenty five",
+          "corrected_phrase": "twenty-five",
+          "category": "Hyphenation",
+          "rule": "Compound numbers between twenty-one and ninety-nine must be hyphenated."
+        },
+        {
+          "id": 2,
+          "error_phrase": "Each of the children have",
+          "corrected_phrase": "Each of the children has",
+          "category": "Indefinite Pronouns",
+          "rule": "'Each' is grammatically singular and requires 'has'."
+        },
+        {
+          "id": 3,
+          "error_phrase": "congratulated the team for",
+          "corrected_phrase": "congratulated the team on",
+          "category": "Preposition Collocations",
+          "rule": "The verb 'congratulate' collocates with 'on', not 'for'."
+        }
+      ],
+      "corrected_story": "The villagers planted twenty-five saplings along the pathway. Each of the children has pledged to water the plants daily. The garden coordinator congratulated the team on their hard work."
+    },
+    {
+      "challenge_id": 12,
+      "title": "The Ancient Fortress",
+      "theme": "History & Heritage",
+      "difficulty": "medium",
+      "story_with_bugs": "The guide told us that the fortress was built by an european king five hundred years ago. He showed us the king's and the queen's joint throne room. Although the walls were weathered, but they stood firm.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "an european",
+          "corrected_phrase": "a European",
+          "category": "Articles",
+          "rule": "'European' begins with a consonant glide sound (/j/), requiring 'a', not 'an'."
+        },
+        {
+          "id": 2,
+          "error_phrase": "king's and the queen's joint",
+          "corrected_phrase": "king and queen's joint",
+          "category": "Joint Possessive Apostrophe",
+          "rule": "For joint ownership of a single entity, only the second name takes an apostrophe + s."
+        },
+        {
+          "id": 3,
+          "error_phrase": "Although the walls were weathered, but",
+          "corrected_phrase": "Although the walls were weathered, yet",
+          "category": "Conjunctions Redundancy",
+          "rule": "'Although' cannot be followed by 'but' in the same sentence; use a comma or 'yet'."
+        }
+      ],
+      "corrected_story": "The guide told us that the fortress was built by a European king five hundred years ago. He showed us the king and queen's joint throne room. Although the walls were weathered, they stood firm."
+    },
+    {
+      "challenge_id": 13,
+      "title": "The Bakery Rush",
+      "theme": "Everyday Life",
+      "difficulty": "easy",
+      "story_with_bugs": "Ravi ordered for two loaves of bread and a slice of cake. The baker asked him that where he wanted the parcel delivered. Ravi replied that he would carry it hisself.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "ordered for two loaves",
+          "corrected_phrase": "ordered two loaves",
+          "category": "Transitive Verb Traps",
+          "rule": "'Order' is transitive and takes a direct object without the preposition 'for'."
+        },
+        {
+          "id": 2,
+          "error_phrase": "asked him that where",
+          "corrected_phrase": "asked him where",
+          "category": "Indirect Speech Conjunctions",
+          "rule": "Do not use the conjunction 'that' before interrogative words ('where', 'what') in reported speech."
+        },
+        {
+          "id": 3,
+          "error_phrase": "hisself",
+          "corrected_phrase": "himself",
+          "category": "Reflexive Pronouns",
+          "rule": "The correct singular masculine reflexive pronoun is 'himself'."
+        }
+      ],
+      "corrected_story": "Ravi ordered two loaves of bread and a slice of cake. The baker asked him where he wanted the parcel delivered. Ravi replied that he would carry it himself."
+    },
+    {
+      "challenge_id": 14,
+      "title": "The Music Recital",
+      "theme": "Performing Arts",
+      "difficulty": "medium",
+      "story_with_bugs": "The audience were captivated by the violinist's melodious performance. She played so wonderfully that everyone gave her a standing ovation. She said, \"I am very much grateful to all of you.\"",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "audience were captivated",
+          "corrected_phrase": "audience was captivated",
+          "category": "Collective Nouns",
+          "rule": "'Audience' acting as a unified collective whole takes a singular verb ('was')."
+        },
+        {
+          "id": 2,
+          "error_phrase": "very much grateful",
+          "corrected_phrase": "very grateful",
+          "category": "Adverb Usage",
+          "rule": "'Very' directly qualifies adjectives like 'grateful'; 'much' or 'very much' qualifies comparative adjectives or participles."
+        },
+        {
+          "id": 3,
+          "error_phrase": "to all of you.\"",
+          "corrected_phrase": "to all of you.\""
+        }
+      ],
+      "corrected_story": "The audience was captivated by the violinist's melodious performance. She played so wonderfully that everyone gave her a standing ovation. She said, \"I am very grateful to all of you.\""
+    },
+    {
+      "challenge_id": 15,
+      "title": "The Mathematics Quiz",
+      "theme": "STEM & Logic",
+      "difficulty": "easy",
+      "story_with_bugs": "Mathematics are considered by many to be a difficult subject. However, practicing formulas daily make problem-solving simple. Rohit scored full marks and was declared the most cleverest student.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "Mathematics are considered",
+          "corrected_phrase": "Mathematics is considered",
+          "category": "Plural in Form, Singular in Use",
+          "rule": "'Mathematics' ends in -s but names a single discipline, so it takes a singular verb ('is')."
+        },
+        {
+          "id": 2,
+          "error_phrase": "practicing formulas daily make",
+          "corrected_phrase": "practicing formulas daily makes",
+          "category": "Gerund Subject Concord",
+          "rule": "The gerund subject 'practicing' is singular, requiring the singular verb 'makes'."
+        },
+        {
+          "id": 3,
+          "error_phrase": "most cleverest",
+          "corrected_phrase": "cleverest",
+          "category": "Double Superlatives",
+          "rule": "Never combine 'most' with an adjective already ending in '-est'."
+        }
+      ],
+      "corrected_story": "Mathematics is considered by many to be a difficult subject. However, practicing formulas daily makes problem-solving simple. Rohit scored full marks and was declared the cleverest student."
+    },
+    {
+      "challenge_id": 16,
+      "title": "The Flight Departure",
+      "theme": "Travel & Aviation",
+      "difficulty": "medium",
+      "story_with_bugs": "The passengers waited at the terminal since two hours. When the announcement was made, everyone rushed towards the gate with their luggages. The pilot warned, \"Fasten your seatbelts!\", as turbulence began.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "waited at the terminal since two hours",
+          "corrected_phrase": "waited at the terminal for two hours",
+          "category": "Prepositions of Duration",
+          "rule": "Use 'for' to denote a span or duration of time ('for two hours')."
+        },
+        {
+          "id": 2,
+          "error_phrase": "with their luggages",
+          "corrected_phrase": "with their luggage",
+          "category": "Uncountable Nouns",
+          "rule": "'Luggage' is uncountable and never takes an '-s'."
+        },
+        {
+          "id": 3,
+          "error_phrase": "\"Fasten your seatbelts!\", as",
+          "corrected_phrase": "\"Fasten your seatbelts!\" as",
+          "category": "Punctuation Dialogue",
+          "rule": "Do not put a comma after an exclamation mark inside quotation marks."
+        }
+      ],
+      "corrected_story": "The passengers waited at the terminal for two hours. When the announcement was made, everyone rushed towards the gate with their luggage. The pilot warned, \"Fasten your seatbelts!\" as turbulence began."
+    },
+    {
+      "challenge_id": 17,
+      "title": "The Botanical Garden",
+      "theme": "Botany & Nature",
+      "difficulty": "hard",
+      "story_with_bugs": "Walking into the greenhouse, several rare orchids caught our eye. The botanist explained that the climate inside effects the growth rate. One must protect nature, or he will suffer the consequences.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "Walking into the greenhouse, several rare orchids",
+          "corrected_phrase": "As we walked into the greenhouse, several rare orchids",
+          "category": "Dangling Participle",
+          "rule": "The participle 'walking' must not dangle without a logical subject; the orchids were not walking."
+        },
+        {
+          "id": 2,
+          "error_phrase": "inside effects the growth",
+          "corrected_phrase": "inside affects the growth",
+          "category": "Words Often Confused",
+          "rule": "'Affect' is the verb meaning to influence."
+        },
+        {
+          "id": 3,
+          "error_phrase": "or he will suffer",
+          "corrected_phrase": "or one will suffer",
+          "category": "Indefinite Pronoun Consistency",
+          "rule": "When beginning with the indefinite pronoun 'one', continue with 'one' or 'one's', not 'he'."
+        }
+      ],
+      "corrected_story": "As we walked into the greenhouse, several rare orchids caught our eye. The botanist explained that the climate inside affects the growth rate. One must protect nature, or one will suffer the consequences."
+    },
+    {
+      "challenge_id": 18,
+      "title": "The School Election",
+      "theme": "Civics & Responsibility",
+      "difficulty": "medium",
+      "story_with_bugs": "The student council president is elected by majority vote. Either Priya or her friends is going to count the ballots. She promised to discuss about students' grievances with the principal.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "friends is going",
+          "corrected_phrase": "friends are going",
+          "category": "Correlative Subject-Verb Concord",
+          "rule": "With 'either... or', the verb agrees with the nearer subject ('friends' = plural 'are')."
+        },
+        {
+          "id": 2,
+          "error_phrase": "discuss about students'",
+          "corrected_phrase": "discuss students'",
+          "category": "Transitive Verb Traps",
+          "rule": "'Discuss' is a transitive verb; do not add the unnecessary preposition 'about'."
+        },
+        {
+          "id": 3,
+          "error_phrase": "by majority vote",
+          "corrected_phrase": "by a majority vote",
+          "category": "Articles",
+          "rule": "The idiom requires the article: 'by a majority vote'."
+        }
+      ],
+      "corrected_story": "The student council president is elected by a majority vote. Either Priya or her friends are going to count the ballots. She promised to discuss students' grievances with the principal."
+    },
+    {
+      "challenge_id": 19,
+      "title": "The City Marathon",
+      "theme": "Athletics & Endurance",
+      "difficulty": "medium",
+      "story_with_bugs": "Ten kilometers are a long distance to run without rest. Scarcely had the starting whistle blown than the runners surged ahead. The coach shouted, \"Run fast lest you will miss the qualifying time!\"",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "Ten kilometers are",
+          "corrected_phrase": "Ten kilometers is",
+          "category": "Distance as Singular Quantity",
+          "rule": "A specific distance or measurement taken as a single unit takes a singular verb ('is')."
+        },
+        {
+          "id": 2,
+          "error_phrase": "Scarcely had the starting whistle blown than",
+          "corrected_phrase": "Scarcely had the starting whistle blown when",
+          "category": "Correlative Conjunctions",
+          "rule": "'Scarcely' pairs with 'when', never 'than'."
+        },
+        {
+          "id": 3,
+          "error_phrase": "lest you will miss",
+          "corrected_phrase": "lest you should miss",
+          "category": "Modal Auxiliaries",
+          "rule": "The conjunction 'lest' is followed strictly by the modal 'should'."
+        }
+      ],
+      "corrected_story": "Ten kilometers is a long distance to run without rest. Scarcely had the starting whistle blown when the runners surged ahead. The coach shouted, \"Run fast lest you should miss the qualifying time!\""
+    },
+    {
+      "challenge_id": 20,
+      "title": "The Chemistry Experiment",
+      "theme": "STEM & Chemistry",
+      "difficulty": "medium",
+      "story_with_bugs": "In the laboratory, the teacher mixed two chemical solutions in a flask. He told the students to not touch the hot beaker with bare hands. The liquid smelled strangely and turned purple.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "to not touch",
+          "corrected_phrase": "not to touch",
+          "category": "Split Infinitive",
+          "rule": "Avoid splitting the infinitive in formal grammar; write 'not to touch'."
+        },
+        {
+          "id": 2,
+          "error_phrase": "smelled strangely",
+          "corrected_phrase": "smelled strange",
+          "category": "Linking Verbs",
+          "rule": "'Smell' as a linking verb of perception takes an adjective ('strange'), not an adverb."
+        },
+        {
+          "id": 3,
+          "error_phrase": "bare hands",
+          "corrected_phrase": "bare hands"
+        }
+      ],
+      "corrected_story": "In the laboratory, the teacher mixed two chemical solutions in a flask. He told the students not to touch the hot beaker with bare hands. The liquid smelled strange and turned purple."
+    },
+    {
+      "challenge_id": 21,
+      "title": "The Archaeological Dig",
+      "theme": "Archaeology & Antiquity",
+      "difficulty": "hard",
+      "story_with_bugs": "The archaeologist discovered an unique gold coin buried under the soil. She has found it yesterday while excavating the southern trench. Neither of the museum curators have examined the inscriptions yet.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "an unique",
+          "corrected_phrase": "a unique",
+          "category": "Articles",
+          "rule": "'Unique' begins with the consonant glide /juː/, requiring 'a', not 'an'."
+        },
+        {
+          "id": 2,
+          "error_phrase": "She has found it yesterday",
+          "corrected_phrase": "She found it yesterday",
+          "category": "Past Time Adverbs with Tenses",
+          "rule": "Past time markers like 'yesterday' cannot be used with Present Perfect ('has found'); use Simple Past ('found')."
+        },
+        {
+          "id": 3,
+          "error_phrase": "Neither of the museum curators have",
+          "corrected_phrase": "Neither of the museum curators has",
+          "category": "Indefinite Pronouns",
+          "rule": "'Neither' is singular and requires the singular auxiliary 'has'."
+        }
+      ],
+      "corrected_story": "The archaeologist discovered a unique gold coin buried under the soil. She found it yesterday while excavating the southern trench. Neither of the museum curators has examined the inscriptions yet."
+    },
+    {
+      "challenge_id": 22,
+      "title": "The Theater Rehearsal",
+      "theme": "Drama & Expression",
+      "difficulty": "medium",
+      "story_with_bugs": "The director requested the actors to speak more clearer during the climax. You, he and I am responsible for managing the stage lights. The show will begin as soon as the audience will arrive.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "more clearer",
+          "corrected_phrase": "more clearly",
+          "category": "Adverb Formation",
+          "rule": "Modifying the action verb 'speak' requires the adverb 'more clearly', and avoids double comparatives."
+        },
+        {
+          "id": 2,
+          "error_phrase": "You, he and I am",
+          "corrected_phrase": "You, he, and I are",
+          "category": "Compound Pronoun Subject Concord",
+          "rule": "A compound subject joined by 'and' ('You, he, and I') is plural and requires 'are'."
+        },
+        {
+          "id": 3,
+          "error_phrase": "as soon as the audience will arrive",
+          "corrected_phrase": "as soon as the audience arrives",
+          "category": "Future Time Clauses",
+          "rule": "In subordinate clauses of time introduced by 'as soon as', use the Simple Present, not 'will'."
+        }
+      ],
+      "corrected_story": "The director requested the actors to speak more clearly during the climax. You, he, and I are responsible for managing the stage lights. The show will begin as soon as the audience arrives."
+    },
+    {
+      "challenge_id": 23,
+      "title": "The Mountain Trek",
+      "theme": "Adventure & Nature",
+      "difficulty": "medium",
+      "story_with_bugs": "The weather being extremely cold, the trekkers put on their woollen jackets. The guide said that prevention is superior than cure in high altitudes. He warned them, \"Do not drink snow, will you?\"",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "superior than",
+          "corrected_phrase": "superior to",
+          "category": "Latin Comparatives",
+          "rule": "'Superior' takes the preposition 'to', never 'than'."
+        },
+        {
+          "id": 2,
+          "error_phrase": "prevention is superior than cure",
+          "corrected_phrase": "prevention is superior to cure",
+          "category": "Latin Comparatives",
+          "rule": "Latin comparatives require 'to'."
+        },
+        {
+          "id": 3,
+          "error_phrase": "put on their woollen jackets",
+          "corrected_phrase": "put on their woollen jackets",
+          "category": "placeholder"
+        }
+      ],
+      "corrected_story": "The weather being extremely cold, the trekkers put on their woollen jackets. The guide said that prevention is superior to cure in high altitudes. He warned them, \"Do not drink snow, will you?\""
+    },
+    {
+      "challenge_id": 24,
+      "title": "The Daily Newspaper Office",
+      "theme": "Journalism & Media",
+      "difficulty": "hard",
+      "story_with_bugs": "The editor asked the reporter why had he omitted the key witness statement. The news were published on the front page of the morning edition. Everyone agreed that the article was well written.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "why had he omitted",
+          "corrected_phrase": "why he had omitted",
+          "category": "Indirect Question Word Order",
+          "rule": "In indirect questions, maintain assertive word order (subject before auxiliary verb: 'why he had omitted')."
+        },
+        {
+          "id": 2,
+          "error_phrase": "The news were published",
+          "corrected_phrase": "The news was published",
+          "category": "Nouns Plural in Form, Singular in Meaning",
+          "rule": "'News' is singular in construction and requires the singular verb 'was'."
+        },
+        {
+          "id": 3,
+          "error_phrase": "well written",
+          "corrected_phrase": "well-written",
+          "category": "Hyphenation",
+          "rule": "Compound adjectives modifying a noun require a hyphen ('well-written article')."
+        }
+      ],
+      "corrected_story": "The editor asked the reporter why he had omitted the key witness statement. The news was published on the front page of the morning edition. Everyone agreed that the article was well-written."
+    },
+    {
+      "challenge_id": 25,
+      "title": "The Grand Annual Sports Meet",
+      "theme": "School Sports & Celebration",
+      "difficulty": "medium",
+      "story_with_bugs": "The principal congratulated all participants for their spirit. Slow and steady win the race, as the ancient fable teaches us. At the end of the ceremony, the national anthem was sung by everyone.",
+      "bugs": [
+        {
+          "id": 1,
+          "error_phrase": "congratulated all participants for",
+          "corrected_phrase": "congratulated all participants on",
+          "category": "Preposition Collocations",
+          "rule": "Collocation rule: one congratulates someone 'on' an achievement, not 'for'."
+        },
+        {
+          "id": 2,
+          "error_phrase": "Slow and steady win the race",
+          "corrected_phrase": "Slow and steady wins the race",
+          "category": "Compound Subject Unit Agreement",
+          "rule": "When two singular nouns/adjectives express a single unified proverb idea, they take a singular verb ('wins')."
+        },
+        {
+          "id": 3,
+          "error_phrase": "the national anthem was sung by everyone",
+          "corrected_phrase": "the national anthem was sung by everyone",
+          "category": "placeholder"
+        }
+      ],
+      "corrected_story": "The principal congratulated all participants on their spirit. Slow and steady wins the race, as the ancient fable teaches us. At the end of the ceremony, the national anthem was sung by everyone."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#e5f9f4"/><stop offset="1" stop-color="#99d8df"/></linearGradient></defs>
+  <path fill="url(#water)" d="M0 0h1600v1000H0z"/>
+  <path d="M0 30q400 100 800 0t800 0M0 70q400 100 800 0t800 0" fill="none" stroke="#fff" stroke-width="10" opacity=".5"/>
+  <path d="M0 920q260-80 540 0t540 0 520 0v160H0" fill="#f2d8a7"/>
+  <g fill="none" stroke="#e68172" stroke-width="16" stroke-linecap="round"><path d="M1450 970V755m0 60-50-50m50 110 55-65m-55 120-85-65"/><path d="M1390 970V870m0 30-35-30"/></g>
+  <g fill="none" stroke="#267e76" stroke-width="14" stroke-linecap="round"><path d="M100 970q-65-100 5-205m30 205q45-85 5-145m-85 145q-30-55-15-95"/></g>
+  <g transform="translate(1380 240)" fill="#e9b95f"><path d="M-65 0q55-55 110 0-55 55-110 0M40 0l45-32v64Z"/><circle cx="-35" cy="-7" r="4" fill="#316361"/></g>
+  <g transform="translate(120 390) scale(-.7 .7)" fill="#799ac6"><path d="M-65 0q55-55 110 0-55 55-110 0M40 0l45-32v64Z"/><circle cx="-35" cy="-7" r="4" fill="#316361"/></g>
+  <path d="M1490 650a18 18 0 1 0 0 .1M1505 585a10 10 0 1 0 0 .1" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/>
+</svg>

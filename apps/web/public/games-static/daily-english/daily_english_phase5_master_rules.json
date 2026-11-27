@@ -1,0 +1,1462 @@
+{
+  "level": "Level 5: Master Rules & Common Traps",
+  "description": "Master-level competitive rules, common error traps, prepositions, question tags, and punctuation based on Wren & Martin.",
+  "modules": [
+    {
+      "module_id": "M5.1",
+      "title": "Uncountable Noun Pitfalls & Quantifiers",
+      "book_reference": "Book II, Chapter 18",
+      "summary": "Nouns like advice, information, furniture, luggage, baggage, scenery, machinery, poetry, news, and bread are strictly uncountable. They cannot take an indefinite article ('a/an') or a plural '-s'. To express countability, use partitive phrases: 'a piece of advice', 'an article of luggage', 'a loaf of bread'.",
+      "tips": "Trap: 'He gave me an advice' or 'The sceneries are beautiful' are incorrect. Say: 'He gave me some advice' or 'The scenery is beautiful'."
+    },
+    {
+      "module_id": "M5.2",
+      "title": "Nouns with Shifting Meanings in Plural",
+      "book_reference": "Book I, Chapter 7 & Book II, Chapter 18",
+      "summary": "Some nouns change their meaning completely when pluralized: good (benefit) vs goods (merchandise); air (atmosphere) vs airs (affected manners); force (strength) vs forces (troops); compass (range) vs compasses (drawing instrument); respect (regard) vs respects (greetings).",
+      "tips": "Notice the difference: 'He puts on airs' means affected behavior, not oxygen!"
+    },
+    {
+      "module_id": "M5.3",
+      "title": "Fixed Preposition Collocations",
+      "book_reference": "Book I, Chapter 38 & Book II, Chapter 19",
+      "summary": "Verbs, adjectives, and nouns take mandatory fixed prepositions: refrain from, abstain from, prevent from; fond of, jealous of, aware of; superior to, junior to, listen to; congratulate on, insist on, depend on.",
+      "tips": "Always say 'abstain from alcohol' and 'congratulate someone on their success' (never 'congratulate for')."
+    },
+    {
+      "module_id": "M5.4",
+      "title": "Verbs That Take No Preposition (Transitive Traps)",
+      "book_reference": "Book II, Chapter 19 & Chapter 114",
+      "summary": "Certain transitive verbs take direct objects without any preposition: discuss (not discuss about), order (not order for), enter (not enter into a room, though enter into an agreement is figurative), resemble (not resemble to/with), comprise (not comprise of), reach (not reach to).",
+      "tips": "We discuss a problem, not 'discuss about a problem'. We order coffee, not 'order for coffee'."
+    },
+    {
+      "module_id": "M5.5",
+      "title": "Question Tags & Short Responses",
+      "book_reference": "Book II, Chapter 31",
+      "summary": "Rules for question tags: positive statement takes negative tag, negative statement takes positive tag. Auxiliary must match the tense. 'I am' takes 'aren't I?'. Imperatives take 'will you?' or 'won't you?'. 'Let's' takes 'shall we?'. Words with negative meaning (seldom, rarely, hardly, scarcely, neither) take positive tags.",
+      "tips": "'He rarely visits, does he?' (not 'doesn't he?'). 'Let's begin, shall we?'"
+    },
+    {
+      "module_id": "M5.6",
+      "title": "Inversion After Negative Adverbials",
+      "book_reference": "Book II, Chapter 21",
+      "summary": "When a sentence begins with a negative or restrictive adverbial (hardly, scarcely, seldom, rarely, no sooner, never, little), subject-auxiliary inversion is mandatory: 'Seldom have I seen...', 'No sooner did he arrive than...', 'Little did she know...'.",
+      "tips": "If 'Hardly' starts the sentence, put the auxiliary verb before the subject: 'Hardly had he entered...'"
+    },
+    {
+      "module_id": "M5.7",
+      "title": "Punctuation Rules & Oxford Comma",
+      "book_reference": "Book II, Chapter 26",
+      "summary": "Punctuation marks clarify syntax: semicolons link closely connected independent clauses without conjunctions; colons introduce explanations or lists; hyphens compound words; apostrophes indicate possession (never plural nouns!).",
+      "tips": "Its = possessive pronoun. It's = contraction of 'it is' or 'it has'."
+    },
+    {
+      "module_id": "M5.8",
+      "title": "Idiomatic Usage, Redundancy & Tautology",
+      "book_reference": "Book II, Chapter 28",
+      "summary": "Avoid superfluous words: repeat again (repeat alone), return back (return alone), adequate enough (adequate alone), blunders (never 'big blunder', as blunder means a big mistake), cousin brother/sister (simply 'cousin').",
+      "tips": "Never say 'return back' or 'my cousin sister'. Say 'return' and 'my cousin'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": 401,
+      "type": "error_correction",
+      "question": "Identify the incorrect part: 'The scenery of Kashmir (A) / are more charming (B) / than that of Shimla (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(B)",
+      "explanation": "'Scenery' is an uncountable singular noun, so the verb must be 'is', not 'are'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 402,
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He gave me many advices.",
+        "He gave me a good advice.",
+        "He gave me a piece of advice.",
+        "He gave me some advices."
+      ],
+      "correct_answer": "He gave me a piece of advice.",
+      "explanation": "'Advice' is uncountable; we use 'a piece of advice' or 'some advice'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 403,
+      "type": "fill_in_the_blank",
+      "question": "All the _______ in this showroom is imported from Italy.",
+      "options": [
+        "furnitures",
+        "furniture",
+        "pieces of furnitures",
+        "item of furniture"
+      ],
+      "correct_answer": "furniture",
+      "explanation": "'Furniture' is uncountable and takes singular verb 'is'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 404,
+      "type": "error_correction",
+      "question": "Find the error: 'I ordered (A) / two breads (B) / for breakfast. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(B)",
+      "explanation": "Say 'two slices of bread' or 'two loaves of bread', never 'two breads'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 405,
+      "type": "multiple_choice",
+      "question": "Which expression is grammatically correct?",
+      "options": [
+        "an important information",
+        "an article of information",
+        "an information",
+        "many informations"
+      ],
+      "correct_answer": "an article of information",
+      "explanation": "'Information' is uncountable. Use 'a piece of information' or 'an article of information'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 406,
+      "type": "fill_in_the_blank",
+      "question": "The police found several articles of _______ left at the train station.",
+      "options": [
+        "luggages",
+        "luggage",
+        "baggages",
+        "luggage items"
+      ],
+      "correct_answer": "luggage",
+      "explanation": "'Luggage' has no plural form; 'articles of luggage' is the correct count noun phrase.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 407,
+      "type": "multiple_choice",
+      "question": "Select the correct sentence:",
+      "options": [
+        "The poetries of Keats are romantic.",
+        "The poetry of Keats is romantic.",
+        "Keats wrote many poetries.",
+        "The poetry of Keats are romantic."
+      ],
+      "correct_answer": "The poetry of Keats is romantic.",
+      "explanation": "'Poetry' is an uncountable mass noun; individual compositions are 'poems'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 408,
+      "type": "fill_in_the_blank",
+      "question": "This factory produces modern _______ for agriculture.",
+      "options": [
+        "machineries",
+        "machinery",
+        "a machinery",
+        "machinery items"
+      ],
+      "correct_answer": "machinery",
+      "explanation": "'Machinery' is singular and uncountable. Individual items are 'machines'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 409,
+      "type": "error_correction",
+      "question": "Identify the error: 'The news (A) / are so shocking (B) / that I cannot believe it. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(B)",
+      "explanation": "'News' is singular in construction and takes the singular verb 'is'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 410,
+      "type": "multiple_choice",
+      "question": "Choose the sentence that correctly expresses countability:",
+      "options": [
+        "She gave me an advice.",
+        "She gave me two pieces of advice.",
+        "She gave me two advices.",
+        "She gave me a piece of advices."
+      ],
+      "correct_answer": "She gave me two pieces of advice.",
+      "explanation": "The partitive 'pieces of' pluralizes the concept while 'advice' remains singular.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 411,
+      "type": "fill_in_the_blank",
+      "question": "He has spent _______ on buying books this month.",
+      "options": [
+        "many money",
+        "a lot of moneys",
+        "a lot of money",
+        "few money"
+      ],
+      "correct_answer": "a lot of money",
+      "explanation": "'Money' is uncountable; use 'a lot of money' or 'much money'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 412,
+      "type": "error_correction",
+      "question": "Spot the error: 'The accountant (A) / detected a mistake (B) / in the company's asset. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(C)",
+      "explanation": "In financial contexts, property of value is referred to in plural as 'assets'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 413,
+      "type": "multiple_choice",
+      "question": "Which sentence is correct?",
+      "options": [
+        "His hair are black.",
+        "His hairs are black.",
+        "His hair is black.",
+        "His hair are turning grays."
+      ],
+      "correct_answer": "His hair is black.",
+      "explanation": "'Hair' as a whole head of hair is treated as singular uncountable.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 414,
+      "type": "fill_in_the_blank",
+      "question": "I plucked two gray _______ from my beard.",
+      "options": [
+        "hair",
+        "hairs",
+        "piece of hairs",
+        "hairstyles"
+      ],
+      "correct_answer": "hairs",
+      "explanation": "When individual strands of hair are counted, 'hair' can be used as a countable noun.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 415,
+      "type": "multiple_choice",
+      "question": "Identify the grammatically correct sentence:",
+      "options": [
+        "The sceneries of Switzerland are enchanting.",
+        "The scenery of Switzerland is enchanting.",
+        "The scenery of Switzerland are enchanting.",
+        "The sceneries of Switzerland is enchanting."
+      ],
+      "correct_answer": "The scenery of Switzerland is enchanting.",
+      "explanation": "'Scenery' is always uncountable and singular.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 416,
+      "type": "multiple_choice",
+      "question": "What does 'airs' mean in: 'She gives herself airs'?",
+      "options": [
+        "Fresh atmosphere",
+        "Affected and arrogant manners",
+        "Breathing exercises",
+        "Musical tunes"
+      ],
+      "correct_answer": "Affected and arrogant manners",
+      "explanation": "'Air' means the atmosphere; 'airs' refers to haughty or affected behavior.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 417,
+      "type": "fill_in_the_blank",
+      "question": "The train was loaded with commercial _______.",
+      "options": [
+        "good",
+        "goods",
+        "a good",
+        "goodness"
+      ],
+      "correct_answer": "goods",
+      "explanation": "'Goods' means merchandise or freight; 'good' means benefit or virtue.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 418,
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence regarding armed units:",
+      "options": [
+        "The force were dispatched to the border.",
+        "The forces were dispatched to the border.",
+        "A military force were dispatched.",
+        "The force are ready."
+      ],
+      "correct_answer": "The forces were dispatched to the border.",
+      "explanation": "'Forces' in the plural refers to armed military troops.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 419,
+      "type": "fill_in_the_blank",
+      "question": "Send my warm _______ to your parents when you meet them.",
+      "options": [
+        "respect",
+        "respects",
+        "respectful",
+        "respecting"
+      ],
+      "correct_answer": "respects",
+      "explanation": "'Respects' in the plural means polite greetings or regards.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 420,
+      "type": "multiple_choice",
+      "question": "Which word means a drawing instrument consisting of two hinged legs?",
+      "options": [
+        "compass",
+        "a pair of compasses",
+        "compassings",
+        "compasser"
+      ],
+      "correct_answer": "a pair of compasses",
+      "explanation": "'Compass' means range or boundary; 'compasses' (or 'a pair of compasses') is the mathematical instrument.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 421,
+      "type": "fill_in_the_blank",
+      "question": "The prisoner was bound in heavy iron _______.",
+      "options": [
+        "iron",
+        "irons",
+        "an iron",
+        "ironings"
+      ],
+      "correct_answer": "irons",
+      "explanation": "'Iron' is the metal; 'irons' refers to fetters or chains.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 422,
+      "type": "multiple_choice",
+      "question": "In the phrase 'by return of post', what does 'return' mean?",
+      "options": [
+        "coming back",
+        "immediate reply",
+        "tax filing",
+        "profit"
+      ],
+      "correct_answer": "immediate reply",
+      "explanation": "In commercial idiom, 'by return of post' means by the next immediate mail/reply.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 423,
+      "type": "fill_in_the_blank",
+      "question": "He has dedicated his whole life to the _______ of humanity.",
+      "options": [
+        "goods",
+        "good",
+        "goodings",
+        "goods'"
+      ],
+      "correct_answer": "good",
+      "explanation": "'Good' as a singular uncountable noun means benefit or moral welfare.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 424,
+      "type": "multiple_choice",
+      "question": "What is the meaning of 'premises' in legal and property terms?",
+      "options": [
+        "Propositions in logic",
+        "A building and its land",
+        "Prior assumptions",
+        "Introduction"
+      ],
+      "correct_answer": "A building and its land",
+      "explanation": "'Premise' in singular is a logical proposition; 'premises' refers to a building and grounds.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 425,
+      "type": "error_correction",
+      "question": "Identify the error: 'The soldier showed (A) / great spirit (B) / during the battle. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(D)",
+      "explanation": "The sentence is completely correct ('spirit' here means courage and morale).",
+      "difficulty": "hard"
+    },
+    {
+      "id": 426,
+      "type": "fill_in_the_blank",
+      "question": "You must abstain _______ all unhealthy eating habits.",
+      "options": [
+        "from",
+        "with",
+        "to",
+        "against"
+      ],
+      "correct_answer": "from",
+      "explanation": "'Abstain' and 'refrain' strictly take the preposition 'from' followed by a noun or gerund.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 427,
+      "type": "multiple_choice",
+      "question": "Choose the correct preposition: 'I congratulate you _______ your brilliant success.'",
+      "options": [
+        "for",
+        "on",
+        "about",
+        "at"
+      ],
+      "correct_answer": "on",
+      "explanation": "The verb 'congratulate' takes 'on', never 'for'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 428,
+      "type": "fill_in_the_blank",
+      "question": "He is very fond _______ listening to classical instrumental music.",
+      "options": [
+        "with",
+        "of",
+        "off",
+        "about"
+      ],
+      "correct_answer": "of",
+      "explanation": "The adjective 'fond' always collocates with 'of'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 429,
+      "type": "multiple_choice",
+      "question": "Which sentence uses the correct preposition?",
+      "options": [
+        "She is proficient at French.",
+        "She is proficient in French.",
+        "She is proficient with French.",
+        "She is proficient on French."
+      ],
+      "correct_answer": "She is proficient in French.",
+      "explanation": "'Proficient' takes the preposition 'in' when referring to a language or subject.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 430,
+      "type": "fill_in_the_blank",
+      "question": "The judge acquitted the defendant _______ all charges.",
+      "options": [
+        "from",
+        "with",
+        "of",
+        "off"
+      ],
+      "correct_answer": "of",
+      "explanation": "'Acquit' takes 'of' (to declare innocent of a crime).",
+      "difficulty": "hard"
+    },
+    {
+      "id": 431,
+      "type": "multiple_choice",
+      "question": "Select the correct preposition: 'She insisted _______ paying the restaurant bill.'",
+      "options": [
+        "on",
+        "for",
+        "to",
+        "at"
+      ],
+      "correct_answer": "on",
+      "explanation": "'Insist' is followed by 'on' (or 'upon') + gerund.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 432,
+      "type": "fill_in_the_blank",
+      "question": "He is blind _______ his own son's faults.",
+      "options": [
+        "in",
+        "to",
+        "with",
+        "at"
+      ],
+      "correct_answer": "to",
+      "explanation": "One is 'blind in' an eye (physical), but 'blind to' faults (figurative/unaware).",
+      "difficulty": "hard"
+    },
+    {
+      "id": 433,
+      "type": "error_correction",
+      "question": "Spot the error: 'He is senior (A) / than me (B) / by two years. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(B)",
+      "explanation": "Latin comparatives (senior, junior, superior, inferior) take 'to', not 'than'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 434,
+      "type": "fill_in_the_blank",
+      "question": "The committee agreed _______ the proposal unanimously.",
+      "options": [
+        "with",
+        "to",
+        "on",
+        "about"
+      ],
+      "correct_answer": "to",
+      "explanation": "You agree 'with' a person, but agree 'to' a proposal/plan.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 435,
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He is angry with my behavior.",
+        "He is angry at my behavior.",
+        "He is angry to my behavior.",
+        "He is angry on my behavior."
+      ],
+      "correct_answer": "He is angry at my behavior.",
+      "explanation": "One is angry 'with' a person, but angry 'at' or 'about' a thing/behavior.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 436,
+      "type": "fill_in_the_blank",
+      "question": "The patient has been cured _______ his chronic illness.",
+      "options": [
+        "from",
+        "of",
+        "with",
+        "against"
+      ],
+      "correct_answer": "of",
+      "explanation": "'Cure' takes the preposition 'of' regarding diseases.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 437,
+      "type": "multiple_choice",
+      "question": "Identify the correct preposition: 'Beware _______ the dog.'",
+      "options": [
+        "from",
+        "of",
+        "against",
+        "with"
+      ],
+      "correct_answer": "of",
+      "explanation": "'Beware' takes 'of'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 438,
+      "type": "fill_in_the_blank",
+      "question": "Smoking is injurious _______ health.",
+      "options": [
+        "for",
+        "to",
+        "against",
+        "on"
+      ],
+      "correct_answer": "to",
+      "explanation": "'Injurious' takes 'to', not 'for'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 439,
+      "type": "error_correction",
+      "question": "Find the error: 'She was deprived (A) / from her legal rights (B) / by her relatives. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(B)",
+      "explanation": "'Deprive' takes the preposition 'of', not 'from' ('deprived of her legal rights').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 440,
+      "type": "fill_in_the_blank",
+      "question": "This fabric is superior _______ the one we inspected earlier.",
+      "options": [
+        "than",
+        "to",
+        "over",
+        "against"
+      ],
+      "correct_answer": "to",
+      "explanation": "'Superior' takes 'to', never 'than'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 441,
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "We discussed about the project yesterday.",
+        "We discussed the project yesterday.",
+        "We discussed on the project yesterday.",
+        "We discussed of the project yesterday."
+      ],
+      "correct_answer": "We discussed the project yesterday.",
+      "explanation": "'Discuss' is a transitive verb meaning 'talk about'; adding 'about' is redundant.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 442,
+      "type": "fill_in_the_blank",
+      "question": "He _______ the room without knocking.",
+      "options": [
+        "entered into",
+        "entered in",
+        "entered",
+        "entered inside"
+      ],
+      "correct_answer": "entered",
+      "explanation": "Physical movement into a place uses 'enter' with no preposition. ('Enter into' is figurative, e.g. an agreement).",
+      "difficulty": "hard"
+    },
+    {
+      "id": 443,
+      "type": "multiple_choice",
+      "question": "Select the correct sentence:",
+      "options": [
+        "I ordered for two cups of coffee.",
+        "I ordered two cups of coffee.",
+        "I ordered with two cups of coffee.",
+        "I ordered to two cups of coffee."
+      ],
+      "correct_answer": "I ordered two cups of coffee.",
+      "explanation": "'Order' takes a direct object; 'ordered for' is a common error.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 444,
+      "type": "error_correction",
+      "question": "Identify the error: 'The book comprises of (A) / twelve detailed chapters (B) / on modern science. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(A)",
+      "explanation": "'Comprise' means 'consist of'. Therefore, 'comprises of' is incorrect; say 'comprises twelve chapters' or 'is composed of'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 445,
+      "type": "multiple_choice",
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "She resembles with her mother.",
+        "She resembles her mother.",
+        "She resembles to her mother.",
+        "She resembles after her mother."
+      ],
+      "correct_answer": "She resembles her mother.",
+      "explanation": "'Resemble' is transitive and takes no preposition.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 446,
+      "type": "fill_in_the_blank",
+      "question": "The train _______ the station right on schedule.",
+      "options": [
+        "reached to",
+        "reached at",
+        "reached",
+        "reached into"
+      ],
+      "correct_answer": "reached",
+      "explanation": "'Reach' takes a direct object: 'reached the station'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 447,
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "The police investigated into the matter.",
+        "The police investigated the matter.",
+        "The police investigated about the matter.",
+        "The police investigated of the matter."
+      ],
+      "correct_answer": "The police investigated the matter.",
+      "explanation": "'Investigate' takes no preposition. ('Inquire into' takes 'into').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 448,
+      "type": "error_correction",
+      "question": "Spot the error: 'The principal (A) / signed on the certificate (B) / this morning. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(B)",
+      "explanation": "'Sign' is transitive; say 'signed the certificate' (not 'signed on').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 449,
+      "type": "fill_in_the_blank",
+      "question": "The general commanded his troops to attack _______ the fortress.",
+      "options": [
+        "on",
+        "upon",
+        "no preposition needed",
+        "at"
+      ],
+      "correct_answer": "no preposition needed",
+      "explanation": "'Attack' as a verb takes a direct object: 'attack the fortress'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 450,
+      "type": "multiple_choice",
+      "question": "Which sentence contains NO grammatical error?",
+      "options": [
+        "He emphasized on the need for discipline.",
+        "He emphasized the need for discipline.",
+        "He emphasized to the need for discipline.",
+        "He emphasized about the need for discipline."
+      ],
+      "correct_answer": "He emphasized the need for discipline.",
+      "explanation": "The verb 'emphasize' takes a direct object without 'on' (though the noun 'emphasis' takes 'on').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 451,
+      "type": "fill_in_the_blank",
+      "question": "The two opposing sides finally signed an agreement to enter _______ a peace treaty.",
+      "options": [
+        "into",
+        "in",
+        "to",
+        "no preposition"
+      ],
+      "correct_answer": "into",
+      "explanation": "When used figuratively (enter into a treaty, agreement, or discussion), 'enter into' is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 452,
+      "type": "error_correction",
+      "question": "Find the error: 'I shall accompany with you (A) / to the exhibition (B) / tomorrow afternoon. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(A)",
+      "explanation": "'Accompany' takes a direct object: 'accompany you' (omit 'with').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 453,
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He married with a doctor.",
+        "He married a doctor.",
+        "He married to a doctor.",
+        "He married of a doctor."
+      ],
+      "correct_answer": "He married a doctor.",
+      "explanation": "In active voice, 'marry' takes a direct object without preposition ('He married a doctor'). In passive, 'She was married to a doctor'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 454,
+      "type": "fill_in_the_blank",
+      "question": "The students obeyed _______ their teacher's instructions promptly.",
+      "options": [
+        "to",
+        "with",
+        "no preposition needed",
+        "at"
+      ],
+      "correct_answer": "no preposition needed",
+      "explanation": "'Obey' is a transitive verb taking a direct object.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 455,
+      "type": "error_correction",
+      "question": "Spot the error: 'Please combat against (A) / corruption with all (B) / your might. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(A)",
+      "explanation": "'Combat' means fight against; say 'combat corruption', omitting 'against'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 456,
+      "type": "multiple_choice",
+      "question": "Add the correct question tag: 'I am your friend, _______?'",
+      "options": [
+        "am not I",
+        "amn't I",
+        "aren't I",
+        "don't I"
+      ],
+      "correct_answer": "aren't I",
+      "explanation": "In standard modern English, the negative question tag for 'I am' is 'aren't I?'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 457,
+      "type": "fill_in_the_blank",
+      "question": "Let's go for an evening walk, _______?",
+      "options": [
+        "will we",
+        "shall we",
+        "don't we",
+        "can we"
+      ],
+      "correct_answer": "shall we",
+      "explanation": "Suggestions starting with 'Let's' take the question tag 'shall we?'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 458,
+      "type": "multiple_choice",
+      "question": "Choose the correct tag: 'He rarely visits his hometown, _______?'",
+      "options": [
+        "doesn't he",
+        "does he",
+        "didn't he",
+        "did he"
+      ],
+      "correct_answer": "does he",
+      "explanation": "'Rarely' has a negative meaning; therefore, the question tag must be positive ('does he?').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 459,
+      "type": "fill_in_the_blank",
+      "question": "Shut the door behind you, _______?",
+      "options": [
+        "don't you",
+        "will you",
+        "shall you",
+        "do you"
+      ],
+      "correct_answer": "will you",
+      "explanation": "Imperative sentences expressing a request or order take 'will you?' or 'won't you?'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 460,
+      "type": "multiple_choice",
+      "question": "Select the correct question tag: 'Neither of them came to the party, _______?'",
+      "options": [
+        "did they",
+        "didn't they",
+        "did he",
+        "didn't he"
+      ],
+      "correct_answer": "did they",
+      "explanation": "'Neither' is negative, requiring a positive tag; the pronoun referring to 'neither of them' in tags is 'they'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 461,
+      "type": "fill_in_the_blank",
+      "question": "There is no water left in the jug, _______?",
+      "options": [
+        "isn't it",
+        "is it",
+        "is there",
+        "isn't there"
+      ],
+      "correct_answer": "is there",
+      "explanation": "Sentences beginning with 'There is' retain 'there' in the tag; since 'no' is negative, the tag is positive ('is there?').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 462,
+      "type": "error_correction",
+      "question": "Identify the error in the tag: 'You have done your homework, (A) / haven't you? (B) / No error (C)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)"
+      ],
+      "correct_answer": "(C)",
+      "explanation": "The statement is affirmative with auxiliary 'have', so the negative tag 'haven't you?' is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 463,
+      "type": "multiple_choice",
+      "question": "What is the correct tag: 'Nobody called while I was out, _______?'",
+      "options": [
+        "did he",
+        "did they",
+        "didn't they",
+        "was they"
+      ],
+      "correct_answer": "did they",
+      "explanation": "'Nobody' is negative (needs positive tag) and is referred to by pronoun 'they' in the tag: 'did they?'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 464,
+      "type": "fill_in_the_blank",
+      "question": "You used to live in Oxford, _______?",
+      "options": [
+        "didn't you",
+        "usedn't you",
+        "both A and B are acceptable",
+        "wouldn't you"
+      ],
+      "correct_answer": "both A and B are acceptable",
+      "explanation": "For 'used to', both 'didn't you?' and 'usedn't you?' are accepted in traditional grammar.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 465,
+      "type": "multiple_choice",
+      "question": "Choose the correct tag: 'She can hardly speak English, _______?'",
+      "options": [
+        "can't she",
+        "can she",
+        "could she",
+        "does she"
+      ],
+      "correct_answer": "can she",
+      "explanation": "'Hardly' imparts a negative meaning, requiring a positive question tag ('can she?').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 466,
+      "type": "fill_in_the_blank",
+      "question": "Don't make any noise here, _______?",
+      "options": [
+        "will you",
+        "do you",
+        "shall you",
+        "won't you"
+      ],
+      "correct_answer": "will you",
+      "explanation": "Negative imperatives always take the positive tag 'will you?'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 467,
+      "type": "multiple_choice",
+      "question": "Select the appropriate tag: 'We must respect our teachers, _______?'",
+      "options": [
+        "mustn't we",
+        "shouldn't we",
+        "needn't we",
+        "oughtn't we"
+      ],
+      "correct_answer": "mustn't we",
+      "explanation": "The modal 'must' is repeated in the negative tag ('mustn't we?').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 468,
+      "type": "error_correction",
+      "question": "Identify the incorrect tag: 'He seldom makes a mistake, (A) / doesn't he? (B) / No error (C)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)"
+      ],
+      "correct_answer": "(B)",
+      "explanation": "'Seldom' is negative, so the tag must be positive: 'does he?'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 469,
+      "type": "fill_in_the_blank",
+      "question": "Everything looks splendid tonight, _______?",
+      "options": [
+        "doesn't it",
+        "don't they",
+        "isn't it",
+        "doesn't everything"
+      ],
+      "correct_answer": "doesn't it",
+      "explanation": "'Everything' takes the neuter singular pronoun 'it' in the question tag.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 470,
+      "type": "multiple_choice",
+      "question": "Which tag is correct: 'Everyone was present, _______?'",
+      "options": [
+        "wasn't he",
+        "weren't they",
+        "wasn't they",
+        "was he"
+      ],
+      "correct_answer": "weren't they",
+      "explanation": "'Everyone' takes 'they' in tags, and 'they' requires the plural auxiliary 'weren't'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 471,
+      "type": "multiple_choice",
+      "question": "Choose the sentence with correct inversion:",
+      "options": [
+        "Seldom I have seen such dedication.",
+        "Seldom have I seen such dedication.",
+        "Seldom I saw such dedication.",
+        "Seldom did I seen such dedication."
+      ],
+      "correct_answer": "Seldom have I seen such dedication.",
+      "explanation": "Initial negative adverbial 'Seldom' requires subject-auxiliary inversion ('have I seen').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 472,
+      "type": "fill_in_the_blank",
+      "question": "Hardly _______ the hall when the lights went out.",
+      "options": [
+        "we entered",
+        "had we entered",
+        "we had entered",
+        "did we entered"
+      ],
+      "correct_answer": "had we entered",
+      "explanation": "'Hardly' at the start takes inverted past perfect: 'Hardly had we entered... when...'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 473,
+      "type": "multiple_choice",
+      "question": "Select the grammatically correct sentence:",
+      "options": [
+        "No sooner did the bell ring than the students rushed out.",
+        "No sooner the bell rang than the students rushed out.",
+        "No sooner had the bell rung when the students rushed out.",
+        "No sooner did the bell ring then the students rushed out."
+      ],
+      "correct_answer": "No sooner did the bell ring than the students rushed out.",
+      "explanation": "'No sooner' requires auxiliary inversion and correlates strictly with 'than' (never 'when' or 'then').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 474,
+      "type": "fill_in_the_blank",
+      "question": "Little _______ that a surprise party was being organized for her.",
+      "options": [
+        "she knew",
+        "did she know",
+        "she had known",
+        "she knows"
+      ],
+      "correct_answer": "did she know",
+      "explanation": "Negative adverb 'Little' triggers inversion: 'did she know'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 475,
+      "type": "error_correction",
+      "question": "Spot the error: 'Scarcely had he (A) / reached the station (B) / than the train left. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(C)",
+      "explanation": "'Scarcely' and 'Hardly' take 'when', not 'than'. ('No sooner' takes 'than').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 476,
+      "type": "multiple_choice",
+      "question": "Choose the sentence with proper inversion:",
+      "options": [
+        "Never again I will make such a blunder.",
+        "Never again will I make such a blunder.",
+        "Never again I make such a blunder.",
+        "Never again shall to I make such a blunder."
+      ],
+      "correct_answer": "Never again will I make such a blunder.",
+      "explanation": "'Never again' at the sentence beginning inverts auxiliary and subject: 'will I make'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 477,
+      "type": "fill_in_the_blank",
+      "question": "Under no circumstances _______ leave your station without prior permission.",
+      "options": [
+        "you must",
+        "must you",
+        "you should",
+        "you can"
+      ],
+      "correct_answer": "must you",
+      "explanation": "Negative prepositional phrase 'Under no circumstances' requires inversion: 'must you'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 478,
+      "type": "error_correction",
+      "question": "Identify the error: 'Not only he passed (A) / the examination (B) / but he also won a prize. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(A)",
+      "explanation": "When 'Not only' begins a sentence, inversion is required: 'Not only did he pass'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 479,
+      "type": "multiple_choice",
+      "question": "Which sentence is correctly constructed?",
+      "options": [
+        "Only by working hard you can achieve success.",
+        "Only by working hard can you achieve success.",
+        "Only by working hard you will achieve success.",
+        "Only by working hard could you achieved success."
+      ],
+      "correct_answer": "Only by working hard can you achieve success.",
+      "explanation": "'Only by...' at the start of a sentence inverts the following clause ('can you achieve').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 480,
+      "type": "fill_in_the_blank",
+      "question": "Rarely _______ an athlete perform with such grace and precision.",
+      "options": [
+        "does one see",
+        "one sees",
+        "one saw",
+        "does one saw"
+      ],
+      "correct_answer": "does one see",
+      "explanation": "Restrictive adverb 'Rarely' demands inversion: 'does one see'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 481,
+      "type": "multiple_choice",
+      "question": "Which punctuation mark is used to link two independent clauses without a conjunction?",
+      "options": [
+        "Comma",
+        "Semicolon",
+        "Colon",
+        "Hyphen"
+      ],
+      "correct_answer": "Semicolon",
+      "explanation": "A semicolon joins independent clauses that are closely connected in thought when no coordinating conjunction is used.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 482,
+      "type": "fill_in_the_blank",
+      "question": "Choose the correct sentence with proper apostrophe placement:",
+      "options": [
+        "The boys hostel is undergoing renovation.",
+        "The boy's hostel is undergoing renovation.",
+        "The boys' hostel is undergoing renovation.",
+        "The boys's hostel is undergoing renovation."
+      ],
+      "correct_answer": "The boys' hostel is undergoing renovation.",
+      "explanation": "For plural nouns ending in 's', add only an apostrophe after the 's' ('boys' hostel').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 483,
+      "type": "multiple_choice",
+      "question": "Identify the sentence that correctly uses 'its' and 'it's':",
+      "options": [
+        "Its raining, and the bird has injured it's wing.",
+        "It's raining, and the bird has injured its wing.",
+        "It's raining, and the bird has injured it's wing.",
+        "Its raining, and the bird has injured its wing."
+      ],
+      "correct_answer": "It's raining, and the bird has injured its wing.",
+      "explanation": "'It's' = contraction of 'it is'; 'its' = possessive pronoun showing ownership.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 484,
+      "type": "error_correction",
+      "question": "Find the punctuation error: 'He bought apples, oranges, (A) / and bananas; and went (B) / straight home. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(B)",
+      "explanation": "A semicolon is incorrectly placed before 'and went'; a simple comma or no punctuation is needed for compound predicate.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 485,
+      "type": "multiple_choice",
+      "question": "Which sentence demonstrates the Oxford Comma?",
+      "options": [
+        "We invited the rhinos, Washington, and Lincoln.",
+        "We invited the rhinos, Washington and Lincoln.",
+        "We invited the rhinos Washington, and Lincoln.",
+        "We invited the rhinos Washington and Lincoln."
+      ],
+      "correct_answer": "We invited the rhinos, Washington, and Lincoln.",
+      "explanation": "The Oxford comma is the comma placed immediately before the coordinating conjunction in a series of three or more items.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 486,
+      "type": "fill_in_the_blank",
+      "question": "Choose the correctly punctuated sentence:",
+      "options": [
+        "\"Where are you going?\" asked the teacher.",
+        "\"Where are you going\"? asked the teacher.",
+        "\"Where are you going?\", asked the teacher.",
+        "\"Where are you going\" asked the teacher?"
+      ],
+      "correct_answer": "\"Where are you going?\" asked the teacher.",
+      "explanation": "The question mark goes inside the quotation marks; no extra comma is used after the question mark.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 487,
+      "type": "multiple_choice",
+      "question": "What mark of punctuation should follow 'Notice' or 'Warning' at the top of a sign?",
+      "options": [
+        "Question mark",
+        "Colon or Exclamation mark",
+        "Semicolon",
+        "Hyphen"
+      ],
+      "correct_answer": "Colon or Exclamation mark",
+      "explanation": "Colons introduce notices, and exclamation marks convey urgency.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 488,
+      "type": "error_correction",
+      "question": "Spot the error: 'The committee members (A) / listened to Charles's (B) / speech attentively. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(D)",
+      "explanation": "Both Charles' and Charles's are acceptable in classical and modern grammar; no error.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 489,
+      "type": "fill_in_the_blank",
+      "question": "This is _______ book, not yours.",
+      "options": [
+        "James's",
+        "Jame's",
+        "James'",
+        "Both A and C are accepted"
+      ],
+      "correct_answer": "Both A and C are accepted",
+      "explanation": "Singular proper names ending in 's' may take either -'s or just an apostrophe in standard usage.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 490,
+      "type": "multiple_choice",
+      "question": "Which sentence is correctly punctuated?",
+      "options": [
+        "To err is human; to forgive, divine.",
+        "To err is human, to forgive, divine.",
+        "To err is human: to forgive: divine.",
+        "To err is human; to forgive; divine."
+      ],
+      "correct_answer": "To err is human; to forgive, divine.",
+      "explanation": "The semicolon separates the two balanced antithetical clauses; the comma marks the ellipsis of the verb 'is'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 491,
+      "type": "multiple_choice",
+      "question": "Which expression avoids redundant phrasing (tautology)?",
+      "options": [
+        "Repeat again",
+        "Return back",
+        "Revert",
+        "Revert back"
+      ],
+      "correct_answer": "Revert",
+      "explanation": "'Revert' means 'turn back'; adding 'back' is a tautology. Similarly, 'repeat' means say again.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 492,
+      "type": "error_correction",
+      "question": "Identify the error: 'He committed (A) / a big blunder (B) / in the final exam. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(B)",
+      "explanation": "'Blunder' already means a grave or stupid mistake; saying 'big blunder' is redundant. Say 'made a blunder'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 493,
+      "type": "multiple_choice",
+      "question": "Choose the grammatically correct family designation:",
+      "options": [
+        "She is my cousin sister.",
+        "She is my cousin.",
+        "She is my female cousin sister.",
+        "She is a cousin sister of mine."
+      ],
+      "correct_answer": "She is my cousin.",
+      "explanation": "English has no term 'cousin sister' or 'cousin brother'; simply use 'cousin'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 494,
+      "type": "fill_in_the_blank",
+      "question": "The two parties reached a _______ agreement without any coercion.",
+      "options": [
+        "mutual consensus",
+        "consensus",
+        "mutual consensus of opinion",
+        "common consensus"
+      ],
+      "correct_answer": "consensus",
+      "explanation": "'Consensus' means mutual agreement; saying 'mutual consensus' is an error of redundancy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 495,
+      "type": "error_correction",
+      "question": "Find the error: 'Kindly kindly grant me (A) / leave for two days (B) / to attend the wedding. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(A)",
+      "explanation": "Duplicate 'kindly' is an error of repetition.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 496,
+      "type": "multiple_choice",
+      "question": "Select the sentence free of redundant words:",
+      "options": [
+        "He left the room adequately prepared enough.",
+        "He left the room adequately prepared.",
+        "He left the room sufficiently enough prepared.",
+        "He left the room equally as prepared."
+      ],
+      "correct_answer": "He left the room adequately prepared.",
+      "explanation": "'Adequately' and 'enough' mean the same thing; pairing them is redundant.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 497,
+      "type": "fill_in_the_blank",
+      "question": "The manager demanded an immediate _______ of the company's funds.",
+      "options": [
+        "reimbursement back",
+        "reimbursement",
+        "return back",
+        "pay back refund"
+      ],
+      "correct_answer": "reimbursement",
+      "explanation": "'Reimbursement' means paying back; adding 'back' is tautological.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 498,
+      "type": "multiple_choice",
+      "question": "Which idiom means 'to face a difficult situation with courage'?",
+      "options": [
+        "Bite the bullet",
+        "Spill the beans",
+        "Burn the midnight oil",
+        "Hit the sack"
+      ],
+      "correct_answer": "Bite the bullet",
+      "explanation": "'Bite the bullet' means to endure a painful or difficult situation with fortitude.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 499,
+      "type": "error_correction",
+      "question": "Spot the error: 'Throughout the entire year, (A) / the scientist worked (B) / in his laboratory. (C) / No error (D)'",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)",
+        "(D)"
+      ],
+      "correct_answer": "(A)",
+      "explanation": "'Throughout the year' or 'The entire year'; using both 'throughout' and 'entire' is redundant.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 500,
+      "type": "multiple_choice",
+      "question": "Choose the sentence that is grammatically flawless and idiomatic:",
+      "options": [
+        "Unless you do not apologize, I will not excuse you.",
+        "Unless you apologize, I will not excuse you.",
+        "Until you do not apologize, I will not excuse you.",
+        "Unless you won't apologize, I will not excuse you."
+      ],
+      "correct_answer": "Unless you apologize, I will not excuse you.",
+      "explanation": "'Unless' already contains a negative meaning ('if not'); pairing it with 'do not' creates a double negative.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="light" data-bhava-mobile="off">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -84,6 +84,7 @@ a,button{transition:color var(--tr),background var(--tr),border-color var(--tr),
 .main{flex:1;overflow-y:auto;display:flex;flex-direction:column}
 .tabs-bar{display:flex;background:var(--surf);border-bottom:2px solid var(--div);padding:0 1.25rem;overflow-x:auto;scrollbar-width:none;position:sticky;top:0;z-index:100}
 .tabs-bar::-webkit-scrollbar{display:none}
+.tabs-bar .tab-btn{flex:0 0 auto} /* 2026-11-26: tabs scroll sideways instead of squashing into each other */
 .tab-btn{display:flex;align-items:center;gap:.4rem;padding:.75rem .9rem;font-size:var(--sm);font-weight:600;color:var(--mut);border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap;transition:all var(--tr)}
 .tab-btn:hover{color:var(--pri)}
 .tab-btn.active{color:var(--pri);border-bottom-color:var(--pri)}
@@ -224,6 +225,7 @@ a,button{transition:color var(--tr),background var(--tr),border-color var(--tr),
   .content{padding:1rem}
 }
 </style>
+<link rel="stylesheet" href="../../bhava-responsive.css">
 </head>
 <body>
 
@@ -715,6 +717,10 @@ const TICONS  = {"Why is Maths Difficult?": "\ud83e\udd14", "What is Mathematics
 // ── SIDEBAR TOGGLE ──
 const sidebar=document.getElementById('sidebar');
 document.getElementById('sidebarToggle').addEventListener('click',()=>sidebar.classList.toggle('collapsed'));
+// 2026-11-26: on phones the chapter list opened over the lesson. Start it closed,
+// and close it again after a chapter is picked.
+if (window.matchMedia('(max-width:768px)').matches) sidebar.classList.add('collapsed');
+sidebar.addEventListener('click',e=>{ if(window.matchMedia('(max-width:768px)').matches && e.target.closest('a,button,li,[data-id],[data-idx]') && !e.target.closest('input')) setTimeout(()=>sidebar.classList.add('collapsed'),150); });
 
 // ── BUILD SIDEBAR ──
 const topics=[...new Set(CONVOS.map(c=>c.topic))];
@@ -1118,6 +1124,7 @@ function renderSVA(c){
 // ── LOAD FIRST CONVERSATION ──
 loadConvo(CONVOS[0].id);
 </script>
+<script src="../../bhava-responsive.js"></script>
 <script src="../../bhava-game-nav.js"></script>
 </body>
 </html>

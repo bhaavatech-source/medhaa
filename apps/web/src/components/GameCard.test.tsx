@@ -72,4 +72,11 @@ describe('GameCard access labels', () => {
     expect(screen.getByRole('button', { name: 'Checking access…' })).toBeDisabled();
     expect(screen.queryByRole('button', { name: /Upgrade/ })).not.toBeInTheDocument();
   });
+
+  it('does not leave access in a checking state after the lookup fails', () => {
+    render(<GameCard {...game} access={{ allowed: false, reason: 'Premium game', daysSinceSignup: 20 }} accessUnavailable />);
+    expect(screen.getByRole('button', { name: 'Access unavailable' })).toBeDisabled();
+    expect(screen.queryByRole('button', { name: 'Checking access…' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /Upgrade/ })).not.toBeInTheDocument();
+  });
 });

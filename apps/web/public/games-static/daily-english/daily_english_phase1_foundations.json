@@ -1,0 +1,2136 @@
+{
+  "phase": 1,
+  "level_name": "Level 1: Foundations (Basic / Beginner)",
+  "description": "Foundational English grammar for young learners and beginners, covering sentence structure, subject and predicate, primary parts of speech, noun classifications (kinds, gender, number, case), and article usage based on Wren & Martin.",
+  "target_audience": "Children & elementary learners (Ages 7-12 / Grades 3-6)",
+  "grammar_modules": [
+    {
+      "module_id": "MOD_01_SENTENCE",
+      "title": "The Sentence & Kinds of Sentences",
+      "book_reference": "Book I, Chapter 1",
+      "definition": "A group of words that makes complete sense is called a sentence. Every sentence begins with a capital letter and ends with a full stop (.), question mark (?), or exclamation mark (!).",
+      "categories": [
+        {
+          "name": "Declarative / Assertive Sentence",
+          "description": "Makes a statement or assertion.",
+          "example": "Humpty Dumpty sat on a wall.",
+          "punctuation": "Ends with a period (.)"
+        },
+        {
+          "name": "Interrogative Sentence",
+          "description": "Asks a question.",
+          "example": "Where do you live?",
+          "punctuation": "Ends with a question mark (?)"
+        },
+        {
+          "name": "Imperative Sentence",
+          "description": "Expresses a command, request, or entreaty.",
+          "example": "Be quiet.",
+          "punctuation": "Ends with a period (.) or exclamation mark (!)"
+        },
+        {
+          "name": "Exclamatory Sentence",
+          "description": "Expresses strong feeling or emotion.",
+          "example": "How cold the night is!",
+          "punctuation": "Ends with an exclamation mark (!)"
+        }
+      ],
+      "tips": [
+        "Remember: A single word or an incomplete group of words (like 'in the corner') is only a phrase, not a sentence.",
+        "In imperative sentences, the subject 'You' is often understood/omitted (e.g., '[You] Sit down.')."
+      ]
+    },
+    {
+      "module_id": "MOD_02_SUBJECT_PREDICATE",
+      "title": "Subject and Predicate",
+      "book_reference": "Book I, Chapter 2",
+      "definition": "When we make a sentence, we name some person or thing (Subject) and say something about that person or thing (Predicate).",
+      "rules": [
+        {
+          "rule_name": "The Subject",
+          "explanation": "The part which names the person or thing we are speaking about. It usually comes first, but occasionally is put after the predicate for emphasis.",
+          "examples": [
+            "The sun (Subject) shines brightly.",
+            "Up went (Predicate) the balloon (Subject)."
+          ]
+        },
+        {
+          "rule_name": "The Predicate",
+          "explanation": "The part which tells something about the subject. It must contain a finite verb.",
+          "examples": [
+            "Dogs (Subject) bark (Predicate).",
+            "Borrowing dulls the edge of husbandry."
+          ]
+        }
+      ],
+      "tips": [
+        "To find the subject, ask 'Who?' or 'What?' before the verb. For example, in 'The dog chased the cat', ask 'Who chased?' -> 'The dog' is the subject."
+      ]
+    },
+    {
+      "module_id": "MOD_03_PARTS_OF_SPEECH",
+      "title": "The Eight Parts of Speech Overview",
+      "book_reference": "Book I, Chapter 4",
+      "definition": "Words are divided into different kinds or classes, called Parts of Speech, according to their use or the work they do in a sentence.",
+      "parts": [
+        {
+          "name": "Noun",
+          "role": "A word used as the name of a person, place, or thing.",
+          "example": "Akbar was a wise king."
+        },
+        {
+          "name": "Pronoun",
+          "role": "A word used instead of a noun.",
+          "example": "John is absent, because he is ill."
+        },
+        {
+          "name": "Adjective",
+          "role": "A word used to add something to the meaning of a noun.",
+          "example": "He is a brave boy."
+        },
+        {
+          "name": "Verb",
+          "role": "A word used to express an action or state.",
+          "example": "The girl wrote a letter to her cousin."
+        },
+        {
+          "name": "Adverb",
+          "role": "A word used to add something to the meaning of a verb, adjective, or another adverb.",
+          "example": "He worked the sum quickly."
+        },
+        {
+          "name": "Preposition",
+          "role": "A word used with a noun or pronoun to show its relation to something else.",
+          "example": "There is a cow in the garden."
+        },
+        {
+          "name": "Conjunction",
+          "role": "A word used to join words or sentences.",
+          "example": "Two and two make four."
+        },
+        {
+          "name": "Interjection",
+          "role": "A word which expresses some sudden feeling.",
+          "example": "Hurrah! We have won the game."
+        }
+      ],
+      "tips": [
+        "The same word can be different parts of speech depending on its function in the sentence. E.g., 'They arrived soon after (adverb).' vs 'He arrived after us (preposition).' vs 'He arrived after we had left (conjunction).'"
+      ]
+    },
+    {
+      "module_id": "MOD_04_NOUNS_KINDS",
+      "title": "Nouns: Kinds of Nouns",
+      "book_reference": "Book I, Chapter 5",
+      "definition": "A Noun is the name of a person, place, animal, thing, quality, or state.",
+      "kinds": [
+        {
+          "type": "Proper Noun",
+          "definition": "The name of some particular person or place. Always written with a capital letter.",
+          "examples": [
+            "Asoka",
+            "Delhi",
+            "Ganga",
+            "India"
+          ]
+        },
+        {
+          "type": "Common Noun",
+          "definition": "A name given in common to every person or thing of the same class or kind.",
+          "examples": [
+            "boy",
+            "city",
+            "river",
+            "country"
+          ]
+        },
+        {
+          "type": "Collective Noun",
+          "definition": "The name of a number (or collection) of persons or things taken together and spoken of as one whole.",
+          "examples": [
+            "crowd",
+            "mob",
+            "team",
+            "flock",
+            "fleet",
+            "army",
+            "herd"
+          ]
+        },
+        {
+          "type": "Abstract Noun",
+          "definition": "The name of a quality, action, or state considered apart from the object to which it belongs.",
+          "examples": [
+            "goodness",
+            "honesty",
+            "bravery",
+            "childhood",
+            "laughter",
+            "sleep"
+          ]
+        },
+        {
+          "type": "Material Noun",
+          "definition": "The name of a raw material or substance used for making things.",
+          "examples": [
+            "gold",
+            "iron",
+            "cotton",
+            "wood",
+            "milk"
+          ]
+        }
+      ],
+      "tips": [
+        "Proper nouns become common nouns when used to denote a type (e.g., 'He is the Newton of our school').",
+        "Abstract nouns are formed from Adjectives (brave -> bravery), Verbs (grow -> growth), and Common Nouns (child -> childhood)."
+      ]
+    },
+    {
+      "module_id": "MOD_05_NOUNS_GENDER",
+      "title": "The Noun: Gender",
+      "book_reference": "Book I, Chapter 6",
+      "definition": "Gender indicates whether a living being is male, female, either, or inanimate.",
+      "genders": [
+        {
+          "gender": "Masculine Gender",
+          "definition": "A noun that denotes a male animal/person.",
+          "examples": [
+            "boy",
+            "lion",
+            "hero",
+            "king",
+            "actor"
+          ]
+        },
+        {
+          "gender": "Feminine Gender",
+          "definition": "A noun that denotes a female animal/person.",
+          "examples": [
+            "girl",
+            "lioness",
+            "heroine",
+            "queen",
+            "actress"
+          ]
+        },
+        {
+          "gender": "Common Gender",
+          "definition": "A noun that denotes either a male or a female.",
+          "examples": [
+            "parent",
+            "child",
+            "friend",
+            "pupil",
+            "servant",
+            "cousin",
+            "baby"
+          ]
+        },
+        {
+          "gender": "Neuter Gender",
+          "definition": "A noun that denotes a thing without life (neither male nor female).",
+          "examples": [
+            "book",
+            "pen",
+            "room",
+            "tree",
+            "table"
+          ]
+        }
+      ],
+      "rules_for_feminine": [
+        "By using an entirely different word (e.g., brother -> sister, bull -> cow, king -> queen, monk -> nun).",
+        "By adding a syllable (-ess, -ine, -trix) (e.g., author -> authoress, tiger -> tigress, prince -> princess).",
+        "By placing a word before or after (e.g., grandfather -> grandmother, manservant -> maidservant, peacock -> peahen)."
+      ],
+      "tips": [
+        "Objects remarkable for strength and violence (Sun, Summer, Winter, Time, Death) are often personified as Masculine.",
+        "Objects remarkable for beauty, gentleness, and grace (Moon, Earth, Spring, Nature, Peace) are often personified as Feminine."
+      ]
+    },
+    {
+      "module_id": "MOD_06_NOUNS_NUMBER",
+      "title": "The Noun: Number (Singular & Plural)",
+      "book_reference": "Book I, Chapter 7",
+      "definition": "A noun that denotes one person or thing is Singular. A noun that denotes more than one person or thing is Plural.",
+      "rules": [
+        {
+          "rule": "Standard Plural",
+          "explanation": "Most nouns add -s.",
+          "examples": [
+            "boy -> boys",
+            "pen -> pens",
+            "desk -> desks"
+          ]
+        },
+        {
+          "rule": "Hissing Sounds (-s, -sh, -ch, -x)",
+          "explanation": "Nouns ending in -s, -sh, -ch (soft), or -x form plural by adding -es.",
+          "examples": [
+            "class -> classes",
+            "dish -> dishes",
+            "match -> matches",
+            "box -> boxes"
+          ]
+        },
+        {
+          "rule": "Ending in -o",
+          "explanation": "Most nouns ending in -o preceded by a consonant add -es, though modern/foreign words add -s.",
+          "examples": [
+            "mango -> mangoes",
+            "hero -> heroes",
+            "potato -> potatoes",
+            "photo -> photos",
+            "piano -> pianos"
+          ]
+        },
+        {
+          "rule": "Ending in -y preceded by consonant",
+          "explanation": "Change -y to -i and add -es.",
+          "examples": [
+            "baby -> babies",
+            "lady -> ladies",
+            "city -> cities",
+            "fly -> flies"
+          ]
+        },
+        {
+          "rule": "Ending in -y preceded by vowel",
+          "explanation": "Just add -s.",
+          "examples": [
+            "boy -> boys",
+            "key -> keys",
+            "monkey -> monkeys",
+            "day -> days"
+          ]
+        },
+        {
+          "rule": "Ending in -f or -fe",
+          "explanation": "Change -f or -fe into -v and add -es (with exceptions).",
+          "examples": [
+            "thief -> thieves",
+            "leaf -> leaves",
+            "life -> lives",
+            "Exceptions: chief -> chiefs, roof -> roofs, cliff -> cliffs"
+          ]
+        },
+        {
+          "rule": "Vowel Change (Mutated Plurals)",
+          "explanation": "Change inside vowel.",
+          "examples": [
+            "man -> men",
+            "woman -> women",
+            "foot -> feet",
+            "tooth -> teeth",
+            "goose -> geese",
+            "mouse -> mice",
+            "ox -> oxen",
+            "child -> children"
+          ]
+        }
+      ],
+      "tips": [
+        "Some nouns have the same form for Singular and Plural: sheep, deer, salmon, aircraft, series, species.",
+        "Some nouns are used only in the plural: scissors, tongs, trousers, spectacles, premises, thanks.",
+        "Some nouns look plural but are singular in meaning: mathematics, physics, news, electronics, measles."
+      ]
+    },
+    {
+      "module_id": "MOD_07_NOUNS_CASE",
+      "title": "The Noun: Case",
+      "book_reference": "Book I, Chapter 8",
+      "definition": "Case is the grammatical relation of a noun or pronoun to other words in a sentence.",
+      "cases": [
+        {
+          "name": "Nominative Case",
+          "definition": "When a noun or pronoun is used as the subject of a verb.",
+          "example": "John threw a stone. (John is Nominative)"
+        },
+        {
+          "name": "Objective / Accusative Case",
+          "definition": "When a noun or pronoun is used as the direct object of a verb or preposition.",
+          "example": "The horse kicked the boy. (boy is Objective)"
+        },
+        {
+          "name": "Dative Case",
+          "definition": "When a noun denotes the indirect object of the verb (person to whom something is given).",
+          "example": "Rama gave Hari an apple. (Hari is Dative/Indirect Object)"
+        },
+        {
+          "name": "Possessive / Genitive Case",
+          "definition": "When a noun denotes possession, ownership, or authorship.",
+          "example": "This is Rama's umbrella. Shakespeare's plays."
+        }
+      ],
+      "rules_for_possessive": [
+        "Singular noun: add apostrophe and s ('s) -> The boy's book, the king's crown.",
+        "Plural noun ending in s: add only an apostrophe (') -> Boys' school, horses' tails.",
+        "Plural noun not ending in s: add 's -> Men's club, children's books.",
+        "Non-living things: use 'of' instead of 's -> The leg of the table (NOT 'the table's leg'), the cover of the book."
+      ],
+      "tips": [
+        "To find the Nominative: ask 'Who?' or 'What?' before the verb.",
+        "To find the Objective: ask 'Whom?' or 'What?' after the verb."
+      ]
+    },
+    {
+      "module_id": "MOD_08_ARTICLES",
+      "title": "Articles: A, An, and The",
+      "book_reference": "Book I, Chapter 14",
+      "definition": "The adjectives 'a', 'an', and 'the' are called Articles. 'A' and 'an' are Indefinite Articles; 'the' is the Definite Article.",
+      "rules": [
+        {
+          "rule": "Use of 'A'",
+          "explanation": "Used before a singular countable noun beginning with a consonant sound.",
+          "examples": [
+            "a boy",
+            "a pen",
+            "a European (pronounced 'yoo-ro-pean', consonant 'y' sound)",
+            "a university",
+            "a one-rupee note (sound 'w')"
+          ]
+        },
+        {
+          "rule": "Use of 'An'",
+          "explanation": "Used before a singular countable noun beginning with a vowel sound.",
+          "examples": [
+            "an apple",
+            "an umbrella",
+            "an honest man (silent 'h')",
+            "an hour",
+            "an heir",
+            "an M.A. (pronounced 'em-ay')"
+          ]
+        },
+        {
+          "rule": "Use of 'The' (Definite)",
+          "explanation": "Used when referring to a particular person or thing, or something already mentioned.",
+          "examples": [
+            "Let us go to the park.",
+            "Unique natural objects: The sun, the moon, the sky.",
+            "Holy books and scriptures: The Vedas, the Bible, the Quran.",
+            "Rivers, seas, oceans, mountain ranges: The Ganges, the Indian Ocean, the Himalayas (Note: NOT single mountain peaks like Everest).",
+            "Superlatives: The tallest boy, the best player."
+          ]
+        },
+        {
+          "rule": "Omission of Articles",
+          "explanation": "Articles are omitted before proper nouns, abstract nouns in general sense, names of meals, languages, and materials.",
+          "examples": [
+            "Gold is a precious metal (NOT 'The gold').",
+            "Honesty is the best policy.",
+            "We speak English at home.",
+            "Dinner is ready."
+          ]
+        }
+      ],
+      "tips": [
+        "Always listen to the SOUND, not just the starting letter! 'A university' (consonant y sound) vs 'An umbrella' (vowel u sound). 'A hospital' (voiced h) vs 'An honest boy' (silent h)."
+      ]
+    }
+  ],
+  "total_exercises": 100,
+  "exercises": [
+    {
+      "id": 1,
+      "topic": "The Sentence",
+      "subtopic": "Sentence Identification",
+      "type": "multiple_choice",
+      "question": "Which of the following is a complete sentence?",
+      "options": [
+        "In the dark garden",
+        "Birds build nests in trees.",
+        "The bright yellow sunshine",
+        "Running very fast yesterday"
+      ],
+      "correct_answer": "Birds build nests in trees.",
+      "explanation": "A complete sentence must express a complete thought and have both a subject ('Birds') and a verb/predicate ('build nests in trees').",
+      "hint_tip": "Look for the group of words that makes complete sense on its own.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "topic": "The Sentence",
+      "subtopic": "Kinds of Sentences",
+      "type": "multiple_choice",
+      "question": "Identify the kind of sentence: 'Please shut the door quietly.'",
+      "options": [
+        "Declarative",
+        "Interrogative",
+        "Imperative",
+        "Exclamatory"
+      ],
+      "correct_answer": "Imperative",
+      "explanation": "An imperative sentence expresses a request, command, or order. Here, it is a polite request.",
+      "hint_tip": "Does the sentence ask a question, state a fact, give an order, or express sudden emotion?",
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "topic": "The Sentence",
+      "subtopic": "Kinds of Sentences",
+      "type": "multiple_choice",
+      "question": "Identify the kind of sentence: 'How beautiful the rainbow looks!'",
+      "options": [
+        "Exclamatory",
+        "Declarative",
+        "Imperative",
+        "Interrogative"
+      ],
+      "correct_answer": "Exclamatory",
+      "explanation": "An exclamatory sentence expresses strong excitement, wonder, or emotion and ends with an exclamation mark (!).",
+      "hint_tip": "Notice the exclamation mark and the strong expression of wonder.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "topic": "The Sentence",
+      "subtopic": "Punctuation of Sentences",
+      "type": "multiple_choice",
+      "question": "Which punctuation mark should end this sentence? 'Where did you put my English textbook'",
+      "options": [
+        "Full stop (.)",
+        "Question mark (?)",
+        "Exclamation mark (!)",
+        "Comma (,)"
+      ],
+      "correct_answer": "Question mark (?)",
+      "explanation": "The sentence begins with the question word 'Where' and asks for information, making it an interrogative sentence.",
+      "hint_tip": "Questions must always end with a question mark.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 5,
+      "topic": "Subject and Predicate",
+      "subtopic": "Subject Identification",
+      "type": "multiple_choice",
+      "question": "Find the Subject in the sentence: 'The cuckoo sings sweetly in spring.'",
+      "options": [
+        "The cuckoo",
+        "sings sweetly",
+        "in spring",
+        "sweetly"
+      ],
+      "correct_answer": "The cuckoo",
+      "explanation": "Ask 'Who sings sweetly in spring?' -> 'The cuckoo'. The person or thing being spoken about is the Subject.",
+      "hint_tip": "Ask 'Who?' or 'What?' before the verb to find the subject.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 6,
+      "topic": "Subject and Predicate",
+      "subtopic": "Predicate Identification",
+      "type": "multiple_choice",
+      "question": "Find the Predicate in the sentence: 'Edison invented the electric bulb.'",
+      "options": [
+        "Edison",
+        "invented the electric bulb",
+        "the electric bulb",
+        "invented"
+      ],
+      "correct_answer": "invented the electric bulb",
+      "explanation": "The predicate tells us what the subject did, including the verb 'invented' and its object.",
+      "hint_tip": "The predicate is everything in the sentence that tells us about the subject.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "topic": "Subject and Predicate",
+      "subtopic": "Inverted Order",
+      "type": "multiple_choice",
+      "question": "What is the Subject in: 'Up went the colorful kite.'?",
+      "options": [
+        "Up",
+        "went",
+        "the colorful kite",
+        "Up went"
+      ],
+      "correct_answer": "the colorful kite",
+      "explanation": "Sometimes the subject comes after the verb for poetic effect. Ask: 'What went up?' -> 'the colorful kite'.",
+      "hint_tip": "Even if the sentence begins with a direction or verb, ask 'What went up?'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 8,
+      "topic": "Subject and Predicate",
+      "subtopic": "Imperative Sentences",
+      "type": "multiple_choice",
+      "question": "What is the Subject in the imperative sentence: 'Listen carefully.'?",
+      "options": [
+        "Listen",
+        "Carefully",
+        "You (implied)",
+        "There is no subject"
+      ],
+      "correct_answer": "You (implied)",
+      "explanation": "In imperative sentences, the subject 'You' is understood/implied but not spoken: '[You] Listen carefully.'",
+      "hint_tip": "In commands and requests, who is being told to do the action?",
+      "difficulty": "medium"
+    },
+    {
+      "id": 9,
+      "topic": "The Sentence",
+      "subtopic": "Sentence Unscramble",
+      "type": "sentence_unscramble",
+      "question": "Unscramble the words to form a correct sentence: 'shines / the / brightly / morning / sun / every'",
+      "options": [
+        "The sun shines brightly every morning.",
+        "Brightly shines the morning sun every.",
+        "Every morning the shines sun brightly.",
+        "Sun the shines brightly morning every."
+      ],
+      "correct_answer": "The sun shines brightly every morning.",
+      "explanation": "Proper English word order places the subject ('The sun') followed by verb + adverb ('shines brightly') and time phrase ('every morning').",
+      "hint_tip": "Start with the subject and capitalize the first letter.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 10,
+      "topic": "The Sentence",
+      "subtopic": "Kinds of Sentences",
+      "type": "multiple_choice",
+      "question": "Which sentence is a DECLARATIVE sentence?",
+      "options": [
+        "Are you coming to the park?",
+        "The earth revolves around the sun.",
+        "Never tell a lie.",
+        "What a wonderful surprise!"
+      ],
+      "correct_answer": "The earth revolves around the sun.",
+      "explanation": "A declarative sentence simply makes an assertion or states a fact.",
+      "hint_tip": "Find the sentence that simply states a true fact.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 11,
+      "topic": "Subject and Predicate",
+      "subtopic": "Compound Subject",
+      "type": "multiple_choice",
+      "question": "What is the complete Subject in: 'Anita and her brother visited the zoo.'?",
+      "options": [
+        "Anita",
+        "her brother",
+        "Anita and her brother",
+        "visited the zoo"
+      ],
+      "correct_answer": "Anita and her brother",
+      "explanation": "The two people performing the action joined by 'and' form the complete compound subject.",
+      "hint_tip": "Who visited the zoo? Include both people.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 12,
+      "topic": "The Sentence",
+      "subtopic": "Phrase vs Sentence",
+      "type": "multiple_choice",
+      "question": "Identify whether the phrase in quotes is a phrase or a sentence: 'Over the tall wooden fence'",
+      "options": [
+        "Phrase",
+        "Sentence",
+        "Predicate",
+        "Clause"
+      ],
+      "correct_answer": "Phrase",
+      "explanation": "It is a group of words that makes sense, but not complete sense, and lacks a subject-verb combination.",
+      "hint_tip": "Does it have a verb and tell who did what?",
+      "difficulty": "easy"
+    },
+    {
+      "id": 13,
+      "topic": "The Sentence",
+      "subtopic": "Error Correction",
+      "type": "error_correction",
+      "question": "Identify the error: 'Does your sister likes chocolate ice cream?'",
+      "options": [
+        "Does -> Do",
+        "likes -> like",
+        "chocolate -> a chocolate",
+        "ice cream -> ice creams"
+      ],
+      "correct_answer": "likes -> like",
+      "explanation": "When an interrogative sentence uses the auxiliary verb 'Does', the main verb must remain in its base form ('like', not 'likes').",
+      "hint_tip": "After 'does', the main verb does not take an -s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 14,
+      "topic": "Subject and Predicate",
+      "subtopic": "Missing Subject",
+      "type": "fill_in_the_blank",
+      "question": "Fill in a suitable Subject: '______ is the capital city of India.'",
+      "options": [
+        "New Delhi",
+        "Mumbai",
+        "Kolkata",
+        "Chennai"
+      ],
+      "correct_answer": "New Delhi",
+      "explanation": "'New Delhi' acts as the singular Proper Noun subject for the sentence.",
+      "hint_tip": "Name the capital city of India.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 15,
+      "topic": "The Sentence",
+      "subtopic": "Imperative Identification",
+      "type": "multiple_choice",
+      "question": "Which of these expresses a command?",
+      "options": [
+        "Stand at ease!",
+        "Can you run fast?",
+        "He ran very fast.",
+        "What a fast runner he is!"
+      ],
+      "correct_answer": "Stand at ease!",
+      "explanation": "'Stand at ease!' is a military command given directly to a person, making it an imperative sentence.",
+      "hint_tip": "Look for an order given directly to someone.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 16,
+      "topic": "Subject and Predicate",
+      "subtopic": "Predicate Identification",
+      "type": "multiple_choice",
+      "question": "Identify the Predicate in: 'The foolish crow tried to sing.'",
+      "options": [
+        "The foolish crow",
+        "crow",
+        "tried to sing",
+        "to sing"
+      ],
+      "correct_answer": "tried to sing",
+      "explanation": "'tried to sing' tells us what the foolish crow did. That is the predicate.",
+      "hint_tip": "Find the verb and what follows it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 17,
+      "topic": "The Sentence",
+      "subtopic": "Sentence Type Conversion",
+      "type": "multiple_choice",
+      "question": "Change this statement into a question: 'Rohan is reading an adventure story.'",
+      "options": [
+        "Is Rohan reading an adventure story?",
+        "Rohan reading an adventure story?",
+        "Does Rohan reading an adventure story?",
+        "Did Rohan is reading an adventure story?"
+      ],
+      "correct_answer": "Is Rohan reading an adventure story?",
+      "explanation": "To make a question from a sentence with 'is', move the helping verb 'is' before the subject 'Rohan'.",
+      "hint_tip": "Move the helping verb 'is' to the very beginning.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 18,
+      "topic": "The Sentence",
+      "subtopic": "Punctuation Rule",
+      "type": "multiple_choice",
+      "question": "Which sentence has the correct capitalization and punctuation?",
+      "options": [
+        "where are you going, rohit.",
+        "Where are you going, Rohit?",
+        "where are you going, Rohit?",
+        "Where are you going, rohit?"
+      ],
+      "correct_answer": "Where are you going, Rohit?",
+      "explanation": "A sentence must begin with a capital letter ('Where'), proper nouns must be capitalized ('Rohit'), and questions must end with a question mark (?).",
+      "hint_tip": "Check the first letter, the name, and the ending mark.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 19,
+      "topic": "Subject and Predicate",
+      "subtopic": "Subject Identification",
+      "type": "multiple_choice",
+      "question": "What is the Subject in: 'Into the street the piper stepped.'?",
+      "options": [
+        "the street",
+        "Into the street",
+        "the piper",
+        "stepped"
+      ],
+      "correct_answer": "the piper",
+      "explanation": "Ask: 'Who stepped into the street?' -> 'The piper'. The piper is the subject.",
+      "hint_tip": "Who performed the stepping action?",
+      "difficulty": "medium"
+    },
+    {
+      "id": 20,
+      "topic": "The Sentence",
+      "subtopic": "Negative Sentences",
+      "type": "multiple_choice",
+      "question": "What is the correct negative form of: 'She has a bicycle.'?",
+      "options": [
+        "She does not have a bicycle.",
+        "She does not has a bicycle.",
+        "She has not a bicycle.",
+        "She no has a bicycle."
+      ],
+      "correct_answer": "She does not have a bicycle.",
+      "explanation": "In modern English, the negative uses 'does not' + base verb 'have'.",
+      "hint_tip": "Use 'does not' followed by 'have'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 21,
+      "topic": "Parts of Speech",
+      "subtopic": "Noun Identification",
+      "type": "multiple_choice",
+      "question": "Identify the NOUN in this sentence: 'The clever fox jumped quickly.'",
+      "options": [
+        "clever",
+        "fox",
+        "jumped",
+        "quickly"
+      ],
+      "correct_answer": "fox",
+      "explanation": "'Fox' is the name of an animal, which makes it a noun. 'Clever' is an adjective, 'jumped' is a verb, and 'quickly' is an adverb.",
+      "hint_tip": "Which word names a living creature?",
+      "difficulty": "easy"
+    },
+    {
+      "id": 22,
+      "topic": "Parts of Speech",
+      "subtopic": "Verb Identification",
+      "type": "multiple_choice",
+      "question": "Identify the VERB in this sentence: 'The children laughed at the funny clown.'",
+      "options": [
+        "children",
+        "laughed",
+        "funny",
+        "clown"
+      ],
+      "correct_answer": "laughed",
+      "explanation": "'Laughed' expresses the action that the children performed.",
+      "hint_tip": "Which word describes the action being done?",
+      "difficulty": "easy"
+    },
+    {
+      "id": 23,
+      "topic": "Parts of Speech",
+      "subtopic": "Adjective Identification",
+      "type": "multiple_choice",
+      "question": "Identify the ADJECTIVE in this sentence: 'The brave soldier received a medal.'",
+      "options": [
+        "brave",
+        "soldier",
+        "received",
+        "medal"
+      ],
+      "correct_answer": "brave",
+      "explanation": "'Brave' describes what kind of soldier he was, adding meaning to the noun.",
+      "hint_tip": "Which word describes the noun 'soldier'?",
+      "difficulty": "easy"
+    },
+    {
+      "id": 24,
+      "topic": "Parts of Speech",
+      "subtopic": "Adverb Identification",
+      "type": "multiple_choice",
+      "question": "Identify the ADVERB in this sentence: 'The tortoise walked slowly along the road.'",
+      "options": [
+        "tortoise",
+        "walked",
+        "slowly",
+        "road"
+      ],
+      "correct_answer": "slowly",
+      "explanation": "'Slowly' tells us HOW the tortoise walked, modifying the verb 'walked'.",
+      "hint_tip": "Look for the word ending in -ly that tells how the action happened.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 25,
+      "topic": "Parts of Speech",
+      "subtopic": "Preposition Identification",
+      "type": "multiple_choice",
+      "question": "Identify the PREPOSITION in this sentence: 'The little bird sat under the green umbrella.'",
+      "options": [
+        "little",
+        "sat",
+        "under",
+        "umbrella"
+      ],
+      "correct_answer": "under",
+      "explanation": "'Under' shows the relationship in position between the bird and the umbrella.",
+      "hint_tip": "Which word shows position or location?",
+      "difficulty": "easy"
+    },
+    {
+      "id": 26,
+      "topic": "Parts of Speech",
+      "subtopic": "Conjunction Identification",
+      "type": "multiple_choice",
+      "question": "Identify the CONJUNCTION in: 'Ravi wanted to play outside, but it began to rain.'",
+      "options": [
+        "wanted",
+        "outside",
+        "but",
+        "began"
+      ],
+      "correct_answer": "but",
+      "explanation": "'But' is a coordinating conjunction connecting two independent clauses.",
+      "hint_tip": "Which word joins the two parts of the sentence together?",
+      "difficulty": "easy"
+    },
+    {
+      "id": 27,
+      "topic": "Parts of Speech",
+      "subtopic": "Interjection Identification",
+      "type": "multiple_choice",
+      "question": "Identify the INTERJECTION: 'Alas! The poor bird broke its wing.'",
+      "options": [
+        "Alas",
+        "poor",
+        "broke",
+        "wing"
+      ],
+      "correct_answer": "Alas",
+      "explanation": "'Alas' is an interjection expressing sorrow or grief.",
+      "hint_tip": "Look for the exclamation expressing sadness.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 28,
+      "topic": "Noun Kinds",
+      "subtopic": "Proper Noun Identification",
+      "type": "multiple_choice",
+      "question": "Which of the following is a PROPER NOUN?",
+      "options": [
+        "city",
+        "mountain",
+        "Himalayas",
+        "river"
+      ],
+      "correct_answer": "Himalayas",
+      "explanation": "'Himalayas' is the specific name of a particular mountain range and begins with a capital letter.",
+      "hint_tip": "Proper nouns name specific people, places, or landmarks and start with a capital letter.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 29,
+      "topic": "Noun Kinds",
+      "subtopic": "Collective Noun Identification",
+      "type": "multiple_choice",
+      "question": "Choose the correct collective noun: 'A ______ of wolves hunted in the snow.'",
+      "options": [
+        "flock",
+        "pack",
+        "herd",
+        "fleet"
+      ],
+      "correct_answer": "pack",
+      "explanation": "A group of wolves or hounds is called a 'pack'.",
+      "hint_tip": "We say a herd of cattle, a flock of birds, and a ______ of wolves.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 30,
+      "topic": "Noun Kinds",
+      "subtopic": "Collective Noun Matching",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank with the correct collective noun: 'A ______ of bees flew out of the hive.'",
+      "options": [
+        "swarm",
+        "school",
+        "pride",
+        "bunch"
+      ],
+      "correct_answer": "swarm",
+      "explanation": "A group of bees or insects is called a 'swarm'.",
+      "hint_tip": "Think of what buzzing insects fly in.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 31,
+      "topic": "Noun Kinds",
+      "subtopic": "Collective Noun for Ships",
+      "type": "multiple_choice",
+      "question": "A collection of war ships is called a ______.",
+      "options": [
+        "army",
+        "fleet",
+        "flock",
+        "crew"
+      ],
+      "correct_answer": "fleet",
+      "explanation": "A collection of ships or warships is called a 'fleet'.",
+      "hint_tip": "The naval collection of ships.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 32,
+      "topic": "Noun Kinds",
+      "subtopic": "Abstract Noun Identification",
+      "type": "multiple_choice",
+      "question": "Which of the following is an ABSTRACT NOUN?",
+      "options": [
+        "brick",
+        "wisdom",
+        "silver",
+        "teacher"
+      ],
+      "correct_answer": "wisdom",
+      "explanation": "'Wisdom' is the name of a quality that cannot be touched or seen physically.",
+      "hint_tip": "You can touch a brick or silver, but which one is a quality of the mind?",
+      "difficulty": "easy"
+    },
+    {
+      "id": 33,
+      "topic": "Noun Kinds",
+      "subtopic": "Forming Abstract Nouns",
+      "type": "multiple_choice",
+      "question": "What is the Abstract Noun formed from the adjective 'kind'?",
+      "options": [
+        "kindly",
+        "kindness",
+        "kinder",
+        "kindest"
+      ],
+      "correct_answer": "kindness",
+      "explanation": "The abstract noun for the quality of being kind is 'kindness' (adding suffix -ness).",
+      "hint_tip": "Add the suffix '-ness'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 34,
+      "topic": "Noun Kinds",
+      "subtopic": "Forming Abstract Nouns from Verbs",
+      "type": "multiple_choice",
+      "question": "What is the Abstract Noun formed from the verb 'grow'?",
+      "options": [
+        "growth",
+        "growing",
+        "grown",
+        "grew"
+      ],
+      "correct_answer": "growth",
+      "explanation": "The abstract noun formed from 'grow' is 'growth'.",
+      "hint_tip": "Think of the noun meaning the process of growing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 35,
+      "topic": "Noun Kinds",
+      "subtopic": "Forming Abstract Nouns from Common Nouns",
+      "type": "multiple_choice",
+      "question": "What is the Abstract Noun formed from 'child'?",
+      "options": [
+        "childish",
+        "childhood",
+        "children",
+        "childlike"
+      ],
+      "correct_answer": "childhood",
+      "explanation": "'Childhood' is the abstract noun denoting the state of being a child.",
+      "hint_tip": "The state or period of being a child.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 36,
+      "topic": "Noun Kinds",
+      "subtopic": "Material Noun Identification",
+      "type": "multiple_choice",
+      "question": "Which word in this sentence is a MATERIAL NOUN? 'The jeweler made a ring of pure gold.'",
+      "options": [
+        "jeweler",
+        "ring",
+        "pure",
+        "gold"
+      ],
+      "correct_answer": "gold",
+      "explanation": "'Gold' is the raw material/substance from which the ring is made.",
+      "hint_tip": "Name the precious metal substance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 37,
+      "topic": "Noun Kinds",
+      "subtopic": "Common vs Proper",
+      "type": "multiple_choice",
+      "question": "In the sentence 'London is a large city', what kind of nouns are 'London' and 'city' respectively?",
+      "options": [
+        "London: Proper Noun; city: Common Noun",
+        "London: Common Noun; city: Proper Noun",
+        "Both are Proper Nouns",
+        "Both are Abstract Nouns"
+      ],
+      "correct_answer": "London: Proper Noun; city: Common Noun",
+      "explanation": "'London' is the specific name of a city (Proper Noun), while 'city' is a general term shared by all cities (Common Noun).",
+      "hint_tip": "One is capitalized and specific, the other is general.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 38,
+      "topic": "Noun Kinds",
+      "subtopic": "Collective Noun for Lions",
+      "type": "fill_in_the_blank",
+      "question": "A group of lions resting under a tree is called a ______.",
+      "options": [
+        "pride",
+        "pack",
+        "flock",
+        "colony"
+      ],
+      "correct_answer": "pride",
+      "explanation": "The specific collective noun for lions is a 'pride'.",
+      "hint_tip": "Lions are proud creatures—their group is called a...",
+      "difficulty": "easy"
+    },
+    {
+      "id": 39,
+      "topic": "Parts of Speech",
+      "subtopic": "Same Word Different Roles",
+      "type": "multiple_choice",
+      "question": "What part of speech is 'water' in: 'Please water the garden plants.'?",
+      "options": [
+        "Noun",
+        "Verb",
+        "Adjective",
+        "Adverb"
+      ],
+      "correct_answer": "Verb",
+      "explanation": "Here, 'water' is an action word (to pour water upon plants), so it functions as a Verb.",
+      "hint_tip": "Is it naming something or telling you to perform an action?",
+      "difficulty": "medium"
+    },
+    {
+      "id": 40,
+      "topic": "Noun Kinds",
+      "subtopic": "Abstract Noun of Brave",
+      "type": "multiple_choice",
+      "question": "Choose the Abstract Noun in: 'The king rewarded the soldier for his bravery.'",
+      "options": [
+        "king",
+        "soldier",
+        "rewarded",
+        "bravery"
+      ],
+      "correct_answer": "bravery",
+      "explanation": "'Bravery' is the abstract quality of being brave.",
+      "hint_tip": "Which word names the heroic quality?",
+      "difficulty": "easy"
+    },
+    {
+      "id": 41,
+      "topic": "Noun Gender",
+      "subtopic": "Feminine of Bull",
+      "type": "multiple_choice",
+      "question": "What is the feminine gender of 'bull'?",
+      "options": [
+        "mare",
+        "cow",
+        "ewe",
+        "doe"
+      ],
+      "correct_answer": "cow",
+      "explanation": "The female counterpart of a bull is a cow.",
+      "hint_tip": "The male gives us 'bull', the female gives milk.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 42,
+      "topic": "Noun Gender",
+      "subtopic": "Feminine of Horse",
+      "type": "multiple_choice",
+      "question": "What is the feminine gender of 'stallion' / 'horse'?",
+      "options": [
+        "mare",
+        "vixen",
+        "bitch",
+        "goose"
+      ],
+      "correct_answer": "mare",
+      "explanation": "A female horse is called a 'mare'.",
+      "hint_tip": "Begins with 'm'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 43,
+      "topic": "Noun Gender",
+      "subtopic": "Feminine of Fox",
+      "type": "multiple_choice",
+      "question": "What is the feminine form of 'fox'?",
+      "options": [
+        "foxess",
+        "vixen",
+        "doe",
+        "filly"
+      ],
+      "correct_answer": "vixen",
+      "explanation": "The feminine of fox is 'vixen'.",
+      "hint_tip": "It begins with the letter 'v'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 44,
+      "topic": "Noun Gender",
+      "subtopic": "Feminine of Monk",
+      "type": "multiple_choice",
+      "question": "What is the feminine gender of 'monk'?",
+      "options": [
+        "priestess",
+        "nun",
+        "abbess",
+        "spinster"
+      ],
+      "correct_answer": "nun",
+      "explanation": "The female equivalent of a monk who lives in a convent is a 'nun'.",
+      "hint_tip": "A religious woman who lives in a convent.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 45,
+      "topic": "Noun Gender",
+      "subtopic": "Common Gender Identification",
+      "type": "multiple_choice",
+      "question": "Which of the following nouns is of the COMMON GENDER?",
+      "options": [
+        "table",
+        "uncle",
+        "cousin",
+        "aunt"
+      ],
+      "correct_answer": "cousin",
+      "explanation": "'Cousin' can be used for either a male or female relative, making it common gender.",
+      "hint_tip": "Common gender can refer to both boys and girls.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 46,
+      "topic": "Noun Gender",
+      "subtopic": "Neuter Gender Identification",
+      "type": "multiple_choice",
+      "question": "Which of the following is of the NEUTER GENDER?",
+      "options": [
+        "baby",
+        "pencil",
+        "student",
+        "niece"
+      ],
+      "correct_answer": "pencil",
+      "explanation": "'Pencil' is a non-living object without sex, so it belongs to the neuter gender.",
+      "hint_tip": "Look for the inanimate, non-living object.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 47,
+      "topic": "Noun Gender",
+      "subtopic": "Feminine by Suffix -ess",
+      "type": "multiple_choice",
+      "question": "What is the feminine form of 'waiter'?",
+      "options": [
+        "waitress",
+        "waiteress",
+        "wait lady",
+        "maid"
+      ],
+      "correct_answer": "waitress",
+      "explanation": "The vowel 'e' is dropped and '-ess' is added: waiter -> waitress.",
+      "hint_tip": "Drop the 'e' before 'r' and add '-ess'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 48,
+      "topic": "Noun Gender",
+      "subtopic": "Feminine of Wizard",
+      "type": "multiple_choice",
+      "question": "What is the feminine gender of 'wizard'?",
+      "options": [
+        "fairy",
+        "witch",
+        "sorceress",
+        "wizardess"
+      ],
+      "correct_answer": "witch",
+      "explanation": "The traditional feminine counterpart of a wizard is a 'witch'.",
+      "hint_tip": "Commonly flies on a broomstick in fairy tales.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 49,
+      "topic": "Noun Gender",
+      "subtopic": "Feminine of Drake",
+      "type": "multiple_choice",
+      "question": "What is the feminine form of 'drake' (a male duck)?",
+      "options": [
+        "goose",
+        "duck",
+        "hen",
+        "swan"
+      ],
+      "correct_answer": "duck",
+      "explanation": "A female duck is simply called a 'duck', while the male is a 'drake'.",
+      "hint_tip": "Drake is the male; the common bird name is the female.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 50,
+      "topic": "Noun Gender",
+      "subtopic": "Feminine of Bachelor",
+      "type": "multiple_choice",
+      "question": "What is the feminine counterpart of 'bachelor'?",
+      "options": [
+        "widow",
+        "spinster",
+        "damsel",
+        "bride"
+      ],
+      "correct_answer": "spinster",
+      "explanation": "The traditional feminine equivalent of an unmarried man (bachelor) is a 'spinster'.",
+      "hint_tip": "Wren & Martin pairs bachelor with...",
+      "difficulty": "medium"
+    },
+    {
+      "id": 51,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Box",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'box'?",
+      "options": [
+        "boxs",
+        "boxes",
+        "boxies",
+        "boxen"
+      ],
+      "correct_answer": "boxes",
+      "explanation": "Nouns ending in -x form their plural by adding -es.",
+      "hint_tip": "Words ending in -x add -es.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 52,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Baby",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'baby'?",
+      "options": [
+        "babys",
+        "babies",
+        "babyies",
+        "babe"
+      ],
+      "correct_answer": "babies",
+      "explanation": "When a noun ends in a consonant + y, change 'y' to 'i' and add '-es'.",
+      "hint_tip": "Change -y to -ies.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 53,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Monkey",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'monkey'?",
+      "options": [
+        "monkies",
+        "monkeys",
+        "monkeyes",
+        "monkiez"
+      ],
+      "correct_answer": "monkeys",
+      "explanation": "When a noun ends in a vowel + y (e-y), simply add '-s'.",
+      "hint_tip": "The 'y' follows a vowel 'e', so just add -s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 54,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Leaf",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'leaf'?",
+      "options": [
+        "leafs",
+        "leaves",
+        "leafes",
+        "leave"
+      ],
+      "correct_answer": "leaves",
+      "explanation": "Nouns ending in -f or -fe usually change 'f' to 'v' and add '-es'.",
+      "hint_tip": "Change -f to -ves.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 55,
+      "topic": "Noun Number",
+      "subtopic": "Exception to -f Rule",
+      "type": "multiple_choice",
+      "question": "What is the correct plural of 'roof'?",
+      "options": [
+        "rooves",
+        "roofs",
+        "roofes",
+        "roovs"
+      ],
+      "correct_answer": "roofs",
+      "explanation": "'Roof' is an exception to the -ves rule and simply adds -s to form 'roofs'.",
+      "hint_tip": "Careful! This is an exception—do not change to -ves.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 56,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Tooth",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'tooth'?",
+      "options": [
+        "tooths",
+        "toothes",
+        "teeth",
+        "teethes"
+      ],
+      "correct_answer": "teeth",
+      "explanation": "'Tooth' forms its plural by changing its internal vowel from 'oo' to 'ee'.",
+      "hint_tip": "Change the double 'o' to double 'e'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 57,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Mouse",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'mouse'?",
+      "options": [
+        "mouses",
+        "mice",
+        "mices",
+        "meece"
+      ],
+      "correct_answer": "mice",
+      "explanation": "The mutated plural of 'mouse' is 'mice'.",
+      "hint_tip": "An irregular plural that starts with 'm' and ends with 'ce'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 58,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Child",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'child'?",
+      "options": [
+        "childs",
+        "childes",
+        "children",
+        "childrens"
+      ],
+      "correct_answer": "children",
+      "explanation": "'Child' adds '-ren' to form 'children'.",
+      "hint_tip": "Never say 'childrens'—the plural already ends in -ren.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 59,
+      "topic": "Noun Number",
+      "subtopic": "Nouns with Same Singular and Plural",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "I saw ten sheeps grazing in the valley.",
+        "I saw ten sheep grazing in the valley.",
+        "I saw ten sheepes grazing in the valley.",
+        "I saw ten sheep's grazing in the valley."
+      ],
+      "correct_answer": "I saw ten sheep grazing in the valley.",
+      "explanation": "'Sheep' has the exact same form in both singular and plural. 'Sheeps' is incorrect.",
+      "hint_tip": "'Sheep' never takes an 's' in the plural.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 60,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Deer",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank with the plural form: 'Three ______ (deer) were drinking water by the river.'",
+      "options": [
+        "deers",
+        "deer",
+        "deeres",
+        "deeries"
+      ],
+      "correct_answer": "deer",
+      "explanation": "Like 'sheep', 'deer' remains 'deer' in the plural.",
+      "hint_tip": "The spelling does not change in the plural.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 61,
+      "topic": "Noun Number",
+      "subtopic": "Nouns Always Plural",
+      "type": "multiple_choice",
+      "question": "Which of the following nouns is always used in the plural form?",
+      "options": [
+        "scissors",
+        "knife",
+        "shirt",
+        "glove"
+      ],
+      "correct_answer": "scissors",
+      "explanation": "'Scissors' consists of two blades and is always treated as plural.",
+      "hint_tip": "An instrument made of two matching blades.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 62,
+      "topic": "Noun Number",
+      "subtopic": "Nouns Plural in Form but Singular in Meaning",
+      "type": "multiple_choice",
+      "question": "Choose the correct verb: 'Mathematics ______ my favorite subject.'",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "correct_answer": "is",
+      "explanation": "'Mathematics' looks plural because of the '-s', but it is the name of a single school subject and takes a singular verb ('is').",
+      "hint_tip": "School subjects ending in -s take a singular verb.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 63,
+      "topic": "Noun Number",
+      "subtopic": "News Agreement",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "The news are true.",
+        "The news is true.",
+        "The news were true.",
+        "The news have been true."
+      ],
+      "correct_answer": "The news is true.",
+      "explanation": "'News' is an uncountable noun that is singular in construction and takes a singular verb ('is').",
+      "hint_tip": "'News' is singular!",
+      "difficulty": "medium"
+    },
+    {
+      "id": 64,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Potato",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'potato'?",
+      "options": [
+        "potatos",
+        "potatoes",
+        "potatoies",
+        "potatoz"
+      ],
+      "correct_answer": "potatoes",
+      "explanation": "Nouns ending in consonant + o usually form plural by adding '-es'.",
+      "hint_tip": "Add -es to potato.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 65,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Piano",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'piano'?",
+      "options": [
+        "pianos",
+        "pianoes",
+        "pianies",
+        "pianoss"
+      ],
+      "correct_answer": "pianos",
+      "explanation": "'Piano' is of Italian origin and musical term exception; it simply adds '-s' to form 'pianos'.",
+      "hint_tip": "Musical terms ending in -o like piano and solo take only -s.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 66,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Ox",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'ox'?",
+      "options": [
+        "oxes",
+        "oxen",
+        "oxies",
+        "oxens"
+      ],
+      "correct_answer": "oxen",
+      "explanation": "The plural of 'ox' is 'oxen' (an old Germanic plural form).",
+      "hint_tip": "Adds -en at the end.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 67,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Foot",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'foot'?",
+      "options": [
+        "foots",
+        "feets",
+        "feet",
+        "footies"
+      ],
+      "correct_answer": "feet",
+      "explanation": "Change the internal vowel: foot -> feet.",
+      "hint_tip": "Just like tooth -> teeth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 68,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Goose",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'goose'?",
+      "options": [
+        "gooses",
+        "geese",
+        "geeses",
+        "goosies"
+      ],
+      "correct_answer": "geese",
+      "explanation": "The plural of goose is 'geese'.",
+      "hint_tip": "Change 'oo' to 'ee'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 69,
+      "topic": "Noun Gender",
+      "subtopic": "Feminine of Nephew",
+      "type": "multiple_choice",
+      "question": "What is the feminine gender of 'nephew'?",
+      "options": [
+        "niece",
+        "aunt",
+        "cousin",
+        "daughter"
+      ],
+      "correct_answer": "niece",
+      "explanation": "The daughter of one's brother or sister is a 'niece', while the son is a 'nephew'.",
+      "hint_tip": "Spelled n-i-e-c-e.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 70,
+      "topic": "Noun Gender",
+      "subtopic": "Feminine of Emperor",
+      "type": "multiple_choice",
+      "question": "What is the feminine gender of 'emperor'?",
+      "options": [
+        "queen",
+        "empress",
+        "emperorness",
+        "princess"
+      ],
+      "correct_answer": "empress",
+      "explanation": "The feminine of emperor is 'empress'.",
+      "hint_tip": "Drop 'or' and add '-ress'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 71,
+      "topic": "Noun Case",
+      "subtopic": "Nominative Case",
+      "type": "multiple_choice",
+      "question": "In the sentence 'The carpenter made a sturdy table', what case is 'The carpenter'?",
+      "options": [
+        "Nominative Case",
+        "Objective Case",
+        "Possessive Case",
+        "Dative Case"
+      ],
+      "correct_answer": "Nominative Case",
+      "explanation": "'The carpenter' is the subject of the verb 'made', so it is in the Nominative Case.",
+      "hint_tip": "The subject of the verb is in the Nominative case.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 72,
+      "topic": "Noun Case",
+      "subtopic": "Objective Case",
+      "type": "multiple_choice",
+      "question": "In 'The boy kicked the football', what case is 'the football'?",
+      "options": [
+        "Nominative Case",
+        "Objective / Accusative Case",
+        "Possessive Case",
+        "Vocative Case"
+      ],
+      "correct_answer": "Objective / Accusative Case",
+      "explanation": "'The football' receives the action of the verb 'kicked' (direct object), putting it in the Objective Case.",
+      "hint_tip": "The direct object receiving the action is in the Objective case.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 73,
+      "topic": "Noun Case",
+      "subtopic": "Possessive Singular",
+      "type": "multiple_choice",
+      "question": "Which phrase correctly shows singular possession?",
+      "options": [
+        "The boys hat",
+        "The boy's hat",
+        "The boys' hat",
+        "The boies hat"
+      ],
+      "correct_answer": "The boy's hat",
+      "explanation": "For a singular noun, form the possessive by adding an apostrophe and 's' ('s).",
+      "hint_tip": "Singular nouns take apostrophe-s ('s).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 74,
+      "topic": "Noun Case",
+      "subtopic": "Possessive Plural ending in -s",
+      "type": "multiple_choice",
+      "question": "Which is the correct possessive form for a school for boys?",
+      "options": [
+        "A boys's school",
+        "A boy's school",
+        "A boys' school",
+        "A boys school"
+      ],
+      "correct_answer": "A boys' school",
+      "explanation": "When a plural noun already ends in 's', add only an apostrophe at the end.",
+      "hint_tip": "Plurals ending in 's' take only an apostrophe (') at the end.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 75,
+      "topic": "Noun Case",
+      "subtopic": "Possessive Plural NOT ending in -s",
+      "type": "multiple_choice",
+      "question": "What is the correct possessive form for books belonging to children?",
+      "options": [
+        "childrens' books",
+        "children's books",
+        "childrens books",
+        "child's books"
+      ],
+      "correct_answer": "children's books",
+      "explanation": "When a plural noun does NOT end in 's' (like children, men, women), add 's.",
+      "hint_tip": "If the plural does not end in 's', add 's.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 76,
+      "topic": "Noun Case",
+      "subtopic": "Possessive of Non-Living Objects",
+      "type": "multiple_choice",
+      "question": "Which expression is grammatically preferred in standard English?",
+      "options": [
+        "The table's leg is broken.",
+        "The leg of the table is broken.",
+        "The tables' leg is broken.",
+        "The leg's table is broken."
+      ],
+      "correct_answer": "The leg of the table is broken.",
+      "explanation": "We usually use the preposition 'of' for non-living things rather than an apostrophe-s ('s).",
+      "hint_tip": "We do not usually use 's for inanimate objects.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 77,
+      "topic": "Articles",
+      "subtopic": "Indefinite Article A vs An",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank: 'He returned after ______ hour.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correct_answer": "an",
+      "explanation": "'Hour' begins with a silent 'h', so it starts with a vowel sound (our), requiring 'an'.",
+      "hint_tip": "The 'h' in hour is silent, making a vowel sound.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 78,
+      "topic": "Articles",
+      "subtopic": "European Sound Trap",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank: 'She met ______ European tourist at the museum.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correct_answer": "a",
+      "explanation": "'European' begins with the consonant sound 'yu' (like 'you'), so it takes 'a', not 'an'.",
+      "hint_tip": "Listen to the sound: European sounds like 'yoo-ro-pean' (a consonant sound).",
+      "difficulty": "medium"
+    },
+    {
+      "id": 79,
+      "topic": "Articles",
+      "subtopic": "University Sound Trap",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank: 'My brother studies in ______ university in Bengaluru.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correct_answer": "a",
+      "explanation": "'University' begins with a consonant 'y' sound ('yoo-ni-ver-si-ty'), so it takes 'a'.",
+      "hint_tip": "Does 'university' begin with a vowel sound or a 'y' sound?",
+      "difficulty": "medium"
+    },
+    {
+      "id": 80,
+      "topic": "Articles",
+      "subtopic": "Honest Man Trap",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank: 'Ramesh is ______ honest shopkeeper.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correct_answer": "an",
+      "explanation": "The 'h' in 'honest' is silent. It begins with the vowel sound 'o', so it takes 'an'.",
+      "hint_tip": "The letter 'h' is silent in 'honest'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 81,
+      "topic": "Articles",
+      "subtopic": "One-Rupee Note Trap",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank: 'I found ______ one-rupee coin on the sidewalk.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correct_answer": "a",
+      "explanation": "'One' begins with the consonant sound 'w' ('won'), so it takes 'a'.",
+      "hint_tip": "'One' sounds like it begins with 'w'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 82,
+      "topic": "Articles",
+      "subtopic": "Unique Celestial Objects",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank: '______ moon moves around ______ earth.'",
+      "options": [
+        "The, the",
+        "A, an",
+        "A, the",
+        "The, an"
+      ],
+      "correct_answer": "The, the",
+      "explanation": "The definite article 'The' is used before unique natural bodies (the sun, the moon, the earth).",
+      "hint_tip": "Unique heavenly bodies take 'The'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 83,
+      "topic": "Articles",
+      "subtopic": "Superlative Degree",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank: 'Mount Everest is ______ highest mountain peak in the world.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correct_answer": "the",
+      "explanation": "Superlative adjectives ('highest', 'best', 'tallest') are always preceded by 'the'.",
+      "hint_tip": "Use 'the' before superlative forms ending in -est.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 84,
+      "topic": "Articles",
+      "subtopic": "Rivers and Oceans",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank: '______ Ganga is considered a sacred river in India.'",
+      "options": [
+        "A",
+        "An",
+        "The",
+        "No article"
+      ],
+      "correct_answer": "The",
+      "explanation": "Names of rivers (The Ganga, The Thames, The Nile) always take the definite article 'The'.",
+      "hint_tip": "Names of major rivers take 'The'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 85,
+      "topic": "Articles",
+      "subtopic": "Holy Books",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank: 'He reads a chapter of ______ Ramayana every morning.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correct_answer": "the",
+      "explanation": "Names of sacred scriptures and epic books (The Ramayana, The Bible, The Quran) take 'The'.",
+      "hint_tip": "Holy and sacred books take 'The'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 86,
+      "topic": "Articles",
+      "subtopic": "Omission before Materials",
+      "type": "multiple_choice",
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "The gold is a precious metal.",
+        "A gold is a precious metal.",
+        "Gold is a precious metal.",
+        "An gold is a precious metal."
+      ],
+      "correct_answer": "Gold is a precious metal.",
+      "explanation": "Articles are omitted before material nouns when used in a general sense.",
+      "hint_tip": "Do not put 'the' before general materials like gold, iron, or wood.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 87,
+      "topic": "Articles",
+      "subtopic": "Omission before Abstract Nouns",
+      "type": "multiple_choice",
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "The honesty is the best policy.",
+        "Honesty is the best policy.",
+        "An honesty is a best policy.",
+        "A honesty is the best policy."
+      ],
+      "correct_answer": "Honesty is the best policy.",
+      "explanation": "No article is used before abstract nouns used in a general sense.",
+      "hint_tip": "Abstract qualities in general do not take 'The'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 88,
+      "topic": "Articles",
+      "subtopic": "Omission before Languages",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "We are learning the English at school.",
+        "We are learning an English at school.",
+        "We are learning English at school.",
+        "We are learning a English at school."
+      ],
+      "correct_answer": "We are learning English at school.",
+      "explanation": "Articles are omitted before names of languages. ('The English' would mean the English people!).",
+      "hint_tip": "Names of languages do not take 'the'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 89,
+      "topic": "Articles",
+      "subtopic": "Abbreviation with Vowel Sound",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank: 'Her father is ______ M.P. (Member of Parliament).'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correct_answer": "an",
+      "explanation": "The letter 'M' is pronounced 'em' (starting with a short vowel sound /e/), so it takes 'an'.",
+      "hint_tip": "'M' sounds like 'em'—starts with a vowel sound.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 90,
+      "topic": "Articles",
+      "subtopic": "First Mention vs Second Mention",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blanks: 'I saw ______ stray cat. ______ cat was shivering from the cold.'",
+      "options": [
+        "a, The",
+        "the, A",
+        "an, The",
+        "a, A"
+      ],
+      "correct_answer": "a, The",
+      "explanation": "When introducing a noun for the first time, use 'a'. When referring to that same specific noun again, use 'the'.",
+      "hint_tip": "First time = a/an; second time = the.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 91,
+      "topic": "The Sentence",
+      "subtopic": "Error Correction",
+      "type": "error_correction",
+      "question": "Find the error: 'The Himalayas is the highest mountain range in Asia.'",
+      "options": [
+        "The Himalayas -> Himalayas",
+        "is -> are",
+        "highest -> higher",
+        "in -> on"
+      ],
+      "correct_answer": "is -> are",
+      "explanation": "'The Himalayas' is a plural mountain range name, so it takes the plural verb 'are'.",
+      "hint_tip": "Himalayas is plural!",
+      "difficulty": "medium"
+    },
+    {
+      "id": 92,
+      "topic": "Noun Gender",
+      "subtopic": "Feminine of Master",
+      "type": "multiple_choice",
+      "question": "What is the feminine form of 'master' (when referring to a schoolteacher)?",
+      "options": [
+        "mistress",
+        "masteress",
+        "lady teacher",
+        "matron"
+      ],
+      "correct_answer": "mistress",
+      "explanation": "The feminine counterpart of master is 'mistress'.",
+      "hint_tip": "Begins with m-i-s-t-r-e-s-s.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 93,
+      "topic": "Noun Number",
+      "subtopic": "Compound Noun Plural",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'son-in-law'?",
+      "options": [
+        "son-in-laws",
+        "sons-in-law",
+        "sons-in-laws",
+        "son-ins-law"
+      ],
+      "correct_answer": "sons-in-law",
+      "explanation": "In compound nouns, add the plural '-s' to the principal word ('son' -> 'sons').",
+      "hint_tip": "Add the plural -s to the main noun 'son'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 94,
+      "topic": "Noun Number",
+      "subtopic": "Plural of Passer-by",
+      "type": "multiple_choice",
+      "question": "What is the plural of 'passer-by'?",
+      "options": [
+        "passer-bys",
+        "passers-by",
+        "passers-bys",
+        "passer-by"
+      ],
+      "correct_answer": "passers-by",
+      "explanation": "Add the plural suffix to the principal word: 'passers-by'.",
+      "hint_tip": "Pluralize 'passer', not 'by'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 95,
+      "topic": "Articles",
+      "subtopic": "Specific Musical Instruments",
+      "type": "fill_in_the_blank",
+      "question": "Fill in the blank: 'Kavita plays ______ flute very melodiously.'",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "correct_answer": "the",
+      "explanation": "We use the definite article 'the' before musical instruments when talking about playing them.",
+      "hint_tip": "Musical instruments take 'the' when we talk about playing them.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 96,
+      "topic": "Subject and Predicate",
+      "subtopic": "Exclamatory Sentence Subject",
+      "type": "multiple_choice",
+      "question": "Find the Subject in: 'What a smart girl Ananya is!'",
+      "options": [
+        "What a smart girl",
+        "Ananya",
+        "girl",
+        "is"
+      ],
+      "correct_answer": "Ananya",
+      "explanation": "The person about whom the statement of admiration is made is 'Ananya'.",
+      "hint_tip": "Who is being spoken about in this exclamation?",
+      "difficulty": "medium"
+    },
+    {
+      "id": 97,
+      "topic": "Noun Case",
+      "subtopic": "Vocative Case",
+      "type": "multiple_choice",
+      "question": "When a noun is used to address a person directly (e.g., 'Come here, Mohan!'), it is in the ______ case.",
+      "options": [
+        "Vocative (Case of Address)",
+        "Nominative Case",
+        "Accusative Case",
+        "Genitive Case"
+      ],
+      "correct_answer": "Vocative (Case of Address)",
+      "explanation": "A noun used for direct address or calling someone is in the Vocative Case.",
+      "hint_tip": "Vocal/Vocative relates to addressing someone by voice.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 98,
+      "topic": "Noun Kinds",
+      "subtopic": "Collective Noun for Ships/Soldiers",
+      "type": "multiple_choice",
+      "question": "Which match between group and collective noun is INCORRECT?",
+      "options": [
+        "Soldiers -> Regiment / Army",
+        "Fish -> School / Shoal",
+        "Keys -> Bunch",
+        "Birds -> Pack"
+      ],
+      "correct_answer": "Birds -> Pack",
+      "explanation": "A group of birds is called a 'flock', not a 'pack'. A 'pack' is used for wolves, cards, or hounds.",
+      "hint_tip": "Birds fly in a flock, not a pack.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 99,
+      "topic": "Articles",
+      "subtopic": "Omission before Meals",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "What time do you have the breakfast?",
+        "What time do you have breakfast?",
+        "What time do you have a breakfast?",
+        "What time do you have an breakfast?"
+      ],
+      "correct_answer": "What time do you have breakfast?",
+      "explanation": "We do not use an article before names of regular meals (breakfast, lunch, dinner) in a general sense.",
+      "hint_tip": "Regular daily meals take no article.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 100,
+      "topic": "The Sentence",
+      "subtopic": "Comprehensive Review",
+      "type": "multiple_choice",
+      "question": "Which of the following sentences has NO grammatical mistakes?",
+      "options": [
+        "An European gentleman gave me an one-rupee coin.",
+        "A European gentleman gave me a one-rupee coin.",
+        "A European gentleman gave me an one-rupee coin.",
+        "An European gentleman gave me a one-rupee coin."
+      ],
+      "correct_answer": "A European gentleman gave me a one-rupee coin.",
+      "explanation": "'European' starts with a 'y' sound -> 'a European'. 'One' starts with a 'w' sound -> 'a one-rupee coin'. Both take 'a'.",
+      "hint_tip": "Remember both words begin with consonant sounds ('y' and 'w')!",
+      "difficulty": "hard"
+    }
+  ]
+}

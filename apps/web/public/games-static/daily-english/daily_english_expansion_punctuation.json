@@ -1,0 +1,737 @@
+{
+  "pack_name": "Expansion Pack: Punctuation Playground",
+  "description": "50 high-precision exercises covering Semicolons, Colons, Dialogue Quotes, Apostrophes, Hyphens, and Capitalisation based on Wren & Martin Book II.",
+  "modules": [
+    {
+      "module_id": "semicolon_and_comma_splice",
+      "title": "Semicolon (;) vs Comma Splice",
+      "book_reference": "Wren & Martin Book II, Chapter 26: Punctuation",
+      "rule_summary": "Two independent clauses must not be joined merely with a comma (a comma splice). Use a semicolon (;) or a coordinating conjunction with a comma.",
+      "game_tip": "If both sides of the sentence can stand alone as complete sentences without 'and' or 'but', insert a semicolon!"
+    },
+    {
+      "module_id": "colon_and_dash",
+      "title": "The Colon (:) & The Em-Dash (—)",
+      "book_reference": "Wren & Martin Book II, Chapter 26: Punctuation",
+      "rule_summary": "The colon introduces an enumeration, list, or formal explanation directly following an independent clause. The dash represents a sudden shift or dramatic pause.",
+      "game_tip": "Do not put a colon right after a verb like 'are' or 'include'. Use it after a complete statement (e.g., 'Bring the following items:')."
+    },
+    {
+      "module_id": "quotation_and_dialogue",
+      "title": "Quotation Marks & Dialogue Conventions",
+      "book_reference": "Wren & Martin Book II, Chapter 26: Punctuation",
+      "rule_summary": "In direct speech, spoken words are enclosed in quotation marks. Commas and full stops generally stay inside closing quotes, and each new speaker starts on a fresh line.",
+      "game_tip": "Capitalize the first word of the quoted sentence: He said, 'The train is departing.'"
+    },
+    {
+      "module_id": "hyphens_and_apostrophes",
+      "title": "Hyphens in Compounds & Apostrophe Mechanics",
+      "book_reference": "Wren & Martin Book I & II: Apostrophe & Hyphenation",
+      "rule_summary": "Use a hyphen for compound adjectives placed before a noun ('a well-known artist'), but not when following a linking verb ('the artist is well known'). Use apostrophes for contractions and noun possession, never for possessive pronouns.",
+      "game_tip": "Remember: 'its' = belonging to it; 'it's' = it is!"
+    }
+  ],
+  "total_exercises": 50,
+  "exercises": [
+    {
+      "id": 601,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly avoids a comma splice?",
+      "options": [
+        "I enjoy cycling, the weather was beautiful.",
+        "I enjoy cycling; the weather was beautiful.",
+        "I enjoy cycling the weather was beautiful.",
+        "I enjoy cycling, because."
+      ],
+      "correct_answer": "I enjoy cycling; the weather was beautiful.",
+      "explanation": "A semicolon properly joins two closely related independent clauses without a conjunction.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 602,
+      "type": "multiple_choice",
+      "question": "Choose the sentence punctuated with correct colon usage:",
+      "options": [
+        "She bought: apples, oranges, and pears.",
+        "She bought the following fruits: apples, oranges, and pears.",
+        "The fruits are: apples, oranges, and pears.",
+        "She bought fruits: including apples."
+      ],
+      "correct_answer": "She bought the following fruits: apples, oranges, and pears.",
+      "explanation": "A colon must follow a grammatically complete independent clause introducing a list.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 603,
+      "type": "multiple_choice",
+      "question": "Identify the sentence with correct quotation punctuation:",
+      "options": [
+        "\"Knowledge is power\", said Sir Francis Bacon.",
+        "\"Knowledge is power,\" said Sir Francis Bacon.",
+        "\"Knowledge is power\" said, Sir Francis Bacon.",
+        "Sir Francis Bacon said \"knowledge is power.\""
+      ],
+      "correct_answer": "\"Knowledge is power,\" said Sir Francis Bacon.",
+      "explanation": "The comma separating spoken dialogue from the reporting attribution belongs inside the quotation marks.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 604,
+      "type": "multiple_choice",
+      "question": "Choose the correctly punctuated direct question:",
+      "options": [
+        "She asked, \"Where is the school library\"?",
+        "She asked, \"Where is the school library?\"",
+        "She asked \"where is the school library?\"",
+        "She asked: \"Where is the school library\"."
+      ],
+      "correct_answer": "She asked, \"Where is the school library?\"",
+      "explanation": "The question mark belongs inside the speech marks when the quoted words form a question.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 605,
+      "type": "multiple_choice",
+      "question": "Which sentence uses the apostrophe correctly for a plural possessive?",
+      "options": [
+        "The girls' hostel is situated near the garden.",
+        "The girl's hostel is situated near the garden.",
+        "The girls hostel is situated near the garden.",
+        "The girlses' hostel is situated near the garden."
+      ],
+      "correct_answer": "The girls' hostel is situated near the garden.",
+      "explanation": "For regular plural nouns ending in -s, add only an apostrophe at the end (girls').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 606,
+      "type": "multiple_choice",
+      "question": "Choose the sentence with correct hyphenation:",
+      "options": [
+        "She is a well-known classical singer.",
+        "She is a well known classical singer.",
+        "She is a well known-classical singer.",
+        "The singer is well-known in the city."
+      ],
+      "correct_answer": "She is a well-known classical singer.",
+      "explanation": "Compound modifiers placed before a noun take a hyphen ('well-known singer').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 607,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly capitalizes proper adjectives?",
+      "options": [
+        "We dined at an authentic indian restaurant.",
+        "We dined at an authentic Indian restaurant.",
+        "We dined at an Authentic Indian Restaurant.",
+        "We dined at an authentic Indian Restaurant."
+      ],
+      "correct_answer": "We dined at an authentic Indian restaurant.",
+      "explanation": "Proper adjectives derived from proper names ('Indian' from 'India') must be capitalized.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 608,
+      "type": "multiple_choice",
+      "question": "Identify the correctly punctuated coordinate sentence:",
+      "options": [
+        "He tried hard, yet he did not succeed.",
+        "He tried hard yet, he did not succeed.",
+        "He tried hard; yet he did not succeed.",
+        "He tried hard yet he, did not succeed."
+      ],
+      "correct_answer": "He tried hard, yet he did not succeed.",
+      "explanation": "When joining two main clauses with a conjunction like 'yet', place the comma before the conjunction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 609,
+      "type": "multiple_choice",
+      "question": "Select the sentence with correct parenthetical commas:",
+      "options": [
+        "Albert Einstein, the famous physicist, was born in Germany.",
+        "Albert Einstein the famous physicist was born in Germany.",
+        "Albert Einstein, the famous physicist was born in Germany.",
+        "Albert Einstein the famous physicist, was born in Germany."
+      ],
+      "correct_answer": "Albert Einstein, the famous physicist, was born in Germany.",
+      "explanation": "Nouns in apposition or non-essential parenthetical phrases must be enclosed by two commas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 610,
+      "type": "multiple_choice",
+      "question": "Where should the exclamation mark be placed?",
+      "options": [
+        "Alas! The noble king has fallen in battle.",
+        "Alas the noble king! Has fallen in battle.",
+        "Alas the noble king has fallen! In battle.",
+        "Alas the noble king has fallen in battle!?"
+      ],
+      "correct_answer": "Alas! The noble king has fallen in battle.",
+      "explanation": "Interjections expressing intense emotion ('Alas!', 'Hurrah!') take an exclamation mark immediately.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 611,
+      "type": "multiple_choice",
+      "question": "Choose the sentence using a semicolon correctly with a conjunctive adverb:",
+      "options": [
+        "The road was blocked; therefore, we had to detour.",
+        "The road was blocked, therefore, we had to detour.",
+        "The road was blocked therefore; we had to detour.",
+        "The road was blocked; therefore we, had to detour."
+      ],
+      "correct_answer": "The road was blocked; therefore, we had to detour.",
+      "explanation": "Use a semicolon before conjunctive adverbs like 'therefore' and a comma after them.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 612,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly punctuates the possessive form of 'children'?",
+      "options": [
+        "The childrens' playground has new swings.",
+        "The children's playground has new swings.",
+        "The childrens playground has new swings.",
+        "The childrens's playground has new swings."
+      ],
+      "correct_answer": "The children's playground has new swings.",
+      "explanation": "Irregular plurals that do not end in -s take an apostrophe + s ('children's').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 613,
+      "type": "multiple_choice",
+      "question": "Identify the sentence showing proper title capitalization:",
+      "options": [
+        "The Lion, The Witch, and The Wardrobe",
+        "The Lion, the Witch and the Wardrobe",
+        "the lion, the witch and the wardrobe",
+        "The lion, the witch, and the wardrobe"
+      ],
+      "correct_answer": "The Lion, the Witch and the Wardrobe",
+      "explanation": "In title case, capitalize nouns, verbs, and adjectives, while lowercasing conjunctions and articles unless they are the first word.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 614,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly uses an em-dash for dramatic interruption?",
+      "options": [
+        "She had only one goal in life—to become an astronaut.",
+        "She had only one goal in life; to become an astronaut.",
+        "She had only one goal in life, to become an astronaut.",
+        "She had only one goal in life:—to become an astronaut."
+      ],
+      "correct_answer": "She had only one goal in life—to become an astronaut.",
+      "explanation": "An em-dash introduces an emphatic conclusion, dramatic pause, or sudden amplification.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 615,
+      "type": "multiple_choice",
+      "question": "Choose the correct punctuation for numbers in words:",
+      "options": [
+        "Twenty five students attended the lecture.",
+        "Twenty-five students attended the lecture.",
+        "Twenty; five students attended the lecture.",
+        "Twenty, five students attended the lecture."
+      ],
+      "correct_answer": "Twenty-five students attended the lecture.",
+      "explanation": "Compound numbers from twenty-one to ninety-nine must be hyphenated.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 616,
+      "type": "multiple_choice",
+      "question": "Pick the sentence with the correct apostrophe for a singular name ending in 's':",
+      "options": [
+        "Keats' poetry is renowned for its rich imagery.",
+        "Keat's poetry is renowned for its rich imagery.",
+        "Keatses poetry is renowned for its rich imagery.",
+        "Keats's' poetry is renowned for its rich imagery."
+      ],
+      "correct_answer": "Keats' poetry is renowned for its rich imagery.",
+      "explanation": "Classical/literary singular names ending in -s traditionally take an apostrophe at the end (Keats' or Keats's).",
+      "difficulty": "hard"
+    },
+    {
+      "id": 617,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly punctuates a series of items?",
+      "options": [
+        "I need pens, pencils, erasers and paper.",
+        "I need pens pencils erasers, and paper.",
+        "I need pens, pencils, erasers, and paper.",
+        "I need pens; pencils; erasers and paper."
+      ],
+      "correct_answer": "I need pens, pencils, erasers, and paper.",
+      "explanation": "Items in a series are separated by commas, including the Oxford comma before 'and'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 618,
+      "type": "multiple_choice",
+      "question": "Which sentence is punctuated correctly regarding direct address?",
+      "options": [
+        "Rohan, please pass the salt shaker.",
+        "Rohan please, pass the salt shaker.",
+        "Rohan please pass, the salt shaker.",
+        "Rohan please pass the salt shaker."
+      ],
+      "correct_answer": "Rohan, please pass the salt shaker.",
+      "explanation": "Vocative nouns used in direct address must be set off with a comma.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 619,
+      "type": "multiple_choice",
+      "question": "Identify the correct punctuation for a split quotation:",
+      "options": [
+        "\"I understand your point,\" said Maya, \"however, I disagree.\"",
+        "\"I understand your point\" said Maya, \"However, I disagree.\"",
+        "\"I understand your point,\" said Maya \"however I disagree.\"",
+        "\"I understand your point\", said Maya, \"however, I disagree\"."
+      ],
+      "correct_answer": "\"I understand your point,\" said Maya, \"however, I disagree.\"",
+      "explanation": "When dialogue is interrupted by attribution, close the first clause with a comma and resume the lowercase second clause.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 620,
+      "type": "multiple_choice",
+      "question": "Choose the correctly punctuated sentence containing an introductory adverb clause:",
+      "options": [
+        "When the bell rang the students assembled.",
+        "When the bell rang, the students assembled.",
+        "When the bell, rang the students assembled.",
+        "When the bell rang; the students assembled."
+      ],
+      "correct_answer": "When the bell rang, the students assembled.",
+      "explanation": "Dependent adverb clauses opening a sentence must be followed by a comma before the main clause.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 621,
+      "type": "multiple_choice",
+      "question": "Identify the sentence using hyphens correctly in an age descriptor:",
+      "options": [
+        "He has a seven year old brother.",
+        "He has a seven-year-old brother.",
+        "He has a seven-year old brother.",
+        "He has a seven year-old brother."
+      ],
+      "correct_answer": "He has a seven-year-old brother.",
+      "explanation": "Compound adjective age descriptors modifying a noun require hyphens between all components.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 622,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly distinguishes between contractions and possessives?",
+      "options": [
+        "It's obvious that the puppy loves its new ball.",
+        "Its obvious that the puppy loves it's new ball.",
+        "It's obvious that the puppy loves it's new ball.",
+        "Its obvious that the puppy loves its new ball."
+      ],
+      "correct_answer": "It's obvious that the puppy loves its new ball.",
+      "explanation": "'It's' = 'It is' (contraction); 'its' = belonging to it (possessive).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 623,
+      "type": "multiple_choice",
+      "question": "Select the sentence with proper quotation marks around a spoken exclamation:",
+      "options": [
+        "\"What a breathtaking view!\" exclaimed the traveler.",
+        "\"What a breathtaking view\"! exclaimed the traveler.",
+        "\"What a breathtaking view!\", exclaimed the traveler.",
+        "What a breathtaking view! exclaimed the traveler."
+      ],
+      "correct_answer": "\"What a breathtaking view!\" exclaimed the traveler.",
+      "explanation": "Exclamation points belonging to the spoken sentence stay inside the quotation marks; no extra comma is added.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 624,
+      "type": "multiple_choice",
+      "question": "Choose the sentence where the comma correctly prevents misreading:",
+      "options": [
+        "Before eating, the cat washed its paws.",
+        "Before eating the cat washed its paws.",
+        "Before eating the cat, washed its paws.",
+        "Before, eating the cat washed its paws."
+      ],
+      "correct_answer": "Before eating, the cat washed its paws.",
+      "explanation": "A comma after an introductory prepositional/gerund phrase prevents the humorous misreading of eating the cat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 625,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly punctuates abbreviations?",
+      "options": [
+        "Dr. A. P. J. Abdul Kalam was a renowned scientist.",
+        "Dr APJ Abdul Kalam was a renowned scientist.",
+        "Dr, A, P, J, Abdul Kalam was a renowned scientist.",
+        "Dr: A. P. J. Abdul Kalam was a renowned scientist."
+      ],
+      "correct_answer": "Dr. A. P. J. Abdul Kalam was a renowned scientist.",
+      "explanation": "Initials in proper names take a period after each abbreviated letter.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 626,
+      "type": "multiple_choice",
+      "question": "Which sentence avoids an incorrect comma before a restrictive clause?",
+      "options": [
+        "The student who scored highest received a gold medal.",
+        "The student, who scored highest, received a gold medal.",
+        "The student, who scored highest received a gold medal.",
+        "The student who scored highest, received a gold medal."
+      ],
+      "correct_answer": "The student who scored highest received a gold medal.",
+      "explanation": "Restrictive defining relative clauses that identify the subject take no commas.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 627,
+      "type": "multiple_choice",
+      "question": "Select the sentence that correctly introduces a quotation after a full sentence:",
+      "options": [
+        "The teacher stated clearly: \"Punctuality is essential.\"",
+        "The teacher stated clearly, \"Punctuality is essential.\"",
+        "The teacher stated clearly; \"Punctuality is essential.\"",
+        "The teacher stated clearly \"Punctuality is essential.\""
+      ],
+      "correct_answer": "The teacher stated clearly: \"Punctuality is essential.\"",
+      "explanation": "A colon is used after an independent clause formally announcing a direct quotation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 628,
+      "type": "multiple_choice",
+      "question": "Which sentence uses the apostrophe correctly to indicate joint ownership?",
+      "options": [
+        "Ravi and Mohan's bakery is popular.",
+        "Ravi's and Mohan's bakery is popular.",
+        "Ravi's and Mohan bakery is popular.",
+        "Ravi and Mohans' bakery is popular."
+      ],
+      "correct_answer": "Ravi and Mohan's bakery is popular.",
+      "explanation": "For joint ownership of a single entity, the apostrophe + s attaches only to the final name.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 629,
+      "type": "multiple_choice",
+      "question": "Which sentence uses apostrophes to indicate separate ownership of different things?",
+      "options": [
+        "Sita's and Gita's bicycles were stolen.",
+        "Sita and Gita's bicycles were stolen.",
+        "Sita and Gitas' bicycles were stolen.",
+        "Sitas' and Gitas' bicycles were stolen."
+      ],
+      "correct_answer": "Sita's and Gita's bicycles were stolen.",
+      "explanation": "When two individuals possess separate items independently, each name takes an apostrophe + s.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 630,
+      "type": "multiple_choice",
+      "question": "Identify the sentence with correct punctuation for an appositive at the end of a sentence:",
+      "options": [
+        "We visited Jaipur, the Pink City of India.",
+        "We visited Jaipur: the Pink City of India.",
+        "We visited Jaipur; the Pink City of India.",
+        "We visited Jaipur the Pink City of India."
+      ],
+      "correct_answer": "We visited Jaipur, the Pink City of India.",
+      "explanation": "An appositive concluding a sentence is set off by a single comma.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 631,
+      "type": "multiple_choice",
+      "question": "Choose the sentence with correct comma placement after an introductory yes/no response:",
+      "options": [
+        "Yes, I will accompany you to the observatory.",
+        "Yes I will accompany you to the observatory.",
+        "Yes; I will accompany you to the observatory.",
+        "Yes: I will accompany you to the observatory."
+      ],
+      "correct_answer": "Yes, I will accompany you to the observatory.",
+      "explanation": "Introductory words such as 'yes', 'no', 'well', and 'why' must be followed by a comma.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 632,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly encloses a question inside indirect speech?",
+      "options": [
+        "He asked me where I lived.",
+        "He asked me, where I lived?",
+        "He asked me \"where I lived\"?",
+        "He asked me where I lived?"
+      ],
+      "correct_answer": "He asked me where I lived.",
+      "explanation": "Indirect questions are declarative sentences and must end with a full stop, never a question mark.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 633,
+      "type": "multiple_choice",
+      "question": "Identify the correctly punctuated coordinate adjectives:",
+      "options": [
+        "It was a bright, sunny morning in the countryside.",
+        "It was a bright sunny, morning in the countryside.",
+        "It was a bright; sunny morning in the countryside.",
+        "It was a bright, sunny, morning in the countryside."
+      ],
+      "correct_answer": "It was a bright, sunny morning in the countryside.",
+      "explanation": "Coordinate adjectives equally modifying the same noun are separated by a comma.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 634,
+      "type": "multiple_choice",
+      "question": "Select the sentence with proper hyphenation for a self-compound:",
+      "options": [
+        "He possesses great self-confidence during debates.",
+        "He possesses great self confidence during debates.",
+        "He possesses great selfconfidence during debates.",
+        "He possesses great self:confidence during debates."
+      ],
+      "correct_answer": "He possesses great self-confidence during debates.",
+      "explanation": "Prefixes like 'self-' and 'all-' require a hyphen when attached to nouns or adjectives.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 635,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly punctuates a compound sentence without a conjunction?",
+      "options": [
+        "The sun set; stars began to twinkle in the dark sky.",
+        "The sun set, stars began to twinkle in the dark sky.",
+        "The sun set: stars began to twinkle in the dark sky.",
+        "The sun set stars began to twinkle in the dark sky."
+      ],
+      "correct_answer": "The sun set; stars began to twinkle in the dark sky.",
+      "explanation": "A semicolon connects two balanced, related clauses without coordinating conjunctions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 636,
+      "type": "multiple_choice",
+      "question": "Identify the correct use of quotation marks for a single-word quote:",
+      "options": [
+        "The word \"lexicon\" refers to a dictionary.",
+        "The word, lexicon, refers to a dictionary.",
+        "The word 'lexicon' refers to a dictionary.",
+        "The word: lexicon refers to a dictionary."
+      ],
+      "correct_answer": "The word \"lexicon\" refers to a dictionary.",
+      "explanation": "Words cited as terms or linguistic examples are enclosed in quotation marks.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 637,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly punctuates a transition word within a sentence?",
+      "options": [
+        "The proposal, however, was rejected by the committee.",
+        "The proposal however was rejected by the committee.",
+        "The proposal; however, was rejected by the committee.",
+        "The proposal, however was rejected by the committee."
+      ],
+      "correct_answer": "The proposal, however, was rejected by the committee.",
+      "explanation": "When 'however' functions as a parenthetical adverb interrupting a clause, enclose it in commas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 638,
+      "type": "multiple_choice",
+      "question": "Pick the sentence with the correct exclamation point placement:",
+      "options": [
+        "How magnificent the Himalayan peaks look!",
+        "How magnificent, the Himalayan peaks look?",
+        "How magnificent the Himalayan peaks look.",
+        "How! Magnificent the Himalayan peaks look."
+      ],
+      "correct_answer": "How magnificent the Himalayan peaks look!",
+      "explanation": "Exclamatory sentences beginning with 'How' or 'What' take an exclamation mark at the end.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 639,
+      "type": "multiple_choice",
+      "question": "Choose the sentence with proper hyphenation for an ex-compound:",
+      "options": [
+        "The ex-president attended the memorial ceremony.",
+        "The ex president attended the memorial ceremony.",
+        "The expresident attended the memorial ceremony.",
+        "The ex, president attended the memorial ceremony."
+      ],
+      "correct_answer": "The ex-president attended the memorial ceremony.",
+      "explanation": "The prefix 'ex-' meaning former is joined with a hyphen.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 640,
+      "type": "multiple_choice",
+      "question": "Which sentence shows correct punctuation for a non-defining relative clause?",
+      "options": [
+        "My uncle, who lives in Mumbai, is a doctor.",
+        "My uncle who lives in Mumbai is a doctor.",
+        "My uncle, who lives in Mumbai is a doctor.",
+        "My uncle who lives in Mumbai, is a doctor."
+      ],
+      "correct_answer": "My uncle, who lives in Mumbai, is a doctor.",
+      "explanation": "Non-restrictive relative clauses adding incidental information must be set off by commas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 641,
+      "type": "multiple_choice",
+      "question": "Identify the sentence where the comma is used correctly in a date:",
+      "options": [
+        "On July 20, 1969, humans first walked on the moon.",
+        "On July 20 1969, humans first walked on the moon.",
+        "On July, 20, 1969 humans first walked on the moon.",
+        "On July 20, 1969 humans first walked on the moon."
+      ],
+      "correct_answer": "On July 20, 1969, humans first walked on the moon.",
+      "explanation": "In American date format, place a comma after the day and after the year when the sentence continues.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 642,
+      "type": "multiple_choice",
+      "question": "Choose the correct punctuation for addresses in text:",
+      "options": [
+        "He moved to 42 MG Road, Bengaluru, Karnataka.",
+        "He moved to 42 MG Road Bengaluru, Karnataka.",
+        "He moved to 42, MG Road Bengaluru Karnataka.",
+        "He moved to 42 MG Road, Bengaluru Karnataka."
+      ],
+      "correct_answer": "He moved to 42 MG Road, Bengaluru, Karnataka.",
+      "explanation": "Separate street, city, and state elements with commas.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 643,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly punctuates a compound predicate without unnecessary commas?",
+      "options": [
+        "The dog barked loudly and chased the ball.",
+        "The dog barked loudly, and chased the ball.",
+        "The dog barked loudly, and, chased the ball.",
+        "The dog, barked loudly and chased the ball."
+      ],
+      "correct_answer": "The dog barked loudly and chased the ball.",
+      "explanation": "Do not place a comma between two verbs sharing the same subject in a compound predicate.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 644,
+      "type": "multiple_choice",
+      "question": "Select the sentence with correct quotation marks inside a quotation (nested quote):",
+      "options": [
+        "Rohan said, \"Father told me, 'Never tell a lie.'\"",
+        "Rohan said, \"Father told me, \"Never tell a lie.\"\"",
+        "Rohan said, 'Father told me, 'Never tell a lie.''",
+        "Rohan said: \"Father told me, never tell a lie.\""
+      ],
+      "correct_answer": "Rohan said, \"Father told me, 'Never tell a lie.'\"",
+      "explanation": "Single quotation marks enclose a quote occurring inside double quotation marks.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 645,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly indicates omissions in a quote using an ellipsis?",
+      "options": [
+        "\"We hold these truths to be self-evident... that all men are created equal.\"",
+        "\"We hold these truths to be self-evident-- that all men are created equal.\"",
+        "\"We hold these truths to be self-evident,, that all men are created equal.\"",
+        "\"We hold these truths to be self-evident// that all men are created equal.\""
+      ],
+      "correct_answer": "\"We hold these truths to be self-evident... that all men are created equal.\"",
+      "explanation": "An ellipsis (three spaced dots) signals that words have been omitted from quoted material.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 646,
+      "type": "multiple_choice",
+      "question": "Choose the sentence correctly capitalizing celestial bodies:",
+      "options": [
+        "The Earth orbits the Sun, while the Moon orbits the Earth.",
+        "The earth orbits the sun, while the moon orbits the earth.",
+        "The Earth orbits the sun, while the Moon orbits the earth.",
+        "The earth orbits the Sun, while the moon orbits the Earth."
+      ],
+      "correct_answer": "The Earth orbits the Sun, while the Moon orbits the Earth.",
+      "explanation": "When referenced as specific astronomical bodies, Sun, Moon, and Earth are capitalized.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 647,
+      "type": "multiple_choice",
+      "question": "Identify the sentence with correct punctuation for antithetical elements:",
+      "options": [
+        "He was looking for courage, not sympathy.",
+        "He was looking for courage not sympathy.",
+        "He was looking for courage; not sympathy.",
+        "He was looking for courage: not sympathy."
+      ],
+      "correct_answer": "He was looking for courage, not sympathy.",
+      "explanation": "Use a comma to set off contrasting or antithetical elements expressing sharp contrast.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 648,
+      "type": "multiple_choice",
+      "question": "Select the sentence that avoids an unnecessary colon:",
+      "options": [
+        "The primary colors are red, blue, and yellow.",
+        "The primary colors are: red, blue, and yellow.",
+        "The primary colors, are: red, blue, and yellow.",
+        "The primary colors are; red, blue, and yellow."
+      ],
+      "correct_answer": "The primary colors are red, blue, and yellow.",
+      "explanation": "Do not separate a linking verb ('are') from its predicate nouns with a colon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 649,
+      "type": "multiple_choice",
+      "question": "Which sentence correctly punctuates dialogue ending with a tag?",
+      "options": [
+        "\"Look at that rainbow!\" she whispered.",
+        "\"Look at that rainbow!\", she whispered.",
+        "\"Look at that rainbow!\" She whispered.",
+        "\"Look at that rainbow\"! she whispered."
+      ],
+      "correct_answer": "\"Look at that rainbow!\" she whispered.",
+      "explanation": "The reporting tag begins with a lowercase letter ('she') unless it is a proper noun.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 650,
+      "type": "multiple_choice",
+      "question": "Choose the sentence where a hyphen prevents ambiguity:",
+      "options": [
+        "The teacher decided to re-sign the employment contract.",
+        "The teacher decided to resign the employment contract.",
+        "The teacher decided to re sign the employment contract.",
+        "The teacher decided to re,sign the employment contract."
+      ],
+      "correct_answer": "The teacher decided to re-sign the employment contract.",
+      "explanation": "A hyphen distinguishes 're-sign' (sign again) from 'resign' (quit a job).",
+      "difficulty": "hard"
+    }
+  ]
+}

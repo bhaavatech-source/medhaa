@@ -324,6 +324,7 @@ class App {
         const scoreResult = ScoringEngine.score(this.drone.installed, issues);
         const totalCost = Object.values(this.drone.installed).reduce((s, c) => s + (c.cost || 0), 0);
         this.ui.toast(`Flight successful! Score: ${scoreResult.total}`, "success", 4000);
+        try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(scoreResult.total);}catch(e){}
         this.state.recordDeviceBuilt(); this.state.addXP(80);
         this.state.unlockAchievement("first_launch");
         if (issues.length === 0) this.state.unlockAchievement("stable_flyer");

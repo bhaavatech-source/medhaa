@@ -1,0 +1,1663 @@
+{
+  "phase": 2,
+  "level": "Level 2: Building Blocks (Elementary)",
+  "description": "Comprehensive grammatical rules, definitions, tips, and 100 interactive exercises (Q101-Q200) based on Wren & Martin's High School English Grammar & Composition.",
+  "modules": [
+    {
+      "module_id": "L2_M1_personal_pronouns",
+      "title": "Personal Pronouns: Forms, Persons, and Cases",
+      "book_reference": "Book I, Chapter 15",
+      "concepts": [
+        {
+          "concept_name": "Three Persons and Case Forms",
+          "explanation": "Pronouns have three persons: First Person (the speaker: I, we), Second Person (person spoken to: you), and Third Person (person or thing spoken of: he, she, it, they). They take Nominative (subject: I, he, they), Objective/Accusative (object: me, him, them), and Possessive cases (my/mine, his, their/theirs).",
+          "rules": [
+            "Use the nominative case after the verb 'to be' in formal English: 'It is I' (not 'It is me'), 'It was he who spoke'.",
+            "Use objective pronouns as objects of verbs and prepositions: 'Between you and me' (never 'between you and I'), 'She invited John and me'.",
+            "Order of pronouns: When polite or normal, follow 231 order (Second, Third, First person: 'You, he, and I are friends'). When confessing a fault or taking blame, follow 123 order ('I, you, and he are to blame').",
+            "Possessive pronouns (mine, yours, hers, ours, theirs) never take an apostrophe: 'The dog wagged its tail' (possessive) vs 'It's raining' (contraction of 'it is')."
+          ],
+          "game_tips": [
+            "Watch out for compound objects: remove the other person to test ('She called John and [me/I]' -> 'She called me').",
+            "Remember: 'its' = belonging to it; 'it's' = it is or it has."
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "title": "Relative and Interrogative Pronouns",
+      "book_reference": "Book I, Chapters 16 & 17",
+      "concepts": [
+        {
+          "concept_name": "Who, Whom, Whose, Which, and That",
+          "explanation": "A Relative Pronoun refers back to a preceding noun/pronoun called its Antecedent and joins two clauses. 'Who' is used for persons (subject), 'Whom' for persons (object), 'Whose' for possession, 'Which' for things/animals without personification, and 'That' for both persons and things (especially after superlatives, 'all', 'same', 'only', 'any').",
+          "rules": [
+            "'Who' is the subject ('The boy who won the race'). 'Whom' is the object ('The boy whom we met').",
+            "'That' is preferred over 'which' or 'who' after superlatives ('This is the best movie that I have seen'), and after 'all', 'none', 'nothing', 'only' ('All that glitters is not gold').",
+            "The relative pronoun must agree with its antecedent in number and person: 'I, who am your friend, will support you' (not 'who is')."
+          ],
+          "game_tips": [
+            "To test 'who' vs 'whom': If you can substitute 'he/she/they', use 'who'. If you can substitute 'him/her/them', use 'whom'."
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "title": "Demonstrative, Indefinite, and Distributive Pronouns",
+      "book_reference": "Book I, Chapters 18 & 19",
+      "concepts": [
+        {
+          "concept_name": "Pointing, Generalizing, and Distributing",
+          "explanation": "Demonstrative pronouns point out objects (this, that, these, those). Indefinite pronouns refer to persons or things in a general way (one, none, some, somebody, anybody, everybody). Distributive pronouns refer to persons or things one at a time (each, either, neither) and are always singular.",
+          "rules": [
+            "'Each', 'either', and 'neither' take a singular verb and singular pronoun: 'Each of the girls gave her best' (not 'their best').",
+            "'Either' and 'neither' are used only when speaking of two things or persons. For more than two, use 'any', 'no one', or 'none'.",
+            "When 'one' is used as a subject, its possessive form is 'one's' (not 'his'): 'One must do one's duty'."
+          ],
+          "game_tips": [
+            "Look for 'Each of...' or 'Neither of...'—the verb MUST be singular ('Neither of the answers is correct')."
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "L2_M4_adjectives_classification",
+      "title": "Adjectives: Classification and Functions",
+      "book_reference": "Book I, Chapter 9",
+      "concepts": [
+        {
+          "concept_name": "Kinds of Adjectives",
+          "explanation": "An Adjective is a word used with a noun or pronoun to add something to its meaning. Kinds: Adjectives of Quality/Descriptive (honest, large), Adjectives of Quantity (some, much, little, enough), Adjectives of Number/Numeral (five, several, few, second), Demonstrative (this, that), Interrogative (which, what), and Emphasizing/Proper (Indian, own, very).",
+          "rules": [
+            "'Much' and 'little' are used with uncountable nouns: 'much milk', 'little time'.",
+            "'Many' and 'few' are used with countable plural nouns: 'many books', 'few friends'.",
+            "Distinguish between 'a few' (some, positive idea) vs 'few' (hardly any, negative idea), and 'a little' (some) vs 'little' (hardly any)."
+          ],
+          "game_tips": [
+            "If you can count it 1, 2, 3 -> use 'many/few'. If you measure it as volume/mass -> use 'much/little'."
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "L2_M5_degrees_of_comparison",
+      "title": "Comparison of Adjectives",
+      "book_reference": "Book I, Chapters 10 & 11",
+      "concepts": [
+        {
+          "concept_name": "Positive, Comparative, and Superlative",
+          "explanation": "Positive degree denotes the simple quality (tall). Comparative degree compares two persons or things (taller, more beautiful). Superlative degree denotes the highest degree among three or more (tallest, most beautiful).",
+          "rules": [
+            "Most adjectives of one syllable and some of two add '-er' and '-est'. Longer adjectives use 'more' and 'most'.",
+            "Irregular comparisons: good/well - better - best; bad/evil/ill - worse - worst; little - less/lesser - least; much/many - more - most; far - farther/further - farthest/furthest.",
+            "Never use double comparatives or superlatives: say 'more handsome', never 'more handsomer'.",
+            "Latin comparatives (superior, inferior, senior, junior, prior, anterior, posterior) are followed by 'to', NEVER 'than': 'He is senior to me by two years'."
+          ],
+          "game_tips": [
+            "Watch out for 'junior than' or 'preferable than'—always change 'than' to 'to'!"
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "L2_M6_adjectives_position_nouns",
+      "title": "Position of Adjectives and Words Used as Nouns",
+      "book_reference": "Book I, Chapters 12 & 13",
+      "concepts": [
+        {
+          "concept_name": "Attributive vs Predicative Position",
+          "explanation": "Adjectives used before the noun are Attributive ('a clever boy'). Adjectives used after a linking verb as part of the predicate are Predicative ('The boy is clever'). Some adjectives can only be used predicatively (afraid, asleep, awake, alive, well).",
+          "rules": [
+            "When 'the' is used before an adjective of quality, it becomes a plural collective noun denoting a class of people: 'The rich should help the poor' (takes a plural verb: 'The poor are suffering').",
+            "When two adjectives refer to the same person or thing, the article is used only before the first: 'a black and white dog' (one dog). If referring to two distinct items, use the article twice: 'a black and a white dog' (two dogs)."
+          ],
+          "game_tips": [
+            "'The blind', 'the brave', 'the injured' are plural. Never say 'the poors'!"
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "title": "Verbs: Transitive, Intransitive, and Incomplete Predication",
+      "book_reference": "Book I, Chapters 20 & 21",
+      "concepts": [
+        {
+          "concept_name": "Transitive vs Intransitive",
+          "explanation": "A Transitive verb denotes an action which passes over from the doer (subject) to an object: 'The boy kicked the ball'. An Intransitive verb denotes an action which does not pass over to an object, or expresses a state or being: 'The baby sleeps', 'The sun shines'.",
+          "rules": [
+            "To find the object of a transitive verb, ask 'Whom?' or 'What?' after the verb: 'She bought a book' -> Bought what? A book.",
+            "Some transitive verbs take two objects: Indirect Object (the person to whom/for whom something is done) and Direct Object (the thing): 'He gave me (indirect) a pen (direct)'.",
+            "Verbs of Incomplete Predication (linking/copular verbs like be, become, seem, look, appear) require a Complement (noun, adjective, or pronoun) to complete sense: 'She looks happy' (happy = subjective complement)."
+          ],
+          "game_tips": [
+            "Never add an object to pure intransitive verbs like 'arrive', 'fall', 'die', or 'sleep'."
+          ]
+        }
+      ]
+    },
+    {
+      "module_id": "L2_M8_prepositions_basics",
+      "title": "Basic Prepositions of Place, Time, and Direction",
+      "book_reference": "Book I, Chapter 38",
+      "concepts": [
+        {
+          "concept_name": "Spatial and Temporal Relations",
+          "explanation": "A Preposition shows the relation between a noun/pronoun and some other word in the sentence. Basic prepositions establish location (in, at, on), motion/direction (to, into, toward, through), and time (at, on, in, since, for).",
+          "rules": [
+            "'At' is used for exact points in time/places ('at 5 PM', 'at the corner', 'at small towns'). 'In' is used for larger areas and durations ('in London', 'in July', 'in 2026'). 'On' is used for days and dates ('on Monday', 'on 15th August') and surfaces ('on the table').",
+            "'In' indicates state of rest inside; 'Into' denotes motion towards the inside: 'The frog jumped into the pond' vs 'The fish is in the pond'.",
+            "'Between' is used for two persons/things; 'Among' is used for more than two: 'Divide the sweets between the two brothers' vs 'Divide the sweets among all the students'."
+          ],
+          "game_tips": [
+            "Remember: 'into' and 'onto' imply dynamic motion; 'in' and 'on' imply static position."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": 101,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "multiple_choice",
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "It was him who called you.",
+        "It was he who called you.",
+        "It was his who called you.",
+        "It was himself who called you."
+      ],
+      "correct_answer": "It was he who called you.",
+      "explanation": "After the linking verb 'was' (a form of 'be'), the pronoun takes the nominative case ('he', not 'him').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 102,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "fill_in_the_blank",
+      "question": "Between you and ____, I don't think his story is true.",
+      "options": [
+        "I",
+        "me",
+        "myself",
+        "mine"
+      ],
+      "correct_answer": "me",
+      "explanation": "'Between' is a preposition. Prepositions govern the objective case ('me', not 'I').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 103,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "multiple_choice",
+      "question": "Which sentence follows the correct polite order of pronouns (231 rule)?",
+      "options": [
+        "I, you and he must attend the workshop.",
+        "You, he and I must attend the workshop.",
+        "He, you and I must attend the workshop.",
+        "You, I and he must attend the workshop."
+      ],
+      "correct_answer": "You, he and I must attend the workshop.",
+      "explanation": "For general statements or polite expressions, the standard order of persons is 2nd (You), 3rd (he), and 1st (I).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 104,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "error_correction",
+      "question": "Identify the incorrect part: 'The dog / wagged / it's tail / happily.'",
+      "options": [
+        "The dog",
+        "wagged",
+        "it's tail",
+        "happily."
+      ],
+      "correct_answer": "it's tail",
+      "explanation": "'It's' is a contraction for 'it is'. The possessive pronoun is 'its' without an apostrophe.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 105,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "multiple_choice",
+      "question": "When admitting a fault or error, what is the correct order of pronouns?",
+      "options": [
+        "You, he and I made the mistake.",
+        "He, you and I made the mistake.",
+        "I, you and he made the mistake.",
+        "You, I and he made the mistake."
+      ],
+      "correct_answer": "I, you and he made the mistake.",
+      "explanation": "When confessing a fault or accepting blame, English etiquette uses the 123 order (First, Second, Third person).",
+      "difficulty": "hard"
+    },
+    {
+      "id": 106,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "fill_in_the_blank",
+      "question": "Let you and ____ try to solve this puzzle together.",
+      "options": [
+        "I",
+        "me",
+        "myself",
+        "we"
+      ],
+      "correct_answer": "me",
+      "explanation": "'Let' is a transitive verb; its object pronoun must be in the objective case ('let you and me').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 107,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "multiple_choice",
+      "question": "Select the sentence with the correct possessive pronoun:",
+      "options": [
+        "This red bicycle is hers.",
+        "This red bicycle is her's.",
+        "This red bicycle is hers'.",
+        "This red bicycle is her."
+      ],
+      "correct_answer": "This red bicycle is hers.",
+      "explanation": "Possessive pronouns like 'hers', 'yours', 'theirs', and 'ours' never take an apostrophe.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 108,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "sentence_unscramble",
+      "question": "Unscramble into a correct sentence: [faster] [runs] [than] [he] [I]",
+      "options": [
+        "He runs faster than I.",
+        "Than I he runs faster.",
+        "He runs than I faster.",
+        "I faster than he runs."
+      ],
+      "correct_answer": "He runs faster than I.",
+      "explanation": "'He runs faster than I [run]' - 'than' connects clauses; the nominative 'I' is formally preferred.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 109,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "fill_in_the_blank",
+      "question": "Nobody knows the secret except Rahul and ____.",
+      "options": [
+        "he",
+        "him",
+        "himself",
+        "his"
+      ],
+      "correct_answer": "him",
+      "explanation": "'Except' is here used as a preposition, requiring the objective case pronoun 'him'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 110,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "multiple_choice",
+      "question": "Which of the following is a reflexive pronoun used correctly?",
+      "options": [
+        "Myself went to the market yesterday.",
+        "He hurt himself while playing football.",
+        "They invited my brother and myself.",
+        "The teacher praised yourself."
+      ],
+      "correct_answer": "He hurt himself while playing football.",
+      "explanation": "A reflexive pronoun must refer back to a noun or pronoun in the same sentence; it cannot stand as a bare subject or simple object.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 111,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "error_correction",
+      "question": "Find the error: 'The principal / gave prizes / to both he / and me.'",
+      "options": [
+        "The principal",
+        "gave prizes",
+        "to both he",
+        "and me."
+      ],
+      "correct_answer": "to both he",
+      "explanation": "After the preposition 'to', objective pronouns are required: 'to both him and me'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 112,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "fill_in_the_blank",
+      "question": "The minister ____ opened the new bridge.",
+      "options": [
+        "himself",
+        "him",
+        "his",
+        "he"
+      ],
+      "correct_answer": "himself",
+      "explanation": "'Himself' is used here as an emphatic pronoun to give emphasis to the noun 'minister'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 113,
+      "module_id": "L2_M1_personal_pronouns",
+      "type": "multiple_choice",
+      "question": "'These books are mine, but those notebooks are ____.'",
+      "options": [
+        "your",
+        "yours",
+        "your's",
+        "yours'"
+      ],
+      "correct_answer": "yours",
+      "explanation": "'Yours' is the independent possessive pronoun used without a following noun.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 114,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "fill_in_the_blank",
+      "question": "The boy ____ father is a doctor won the scholarship.",
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "correct_answer": "whose",
+      "explanation": "'Whose' is the possessive form of the relative pronoun referring to persons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 115,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "This is the girl whom saved the puppy.",
+        "This is the girl who saved the puppy.",
+        "This is the girl which saved the puppy.",
+        "This is the girl whose saved the puppy."
+      ],
+      "correct_answer": "This is the girl who saved the puppy.",
+      "explanation": "'Who' acts as the subject of the clause 'saved the puppy'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 116,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "fill_in_the_blank",
+      "question": "The candidate ____ you interviewed yesterday has arrived.",
+      "options": [
+        "who",
+        "whom",
+        "which",
+        "whose"
+      ],
+      "correct_answer": "whom",
+      "explanation": "'Whom' is the objective relative pronoun because 'you' is the subject and 'interviewed' acts on 'whom'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 117,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "multiple_choice",
+      "question": "Complete the famous proverb: 'All ____ glitters is not gold.'",
+      "options": [
+        "which",
+        "who",
+        "that",
+        "what"
+      ],
+      "correct_answer": "that",
+      "explanation": "After 'all', the relative pronoun 'that' is preferred over 'which'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 118,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "error_correction",
+      "question": "Identify the error: 'I, who is / your class teacher, / will guide / your project.'",
+      "options": [
+        "I, who is",
+        "your class teacher,",
+        "will guide",
+        "your project."
+      ],
+      "correct_answer": "I, who is",
+      "explanation": "A relative pronoun agrees with its antecedent in person and number. Antecedent is 'I', so it must be 'who am', not 'who is'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 119,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "multiple_choice",
+      "question": "'This is the best book ____ I have ever read.' Which relative pronoun fits best?",
+      "options": [
+        "which",
+        "that",
+        "what",
+        "whom"
+      ],
+      "correct_answer": "that",
+      "explanation": "After superlative adjectives ('best'), 'that' is preferred to 'which'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 120,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "fill_in_the_blank",
+      "question": "____ of these two paths leads to the station?",
+      "options": [
+        "What",
+        "Which",
+        "Who",
+        "Whom"
+      ],
+      "correct_answer": "Which",
+      "explanation": "'Which' is used as an interrogative pronoun when asking for a choice among a limited number of items.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 121,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "fill_in_the_blank",
+      "question": "To ____ did you deliver the parcel?",
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "correct_answer": "whom",
+      "explanation": "Prepositions govern objective case pronouns: 'To whom' (not 'To who').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 122,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "multiple_choice",
+      "question": "In 'The clock which strikes every hour is broken', 'which' refers to:",
+      "options": [
+        "A person",
+        "A thing without life",
+        "An abstract quality",
+        "A collective person"
+      ],
+      "correct_answer": "A thing without life",
+      "explanation": "'Which' as a relative pronoun is used for things without life and for animals.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 123,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "error_correction",
+      "question": "Find the error: 'The man / which brought the letter / was wearing / a blue coat.'",
+      "options": [
+        "The man",
+        "which brought the letter",
+        "was wearing",
+        "a blue coat."
+      ],
+      "correct_answer": "which brought the letter",
+      "explanation": "'Which' is not used for persons; use 'who' ('The man who brought the letter').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 124,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "sentence_unscramble",
+      "question": "Unscramble: [is] [stole] [the] [this] [watch] [thief] [who] [the]",
+      "options": [
+        "This is the thief who stole the watch.",
+        "Who stole the watch this is the thief.",
+        "The thief who stole the watch is this.",
+        "This who stole the watch is the thief."
+      ],
+      "correct_answer": "This is the thief who stole the watch.",
+      "explanation": "A natural English relative clause where 'who stole the watch' modifies 'the thief'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 125,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "fill_in_the_blank",
+      "question": "____ do you think will be chosen as team captain?",
+      "options": [
+        "Who",
+        "Whom",
+        "Which",
+        "Whose"
+      ],
+      "correct_answer": "Who",
+      "explanation": "'Who' is the subject of 'will be chosen' ('do you think' is parenthetical).",
+      "difficulty": "hard"
+    },
+    {
+      "id": 126,
+      "module_id": "L2_M2_relative_interrogative_pronouns",
+      "type": "multiple_choice",
+      "question": "'Man is the only animal ____ can speak.' The correct relative pronoun is:",
+      "options": [
+        "which",
+        "who",
+        "that",
+        "whose"
+      ],
+      "correct_answer": "that",
+      "explanation": "After the word 'only', 'that' is the appropriate relative pronoun.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 127,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "multiple_choice",
+      "question": "Choose the sentence with correct subject-verb agreement:",
+      "options": [
+        "Each of the students have submitted their homework.",
+        "Each of the students has submitted his or her homework.",
+        "Each of the students are submitting homework.",
+        "Each of the students were present."
+      ],
+      "correct_answer": "Each of the students has submitted his or her homework.",
+      "explanation": "'Each' is distributive and always singular, requiring a singular verb ('has') and singular pronoun.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 128,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "fill_in_the_blank",
+      "question": "Neither of the two keys ____ the lock.",
+      "options": [
+        "fit",
+        "fits",
+        "fitting",
+        "have fit"
+      ],
+      "correct_answer": "fits",
+      "explanation": "'Neither' refers to one of two things and takes a singular verb ('fits').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 129,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "multiple_choice",
+      "question": "'One must keep ____ promises.' Fill in the blank with the correct word:",
+      "options": [
+        "his",
+        "their",
+        "one's",
+        "its"
+      ],
+      "correct_answer": "one's",
+      "explanation": "When the indefinite pronoun 'one' is used, its possessive form must be 'one's' (not 'his').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 130,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "error_correction",
+      "question": "Identify the error: 'Neither of the five boys / had prepared / his lesson / properly.'",
+      "options": [
+        "Neither of the five boys",
+        "had prepared",
+        "his lesson",
+        "properly."
+      ],
+      "correct_answer": "Neither of the five boys",
+      "explanation": "'Neither' is used only for two. For five boys, use 'None of the five boys'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 131,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "fill_in_the_blank",
+      "question": "You can take ____ of the two roads; both lead to the airport.",
+      "options": [
+        "either",
+        "neither",
+        "any",
+        "every"
+      ],
+      "correct_answer": "either",
+      "explanation": "'Either' means one or the other of two.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 132,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "multiple_choice",
+      "question": "In 'This is my pen and that is yours', 'This' and 'that' are:",
+      "options": [
+        "Demonstrative adjectives",
+        "Demonstrative pronouns",
+        "Relative pronouns",
+        "Distributive pronouns"
+      ],
+      "correct_answer": "Demonstrative pronouns",
+      "explanation": "They stand alone representing nouns, so they are demonstrative pronouns (not adjectives modifying nouns).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 133,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "fill_in_the_blank",
+      "question": "The rivers of India are longer than ____ of Sri Lanka.",
+      "options": [
+        "that",
+        "those",
+        "this",
+        "these"
+      ],
+      "correct_answer": "those",
+      "explanation": "'Those' is used as a demonstrative pronoun to avoid repeating the plural noun 'rivers'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 134,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "multiple_choice",
+      "question": "Which sentence is correct?",
+      "options": [
+        "None of the news are true.",
+        "None of the news is true.",
+        "None of the news were true.",
+        "None of the news have been true."
+      ],
+      "correct_answer": "None of the news is true.",
+      "explanation": "'News' is an uncountable singular noun, so 'none of the news' takes the singular verb 'is'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 135,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "fill_in_the_blank",
+      "question": "The two brothers love ____ very much.",
+      "options": [
+        "one another",
+        "each other",
+        "themselves",
+        "each other's"
+      ],
+      "correct_answer": "each other",
+      "explanation": "'Each other' is traditionally used when referring to two persons; 'one another' for more than two.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 136,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "fill_in_the_blank",
+      "question": "The three partners quarreled with ____.",
+      "options": [
+        "each other",
+        "one another",
+        "themself",
+        "each others"
+      ],
+      "correct_answer": "one another",
+      "explanation": "'One another' is used for reciprocal action among more than two persons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 137,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "error_correction",
+      "question": "Find the error: 'Everyone should take care / of their / own health.'",
+      "options": [
+        "Everyone should take care",
+        "of their",
+        "own health.",
+        "No error"
+      ],
+      "correct_answer": "of their",
+      "explanation": "Strict traditional grammar requires 'his' (or 'his or her') with the singular indefinite pronoun 'everyone'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 138,
+      "module_id": "L2_M3_demonstrative_indefinite_distributive",
+      "type": "sentence_unscramble",
+      "question": "Unscramble: [room] [in] [was] [nobody] [the] [found]",
+      "options": [
+        "Nobody was found in the room.",
+        "In the room nobody was found.",
+        "Nobody found was in the room.",
+        "Found nobody was in the room."
+      ],
+      "correct_answer": "Nobody was found in the room.",
+      "explanation": "Standard Subject + Passive Verb + Prepositional phrase word order.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 139,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "multiple_choice",
+      "question": "In 'The courageous soldier received a medal', what kind of adjective is 'courageous'?",
+      "options": [
+        "Adjective of Quantity",
+        "Adjective of Quality (Descriptive)",
+        "Demonstrative Adjective",
+        "Numeral Adjective"
+      ],
+      "correct_answer": "Adjective of Quality (Descriptive)",
+      "explanation": "'Courageous' describes the nature or quality of the soldier.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 140,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "fill_in_the_blank",
+      "question": "He showed ____ patience during the long negotiation.",
+      "options": [
+        "many",
+        "much",
+        "few",
+        "several"
+      ],
+      "correct_answer": "much",
+      "explanation": "'Patience' is an abstract, uncountable noun, requiring the adjective of quantity 'much'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 141,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence regarding 'few' vs 'a few':",
+      "options": [
+        "He has few friends, so he is very popular.",
+        "He has a few friends, which means he is almost completely alone.",
+        "He has few friends, meaning not many or hardly any.",
+        "Few friends means plenty of friends."
+      ],
+      "correct_answer": "He has few friends, meaning not many or hardly any.",
+      "explanation": "'Few' has a negative meaning (hardly any), whereas 'a few' has a positive meaning (some).",
+      "difficulty": "medium"
+    },
+    {
+      "id": 142,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "fill_in_the_blank",
+      "question": "There is ____ milk in the jug, enough to make one cup of tea.",
+      "options": [
+        "little",
+        "a little",
+        "few",
+        "a few"
+      ],
+      "correct_answer": "a little",
+      "explanation": "'A little' means a small quantity (positive sense), which fits 'enough to make tea'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 143,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "error_correction",
+      "question": "Identify the error: 'There are / much students / absent from / class today.'",
+      "options": [
+        "There are",
+        "much students",
+        "absent from",
+        "class today."
+      ],
+      "correct_answer": "much students",
+      "explanation": "'Students' is countable; use 'many students', not 'much students'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 144,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "multiple_choice",
+      "question": "In 'Every man has his duties', 'Every' is a:",
+      "options": [
+        "Demonstrative Adjective",
+        "Distributive Adjective",
+        "Adjective of Quality",
+        "Proper Adjective"
+      ],
+      "correct_answer": "Distributive Adjective",
+      "explanation": "'Every' refers to each member of a group individually.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 145,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "fill_in_the_blank",
+      "question": "He has ____ hope of recovery, so the doctors are worried.",
+      "options": [
+        "little",
+        "a little",
+        "few",
+        "a few"
+      ],
+      "correct_answer": "little",
+      "explanation": "'Little' indicates almost none (negative meaning), fitting the doctors' worry.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 146,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "multiple_choice",
+      "question": "Which word is an Adjective of Number (Ordinal)?",
+      "options": [
+        "Five",
+        "Fifth",
+        "Many",
+        "Some"
+      ],
+      "correct_answer": "Fifth",
+      "explanation": "Cardinals indicate quantity (one, five); ordinals indicate order/rank (first, fifth).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 147,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "sentence_unscramble",
+      "question": "Unscramble: [drank] [thirsty] [child] [water] [the] [some]",
+      "options": [
+        "The thirsty child drank some water.",
+        "The water child drank some thirsty.",
+        "Some thirsty child drank the water.",
+        "Child thirsty drank the some water."
+      ],
+      "correct_answer": "The thirsty child drank some water.",
+      "explanation": "Natural order with descriptive adjective 'thirsty' and adjective of quantity 'some'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 148,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "fill_in_the_blank",
+      "question": "Did you buy ____ apples from the market?",
+      "options": [
+        "some",
+        "any",
+        "little",
+        "much"
+      ],
+      "correct_answer": "any",
+      "explanation": "'Any' is typically used in questions and negative sentences.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 149,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "multiple_choice",
+      "question": "'Indian tea is famous worldwide.' What type of adjective is 'Indian'?",
+      "options": [
+        "Proper Adjective",
+        "Demonstrative Adjective",
+        "Numeral Adjective",
+        "Descriptive Verb"
+      ],
+      "correct_answer": "Proper Adjective",
+      "explanation": "Adjectives formed from proper nouns (India -> Indian) are Proper Adjectives.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 150,
+      "module_id": "L2_M4_adjectives_classification",
+      "type": "error_correction",
+      "question": "Find the error: 'I don't have / some money / left in / my pocket.'",
+      "options": [
+        "I don't have",
+        "some money",
+        "left in",
+        "my pocket."
+      ],
+      "correct_answer": "some money",
+      "explanation": "In negative sentences, 'any' is used instead of 'some' ('any money').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 151,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "multiple_choice",
+      "question": "What is the comparative degree of 'bad'?",
+      "options": [
+        "badder",
+        "more bad",
+        "worse",
+        "worst"
+      ],
+      "correct_answer": "worse",
+      "explanation": "The irregular degrees of 'bad' are bad (positive), worse (comparative), worst (superlative).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 152,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "fill_in_the_blank",
+      "question": "Mr. Sharma is senior ____ all other teachers in this school.",
+      "options": [
+        "than",
+        "to",
+        "from",
+        "then"
+      ],
+      "correct_answer": "to",
+      "explanation": "Adjectives ending in '-ior' borrowed from Latin (senior, junior, superior, inferior) take 'to', not 'than'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 153,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "multiple_choice",
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "Mount Everest is the most highest peak in the world.",
+        "Mount Everest is the highest peak in the world.",
+        "Mount Everest is the more higher peak in the world.",
+        "Mount Everest is highest than any peak in the world."
+      ],
+      "correct_answer": "Mount Everest is the highest peak in the world.",
+      "explanation": "Double superlatives ('most highest') are strictly incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 154,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "fill_in_the_blank",
+      "question": "Iron is ____ than any other metal.",
+      "options": [
+        "useful",
+        "more useful",
+        "most useful",
+        "as useful"
+      ],
+      "correct_answer": "more useful",
+      "explanation": "Comparative degree 'more useful' is used with 'than' when comparing iron with other metals.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 155,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "error_correction",
+      "question": "Identify the error: 'Milk is / preferable / than tea / in the morning.'",
+      "options": [
+        "Milk is",
+        "preferable",
+        "than tea",
+        "in the morning."
+      ],
+      "correct_answer": "than tea",
+      "explanation": "'Preferable' takes the preposition 'to', never 'than' ('preferable to tea').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 156,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "fill_in_the_blank",
+      "question": "Let us wait for ____ information before taking action.",
+      "options": [
+        "further",
+        "farther",
+        "farthest",
+        "furthest"
+      ],
+      "correct_answer": "further",
+      "explanation": "'Farther' means greater distance; 'further' means additional or more advanced.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 157,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "multiple_choice",
+      "question": "Which sentence correctly compares two qualities in the same person?",
+      "options": [
+        "He is braver than wise.",
+        "He is more brave than wise.",
+        "He is most brave than wise.",
+        "He is as brave than wise."
+      ],
+      "correct_answer": "He is more brave than wise.",
+      "explanation": "When comparing two qualities in the same person, use 'more' with the positive degree rather than '-er'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 158,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "fill_in_the_blank",
+      "question": "Of the two brothers, Rohan is the ____.",
+      "options": [
+        "tall",
+        "taller",
+        "tallest",
+        "more tall"
+      ],
+      "correct_answer": "taller",
+      "explanation": "When comparing only two persons or things, the comparative degree with 'the' ('the taller') is used.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 159,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "multiple_choice",
+      "question": "What is the superlative degree of 'little'?",
+      "options": [
+        "littlest",
+        "less",
+        "lesser",
+        "least"
+      ],
+      "correct_answer": "least",
+      "explanation": "Little -> Less/Lesser -> Least.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 160,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "error_correction",
+      "question": "Find the error: 'He is / the most cleverest / boy in / the whole class.'",
+      "options": [
+        "He is",
+        "the most cleverest",
+        "boy in",
+        "the whole class."
+      ],
+      "correct_answer": "the most cleverest",
+      "explanation": "Avoid double superlatives; use either 'the cleverest' or 'the most clever'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 161,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "sentence_unscramble",
+      "question": "Unscramble: [sword] [the] [pen] [is] [mightier] [the] [than]",
+      "options": [
+        "The pen is mightier than the sword.",
+        "The sword is mightier than the pen.",
+        "The pen mightier than is the sword.",
+        "Mightier than the sword is the pen."
+      ],
+      "correct_answer": "The pen is mightier than the sword.",
+      "explanation": "Classic proverb demonstrating the comparative degree with 'than'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 162,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "fill_in_the_blank",
+      "question": "No other city in India is as ____ as Mumbai.",
+      "options": [
+        "big",
+        "bigger",
+        "biggest",
+        "more big"
+      ],
+      "correct_answer": "big",
+      "explanation": "In an 'as... as' construction, the positive degree of the adjective is used.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 163,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "multiple_choice",
+      "question": "Choose the correct usage of 'elder':",
+      "options": [
+        "He is elder than his cousin.",
+        "My elder brother is an architect.",
+        "He is the eldest than all boys.",
+        "This tree is elder than that one."
+      ],
+      "correct_answer": "My elder brother is an architect.",
+      "explanation": "'Elder' is used only for members of the same family and is not followed by 'than'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 164,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "fill_in_the_blank",
+      "question": "She is older ____ her best friend by two months.",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "then"
+      ],
+      "correct_answer": "than",
+      "explanation": "'Older' is followed by 'than' when comparing age outside direct family attribution.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 165,
+      "module_id": "L2_M5_degrees_of_comparison",
+      "type": "multiple_choice",
+      "question": "What is the comparative degree of 'late' referring to order/position?",
+      "options": [
+        "later",
+        "latter",
+        "latest",
+        "last"
+      ],
+      "correct_answer": "latter",
+      "explanation": "'Later' refers to time; 'latter' refers to order/position (the second of two).",
+      "difficulty": "hard"
+    },
+    {
+      "id": 166,
+      "module_id": "L2_M6_adjectives_position_nouns",
+      "type": "multiple_choice",
+      "question": "In 'The rich should help the poor', 'the rich' functions as:",
+      "options": [
+        "A singular noun",
+        "A plural collective noun representing rich people",
+        "An abstract adjective",
+        "An adverbial noun"
+      ],
+      "correct_answer": "A plural collective noun representing rich people",
+      "explanation": "'The' + adjective of quality forms a plural noun denoting all people of that description.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 167,
+      "module_id": "L2_M6_adjectives_position_nouns",
+      "type": "fill_in_the_blank",
+      "question": "The brave ____ not fear danger.",
+      "options": [
+        "do",
+        "does",
+        "is",
+        "was"
+      ],
+      "correct_answer": "do",
+      "explanation": "'The brave' is plural (brave people), so it takes the plural verb 'do'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 168,
+      "module_id": "L2_M6_adjectives_position_nouns",
+      "type": "multiple_choice",
+      "question": "Which of these adjectives is used ONLY predicatively (after a verb)?",
+      "options": [
+        "Clever",
+        "Afraid",
+        "Heavy",
+        "Green"
+      ],
+      "correct_answer": "Afraid",
+      "explanation": "Adjectives like 'afraid', 'asleep', 'alive', and 'awake' are used predicatively ('The boy is afraid', not 'an afraid boy').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 169,
+      "module_id": "L2_M6_adjectives_position_nouns",
+      "type": "error_correction",
+      "question": "Identify the error: 'The government / announced relief / for the poors / after the flood.'",
+      "options": [
+        "The government",
+        "announced relief",
+        "for the poors",
+        "after the flood."
+      ],
+      "correct_answer": "for the poors",
+      "explanation": "Adjectives used as nouns never take a plural '-s'. Write 'for the poor'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 170,
+      "module_id": "L2_M6_adjectives_position_nouns",
+      "type": "multiple_choice",
+      "question": "In 'She looked happy at the news', 'happy' is used:",
+      "options": [
+        "Attributively",
+        "Predicatively",
+        "Adverbially",
+        "Parenthetically"
+      ],
+      "correct_answer": "Predicatively",
+      "explanation": "'Happy' is used after the linking verb 'looked' as a subjective complement.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 171,
+      "module_id": "L2_M6_adjectives_position_nouns",
+      "type": "fill_in_the_blank",
+      "question": "I saw a black and ____ white cat playing in the garden. (Two distinct cats)",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no word needed"
+      ],
+      "correct_answer": "a",
+      "explanation": "Repeating the article ('a black and a white cat') indicates two separate cats.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 172,
+      "module_id": "L2_M6_adjectives_position_nouns",
+      "type": "multiple_choice",
+      "question": "'A black and white dog was barking.' How many dogs are there?",
+      "options": [
+        "One dog with black and white patches",
+        "Two dogs",
+        "Three dogs",
+        "Cannot be determined"
+      ],
+      "correct_answer": "One dog with black and white patches",
+      "explanation": "A single article before the first adjective indicates one entity with both qualities.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 173,
+      "module_id": "L2_M6_adjectives_position_nouns",
+      "type": "sentence_unscramble",
+      "question": "Unscramble: [injured] [taken] [the] [to] [hospital] [were]",
+      "options": [
+        "The injured were taken to hospital.",
+        "The were injured taken to hospital.",
+        "Injured the were taken to hospital.",
+        "To hospital the injured were taken."
+      ],
+      "correct_answer": "The injured were taken to hospital.",
+      "explanation": "'The injured' functions as a plural subject followed by passive verb 'were taken'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 174,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "multiple_choice",
+      "question": "In 'The pilot landed the airplane safely', the verb 'landed' is:",
+      "options": [
+        "Transitive",
+        "Intransitive",
+        "Linking",
+        "Auxiliary"
+      ],
+      "correct_answer": "Transitive",
+      "explanation": "The action of landing passes to the direct object 'the airplane' (landed what? the airplane).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 175,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "multiple_choice",
+      "question": "In 'The airplane landed safely', the verb 'landed' is:",
+      "options": [
+        "Transitive",
+        "Intransitive",
+        "Copular",
+        "Incomplete"
+      ],
+      "correct_answer": "Intransitive",
+      "explanation": "Here 'landed' has no object; 'safely' is an adverb of manner modifying the verb.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 176,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "fill_in_the_blank",
+      "question": "My uncle sent ____ a wonderful birthday present.",
+      "options": [
+        "me",
+        "to me",
+        "for me",
+        "mine"
+      ],
+      "correct_answer": "me",
+      "explanation": "'Sent' can take an indirect object directly before the direct object ('sent me a present').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 177,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "multiple_choice",
+      "question": "Identify the DIRECT object in: 'The teacher told the students an inspiring story.'",
+      "options": [
+        "The teacher",
+        "the students",
+        "an inspiring story",
+        "told"
+      ],
+      "correct_answer": "an inspiring story",
+      "explanation": "'Story' is what was told (Direct Object); 'the students' are the recipients (Indirect Object).",
+      "difficulty": "medium"
+    },
+    {
+      "id": 178,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "multiple_choice",
+      "question": "Which of these verbs is purely INTRANSITIVE and cannot take an object?",
+      "options": [
+        "kick",
+        "sleep",
+        "break",
+        "write"
+      ],
+      "correct_answer": "sleep",
+      "explanation": "One cannot 'sleep something'; it is inherently an intransitive verb of state.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 179,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "multiple_choice",
+      "question": "In 'He became a distinguished scientist', 'scientist' is:",
+      "options": [
+        "A direct object",
+        "An indirect object",
+        "A subjective complement",
+        "An objective complement"
+      ],
+      "correct_answer": "A subjective complement",
+      "explanation": "'Became' is an intransitive verb of incomplete predication; 'scientist' completes the sense describing the subject.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 180,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "error_correction",
+      "question": "Identify the error: 'The committee / elected / him as a president / yesterday.'",
+      "options": [
+        "The committee",
+        "elected",
+        "him as a president",
+        "yesterday."
+      ],
+      "correct_answer": "him as a president",
+      "explanation": "Verbs of appointing (elect, appoint, make) take a direct objective complement without 'as': 'elected him president'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 181,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "fill_in_the_blank",
+      "question": "The soup smells ____.",
+      "options": [
+        "delicious",
+        "deliciously",
+        "in deliciousness",
+        "deliciousness"
+      ],
+      "correct_answer": "delicious",
+      "explanation": "'Smells' is a verb of sensation functioning as a linking verb; it takes an adjective complement ('delicious').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 182,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "multiple_choice",
+      "question": "In 'The glass broke', 'broke' is intransitive. What is it in 'The child broke the glass'?",
+      "options": [
+        "Transitive",
+        "Intransitive",
+        "Auxiliary",
+        "Modal"
+      ],
+      "correct_answer": "Transitive",
+      "explanation": "Many English verbs can be used both transitively and intransitively depending on context.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 183,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "sentence_unscramble",
+      "question": "Unscramble: [the] [opened] [door] [quietly] [servant] [the]",
+      "options": [
+        "The servant opened the door quietly.",
+        "Quietly the servant opened door the.",
+        "The servant the door opened quietly.",
+        "Opened the servant the door quietly."
+      ],
+      "correct_answer": "The servant opened the door quietly.",
+      "explanation": "Subject ('The servant') + Transitive verb ('opened') + Direct object ('the door') + Adverb ('quietly').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 184,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "fill_in_the_blank",
+      "question": "The sun rises in the east. The verb 'rises' is ____.",
+      "options": [
+        "transitive",
+        "intransitive",
+        "passive",
+        "reflexive"
+      ],
+      "correct_answer": "intransitive",
+      "explanation": "'Rises' does not pass action to an object; 'in the east' is an adverbial prepositional phrase of place.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 185,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "multiple_choice",
+      "question": "Which sentence contains a verb of incomplete predication?",
+      "options": [
+        "The boy kicked the football.",
+        "The baby seems tired.",
+        "The bird built a nest.",
+        "She wrote an email."
+      ],
+      "correct_answer": "The baby seems tired.",
+      "explanation": "'Seems' requires the complement 'tired' to complete its predicate.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 186,
+      "module_id": "L2_M7_verbs_transitive_intransitive",
+      "type": "error_correction",
+      "question": "Find the error: 'The flowers / smell / sweetly / in the morning.'",
+      "options": [
+        "The flowers",
+        "smell",
+        "sweetly",
+        "in the morning."
+      ],
+      "correct_answer": "sweetly",
+      "explanation": "Linking verbs of sensation take adjective complements: 'smell sweet' (not adverb 'sweetly').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 187,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "fill_in_the_blank",
+      "question": "The train leaves exactly ____ 6:30 PM.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correct_answer": "at",
+      "explanation": "'At' is used for precise clock times.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 188,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "fill_in_the_blank",
+      "question": "India gained independence ____ 15th August 1947.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "during"
+      ],
+      "correct_answer": "on",
+      "explanation": "'On' is used before specific days and dates.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 189,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "fill_in_the_blank",
+      "question": "The boy dived ____ the swimming pool.",
+      "options": [
+        "in",
+        "into",
+        "onto",
+        "at"
+      ],
+      "correct_answer": "into",
+      "explanation": "'Into' denotes motion towards the inside of something.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 190,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Distribute the apples between all the four children.",
+        "Distribute the apples among all the four children.",
+        "Distribute the apples in all the four children.",
+        "Distribute the apples into all the four children."
+      ],
+      "correct_answer": "Distribute the apples among all the four children.",
+      "explanation": "'Among' is used for division among more than two persons.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 191,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "fill_in_the_blank",
+      "question": "He sat ____ the shade of an old banyan tree.",
+      "options": [
+        "under",
+        "in",
+        "below",
+        "on"
+      ],
+      "correct_answer": "in",
+      "explanation": "Idiomatically, one sits 'in the shade of a tree' (or 'under a tree').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 192,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "error_correction",
+      "question": "Identify the error: 'The teacher entered / into the classroom / without making / any noise.'",
+      "options": [
+        "The teacher entered",
+        "into the classroom",
+        "without making",
+        "any noise."
+      ],
+      "correct_answer": "into the classroom",
+      "explanation": "'Enter' meaning to go into a physical room or building is a transitive verb and takes no preposition: 'entered the classroom'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 193,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "fill_in_the_blank",
+      "question": "I have lived in this city ____ 2018.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ],
+      "correct_answer": "since",
+      "explanation": "'Since' denotes a specific starting point of time in the past continuing to the present.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 194,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "fill_in_the_blank",
+      "question": "She has been studying ____ three hours without taking a break.",
+      "options": [
+        "since",
+        "for",
+        "from",
+        "at"
+      ],
+      "correct_answer": "for",
+      "explanation": "'For' is used to express a duration or period of time ('three hours').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 195,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "multiple_choice",
+      "question": "'Besides' means:",
+      "options": [
+        "At the side of",
+        "In addition to",
+        "Behind something",
+        "Across from"
+      ],
+      "correct_answer": "In addition to",
+      "explanation": "'Beside' means by the side of; 'besides' means in addition to.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 196,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "fill_in_the_blank",
+      "question": "The little girl came and sat ____ her mother.",
+      "options": [
+        "beside",
+        "besides",
+        "between",
+        "among"
+      ],
+      "correct_answer": "beside",
+      "explanation": "'Beside' means by the side of.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 197,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "error_correction",
+      "question": "Find the error: 'The property / was divided / between the three / surviving brothers.'",
+      "options": [
+        "The property",
+        "was divided",
+        "between the three",
+        "surviving brothers."
+      ],
+      "correct_answer": "between the three",
+      "explanation": "For three recipients, use 'among the three', not 'between'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 198,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "sentence_unscramble",
+      "question": "Unscramble: [bridge] [walked] [the] [they] [across]",
+      "options": [
+        "They walked across the bridge.",
+        "Across the bridge they walked.",
+        "They the bridge walked across.",
+        "Walked they across the bridge."
+      ],
+      "correct_answer": "They walked across the bridge.",
+      "explanation": "Subject + Verb + Prepositional phrase of direction ('across the bridge').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 199,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "fill_in_the_blank",
+      "question": "The cat leaped ____ the table.",
+      "options": [
+        "onto",
+        "in",
+        "at",
+        "by"
+      ],
+      "correct_answer": "onto",
+      "explanation": "'Onto' indicates movement towards and ending on top of a surface.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 200,
+      "module_id": "L2_M8_prepositions_basics",
+      "type": "multiple_choice",
+      "question": "Which sentence correctly uses 'at' and 'in' for location?",
+      "options": [
+        "He lives in a small village at Delhi.",
+        "He lives at a small village in Delhi.",
+        "He lives to a small village on Delhi.",
+        "He lives from a small village in Delhi."
+      ],
+      "correct_answer": "He lives at a small village in Delhi.",
+      "explanation": "'At' is used for smaller, specific localities; 'in' for larger areas, cities, and countries.",
+      "difficulty": "medium"
+    }
+  ]
+}

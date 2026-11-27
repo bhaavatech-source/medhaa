@@ -18,6 +18,7 @@ export const PERMANENT_FREE_GAMES = [
   'calm-zone',
   'good-habits',                          // NEW
   'medha-read-anybook-in-3hrs',           // NEW
+  'brain-of-all-machines',                // FIX 2026-11-25: seed marks it free but it was missing here
 ];
 
 export const ROTATING_FREE_BATCHES: string[][] = [
@@ -78,7 +79,6 @@ export const PREMIUM_ONLY_GAMES = [
   'devanagari-game',
   'ready-for-the-world',
   'google-search-lab-deep-v2',
-  'grammar-galaxy',
   'grammar-pro',
   'heart-heroes',
   'imaginia-quest',
@@ -90,6 +90,12 @@ export const PREMIUM_ONLY_GAMES = [
   'empathy-conversation',          // ADD
   'hidden-science',                // ADD
   'logic-grid-puzzle',             // ADD
+  'english-grammar-lab',           // ADD 2026-11-25 (was hidden in know-maths/grammar)
+  'medhaa-cognitive-assessment',   // ADD 2026-11-25
+  'pattern-pals',                  // ADD 2026-11-26 (ages 5–10)
+  'number-bazaar',                 // ADD 2026-11-26 (ages 5–10)
+  'little-scientist',              // ADD 2026-11-26 (ages 5–10)
+  'junior-brain-check',            // ADD 2026-11-26 (ages 5–10)
 
 ];
 

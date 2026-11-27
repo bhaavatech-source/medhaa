@@ -347,6 +347,7 @@ function winGame() {
   const w = WORLD_LIST.find(x => x.id === state.world);
   els.winText.textContent = `You matched every pair in ${w.title} with ${state.moves} moves and ${state.timer} seconds.`;
   els.winOverlay.classList.add('show');
+  try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(Math.max(10, 100 - state.moves));}catch(e){} // 2026-11-26: report the finished game
 }
 
 function showGame(show) {

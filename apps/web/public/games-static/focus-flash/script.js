@@ -783,6 +783,7 @@ function endSustainedGame() {
 }
 
 function finalizeSession(result) {
+  try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(result.accuracy);}catch(e){}
   document.getElementById("statScore").textContent = result.score;
   document.getElementById("statAccuracy").textContent = result.accuracy + "%";
   document.getElementById("statAvgRT").textContent = result.avgRT + "ms";

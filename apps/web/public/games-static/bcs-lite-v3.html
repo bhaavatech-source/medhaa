@@ -1851,6 +1851,7 @@ function showResults() {
 
   const s = BCS.scores;
   const total = s.memory + s.attention + s.focus + s.logic + s.observation;
+  try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(total);}catch(e){}
   const duration = Math.round((Date.now() - BCS.startTime)/1000);
 
   // Header

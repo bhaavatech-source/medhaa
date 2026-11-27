@@ -27,64 +27,66 @@
   var completionShownAt = 0;
   var musicSystemStarted = false;
 
+  // Generated 2026-11-26 from apps/web/src/data/gamesCatalog.ts (titles, emoji,
+  // ages) and apps/api/prisma/seed.ts (paths). Tests (cognitive-assessment)
+  // are left out: they are not "up next" games. Regenerate when games change.
   var RECOMMENDATION_GAMES = [
-    { slug: 'bhava-build-device-engineer', title: 'Device Engineer', domain: 'stem-engineering', path: 'bhava-build-device-engineer/index.html', emoji: 'Phone' },
-    { slug: 'bhava-smriti', title: 'Bhava Smriti', domain: 'cognitive-memory', path: 'bhava-smriti/index.html', emoji: 'Cards' },
-    { slug: 'build-your-car', title: 'Car Designer', domain: 'stem-engineering', path: 'build-your-car/index.html', emoji: 'Car' },
-    { slug: 'focus-flash', title: 'Focus Flash', domain: 'cognitive-focus', path: 'focus-flash/index.html', emoji: 'Bolt' },
-    { slug: 'life-strategist-starter', title: 'Life Strategist', domain: 'life-skills', path: 'life-strategist-starter/index.html', emoji: 'Choice' },
-    { slug: 'dharana-arena', title: 'Dharana Arena', domain: 'cognitive-focus', path: 'dharana-arena.html', emoji: 'Calm' },
-    { slug: 'nagarikx-enhanced', title: 'Future Citizen', domain: 'civics', path: 'nagarikx-enhanced.html', emoji: 'Civic' },
-    { slug: 'planet-guardians', title: 'Planet Guardians', domain: 'environment', path: 'planet-guardians.html', emoji: 'Earth' },
-    { slug: 'soccomm-enhanced', title: 'Me & Society', domain: 'emotional-intel', path: 'soccomm-enhanced.html', emoji: 'Talk' },
-    { slug: 'neuroflash-memory', title: 'Flash Memory', domain: 'cognitive-memory', path: 'neuroflash-memory.html', emoji: 'Flash' },
-    { slug: 'calm-zone', title: 'Calm Zone', domain: 'emotional-intel', path: 'calm-zone.html', emoji: 'Calm' },
-    { slug: 'bhava-tech-likhwell', title: 'Likhwell', domain: 'language-hindi', path: 'bhava_Tech_Likhwell.html', emoji: 'Write' },
-    { slug: 'brain-garden', title: 'Brain Garden', domain: 'cognitive-memory', path: 'brain-garden.html', emoji: 'Memory' },
-    { slug: 'brain-quest', title: 'Brain Quest', domain: 'cognitive-logic', path: 'brain-quest.html', emoji: 'Quest' },
-    { slug: 'day-hero-game', title: 'Day Hero', domain: 'life-skills', path: 'day-hero-game.html', emoji: 'Day' },
-    { slug: 'day-super-hero', title: 'Day Super Hero', domain: 'life-skills', path: 'day-super-hero.html', emoji: 'Hero' },
-    { slug: 'iq-test-level-3', title: 'IQ Test', domain: 'cognitive-assessment', path: 'iq-test-level-3.html', emoji: 'IQ' },
-    { slug: 'logic-game', title: 'Logic Game', domain: 'cognitive-logic', path: 'logic-game.html', emoji: 'Logic' },
-    { slug: 'math-blitz', title: 'Math Blitz', domain: 'cognitive-math', path: 'math-blitz.html', emoji: 'Math' },
-    { slug: 'memory-match-puzzle', title: 'Memory Match Puzzle', domain: 'cognitive-memory', path: 'memory-match-puzzle.html', emoji: 'Match' },
-    { slug: 'memory-match-ultimate', title: 'Memory Match Ultimate', domain: 'cognitive-memory', path: 'memory-match-ultimate.html', emoji: 'Memory' },
-    { slug: 'memory-zoo-puzzle', title: 'Memory Zoo Puzzle', domain: 'cognitive-memory', path: 'memory-zoo-puzzle.html', emoji: 'Zoo' },
-    { slug: 'mindscape-pro', title: 'Mindscape Pro', domain: 'cognitive-logic', path: 'mindscape-pro.html', emoji: 'Mind' },
-    { slug: 'mindspark-iq', title: 'Mindspark IQ', domain: 'cognitive-assessment', path: 'mindspark-iq.html', emoji: 'IQ' },
-    { slug: 'neurospark', title: 'Neurospark', domain: 'cognitive-logic', path: 'neurospark.html', emoji: 'Spark' },
-    { slug: 'percentile-game', title: 'Percentile Game', domain: 'cognitive-math', path: 'percentile-game.html', emoji: 'Score' },
-    { slug: 'nadopaasana', title: 'Nadopaasana', domain: 'music', path: 'nadopaasana/index.html', emoji: 'Music' },
-    { slug: 'career-adventure', title: 'Career Adventure', domain: 'career', path: 'career-adventure.html', emoji: 'Career' },
-    { slug: 'finlife-india-quest-enhanced', title: 'Fin Smart', domain: 'finance', path: 'finlife-india-quest-enhanced.html', emoji: 'Money' },
-    { slug: 'focus-under-distraction', title: 'Focus Master', domain: 'cognitive-focus', path: 'focus-under-distraction.html', emoji: 'Focus' },
-    { slug: 'motorcycle-one-workshop', title: 'Bike Builder', domain: 'stem-engineering', path: 'motorcycle-one-workshop.html', emoji: 'Bike' },
-    { slug: 'neuro-ascend-iq', title: 'Neuro Ascend IQ', domain: 'cognitive-assessment', path: 'neuro-ascend-iq.html', emoji: 'IQ' },
-    { slug: 'number-garden-quest', title: 'Number Garden Quest', domain: 'cognitive-math', path: 'number-garden-quest.html', emoji: 'Number' },
-    { slug: 'telugu-script-game', title: 'Telugu Script Game', domain: 'language-telugu', path: 'telugu-script-game.html', emoji: 'Telugu' },
-    { slug: 'bhava-math-grid', title: 'Apt Number', domain: 'cognitive-math', path: 'bhava-math-grid.html', emoji: 'Grid' },
-    { slug: 'bhava-space-academy', title: 'Space Academy', domain: 'stem-engineering', path: 'bhava-space-academy/index.html', emoji: 'Space' },
-    { slug: 'drone-build-engineer', title: 'Drone Engineer', domain: 'stem-engineering', path: 'drone-build-engineer/index.html', emoji: 'Drone' },
-    { slug: 'hidden-maths', title: 'Hidden Maths', domain: 'cognitive-math', path: 'hidden-maths/index.html', emoji: 'Math' },
-    { slug: 'intelligent-machines', title: 'Intelligent Machines', domain: 'stem-engineering', path: 'intelligent-machines/index.html', emoji: 'Machine' },
-    { slug: 'rocket-build-engineer', title: 'Rocket Engineer', domain: 'stem-engineering', path: 'rocket-build-engineer/index.html', emoji: 'Rocket' },
-    { slug: 'plane-builder', title: 'Plane Builder', domain: 'stem-engineering', path: 'plane-builder/index.html', emoji: 'Plane' },
-    { slug: 'secret-of-silicon-game', title: 'Chip Detective', domain: 'stem-engineering', path: 'secret-of-silicon-game/index.html', emoji: 'Chip' },
-    { slug: 'devanagari-game', title: 'Devanagari Game', domain: 'language-hindi', path: 'devanagari-game/index.html', emoji: 'Hindi' },
-    { slug: 'ready-for-the-world', title: 'Ready For The World', domain: 'life-skills', path: 'ready-for-the-world.html', emoji: 'Ready' },
-    { slug: 'grammar-galaxy', title: 'Grammar Galaxy', domain: 'language-english', path: 'grammar-galaxy.html', emoji: 'Words' },
-    { slug: 'grammar-pro', title: 'Grammar Pro', domain: 'language-english', path: 'grammar-pro.html', emoji: 'Grammar' },
-    { slug: 'heart-heroes', title: 'Heart Heroes', domain: 'emotional-intel', path: 'heart-heroes.html', emoji: 'Heart' },
-    { slug: 'imaginia-quest', title: 'Imaginia Quest', domain: 'creativity', path: 'imaginia-quest.html', emoji: 'Create' },
-    { slug: 'mental-rotation-game', title: 'Mind Rotation', domain: 'cognitive-logic', path: 'mental-rotation-game.html', emoji: 'Rotate' },
-    { slug: 'visual-difference-detector', title: 'Focus Flow', domain: 'cognitive-focus', path: 'visual-difference-detector.html', emoji: 'Spot' },
-    { slug: 'good-habits', title: 'Good Habits', domain: 'life-skills', path: 'good-habits.html', emoji: 'Habit' },
-    { slug: 'empathy-quest', title: 'Empathy Quest', domain: 'emotional-intel', path: 'empathy-quest.html', emoji: 'Empathy' },
-    { slug: 'empathy-conversation', title: 'Empathy Conversation', domain: 'emotional-intel', path: 'empathy-conversation.html', emoji: 'Chat' },
-    { slug: 'know-maths', title: 'Know Maths', domain: 'cognitive-math', path: 'know-maths/index.html', emoji: 'Math' },
-    { slug: 'logic-grid-puzzle', title: 'Logic Grid Puzzle', domain: 'cognitive-logic', path: 'logic-grid-puzzle.html', emoji: 'Grid' },
-    { slug: 'bcs-lite-v3', title: 'My Medhaa', domain: 'cognitive-assessment', path: 'bcs-lite-v3.html', emoji: 'Report' },
-    { slug: 'medha-read-anybook-in-3hrs', title: 'Read Any Book in 3 Hours', domain: 'reading', path: 'medha_read_anybook_in-3hrs.html', emoji: 'Read' }
+    { slug: "focus-under-distraction", title: "Focus Under Distraction", domain: "cognitive-focus", path: "focus-under-distraction.html", emoji: "🎯", ageMin: 12, ageMax: 17 },
+    { slug: "dharana-arena", title: "Dhāraṇā Arena", domain: "cognitive-focus", path: "dharana-arena.html", emoji: "🚦", ageMin: 5, ageMax: 17 },
+    { slug: "bhava-math-grid", title: "Apt Number", domain: "cognitive-math", path: "bhava-math-grid.html", emoji: "🔢", ageMin: 11, ageMax: 17 },
+    { slug: "focus-flash", title: "Focus Flash", domain: "cognitive-focus", path: "focus-flash/index.html", emoji: "⚡", ageMin: 5, ageMax: 17 },
+    { slug: "neuroflash-memory", title: "Flash Memory", domain: "cognitive-memory", path: "neuroflash-memory.html", emoji: "⚡", ageMin: 7, ageMax: 17 },
+    { slug: "bhava-smriti", title: "Medhā-smṛti", domain: "cognitive-memory", path: "bhava-smriti/index.html", emoji: "🃏", ageMin: 5, ageMax: 17 },
+    { slug: "memory-match-puzzle", title: "Memory Match Puzzle", domain: "cognitive-memory", path: "memory-match-puzzle.html", emoji: "🃏", ageMin: 5, ageMax: 17 },
+    { slug: "memory-match-ultimate", title: "Memory Match Ultimate", domain: "cognitive-memory", path: "memory-match-ultimate.html", emoji: "🏆", ageMin: 5, ageMax: 17 },
+    { slug: "memory-zoo-puzzle", title: "Memory Zoo Puzzle", domain: "cognitive-memory", path: "memory-zoo-puzzle.html", emoji: "🦒", ageMin: 5, ageMax: 8 },
+    { slug: "mental-rotation-game", title: "Mind Rotation", domain: "cognitive-logic", path: "mental-rotation-game.html", emoji: "🔄", ageMin: 12, ageMax: 17 },
+    { slug: "visual-difference-detector", title: "Focus Flow", domain: "cognitive-focus", path: "visual-difference-detector.html", emoji: "🔍", ageMin: 5, ageMax: 17 },
+    { slug: "bhava-build-device-engineer", title: "Device Engineer", domain: "stem-engineering", path: "bhava-build-device-engineer/index.html", emoji: "📱", ageMin: 11, ageMax: 18 },
+    { slug: "secret-of-silicon-game", title: "Chip Detective", domain: "stem-engineering", path: "secret-of-silicon-game/index.html", emoji: "🔍", ageMin: 10, ageMax: 18 },
+    { slug: "rocket-build-engineer", title: "Rocket Engineer", domain: "stem-engineering", path: "rocket-build-engineer/index.html", emoji: "🚀", ageMin: 14, ageMax: 17 },
+    { slug: "bhava-space-academy", title: "Medhā Space Academy", domain: "stem-engineering", path: "bhava-space-academy/index.html", emoji: "🛰️", ageMin: 14, ageMax: 17 },
+    { slug: "drone-build-engineer", title: "Drone Engineer", domain: "stem-engineering", path: "drone-build-engineer/index.html", emoji: "🛸", ageMin: 14, ageMax: 17 },
+    { slug: "build-your-car", title: "Car Designer", domain: "stem-engineering", path: "build-your-car/index.html", emoji: "🚗", ageMin: 11, ageMax: 17 },
+    { slug: "plane-builder", title: "Plane Builder", domain: "stem-engineering", path: "plane-builder/index.html", emoji: "✈️", ageMin: 11, ageMax: 15 },
+    { slug: "motorcycle-one-workshop", title: "Motorcycle Workshop", domain: "stem-engineering", path: "motorcycle-one-workshop.html", emoji: "🏍️", ageMin: 11, ageMax: 17 },
+    { slug: "bhava-tech-build-your-bike", title: "Build Cycles", domain: "stem-engineering", path: "bhava-tech-build-your-bike/index.html", emoji: "🚲", ageMin: 8, ageMax: 10 },
+    { slug: "nagarikx-enhanced", title: "Future Citizen", domain: "civics", path: "nagarikx-enhanced.html", emoji: "🏛️", ageMin: 14, ageMax: 17 },
+    { slug: "soccomm-enhanced", title: "Me & Society", domain: "civics", path: "soccomm-enhanced.html", emoji: "🤝", ageMin: 11, ageMax: 17 },
+    { slug: "good-habits", title: "Good Habits", domain: "emotional-intel", path: "good-habits.html", emoji: "🌱", ageMin: 5, ageMax: 7 },
+    { slug: "calm-zone", title: "Calm Zone", domain: "emotional-intel", path: "calm-zone.html", emoji: "🧘", ageMin: 5, ageMax: 17 },
+    { slug: "life-strategist-starter", title: "Life Strategist", domain: "life-skills", path: "life-strategist-starter/index.html", emoji: "🎲", ageMin: 14, ageMax: 17 },
+    { slug: "finlife-india-quest-enhanced", title: "Fin Smart", domain: "finance", path: "finlife-india-quest-enhanced.html", emoji: "💰", ageMin: 14, ageMax: 17 },
+    { slug: "empathy-quest", title: "Empathy Quest", domain: "emotional-intel", path: "empathy-quest.html", emoji: "💞", ageMin: 8, ageMax: 13 },
+    { slug: "heart-heroes", title: "Heart Heroes", domain: "emotional-intel", path: "heart-heroes.html", emoji: "💖", ageMin: 5, ageMax: 8 },
+    { slug: "ready-for-the-world", title: "Ready for the World", domain: "life-skills", path: "ready-for-the-world.html", emoji: "🌍", ageMin: 11, ageMax: 17 },
+    { slug: "day-hero-game", title: "Day Hero", domain: "life-skills", path: "day-hero-game.html", emoji: "🦸", ageMin: 5, ageMax: 9 },
+    { slug: "day-super-hero", title: "Day Super Hero", domain: "life-skills", path: "day-super-hero.html", emoji: "🦸", ageMin: 7, ageMax: 14 },
+    { slug: "planet-guardians", title: "Planet Guardians", domain: "environment", path: "planet-guardians.html", emoji: "🌍", ageMin: 12, ageMax: 17 },
+    { slug: "hidden-maths", title: "Hidden Maths", domain: "cognitive-math", path: "hidden-maths/index.html", emoji: "🔎", ageMin: 14, ageMax: 17 },
+    { slug: "intelligent-machines", title: "Intelligent Machines", domain: "stem-engineering", path: "intelligent-machines/index.html", emoji: "🤖", ageMin: 11, ageMax: 13 },
+    { slug: "know-maths", title: "Know Maths", domain: "cognitive-math", path: "know-maths/index.html", emoji: "📐", ageMin: 14, ageMax: 17 },
+    { slug: "number-garden-quest", title: "Number Garden", domain: "cognitive-math", path: "number-garden-quest.html", emoji: "🌱", ageMin: 5, ageMax: 8 },
+    { slug: "percentile-game", title: "Percentile", domain: "cognitive-math", path: "percentile-game.html", emoji: "📊", ageMin: 11, ageMax: 17 },
+    { slug: "brain-of-all-machines", title: "Brain of All Machines", domain: "cognitive-math", path: "brain-of-all-machines/index.html", emoji: "⚙️", ageMin: 11, ageMax: 13 },
+    { slug: "math-blitz", title: "Math Blitz", domain: "cognitive-math", path: "math-blitz.html", emoji: "🔢", ageMin: 12, ageMax: 17 },
+    { slug: "logic-game", title: "Logic Game", domain: "cognitive-logic", path: "logic-game.html", emoji: "🧩", ageMin: 12, ageMax: 17 },
+    { slug: "brain-garden", title: "Brain Garden", domain: "cognitive-logic", path: "brain-garden.html", emoji: "🌻", ageMin: 8, ageMax: 17 },
+    { slug: "brain-quest", title: "Brain Quest", domain: "cognitive-logic", path: "brain-quest.html", emoji: "🧩", ageMin: 12, ageMax: 17 },
+    { slug: "neurospark", title: "NeuroSpark", domain: "cognitive-logic", path: "neurospark.html", emoji: "✨", ageMin: 12, ageMax: 17 },
+    { slug: "pattern-pals", title: "Pattern Pals", domain: "cognitive-logic", path: "pattern-pals.html", emoji: "🧩", ageMin: 5, ageMax: 7 },
+    { slug: "number-bazaar", title: "Number Bazaar", domain: "cognitive-math", path: "number-bazaar.html", emoji: "🛒", ageMin: 8, ageMax: 10 },
+    { slug: "little-scientist", title: "Little Scientist", domain: "stem-engineering", path: "little-scientist.html", emoji: "🔬", ageMin: 5, ageMax: 9 },
+    { slug: "telugu-script-game", title: "Telugu Script", domain: "language-telugu", path: "telugu-script-game.html", emoji: "🅰️", ageMin: 5, ageMax: 12 },
+    { slug: "devanagari-game", title: "Akṣarābhyāsaḥ", domain: "language-hindi", path: "devanagari-game/index.html", emoji: "🅰️", ageMin: 6, ageMax: 17 },
+    { slug: "grammar-pro", title: "Daily English", domain: "language-english", path: "grammar-pro.html", emoji: "📘", ageMin: 8, ageMax: 17 },
+    { slug: "english-grammar-lab", title: "English Grammar Lab", domain: "language-english", path: "know-maths/grammar/know-maths-grammar.html", emoji: "🔤", ageMin: 10, ageMax: 17 },
+    { slug: "google-search-lab-deep-v2", title: "Know Google Lab", domain: "digital-literacy", path: "google-search-lab-deep-v2.html", emoji: "🔍", ageMin: 11, ageMax: 17 },
+    { slug: "imaginia-quest", title: "Imaginia Quest", domain: "creativity", path: "imaginia-quest.html", emoji: "🪄", ageMin: 5, ageMax: 9 },
+    { slug: "nadopaasana", title: "Nādopāsanā", domain: "music", path: "nadopaasana/index.html", emoji: "🪕", ageMin: 5, ageMax: 17 },
+    { slug: "bhava-tech-likhwell", title: "Likhwell", domain: "language-english", path: "bhava_Tech_Likhwell.html", emoji: "✍️", ageMin: 5, ageMax: 10 },
+    { slug: "medha-read-anybook-in-3hrs", title: "Medhā Reading Quest", domain: "reading", path: "medha_read_anybook_in-3hrs.html", emoji: "📚", ageMin: 10, ageMax: 17 },
+    { slug: "career-adventure", title: "Career Adventure", domain: "career", path: "career-adventure.html", emoji: "🗺️", ageMin: 14, ageMax: 17 }
   ];
 
   var ROTATING_GAME_SLUGS = {
@@ -564,25 +566,94 @@
     var played = _readJsonList('medhaa-played-games');
     var playedMap = {};
     played.forEach(function (slug) { playedMap[slug] = true; });
+    // Suggest games for a similar age: the age range must overlap the game just played.
+    function ageOk(game) {
+      if (!currentGame || currentGame.ageMin == null) return true;
+      return game.ageMin <= currentGame.ageMax && game.ageMax >= currentGame.ageMin;
+    }
     var suggestableGames = RECOMMENDATION_GAMES.filter(function (game) {
-      return !ROTATING_GAME_SLUGS[game.slug];
+      return !ROTATING_GAME_SLUGS[game.slug] && ageOk(game) && (!currentGame || game.slug !== currentGame.slug);
     });
-    var sameDomain = RECOMMENDATION_GAMES.filter(function (game) {
-      return currentGame && game.domain === currentGame.domain && game.slug !== currentGame.slug && !playedMap[game.slug] && !ROTATING_GAME_SLUGS[game.slug];
+    var sameDomain = suggestableGames.filter(function (game) {
+      return currentGame && game.domain === currentGame.domain && !playedMap[game.slug];
     });
+    var anyUnplayed = suggestableGames.filter(function (game) { return !playedMap[game.slug]; });
     var sameDomainFallback = suggestableGames.filter(function (game) {
-      return currentGame && game.domain === currentGame.domain && game.slug !== currentGame.slug;
+      return currentGame && game.domain === currentGame.domain;
     });
-    var anyUnplayed = suggestableGames.filter(function (game) {
-      return (!currentGame || game.slug !== currentGame.slug) && !playedMap[game.slug];
-    });
-    var pool = sameDomain.concat(anyUnplayed, sameDomainFallback);
+    var pool = sameDomain.concat(anyUnplayed, sameDomainFallback, suggestableGames);
     var seen = {};
     return pool.filter(function (game) {
       if (seen[game.slug]) return false;
       seen[game.slug] = true;
       return true;
     }).slice(0, limit || 3);
+  }
+
+  // What each learning area practises, in words a child and parent understand.
+  var SKILL_WORDS = {
+    'cognitive-memory': 'remembering what you see',
+    'cognitive-focus': 'paying attention and ignoring distractions',
+    'cognitive-logic': 'spotting patterns and thinking step by step',
+    'cognitive-math': 'working quickly and correctly with numbers',
+    'emotional-intel': 'understanding feelings: yours and other people\'s',
+    'life-skills': 'making good everyday choices',
+    'language-english': 'English words and grammar',
+    'language-hindi': 'reading and writing Hindi',
+    'language-telugu': 'reading and writing Telugu',
+    'stem-engineering': 'how machines are built and why they work',
+    'civics': 'being a thoughtful citizen',
+    'finance': 'using money wisely',
+    'environment': 'caring for our planet',
+    'digital-literacy': 'finding good answers online',
+    'creativity': 'imagining and creating new ideas',
+    'music': 'listening carefully to music',
+    'reading': 'reading faster and remembering more',
+    'career': 'discovering jobs that suit you'
+  };
+
+  // A small creative challenge away from the screen, so the skill carries into
+  // real life (2026-11-26). Two per area; one is picked at random.
+  var TRY_THIS = {
+    'cognitive-memory': ['Look at a shelf for 10 seconds, close your eyes and name 5 things on it.', 'Make up a silly sentence to remember tomorrow\'s 3 tasks.'],
+    'cognitive-focus': ['Sit still and count 10 slow breaths without losing count.', 'Find 5 blue things in this room in one minute.'],
+    'cognitive-logic': ['Make your own pattern with spoons, leaves or coins and test a friend.', 'Invent a riddle and ask someone at home.'],
+    'cognitive-math': ['Spot 3 numbers on the way home and add them in your head.', 'Plan a ₹100 shopping list for a picnic.'],
+    'emotional-intel': ['Ask someone at home how their day felt, and really listen.', 'Draw a face for how you feel right now.'],
+    'life-skills': ['Pack your school bag for tomorrow all by yourself tonight.', 'Make a tiny plan for tomorrow morning: 3 steps.'],
+    'language-english': ['Use one new English word 3 times today.', 'Write 3 sentences about your favourite food.'],
+    'language-hindi': ['Write your name and 2 friends\' names in Devanāgarī.', 'Read one Hindi sign or label aloud today.'],
+    'language-telugu': ['Write your name in Telugu letters.', 'Read one Telugu sign or label aloud today.'],
+    'stem-engineering': ['Design a machine on paper that would help at home. Label its parts.', 'Open an old toy with a grown-up and see what is inside.'],
+    'civics': ['Find one rule at school and explain why it exists.', 'Ask a grown-up what they do when they vote.'],
+    'finance': ['Track every rupee you spend for one day.', 'Plan how to save ₹50 in a week.'],
+    'environment': ['Find one way to save water at home today.', 'Plant a seed in a cup and watch it this week.'],
+    'digital-literacy': ['Search for one question you have, and check the answer on 2 websites.', 'Ask: who made this website, and why?'],
+    'creativity': ['Draw the hero from your story and give them a new adventure.', 'Make up a story with someone: you say one line, they say the next.'],
+    'music': ['Clap the rhythm of your favourite song.', 'Hum one note and hold it steady for 5 seconds.'],
+    'reading': ['Tell someone what you read in 3 sentences.', 'Read for 10 minutes before bed.'],
+    'career': ['Ask a grown-up what they like most about their work.', 'Draw yourself doing a job you would love.']
+  };
+
+  // Days in a row with at least one finished game on this device (2026-11-26).
+  function _recordStreak() {
+    function day(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+    var days = _readJsonList('medhaa-play-days');
+    var today = day(new Date());
+    if (days.indexOf(today) === -1) { days.push(today); days = days.slice(-60); _writeJsonList('medhaa-play-days', days); }
+    var n = 0, d = new Date();
+    while (days.indexOf(day(d)) !== -1) { n++; d.setDate(d.getDate() - 1); }
+    return n;
+  }
+
+  // Personal best on this device (higher score = better).
+  function _recordBest(slug, score) {
+    if (!slug || typeof score !== 'number' || !isFinite(score)) return { best: null, isNew: false };
+    var key = 'medhaa-best:' + slug, prev = null;
+    try { var v = localStorage.getItem(key); prev = v == null ? null : Number(v); } catch (e) {}
+    var isNew = prev == null || score > prev;
+    if (isNew) { try { localStorage.setItem(key, String(score)); } catch (e) {} }
+    return { best: isNew ? score : prev, isNew: isNew && prev != null };
   }
 
   function _absoluteGameUrl(path) {
@@ -605,7 +676,9 @@
     }
 
     var suggestions = _pickRecommendations(currentGame, 3);
-    if (!suggestions.length) return;
+    var score = typeof rawScore === 'number' && isFinite(rawScore) ? Math.round(rawScore) : null;
+    var best = _recordBest(currentGame && currentGame.slug, score);
+    var streak = _recordStreak();
 
     var existing = document.getElementById('medhaa-game-recommendations');
     if (existing) existing.remove();
@@ -614,47 +687,80 @@
     if (!style) {
       style = document.createElement('style');
       style.id = 'medhaa-game-recommendations-style';
-      style.textContent = '#medhaa-game-recommendations{position:fixed;inset:0;z-index:1000000;display:flex;align-items:flex-end;justify-content:center;padding:18px;background:linear-gradient(180deg,rgba(6,10,18,.18),rgba(6,10,18,.76));font-family:Inter,system-ui,sans-serif;color:#172033}#medhaa-game-recommendations .mgr-panel{width:min(940px,100%);background:rgba(255,255,255,.96);border:1px solid rgba(15,23,42,.12);border-radius:22px;box-shadow:0 24px 80px rgba(2,8,23,.28);padding:18px}#medhaa-game-recommendations .mgr-head{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;margin-bottom:14px}#medhaa-game-recommendations .mgr-kicker{margin:0 0 4px;font-size:11px;font-weight:900;letter-spacing:.11em;text-transform:uppercase;color:#0f766e}#medhaa-game-recommendations h2{margin:0;color:#172033;font-size:clamp(21px,3vw,31px);line-height:1.1}#medhaa-game-recommendations .mgr-sub{margin:6px 0 0;color:#607089;font-size:14px;line-height:1.45}#medhaa-game-recommendations .mgr-close{border:0;background:#eef2f7;color:#314054;border-radius:999px;width:36px;height:36px;font-size:22px;line-height:1;cursor:pointer}#medhaa-game-recommendations .mgr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}#medhaa-game-recommendations .mgr-card{display:grid;grid-template-columns:auto 1fr;gap:11px;align-items:center;text-decoration:none;color:inherit;background:#f8fafc;border:1px solid rgba(15,23,42,.1);border-radius:16px;padding:13px;min-height:88px}#medhaa-game-recommendations .mgr-card:hover{border-color:#0f766e;box-shadow:0 10px 26px rgba(15,118,110,.14)}#medhaa-game-recommendations .mgr-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:#e0f2f1;color:#0f766e;font-size:12px;font-weight:900;text-align:center}#medhaa-game-recommendations .mgr-title{display:block;font-size:15px;font-weight:900;color:#172033}#medhaa-game-recommendations .mgr-domain{display:block;margin-top:3px;font-size:12px;color:#64748b;text-transform:capitalize}#medhaa-game-recommendations .mgr-actions{display:flex;justify-content:space-between;gap:10px;margin-top:14px;align-items:center}#medhaa-game-recommendations .mgr-home{color:#0f766e;font-weight:800;text-decoration:none;font-size:14px}#medhaa-game-recommendations .mgr-muted{font-size:12px;color:#7b8797}@media(max-width:720px){#medhaa-game-recommendations{align-items:stretch;padding:10px}#medhaa-game-recommendations .mgr-panel{margin-top:auto;border-radius:18px;padding:15px}#medhaa-game-recommendations .mgr-grid{grid-template-columns:1fr}#medhaa-game-recommendations .mgr-actions{align-items:flex-start;flex-direction:column}}';
+      // A bottom sheet, so the game's own result stays visible above it.
+      style.textContent =
+        '#medhaa-game-recommendations{position:fixed;left:0;right:0;bottom:0;z-index:1000000;display:flex;justify-content:center;padding:0 12px calc(12px + env(safe-area-inset-bottom));pointer-events:none;font-family:Inter,system-ui,sans-serif;color:#172033;animation:mgrUp .35s ease-out}' +
+        '@keyframes mgrUp{from{transform:translateY(100%)}to{transform:none}}' +
+        '#medhaa-game-recommendations .mgr-panel{pointer-events:auto;width:min(760px,100%);background:#fff;border:1px solid rgba(15,23,42,.12);border-radius:20px;box-shadow:0 -8px 40px rgba(2,8,23,.28);padding:16px 18px;max-height:70vh;overflow:auto}' +
+        '#medhaa-game-recommendations .mgr-head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}' +
+        '#medhaa-game-recommendations h2{margin:0;font-size:22px;line-height:1.2;color:#172033}' +
+        '#medhaa-game-recommendations .mgr-sub{margin:4px 0 0;color:#40536b;font-size:15px;line-height:1.4}' +
+        '#medhaa-game-recommendations .mgr-try{margin:8px 0 0;background:#fff8e1;border-radius:12px;padding:8px 12px;font-size:15px;line-height:1.4;color:#5a4300}' +
+        '#medhaa-game-recommendations .mgr-score{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}' +
+        '#medhaa-game-recommendations .mgr-pill{background:#eef6f5;color:#0f5f59;border-radius:999px;padding:5px 12px;font-size:14px;font-weight:800}' +
+        '#medhaa-game-recommendations .mgr-pill.mgr-new{background:#fff4cc;color:#7a5600}' +
+        '#medhaa-game-recommendations .mgr-close{flex:0 0 auto;border:0;background:#eef2f7;color:#314054;border-radius:999px;width:40px;height:40px;font-size:24px;line-height:1;cursor:pointer}' +
+        '#medhaa-game-recommendations .mgr-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}' +
+        '#medhaa-game-recommendations .mgr-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:14px;font-size:16px;font-weight:800;text-decoration:none;cursor:pointer;border:2px solid #0f766e;background:#fff;color:#0f766e;font-family:inherit}' +
+        '#medhaa-game-recommendations .mgr-btn.mgr-primary{background:#0f766e;color:#fff;flex:1 1 220px}' +
+        '#medhaa-game-recommendations .mgr-btn:focus-visible,#medhaa-game-recommendations a:focus-visible{outline:3px solid #f6dc83;outline-offset:2px}' +
+        '#medhaa-game-recommendations .mgr-more{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:#607089}' +
+        '#medhaa-game-recommendations .mgr-chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:999px;background:#f1f5f9;color:#172033;text-decoration:none;font-weight:700}' +
+        '#medhaa-game-recommendations .mgr-home{margin-left:auto;color:#0f766e;font-weight:800;text-decoration:none}' +
+        '@media (max-height:480px){#medhaa-game-recommendations .mgr-panel{padding:10px 14px;max-height:88vh}#medhaa-game-recommendations h2{font-size:18px}#medhaa-game-recommendations .mgr-actions{margin-top:10px}}';
       document.head.appendChild(style);
     }
 
-    var scoreLine = typeof rawScore === 'number' ? ' Score saved: ' + Math.round(rawScore) + '.' : '';
-    var cards = suggestions.map(function (game) {
-      return '<a class="mgr-card" href="' + _absoluteGameUrl(game.path) + '">' +
-        '<span class="mgr-icon">' + _escapeHtml(game.emoji) + '</span>' +
-        '<span><strong class="mgr-title">' + _escapeHtml(game.title) + '</strong>' +
-        '<span class="mgr-domain">' + _escapeHtml(game.domain.replace(/-/g, ' ')) + '</span></span>' +
-      '</a>';
-    }).join('');
+    var skill = currentGame && SKILL_WORDS[currentGame.domain];
+    var tryList = currentGame && TRY_THIS[currentGame.domain];
+    var tryThis = tryList ? tryList[Math.floor(Math.random() * tryList.length)] : null;
+    var pills = '';
+    if (score != null) pills += '<span class="mgr-pill">Score: ' + score + '</span>';
+    if (streak >= 2) pills += '<span class="mgr-pill mgr-new">🔥 ' + streak + ' days in a row</span>';
+    if (best.isNew) pills += '<span class="mgr-pill mgr-new">🏆 New personal best!</span>';
+    else if (best.best != null && score != null && best.best !== score) pills += '<span class="mgr-pill">Your best: ' + Math.round(best.best) + '</span>';
 
+    var next = suggestions[0];
+    var others = suggestions.slice(1);
     var overlay = document.createElement('div');
     overlay.id = 'medhaa-game-recommendations';
     overlay.setAttribute('role', 'dialog');
-    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-label', 'Game finished');
     overlay.innerHTML = '<div class="mgr-panel">' +
-      '<div class="mgr-head"><div><p class="mgr-kicker">Up next</p>' +
-      '<h2>' + (currentGame ? 'More like ' + _escapeHtml(currentGame.title) : 'Recommended games') + '</h2>' +
-      '<p class="mgr-sub">Try another Medhaa activity that builds a connected skill.' + _escapeHtml(scoreLine) + '</p></div>' +
-      '<button class="mgr-close" type="button" aria-label="Close recommendations">&times;</button></div>' +
-      '<div class="mgr-grid">' + cards + '</div>' +
-      '<div class="mgr-actions"><a class="mgr-home" href="/student">Back to all games</a><span class="mgr-muted">Suggestions avoid games already played on this device when possible.</span></div>' +
+      '<div class="mgr-head"><div>' +
+        '<h2>Well done! 🎉</h2>' +
+        '<p class="mgr-sub">' + (skill ? 'You just practised <strong>' + _escapeHtml(skill) + '</strong>.' : 'Nice work finishing this game.') +
+        (streak >= 2 ? ' Keep your streak going tomorrow!' : ' Come back tomorrow to start a streak 🔥.') + '</p>' +
+        (tryThis ? '<p class="mgr-try">💡 <strong>Try this today:</strong> ' + _escapeHtml(tryThis) + '</p>' : '') +
+        (pills ? '<div class="mgr-score">' + pills + '</div>' : '') +
+      '</div><button class="mgr-close" type="button" aria-label="Close">&times;</button></div>' +
+      '<div class="mgr-actions">' +
+        '<button class="mgr-btn mgr-again" type="button">↻ Play again</button>' +
+        (next ? '<a class="mgr-btn mgr-primary" href="' + _absoluteGameUrl(next.path) + '">Next: ' + _escapeHtml(next.emoji || '') + ' ' + _escapeHtml(next.title) + ' ▶</a>' : '') +
+      '</div>' +
+      '<div class="mgr-more">' +
+        (others.length ? '<span>Also try:</span>' + others.map(function (game) {
+          return '<a class="mgr-chip" href="' + _absoluteGameUrl(game.path) + '">' + _escapeHtml(game.emoji || '') + ' ' + _escapeHtml(game.title) + '</a>';
+        }).join('') : '') +
+        '<a class="mgr-home" href="/student">All games</a>' +
+      '</div>' +
       '</div>';
     document.body.appendChild(overlay);
-    overlay.querySelector('.mgr-close').addEventListener('click', function () { overlay.remove(); });
-    overlay.addEventListener('click', function (event) { if (event.target === overlay) overlay.remove(); });
-    document.addEventListener('keydown', function onKey(event) {
-      if (event.key === 'Escape') {
-        overlay.remove();
-        document.removeEventListener('keydown', onKey);
-      }
-    });
+    function close() { overlay.remove(); document.removeEventListener('keydown', onKey); }
+    function onKey(event) { if (event.key === 'Escape') close(); }
+    overlay.querySelector('.mgr-close').addEventListener('click', close);
+    overlay.querySelector('.mgr-again').addEventListener('click', function () { window.location.reload(); });
+    document.addEventListener('keydown', onKey);
   }
 
   function _notifyGameComplete(rawScore) {
     try {
       window.dispatchEvent(new CustomEvent('medhaa:game-complete', { detail: { score: rawScore, game: _inferCurrentGame() } }));
     } catch (e) {}
-    setTimeout(function () { _showGameRecommendations(rawScore); }, 250);
+    // A game with its own level journey can set window.MEDHAA_SUPPRESS_END_CARD = true
+    // while the child is mid-journey; the score is still saved above.
+    if (window.MEDHAA_SUPPRESS_END_CARD) return;
+    setTimeout(function () { _showGameRecommendations(rawScore); }, 1500);
   }
 
   window.MedhaaGameRecommendations = {

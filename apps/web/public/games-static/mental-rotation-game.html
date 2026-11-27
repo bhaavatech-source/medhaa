@@ -6,14 +6,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://medhaa.net/medha_logo_transparent.png">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Mind Rotation designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Mind Rotation is designed for children aged 12 to 17 and focuses on Spatial Reasoning, Visualization, Logical Deduction."}}, {"@type": "Question", "name": "Is Mind Rotation free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Mind Rotation is free to play on Medhaa as part of the Cognitive Logic game collection."}}, {"@type": "Question", "name": "What skills does Mind Rotation help build?", "acceptedAnswer": {"@type": "Answer", "text": "Mind Rotation helps build Spatial Reasoning, Visualization, Logical Deduction through interactive, game-based practice."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Mind Rotation designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Mind Rotation is designed for children aged 12 to 17 and focuses on Spatial Reasoning, Visualization, Logical Deduction."}}, {"@type": "Question", "name": "Is Mind Rotation free to play?", "acceptedAnswer": {"@type": "Answer", "text": "No. Mind Rotation is a Premium game on Medhaa, part of the Cognitive Logic game collection. It opens with a Medhaa subscription."}}, {"@type": "Question", "name": "What skills does Mind Rotation help build?", "acceptedAnswer": {"@type": "Answer", "text": "Mind Rotation helps build Spatial Reasoning, Visualization, Logical Deduction through interactive, game-based practice."}}]}
 </script>
 
 <!-- MEDHAA-SEO-INJECTED -->
 <title>Mind Rotation – Cognitive Logic Game for Kids | Medhaa</title>
-<meta name="description" content="3D shapes spin on screen; mentally rotate them to decide if two shapes truly match or are mirror images. Free game for ages 12-17 on Medhaa.">
+<meta name="description" content="3D shapes spin on screen; mentally rotate them to decide if two shapes truly match or are mirror images. Premium game for ages 12-17 on Medhaa.">
 <meta property="og:title" content="Mind Rotation – Cognitive Logic Game for Kids | Medhaa">
-<meta property="og:description" content="3D shapes spin on screen; mentally rotate them to decide if two shapes truly match or are mirror images. Free game for ages 12-17 on Medhaa.">
+<meta property="og:description" content="3D shapes spin on screen; mentally rotate them to decide if two shapes truly match or are mirror images. Premium game for ages 12-17 on Medhaa.">
 <meta property="og:url" content="https://medhaa.net/games-static/mental-rotation-game.html">
 <link rel="canonical" href="https://medhaa.net/games-static/mental-rotation-game.html">
 <script type="application/ld+json">
@@ -1217,19 +1217,7 @@ window.advanceTime = (ms) => {
 // ═══════════════════════════════════════════
 initDemoCanvas();
 
-// 2D FPS debug overlay
-let _dfr = 0, _dlast = performance.now(), _dfps = 0;
-const dbg = document.createElement('div');
-dbg.style.cssText='position:fixed;bottom:6px;left:6px;z-index:9999;background:rgba(0,0,0,.6);color:#0f0;font:10px/1.5 monospace;padding:3px 7px;border-radius:3px;pointer-events:none';
-document.body.appendChild(dbg);
-function dbgLoop() {
-  _dfr++;
-  const n = performance.now();
-  if (n - _dlast >= 1000) { _dfps = (_dfr*1000)/(n-_dlast); _dfr=0; _dlast=n; }
-  dbg.textContent = `FPS:${_dfps.toFixed(0)}`;
-  requestAnimationFrame(dbgLoop);
-}
-dbgLoop();
+// (FPS debug overlay removed 2026-11-25 — it showed a green "FPS" counter to players)
 </script>
 
   <!-- Bhava Tech Session Tracker -->

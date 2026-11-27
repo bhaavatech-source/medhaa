@@ -1766,6 +1766,7 @@ renderLevel15(container){
     btn.addEventListener('click', ()=>{
       if(btn.disabled) return;
             this.state.completeLevel(levelNum);
+            try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(levelNum);}catch(e){}
       if(this.app) {
         this.app.refreshNav();
         this.app.updateFooterButtons();

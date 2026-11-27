@@ -53,7 +53,7 @@
     'secret-of-silicon-game', 'bhava-build-device-engineer', 'build-your-car',
     'rocket-build-engineer', 'bhava-space-academy', 'drone-build-engineer',
     'plane-builder', 'bhava-tech-build-your-bike', 'google-search-lab-deep-v2',
-    'focus-under-distraction', 'finlife-india-quest-enhanced', 'grammar-galaxy',
+    'focus-under-distraction', 'finlife-india-quest-enhanced', 'grammar-pro',
     'planet-guardians'
   ]);
 

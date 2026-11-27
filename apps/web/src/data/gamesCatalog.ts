@@ -3,15 +3,13 @@
 // with apps/api/prisma/seed.ts; gamesCatalog.test.ts checks catalog parity.
 //
 // OPEN ITEMS TO RESOLVE BEFORE SHIPPING:
-// 1. "focus-under-distraction" marketing title is "Focus Master" but its
-//    own in-game <title> says "Focus Under Distraction" — pick one.
-// 2. "grammar-pro" (slug) actually displays "Daily English" in-game —
-//    pick one name and use it consistently everywhere.
-// 3. "percentile-game" could not be verified from source (not indexed by
+// 1. (Resolved 2026-11-25) "focus-under-distraction" is called "Focus Under
+//    Distraction" everywhere — website, server and the game page.
+// 2. "percentile-game" could not be verified from source (not indexed by
 //    repo code search) — description is a best-effort placeholder.
-// 4. "know-maths" folder contains a stray "grammar" subfolder that looks
+// 3. "know-maths" folder contains a stray "grammar" subfolder that looks
 //    misplaced — check with your dev team.
-// 5. Five separate IQ/assessment games exist (IQ Test Level 3, MindScape
+// 4. Five separate IQ/assessment games exist (IQ Test Level 3, MindScape
 //    Pro, MindSpark IQ, Neuro Ascend IQ, Take Test, BCS Lite) — make sure
 //    UI copy keeps them clearly distinguishable so users don't think
 //    they're duplicates.
@@ -34,7 +32,7 @@ export interface CatalogEntry {
 export const GAMES_CATALOG: Record<string, CatalogEntry> = {
   // ───────────────────────── PHASE 1: FOCUS, MEMORY & IQ ─────────────────────────
   'focus-under-distraction': {
-    slug: 'focus-under-distraction', title: 'Focus Master',
+    slug: 'focus-under-distraction', title: 'Focus Under Distraction',
     tagline: 'Hold your aim under pressure',
     description: "A wave of look-alike shapes and colours floods the screen alongside one true target — your job is to tap only the real target and ignore everything else. Every wave adds more visual noise, both accuracy and reaction time are scored, and the game rewards calm, selective attention over frantic tapping. (In-game title: 'Focus Under Distraction' — the same skill surgeons, athletes, and exam-takers rely on.)",
     secondary: 'Self-Control', skillsBuilt: ['Selective Attention', 'Self-Control', 'Distraction Resistance'],
@@ -45,13 +43,13 @@ export const GAMES_CATALOG: Record<string, CatalogEntry> = {
     tagline: 'How sharp is your reasoning today?',
     description: "The hardest tier in Medhā's IQ suite — a senior-level, timed set of reasoning puzzles spanning verbal, numerical, and spatial logic. Answers are scored and converted into a percentile against age peers, with a personalised strengths-and-growth summary at the end (15–25 minutes, high difficulty).",
     secondary: 'Logic', skillsBuilt: ['Logical Reasoning', 'Mixed Cognitive Domains', 'Self-Awareness'],
-    ageMin: 12, ageMax: 17, color: '#0f766e', domain: 'cognitive-logic', emoji: '🔬', kind: 'activity',
+    ageMin: 12, ageMax: 17, color: '#0f766e', domain: 'cognitive-assessment', emoji: '🔬', kind: 'activity',
   },
   'dharana-arena': {
     slug: 'dharana-arena', title: 'Dhāraṇā Arena',
-    tagline: 'React with control. Match with focus.',
-    description: 'Two age-adaptive action games for ages 5–17: Dhāraṇā Pulse practises impulse control with changing color-and-shape go/no-go cues; Dhāraṇā Fusion practises split attention by matching shape and color simultaneously.',
-    secondary: 'Impulse Control & Split Attention', skillsBuilt: ['Impulse Control', 'Split Attention', 'Sustained Attention', 'Visual Discrimination'],
+    tagline: 'A 16-level journey for focus and self-control',
+    description: 'One focus journey of 4 worlds and 16 short levels for ages 5–17. Tap levels train self-control (tap only the targets, wait for everything else), Match levels train split attention (name the shape and the colour together), and Switch and Boss levels mix both, with look-alikes, trick colours and faster speeds in later worlds. Earn 1–3 stars per level to unlock the next.',
+    secondary: 'Impulse Control & Split Attention', skillsBuilt: ['Impulse Control', 'Split Attention', 'Cognitive Flexibility', 'Visual Discrimination'],
     ageMin: 5, ageMax: 17, color: '#147c70', domain: 'cognitive-focus', emoji: '🚦',
   },
   'bhava-math-grid': {
@@ -113,7 +111,7 @@ export const GAMES_CATALOG: Record<string, CatalogEntry> = {
   'visual-difference-detector': {
     slug: 'visual-difference-detector', title: 'Focus Flow',
     tagline: 'Spot subtle changes, calm focus',
-    description: "Two nearly-identical images sit side by side and you must spot every small difference before time runs out. A calm, meditative kind of focus training. (In-game title: 'Focus Flow' — distinct from Focus Flash and Focus Master.)",
+    description: "Two nearly-identical images sit side by side and you must spot every small difference before time runs out. A calm, meditative kind of focus training. (In-game title: 'Focus Flow' — distinct from Focus Flash and Focus Under Distraction.)",
     secondary: 'Attention to Detail', skillsBuilt: ['Visual Scanning', 'Attention to Detail', 'Patience'],
     ageMin: 5, ageMax: 17, color: '#0f766e', domain: 'cognitive-focus', emoji: '🔍',
   },
@@ -282,7 +280,7 @@ export const GAMES_CATALOG: Record<string, CatalogEntry> = {
     tagline: 'From humans to intelligent machines',
     description: "A 4-level progression with mini-games and quizzes tracing how simple human decisions evolve into the step-by-step logic machines use to 'think' — genuine computational thinking as a structured course.",
     secondary: 'Analytical Thinking', skillsBuilt: ['Analytical Thinking', 'Logical Sequencing', 'Computational Curiosity'],
-    ageMin: 11, ageMax: 13, color: '#8e6bd8', domain: 'cognitive-math', emoji: '🤖',
+    ageMin: 11, ageMax: 13, color: '#8e6bd8', domain: 'stem-engineering', emoji: '🤖',
   },
   'know-maths': {
     slug: 'know-maths', title: 'Know Maths',
@@ -366,16 +364,53 @@ export const GAMES_CATALOG: Record<string, CatalogEntry> = {
     tagline: 'Two tasks, one brain, real pressure',
     description: "High-speed multi-tasking challenges — like sorting shapes by colour while counting sounds — that push executive function and attention-switching, training the dual-task processing behind real academic multitasking.",
     secondary: 'Executive Function', skillsBuilt: ['Cognitive Flexibility', 'Dual-Task Processing', 'Executive Function'],
-    ageMin: 12, ageMax: 17, color: '#f59e0b', domain: 'cognitive-focus', emoji: '✨',
+    ageMin: 12, ageMax: 17, color: '#f59e0b', domain: 'cognitive-logic', emoji: '✨',
   },
   'bcs-lite-v3': {
-    slug: 'bcs-lite-v3', title: 'BCS Lite',
+    slug: 'bcs-lite-v3', title: 'My Medhā',
     tagline: 'A quick Medhā Cognitive Screen',
     description: "A lightweight version of Medhā's cognitive screening — a fast check-in on where you stand, ideal for a quick baseline or repeat check-ins over time without a long session.",
     secondary: 'Quick Screening', skillsBuilt: ['Self-Awareness', 'Baseline Cognitive Screening'],
     ageMin: 11, ageMax: 17, color: '#0d1f35', domain: 'cognitive-assessment', emoji: '🩺', kind: 'activity',
   },
 
+  'medhaa-cognitive-assessment': {
+    slug: 'medhaa-cognitive-assessment', title: 'Medhā Cognitive Assessment',
+    tagline: 'Think. Notice. Remember. Adapt.',
+    description: "A set of short activities (5–15 minutes) that look at attention, memory, reasoning and flexible thinking in one sitting, with a personalised summary at the end. Results describe task performance in this session — they are not a measure of general intelligence.",
+    secondary: 'Thinking-Skills Profile', skillsBuilt: ['Attention', 'Working Memory', 'Reasoning', 'Cognitive Flexibility'],
+    ageMin: 5, ageMax: 17, color: '#1e3a8a', domain: 'cognitive-assessment', emoji: '🧭', kind: 'activity',
+  },
+
+  // ─── Added 2026-11-26: games for ages 5–10 ───
+  'pattern-pals': {
+    slug: 'pattern-pals', title: 'Pattern Pals',
+    tagline: 'A first logic game',
+    description: "Find what comes next, spot the one that does not belong, and sort pictures into groups. Questions are read aloud, so children who are still learning to read can play on their own.",
+    secondary: 'Early Reasoning', skillsBuilt: ['Patterns', 'Classification', 'Visual Discrimination', 'Early Reasoning'],
+    ageMin: 5, ageMax: 7, color: '#0a6e72', domain: 'cognitive-logic', emoji: '🧩',
+  },
+  'number-bazaar': {
+    slug: 'number-bazaar', title: 'Number Bazaar',
+    tagline: 'Maths in a busy Indian bazaar',
+    description: "Twelve questions on times tables, place value up to 9,999, Indian money and giving change, and reading a clock. Every answer explains why, so children learn from mistakes.",
+    secondary: 'Number Sense & Daily Maths', skillsBuilt: ['Times Tables', 'Place Value', 'Money', 'Telling Time'],
+    ageMin: 8, ageMax: 10, color: '#c2410c', domain: 'cognitive-math', emoji: '🛒',
+  },
+  'little-scientist': {
+    slug: 'little-scientist', title: 'Little Scientist',
+    tagline: 'Sort, guess and learn a science fact',
+    description: "Sort pictures into living and not living, float and sink, what a magnet pulls, what plants need, and day and night. Each answer comes with one simple science fact, read aloud.",
+    secondary: 'Early Science', skillsBuilt: ['Observation', 'Classification', 'Science Facts', 'Prediction'],
+    ageMin: 5, ageMax: 9, color: '#137a5a', domain: 'stem-engineering', emoji: '🔬',
+  },
+  'junior-brain-check': {
+    slug: 'junior-brain-check', title: 'Junior Brain Check',
+    tagline: 'Four quick games, about 6 minutes',
+    description: "A child-friendly check of memory, attention, reasoning and speed, with a plain-language summary for parents and teachers. It describes how the child did on these activities today; it is not an IQ score or a diagnosis.",
+    secondary: 'Thinking-Skills Profile', skillsBuilt: ['Working Memory', 'Attention', 'Reasoning', 'Processing Speed'],
+    ageMin: 6, ageMax: 10, color: '#5b3fc4', domain: 'cognitive-assessment', emoji: '🧭', kind: 'activity',
+  },
   // ─────────────────────── PHASE 5: LANGUAGE, ARTS & CAREER ───────────────────────
   'telugu-script-game': {
     slug: 'telugu-script-game', title: 'Telugu Script',
@@ -391,19 +426,19 @@ export const GAMES_CATALOG: Record<string, CatalogEntry> = {
     secondary: 'Script Literacy', skillsBuilt: ['Script Recognition', 'Handwriting & Stroke Order', 'Sound–Script Mapping'],
     ageMin: 6, ageMax: 17, color: '#f0a13c', domain: 'language-hindi', emoji: '🅰️',
   },
-  'grammar-galaxy': {
-    slug: 'grammar-galaxy', title: 'Grammar Galaxy',
-    tagline: 'Become a Galaxy Master',
-    description: "A leveled English grammar curriculum — nouns, verbs, adjectives, articles, sentence structure — wrapped in a space theme where completing levels earns you 'Galaxy Master' status.",
-    secondary: 'Grammar Foundations', skillsBuilt: ['Grammar Fundamentals', 'Sentence Construction', 'Vocabulary'],
-    ageMin: 5, ageMax: 10, color: '#3fa7d6', domain: 'language-english', emoji: '🌌',
-  },
   'grammar-pro': {
     slug: 'grammar-pro', title: 'Daily English',
-    tagline: 'A fresh grammar challenge every day',
-    description: "A live, Firebase-powered daily English challenge covering everything from basic parts of speech up through advanced grammar — active vs. passive voice, conditional sentences. Note: in-game title is 'Daily English,' not 'Grammar Pro' — align the name across your site.",
-    secondary: 'Applied Grammar', skillsBuilt: ['Grammar Mastery', 'Sentence Analysis', 'Daily Practice Habit'],
-    ageMin: 11, ageMax: 17, color: '#3fa7d6', domain: 'language-english', emoji: '📅',
+    tagline: 'Play with words, sentences and stories',
+    description: 'Play 675 word games in eight paths. Build sentences, fill gaps, find words that fit and fix mistakes in short stories. You can listen to each question.',
+    secondary: 'English & Words', skillsBuilt: ['Build Sentences', 'Use Words Well', 'Find the Right Word', 'Fix Story Mistakes'],
+    ageMin: 8, ageMax: 17, color: '#4d60d3', domain: 'language-english', emoji: '📘',
+  },
+  'english-grammar-lab': {
+    slug: 'english-grammar-lab', title: 'English Grammar Lab',
+    tagline: 'Words, parts of speech and sentences',
+    description: "Learn English through real reading: the 49 short Know Maths readings, with every word tagged. Five tools — Word Lens, Vocabulary, Parts of Speech, Sentence Lab and a Grammar Quiz — show what each word means, which part of speech it is, and how the sentence is built.",
+    secondary: 'Grammar & Vocabulary', skillsBuilt: ['Vocabulary', 'Parts of Speech', 'Sentence Building', 'Grammar Accuracy'],
+    ageMin: 10, ageMax: 17, color: '#2563eb', domain: 'language-english', emoji: '🔤',
   },
   'google-search-lab-deep-v2': {
     slug: 'google-search-lab-deep-v2', title: 'Know Google Lab',
@@ -453,6 +488,22 @@ export function getCatalogEntry(slug: string): CatalogEntry | null {
   return GAMES_CATALOG[slug] ?? null;
 }
 
+// The catalogue title is the one name shown everywhere on the website, so
+// logged-in pages (titles from the server) and the public preview always
+// match. Server titles are only used for games missing from the catalogue.
 export function getGameDisplayTitle(slug: string, title: string): string {
-  return slug === 'devanagari-game' ? GAMES_CATALOG[slug].title : title;
+  return GAMES_CATALOG[slug]?.title ?? title;
+}
+
+// Age text for game cards. Games made for the whole 5–17 range show
+// "For all ages"; others show their range, e.g. "Ages 12–17".
+export function getAgeLabel(slug: string, fallback?: string | null): string {
+  const entry = GAMES_CATALOG[slug];
+  if (entry) {
+    if (entry.ageMin <= 5 && entry.ageMax >= 17) return 'For all ages';
+    return `Ages ${entry.ageMin}–${entry.ageMax}`;
+  }
+  const text = (fallback ?? '').trim();
+  if (!text || text === 'null' || text === 'undefined' || /null|undefined/.test(text)) return 'For all ages';
+  return /^(ages?\b|for all)/i.test(text) ? text : `Ages ${text}`;
 }

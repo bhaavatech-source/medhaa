@@ -6,14 +6,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://medhaa.net/medha_logo_transparent.png">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Motorcycle Workshop designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Motorcycle Workshop is designed for children aged 11 to 17 and focuses on Mechanical Thinking, Systems Knowledge, Attention to Detail."}}, {"@type": "Question", "name": "Is Motorcycle Workshop free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Motorcycle Workshop is free to play on Medhaa as part of the STEM Engineering game collection."}}, {"@type": "Question", "name": "What skills does Motorcycle Workshop help build?", "acceptedAnswer": {"@type": "Answer", "text": "Motorcycle Workshop helps build Mechanical Thinking, Systems Knowledge, Attention to Detail through interactive, game-based practice."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Motorcycle Workshop designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Motorcycle Workshop is designed for children aged 11 to 17 and focuses on Mechanical Thinking, Systems Knowledge, Attention to Detail."}}, {"@type": "Question", "name": "Is Motorcycle Workshop free to play?", "acceptedAnswer": {"@type": "Answer", "text": "No. Motorcycle Workshop is a Premium game on Medhaa, part of the STEM Engineering game collection. It opens with a Medhaa subscription."}}, {"@type": "Question", "name": "What skills does Motorcycle Workshop help build?", "acceptedAnswer": {"@type": "Answer", "text": "Motorcycle Workshop helps build Mechanical Thinking, Systems Knowledge, Attention to Detail through interactive, game-based practice."}}]}
 </script>
 
 <!-- MEDHAA-SEO-INJECTED -->
 <title>Motorcycle Workshop – STEM Engineering Game for Kids | Medhaa</title>
-<meta name="description" content="Build and explore petrol motorcycles, scooters, electric motorcycles, and a solar-assisted electric motorcycle. Free game for ages 11-17 on Medhaa.">
+<meta name="description" content="Build and explore petrol motorcycles, scooters, electric motorcycles, and a solar-assisted electric motorcycle. Premium game for ages 11-17 on Medhaa.">
 <meta property="og:title" content="Motorcycle Workshop – STEM Engineering Game for Kids | Medhaa">
-<meta property="og:description" content="Build and explore petrol motorcycles, scooters, electric motorcycles, and a solar-assisted electric motorcycle. Free game for ages 11-17 on Medhaa.">
+<meta property="og:description" content="Build and explore petrol motorcycles, scooters, electric motorcycles, and a solar-assisted electric motorcycle. Premium game for ages 11-17 on Medhaa.">
 <meta property="og:url" content="https://medhaa.net/games-static/motorcycle-one-workshop.html">
 <link rel="canonical" href="https://medhaa.net/games-static/motorcycle-one-workshop.html">
 <script type="application/ld+json">
@@ -732,6 +732,7 @@ function roadTest(){
     
     playSound('rev');
     addXP(100);
+    setTimeout(function(){ try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(100);}catch(e){} }, 4000);
     
     const simSky = document.getElementById('simSky');
     simSky.innerHTML = '<div class="scrolling-road"></div>';

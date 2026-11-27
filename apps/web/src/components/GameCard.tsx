@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { UpgradeModal } from './UpgradeModal';
-import { getGameDisplayTitle } from '../data/gamesCatalog';
+import { getGameDisplayTitle, getAgeLabel } from '../data/gamesCatalog';
 
 export type GameTier =
   | 'assessment'
@@ -21,6 +21,7 @@ interface GameCardProps {
   emoji?: string;
   kind?: 'game' | 'activity';
   accessPending?: boolean;
+  accessUnavailable?: boolean;
 }
 
 const ROTATING_FREE_UNLOCK_DAY = 31;
@@ -150,6 +151,7 @@ export function GameCard({
   emoji,
   kind = 'game',
   accessPending = false,
+  accessUnavailable = false,
 }: GameCardProps) {
   const [showUpgrade, setShowUpgrade] = useState(false);
   const [previewActive, setPreviewActive] = useState(false);
@@ -195,7 +197,7 @@ const playLabel = kind === 'activity' ? 'Start Now' : 'Play Now';
           <h3 className="game-card-title">{displayTitle}</h3>
 
           <div className="game-card-meta">
-            <span>{/^ages?\b/i.test(ageLabel) ? ageLabel : `Ages ${ageLabel}`}</span>
+            <span>{getAgeLabel(slug, ageLabel)}</span>
             <span className="meta-dot" aria-hidden="true">•</span>
             <span>{kind === 'activity' ? 'Activity' : 'Game'}</span>
           </div>
@@ -231,6 +233,10 @@ const playLabel = kind === 'activity' ? 'Start Now' : 'Play Now';
             </button>
           ) : accessPending ? (
             <button type="button" className="btn-locked" disabled>Checking access…</button>
+          ) : accessUnavailable ? (
+            <button type="button" className="btn-locked" disabled title="Retry loading the game list to check access.">
+              Access unavailable
+            </button>
           ) : (
             <button
               type="button"

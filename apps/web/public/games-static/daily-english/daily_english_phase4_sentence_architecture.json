@@ -1,0 +1,1573 @@
+{
+  "phase": 4,
+  "level": "Level 4: Sentence Architecture & Synthesis",
+  "total_exercises": 100,
+  "modules": [
+    {
+      "module_id": "phrases_and_clauses",
+      "module_name": "Phrases and Clauses",
+      "book_reference": "Wren & Martin Book I, Chapter 3 & Book II, Chapter 2",
+      "level": "intermediate_to_advanced",
+      "rule_summary": "A Phrase is a group of words that makes sense, but not complete sense (has no finite verb, e.g., 'in the sun'). A Clause is a group of words that forms part of a sentence and contains a Subject and a Predicate (has a finite verb). Main/Principal Clause can stand alone; Subordinate Clause depends on the main clause.",
+      "game_tip": "If a group of words has both a subject and its own finite verb, it's a clause! If it lacks a finite verb, it's just a phrase."
+    },
+    {
+      "module_id": "types_of_subordinate_clauses",
+      "module_name": "Subordinate Clauses: Noun, Adjective, and Adverb Clauses",
+      "book_reference": "Wren & Martin Book II, Chapters 5, 6, 7",
+      "level": "advanced",
+      "rule_summary": "1. Noun Clause: Does the work of a noun (subject of verb, object of transitive verb, object of preposition). Often begins with that, what, whether. 2. Adjective Clause: Qualifies a noun/pronoun, introduced by relative pronouns (who, which, that) or relative adverbs. 3. Adverb Clause: Modifies a verb, adjective, or adverb, showing time, place, reason, condition, concession, purpose, or result.",
+      "game_tip": "Ask 'What?' after the verb -> Noun Clause. Ask 'Which one?' about a noun -> Adjective Clause. Ask 'When, Why, How, Where?' about the verb -> Adverb Clause."
+    },
+    {
+      "module_id": "simple_compound_complex_sentences",
+      "module_name": "Sentence Analysis: Simple, Compound, and Complex",
+      "book_reference": "Wren & Martin Book II, Chapters 4 & 8",
+      "level": "advanced",
+      "rule_summary": "Simple Sentence: Has only one independent clause (one finite verb). Compound Sentence: Made up of two or more coordinate (independent) clauses joined by coordinating conjunctions (FANBOYS: for, and, nor, but, or, yet, so). Complex Sentence: Consists of one Main Clause and at least one Subordinate Clause.",
+      "game_tip": "Count the finite verbs and check the conjunctions: Coordinating = Compound; Subordinating (because, although, if, since, while) = Complex!"
+    },
+    {
+      "module_id": "transformation_synthesis_sentences",
+      "module_name": "Transformation and Synthesis of Sentences",
+      "book_reference": "Wren & Martin Book II, Chapters 9, 10, 11, 12",
+      "level": "advanced",
+      "rule_summary": "Synthesis means combining multiple simple sentences into one simple, compound, or complex sentence without altering meaning. Conversions: 'too...to' into 'so...that...cannot'; Participle phrases replacing clauses; Using conjunctions like 'not only...but also' and 'no sooner...than'.",
+      "game_tip": "Watch out for 'No sooner... than' vs 'Hardly/Scarcely... when'. Never mix them up!"
+    },
+    {
+      "module_id": "direct_and_indirect_speech_statements",
+      "module_name": "Direct and Indirect Speech: Assertive Sentences & Tense Shifts",
+      "book_reference": "Wren & Martin Book II, Chapter 16",
+      "level": "advanced",
+      "rule_summary": "When reporting speech with a reporting verb in the past tense ('said'), tenses shift backward: Simple Present -> Simple Past; Present Continuous -> Past Continuous; Present Perfect -> Past Perfect; Simple Past -> Past Perfect. Exception: Universal truths and habitual facts do NOT change tense ('The teacher said that the earth revolves around the sun').",
+      "game_tip": "If the reported statement is an eternal fact or scientific truth, keep the present tense!"
+    },
+    {
+      "module_id": "direct_and_indirect_speech_interrogative_imperative",
+      "module_name": "Indirect Speech: Questions, Commands, and Exclamations",
+      "book_reference": "Wren & Martin Book II, Chapter 16",
+      "level": "advanced",
+      "rule_summary": "Interrogative: Reporting verb becomes 'asked' or 'inquired'. If the question starts with an auxiliary verb, use 'if' or 'whether'. If with a Wh-word, retain the Wh-word. The question order changes to assertive (subject before verb, no question mark). Imperative: 'ordered', 'advised', 'requested' followed by 'to' + base verb. Exclamatory: 'exclaimed with joy/sorrow that'.",
+      "game_tip": "In reported questions, never keep the question order! 'He asked where was I' is wrong; 'He asked where I was' is right."
+    },
+    {
+      "module_id": "conditional_sentences_types",
+      "module_name": "Conditional Sentences: Zero, First, Second, and Third Conditionals",
+      "book_reference": "Wren & Martin Book II, Chapter 32",
+      "level": "advanced",
+      "rule_summary": "Zero Conditional: General truth (If + present, present). First Conditional: Real/probable future (If + present, will + verb). Second Conditional: Imaginary/unreal present/future (If + past simple/were, would + verb). Third Conditional: Unreal past (If + had + past participle, would have + past participle).",
+      "game_tip": "In the 'if' clause of conditional type 3, never use 'would have'! Use 'If I had known', not 'If I would have known'."
+    },
+    {
+      "module_id": "conjunctions_and_correlatives",
+      "module_name": "Conjunctions and Correlative Pairs",
+      "book_reference": "Wren & Martin Book I, Chapter 39 & Book II, Chapter 20",
+      "level": "advanced",
+      "rule_summary": "Correlative conjunctions work in fixed pairs: either...or, neither...nor, not only...but also, though/although...yet, whether...or. Ensure parallel grammatical structures after each member of the pair. 'Scarcely/Hardly' is paired with 'when/before'; 'No sooner' is paired with 'than'.",
+      "game_tip": "Always check parallel balance: if a noun follows 'not only', a noun must follow 'but also'!"
+    }
+  ],
+  "exercises": [
+    {
+      "id": 301,
+      "topic_id": "phrases_and_clauses",
+      "type": "multiple_choice",
+      "question": "Identify the underlined group of words: 'The sun rises *in the east*.'",
+      "options": [
+        "Adverb Clause",
+        "Prepositional Phrase",
+        "Noun Clause",
+        "Relative Clause"
+      ],
+      "correct_answer": "Prepositional Phrase",
+      "explanation": "'In the east' has no subject or finite verb, making it a phrase.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 302,
+      "topic_id": "phrases_and_clauses",
+      "type": "multiple_choice",
+      "question": "What is the difference between a phrase and a clause?",
+      "options": [
+        "A clause has a subject and a finite verb; a phrase does not.",
+        "A phrase has a subject and a predicate; a clause does not.",
+        "A phrase is always longer than a clause.",
+        "A clause never makes complete sense on its own."
+      ],
+      "correct_answer": "A clause has a subject and a finite verb; a phrase does not.",
+      "explanation": "By definition in Wren & Martin, a clause contains a subject and a predicate (finite verb), while a phrase does not.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 303,
+      "topic_id": "phrases_and_clauses",
+      "type": "multiple_choice",
+      "question": "In the sentence 'We cannot leave *until the rain stops*', what is the italicized part?",
+      "options": [
+        "Adverb phrase of time",
+        "Adverb clause of time",
+        "Noun phrase",
+        "Adjective clause"
+      ],
+      "correct_answer": "Adverb clause of time",
+      "explanation": "It has its own subject ('the rain') and finite verb ('stops') modifying the verb 'leave', so it is an adverb clause.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 304,
+      "topic_id": "phrases_and_clauses",
+      "type": "multiple_choice",
+      "question": "Which of the following contains an Adjective Phrase?",
+      "options": [
+        "He lives in a house built of stone.",
+        "He lives in a house which is built of stone.",
+        "He lives where stone is found.",
+        "He built a house because he needed one."
+      ],
+      "correct_answer": "He lives in a house built of stone.",
+      "explanation": "'Built of stone' modifies the noun 'house' without containing a subject and finite verb, making it an adjective phrase.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 305,
+      "topic_id": "phrases_and_clauses",
+      "type": "multiple_choice",
+      "question": "In 'He worked *with great diligence*', replace the adverb phrase with an adverb of equivalent meaning:",
+      "options": [
+        "diligently",
+        "diligent",
+        "diligence",
+        "more diligent"
+      ],
+      "correct_answer": "diligently",
+      "explanation": "The adverb phrase 'with great diligence' is equivalent to the adverb 'diligently'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 306,
+      "topic_id": "phrases_and_clauses",
+      "type": "fill_in_the_blank",
+      "question": "A clause that can stand alone as a complete, independent sentence is called a _____ clause.",
+      "options": [
+        "Principal / Main",
+        "Subordinate",
+        "Relative",
+        "Conditional"
+      ],
+      "correct_answer": "Principal / Main",
+      "explanation": "A principal or main clause makes complete sense by itself.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 307,
+      "topic_id": "phrases_and_clauses",
+      "type": "multiple_choice",
+      "question": "Identify the clause type in bold: '*That honesty is the best policy* is well known.'",
+      "options": [
+        "Noun Clause as Subject",
+        "Adjective Clause",
+        "Adverb Clause of Reason",
+        "Coordinate Clause"
+      ],
+      "correct_answer": "Noun Clause as Subject",
+      "explanation": "The clause acts as the subject of the finite verb 'is'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 308,
+      "topic_id": "phrases_and_clauses",
+      "type": "multiple_choice",
+      "question": "In 'The man *who told you this* is a liar', the clause 'who told you this' functions as:",
+      "options": [
+        "An Adjective Clause modifying 'man'",
+        "A Noun Clause as Object",
+        "An Adverb Clause of manner",
+        "A Principal Clause"
+      ],
+      "correct_answer": "An Adjective Clause modifying 'man'",
+      "explanation": "It qualifies the noun 'man', introduced by the relative pronoun 'who'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 309,
+      "topic_id": "phrases_and_clauses",
+      "type": "error_correction",
+      "question": "Find the error: 'Standing at the gate, a scorpion stung him.' Why is this construction flawed?",
+      "options": [
+        "It contains a misrelated/dangling participle phrase implying the scorpion was standing at the gate.",
+        "The preposition 'at' should be 'on'.",
+        "'Stung' should be 'stinged'.",
+        "There is no subject in the sentence."
+      ],
+      "correct_answer": "It contains a misrelated/dangling participle phrase implying the scorpion was standing at the gate.",
+      "explanation": "The participial phrase 'Standing at the gate' incorrectly attaches to 'a scorpion'. It should be 'While he was standing at the gate, a scorpion stung him.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": 310,
+      "topic_id": "phrases_and_clauses",
+      "type": "multiple_choice",
+      "question": "Identify the clause: 'Strike the iron *while it is hot*.'",
+      "options": [
+        "Adverb Clause of Time",
+        "Adverb Clause of Condition",
+        "Noun Clause",
+        "Adjective Clause"
+      ],
+      "correct_answer": "Adverb Clause of Time",
+      "explanation": "'While it is hot' tells when to strike, modifying the verb 'strike'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 311,
+      "topic_id": "phrases_and_clauses",
+      "type": "multiple_choice",
+      "question": "Which of these is a Clause, not a Phrase?",
+      "options": [
+        "because he was exhausted",
+        "because of his exhaustion",
+        "in spite of being exhausted",
+        "with great exhaustion"
+      ],
+      "correct_answer": "because he was exhausted",
+      "explanation": "'because he was exhausted' has a subject ('he') and finite verb ('was'). The others are phrases.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 312,
+      "topic_id": "phrases_and_clauses",
+      "type": "multiple_choice",
+      "question": "In 'I know *where you live*', the underlined clause is:",
+      "options": [
+        "A Noun Clause acting as object of 'know'",
+        "An Adverb Clause of Place",
+        "An Adjective Clause",
+        "A Prepositional Phrase"
+      ],
+      "correct_answer": "A Noun Clause acting as object of 'know'",
+      "explanation": "It answers 'I know what?', making it the direct object of the verb 'know'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 313,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "Identify the function of the Noun Clause in: 'My belief is *that he will succeed*.'",
+      "options": [
+        "Complement of the linking verb 'is'",
+        "Subject of the sentence",
+        "Object of a preposition",
+        "Apposition to a noun"
+      ],
+      "correct_answer": "Complement of the linking verb 'is'",
+      "explanation": "It completes the meaning of the linking verb 'is', serving as a predicate noun/complement.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 314,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "In 'Listen carefully to *what the teacher says*', the Noun Clause acts as:",
+      "options": [
+        "Object of the preposition 'to'",
+        "Subject of the sentence",
+        "Direct object of 'listen'",
+        "Adverbial modifier"
+      ],
+      "correct_answer": "Object of the preposition 'to'",
+      "explanation": "The noun clause is governed by the preposition 'to'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 315,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "Identify the Adverb Clause type in: 'He ran so fast *that he was out of breath*.'",
+      "options": [
+        "Adverb Clause of Result / Consequence",
+        "Adverb Clause of Purpose",
+        "Adverb Clause of Reason",
+        "Adverb Clause of Manner"
+      ],
+      "correct_answer": "Adverb Clause of Result / Consequence",
+      "explanation": "Introduced by 'so...that', it expresses the result of running fast.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 316,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "Identify the Adverb Clause type in: 'We eat *so that we may live*.'",
+      "options": [
+        "Adverb Clause of Purpose",
+        "Adverb Clause of Cause",
+        "Adverb Clause of Condition",
+        "Adverb Clause of Result"
+      ],
+      "correct_answer": "Adverb Clause of Purpose",
+      "explanation": "'So that we may live' expresses the purpose or intention of eating.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 317,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "'*Although he worked hard*, he failed the exam.' The subordinate clause shows:",
+      "options": [
+        "Concession / Contrast",
+        "Condition",
+        "Time",
+        "Comparison"
+      ],
+      "correct_answer": "Concession / Contrast",
+      "explanation": "Clauses introduced by although, though, or even if express concession or contrast.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 318,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "Which sentence contains an Adjective Clause?",
+      "options": [
+        "This is the house that Jack built.",
+        "I know that Jack built a house.",
+        "Jack built a house because he had money.",
+        "When Jack built the house, everyone celebrated."
+      ],
+      "correct_answer": "This is the house that Jack built.",
+      "explanation": "'that Jack built' modifies the noun 'house'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 319,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "In 'The news *that he died* is false', what is the role of 'that he died'?",
+      "options": [
+        "Noun Clause in Apposition to 'the news'",
+        "Adjective Clause modifying 'news'",
+        "Adverb Clause of reason",
+        "Noun Clause as Object"
+      ],
+      "correct_answer": "Noun Clause in Apposition to 'the news'",
+      "explanation": "It explains the exact content of the noun 'the news', functioning in apposition.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 320,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "fill_in_the_blank",
+      "question": "In the sentence 'I will meet you _____ you wish', choose the subordinating conjunction of place.",
+      "options": [
+        "wherever",
+        "when",
+        "because",
+        "although"
+      ],
+      "correct_answer": "wherever",
+      "explanation": "'Wherever' introduces an adverb clause of place.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 321,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "Identify the clause: 'He is taller *than his brother is*.'",
+      "options": [
+        "Adverb Clause of Comparison",
+        "Adjective Clause",
+        "Noun Clause",
+        "Adverb Clause of Degree only"
+      ],
+      "correct_answer": "Adverb Clause of Comparison",
+      "explanation": "Introduced by 'than', it compares degrees of an attribute.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 322,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "Which subordinating conjunction is used to express an Adverb Clause of Condition?",
+      "options": [
+        "unless",
+        "since",
+        "whereas",
+        "so that"
+      ],
+      "correct_answer": "unless",
+      "explanation": "'Unless' means 'if not' and introduces a condition.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 323,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "In 'You may sit *wherever you like*', the clause modifies which word?",
+      "options": [
+        "sit (verb)",
+        "You (pronoun)",
+        "may (auxiliary)",
+        "like (verb)"
+      ],
+      "correct_answer": "sit (verb)",
+      "explanation": "As an adverb clause of place, it modifies the verb 'sit'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 324,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "'He speaks *as if he were a king*.' The clause indicates:",
+      "options": [
+        "Manner / Supposition",
+        "Time",
+        "Cause",
+        "Result"
+      ],
+      "correct_answer": "Manner / Supposition",
+      "explanation": "'As if' introduces an adverb clause of manner with an unreal supposition.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 325,
+      "topic_id": "types_of_subordinate_clauses",
+      "type": "multiple_choice",
+      "question": "Identify the sentence where 'where' introduces an Adjective Clause (not a Noun or Adverb Clause):",
+      "options": [
+        "This is the village where I was born.",
+        "I know where you were born.",
+        "Go where you want to go.",
+        "Where there is a will, there is a way."
+      ],
+      "correct_answer": "This is the village where I was born.",
+      "explanation": "'where I was born' qualifies the noun antecedent 'the village'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 326,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "Classify the sentence: 'Seeing the dog, the thief ran away.'",
+      "options": [
+        "Simple Sentence",
+        "Compound Sentence",
+        "Complex Sentence",
+        "Compound-Complex Sentence"
+      ],
+      "correct_answer": "Simple Sentence",
+      "explanation": "It contains only one finite verb ('ran'). 'Seeing' is a non-finite participle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 327,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "Classify the sentence: 'He ran fast, yet he missed the bus.'",
+      "options": [
+        "Compound Sentence",
+        "Simple Sentence",
+        "Complex Sentence",
+        "Negative Sentence"
+      ],
+      "correct_answer": "Compound Sentence",
+      "explanation": "It has two independent clauses joined by the coordinating conjunction 'yet'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 328,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "Classify the sentence: 'When the bell rang, the students entered the classroom.'",
+      "options": [
+        "Complex Sentence",
+        "Compound Sentence",
+        "Simple Sentence",
+        "Exclamatory Sentence"
+      ],
+      "correct_answer": "Complex Sentence",
+      "explanation": "It has one subordinate clause ('When the bell rang') and one main clause ('the students entered the classroom').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 329,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "Which of the following is a Compound Sentence?",
+      "options": [
+        "She worked hard and passed the examination.",
+        "Working hard, she passed the examination.",
+        "Because she worked hard, she passed the examination.",
+        "She passed the examination on account of her hard work."
+      ],
+      "correct_answer": "She worked hard and passed the examination.",
+      "explanation": "It contains two coordinate clauses connected by the coordinating conjunction 'and'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 330,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "What is the acronym FANBOYS used for?",
+      "options": [
+        "Coordinating conjunctions (For, And, Nor, But, Or, Yet, So)",
+        "Subordinating conjunctions",
+        "Correlative pronouns",
+        "Relative adverbs"
+      ],
+      "correct_answer": "Coordinating conjunctions (For, And, Nor, But, Or, Yet, So)",
+      "explanation": "FANBOYS links coordinate clauses in compound sentences.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 331,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "Classify: 'I have found the umbrella which I lost.'",
+      "options": [
+        "Complex Sentence",
+        "Simple Sentence",
+        "Compound Sentence",
+        "Interrogative Sentence"
+      ],
+      "correct_answer": "Complex Sentence",
+      "explanation": "Contains a main clause and an adjective clause ('which I lost').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 332,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "How many finite verbs does a Simple Sentence have?",
+      "options": [
+        "Exactly one",
+        "At least two",
+        "No finite verbs",
+        "Two or more"
+      ],
+      "correct_answer": "Exactly one",
+      "explanation": "A simple sentence consists of a single independent clause with exactly one finite verb.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 333,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "Classify: 'Speak the truth, or you will be punished.'",
+      "options": [
+        "Compound Sentence",
+        "Complex Sentence",
+        "Simple Sentence",
+        "Optative Sentence"
+      ],
+      "correct_answer": "Compound Sentence",
+      "explanation": "Joined by the coordinating alternative conjunction 'or'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 334,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "Classify: 'Despite his poverty, he is thoroughly honest.'",
+      "options": [
+        "Simple Sentence",
+        "Compound Sentence",
+        "Complex Sentence",
+        "Compound-Complex Sentence"
+      ],
+      "correct_answer": "Simple Sentence",
+      "explanation": "'Despite his poverty' is a prepositional phrase, leaving only one finite verb ('is').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 335,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "Classify: 'He is poor, but he is honest.'",
+      "options": [
+        "Compound Sentence",
+        "Simple Sentence",
+        "Complex Sentence",
+        "Negative Sentence"
+      ],
+      "correct_answer": "Compound Sentence",
+      "explanation": "Two independent clauses joined by adversative coordinating conjunction 'but'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 336,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "Classify: 'Although he is poor, he is honest.'",
+      "options": [
+        "Complex Sentence",
+        "Compound Sentence",
+        "Simple Sentence",
+        "Assertive Sentence"
+      ],
+      "correct_answer": "Complex Sentence",
+      "explanation": "Contains the subordinating conjunction 'Although' introducing a subordinate clause.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 337,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "Which of the following is a Complex Sentence?",
+      "options": [
+        "Tell me the truth and I will forgive you.",
+        "If you tell me the truth, I will forgive you.",
+        "Tell the truth for forgiveness.",
+        "You must tell the truth or be punished."
+      ],
+      "correct_answer": "If you tell me the truth, I will forgive you.",
+      "explanation": "'If you tell me the truth' is a subordinate adverb clause of condition.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 338,
+      "topic_id": "simple_compound_complex_sentences",
+      "type": "multiple_choice",
+      "question": "Classify: 'God made the country, and man made the town.'",
+      "options": [
+        "Compound Sentence",
+        "Complex Sentence",
+        "Simple Sentence",
+        "Complex-Compound Sentence"
+      ],
+      "correct_answer": "Compound Sentence",
+      "explanation": "Two coordinate clauses joined by 'and' (Wren & Martin classic example).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 339,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Transform into complex by removing 'too': 'He is too weak to walk.'",
+      "options": [
+        "He is so weak that he cannot walk.",
+        "He is so weak that he can walk.",
+        "He is very weak and he walks.",
+        "He cannot walk because of weakness."
+      ],
+      "correct_answer": "He is so weak that he cannot walk.",
+      "explanation": "'Too... to' transforms into 'so... that... cannot'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 340,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Transform into a Simple Sentence: 'He finished his work and went to bed.'",
+      "options": [
+        "Having finished his work, he went to bed.",
+        "When he finished his work, he went to bed.",
+        "Because he finished his work, he went to bed.",
+        "He went to bed so that he finished his work."
+      ],
+      "correct_answer": "Having finished his work, he went to bed.",
+      "explanation": "Using a perfect participle ('Having finished') reduces the first clause to a participial phrase.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 341,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Convert using 'No sooner... than': 'As soon as he saw the tiger, he fled.'",
+      "options": [
+        "No sooner did he see the tiger than he fled.",
+        "No sooner he saw the tiger when he fled.",
+        "No sooner had he saw the tiger than he fled.",
+        "No sooner did he see the tiger then he fled."
+      ],
+      "correct_answer": "No sooner did he see the tiger than he fled.",
+      "explanation": "'No sooner' requires inverted auxiliary ('did he see') and the conjunction 'than' (not 'then' or 'when').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 342,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Convert using 'Hardly... when': 'As soon as the bell rang, the children rushed out.'",
+      "options": [
+        "Hardly had the bell rung when the children rushed out.",
+        "Hardly did the bell ring than the children rushed out.",
+        "Hardly the bell rang when the children rushed out.",
+        "Hardly had the bell rung then the children rushed out."
+      ],
+      "correct_answer": "Hardly had the bell rung when the children rushed out.",
+      "explanation": "'Hardly' takes 'had + past participle' with inverted syntax and pairs with 'when'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 343,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Transform into negative without changing meaning: 'He is always on time.'",
+      "options": [
+        "He is never late.",
+        "He is not always on time.",
+        "He is never on time.",
+        "He is sometimes late."
+      ],
+      "correct_answer": "He is never late.",
+      "explanation": "'Never late' preserves the exact positive meaning of 'always on time'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 344,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Combine into one simple sentence using an Infinitive: 'He went to Agra. He wanted to see the Taj Mahal.'",
+      "options": [
+        "He went to Agra to see the Taj Mahal.",
+        "He went to Agra and saw the Taj Mahal.",
+        "Going to Agra, he saw the Taj Mahal.",
+        "He went to Agra because he wanted to see the Taj Mahal."
+      ],
+      "correct_answer": "He went to Agra to see the Taj Mahal.",
+      "explanation": "An infinitive of purpose ('to see') synthesizes the two sentences into a simple sentence.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 345,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Combine into one simple sentence using a Noun in Apposition: 'Tagore was a great poet. He wrote Gitanjali.'",
+      "options": [
+        "Tagore, a great poet, wrote Gitanjali.",
+        "Tagore was a great poet who wrote Gitanjali.",
+        "Tagore wrote Gitanjali and he was a great poet.",
+        "Because Tagore was a great poet, he wrote Gitanjali."
+      ],
+      "correct_answer": "Tagore, a great poet, wrote Gitanjali.",
+      "explanation": "'a great poet' is placed in apposition to 'Tagore', leaving only one finite verb.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 346,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Transform into affirmative: 'Nobody could deny that he was brave.'",
+      "options": [
+        "Everyone admitted that he was brave.",
+        "Nobody admitted that he was brave.",
+        "Someone denied that he was brave.",
+        "He was brave, which nobody knew."
+      ],
+      "correct_answer": "Everyone admitted that he was brave.",
+      "explanation": "Double negative 'nobody could deny' becomes affirmative 'everyone admitted'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 347,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Change degree without changing meaning: 'Iron is more useful than any other metal.' (Into Superlative)",
+      "options": [
+        "Iron is the most useful of all metals.",
+        "Iron is a most useful metal.",
+        "No other metal is as useful as iron.",
+        "Iron is the more useful metal."
+      ],
+      "correct_answer": "Iron is the most useful of all metals.",
+      "explanation": "'More useful than any other' converts to 'the most useful of all'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 348,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Combine using a Nominative Absolute: 'The weather was stormy. The ship could not sail.'",
+      "options": [
+        "The weather being stormy, the ship could not sail.",
+        "Being stormy weather, the ship could not sail.",
+        "Because of stormy weather the ship did not sail.",
+        "The stormy weather stopped the ship."
+      ],
+      "correct_answer": "The weather being stormy, the ship could not sail.",
+      "explanation": "'The weather being stormy' is an independent nominative absolute construction with its own noun.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 349,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Transform from Exclamatory to Assertive: 'What a beautiful flower this is!'",
+      "options": [
+        "This is a very beautiful flower.",
+        "Is this flower very beautiful?",
+        "This flower is beautiful, isn't it?",
+        "What beauty this flower has."
+      ],
+      "correct_answer": "This is a very beautiful flower.",
+      "explanation": "Exclamations with 'What a...' become assertions intensified with 'very'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 350,
+      "topic_id": "transformation_synthesis_sentences",
+      "type": "multiple_choice",
+      "question": "Transform Interrogative into Assertive: 'Who does not love his country?'",
+      "options": [
+        "Everyone loves his country.",
+        "Nobody loves his country.",
+        "Does everyone love his country?",
+        "Someone loves his country."
+      ],
+      "correct_answer": "Everyone loves his country.",
+      "explanation": "A rhetorical negative question implies a universal affirmative statement.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 351,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "Change to indirect: He said, 'I am reading a book.'",
+      "options": [
+        "He said that he was reading a book.",
+        "He said that I was reading a book.",
+        "He said that he is reading a book.",
+        "He told that he had been reading a book."
+      ],
+      "correct_answer": "He said that he was reading a book.",
+      "explanation": "Present continuous ('am reading') changes to past continuous ('was reading').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 352,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "Change to indirect: The teacher said, 'The earth moves round the sun.'",
+      "options": [
+        "The teacher said that the earth moves round the sun.",
+        "The teacher said that the earth moved round the sun.",
+        "The teacher told that the earth had moved round the sun.",
+        "The teacher said that the earth will move round the sun."
+      ],
+      "correct_answer": "The teacher said that the earth moves round the sun.",
+      "explanation": "Universal scientific truths do NOT shift into the past tense in indirect speech.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 353,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "Change to indirect: Rama said, 'I have completed my homework.'",
+      "options": [
+        "Rama said that he had completed his homework.",
+        "Rama said that he has completed his homework.",
+        "Rama told that he completed his homework.",
+        "Rama said that he would complete his homework."
+      ],
+      "correct_answer": "Rama said that he had completed his homework.",
+      "explanation": "Present perfect ('have completed') shifts to past perfect ('had completed').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 354,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "Change to indirect: He said to me, 'I bought a car yesterday.'",
+      "options": [
+        "He told me that he had bought a car the previous day.",
+        "He said to me that he bought a car yesterday.",
+        "He told me that he was buying a car yesterday.",
+        "He told me that he had bought a car yesterday."
+      ],
+      "correct_answer": "He told me that he had bought a car the previous day.",
+      "explanation": "Simple past shifts to past perfect ('had bought'), and 'yesterday' becomes 'the previous day'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 355,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "If the reporting verb is in the Present or Future tense ('He says' or 'He will say'), what happens to the tense of the reported speech?",
+      "options": [
+        "The tense of the reported speech does not change.",
+        "It must change to the past tense.",
+        "It must change to the past perfect.",
+        "It changes only if it is a question."
+      ],
+      "correct_answer": "The tense of the reported speech does not change.",
+      "explanation": "Wren & Martin rule: If the reporting verb is present or future, no tense shift occurs in reported speech.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 356,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "Change to indirect: She says, 'I am ill.'",
+      "options": [
+        "She says that she is ill.",
+        "She said that she was ill.",
+        "She says that she was ill.",
+        "She tells that she had been ill."
+      ],
+      "correct_answer": "She says that she is ill.",
+      "explanation": "Because 'says' is present tense, 'am ill' remains present ('is ill').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 357,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "In indirect speech, the word 'now' generally changes to:",
+      "options": [
+        "then",
+        "ago",
+        "today",
+        "there"
+      ],
+      "correct_answer": "then",
+      "explanation": "'Now' denoting present time shifts to 'then'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 358,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "In indirect speech, 'tomorrow' becomes:",
+      "options": [
+        "the next day / the following day",
+        "the previous day",
+        "that day",
+        "yesterday"
+      ],
+      "correct_answer": "the next day / the following day",
+      "explanation": "'Tomorrow' shifts to 'the next day' or 'the following day'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 359,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "Change to indirect: Mary said, 'I will call you tomorrow.'",
+      "options": [
+        "Mary said that she would call me the next day.",
+        "Mary said that she will call me the next day.",
+        "Mary said that she should call me tomorrow.",
+        "Mary told that she would call me tomorrow."
+      ],
+      "correct_answer": "Mary said that she would call me the next day.",
+      "explanation": "'Will' changes to 'would', and 'tomorrow' changes to 'the next day'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 360,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "Change to indirect: He said, 'I had already left.'",
+      "options": [
+        "He said that he had already left.",
+        "He said that he has already left.",
+        "He said that he left already.",
+        "He told that he would have left."
+      ],
+      "correct_answer": "He said that he had already left.",
+      "explanation": "Past Perfect tense does not shift any further in indirect speech; it remains Past Perfect.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 361,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "Change to indirect: The boy said, 'I can solve this puzzle.'",
+      "options": [
+        "The boy said that he could solve that puzzle.",
+        "The boy said that he can solve that puzzle.",
+        "The boy said that he could solve this puzzle.",
+        "The boy told that he might solve that puzzle."
+      ],
+      "correct_answer": "The boy said that he could solve that puzzle.",
+      "explanation": "'Can' shifts to 'could', and 'this' shifts to 'that'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 362,
+      "topic_id": "direct_and_indirect_speech_statements",
+      "type": "multiple_choice",
+      "question": "Change to indirect: 'Water boils at 100°C,' the scientist stated.",
+      "options": [
+        "The scientist stated that water boils at 100°C.",
+        "The scientist stated that water boiled at 100°C.",
+        "The scientist stated that water had boiled at 100°C.",
+        "The scientist told that water will boil at 100°C."
+      ],
+      "correct_answer": "The scientist stated that water boils at 100°C.",
+      "explanation": "Scientific law remains in simple present tense.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 363,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: He asked me, 'Where do you live?'",
+      "options": [
+        "He asked me where I lived.",
+        "He asked me where did I live.",
+        "He asked me where I do live.",
+        "He asked me that where I lived."
+      ],
+      "correct_answer": "He asked me where I lived.",
+      "explanation": "Reported questions take assertive word order (subject + verb, no auxiliary 'did'). No 'that' is used before 'where'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 364,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: She said to him, 'Are you coming to the party?'",
+      "options": [
+        "She asked him whether he was coming to the party.",
+        "She asked him that if he was coming to the party.",
+        "She asked him that was he coming to the party.",
+        "She told him if he was coming to the party."
+      ],
+      "correct_answer": "She asked him whether he was coming to the party.",
+      "explanation": "Yes/No questions use 'if' or 'whether' with assertive word order ('he was coming').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 365,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "error_correction",
+      "question": "Identify the error: 'The police officer asked the driver where was his license.'",
+      "options": [
+        "'where was his license' should be 'where his license was'.",
+        "'asked' should be 'asked to'.",
+        "'driver' should be preceded by 'a'.",
+        "There is no error."
+      ],
+      "correct_answer": "'where was his license' should be 'where his license was'.",
+      "explanation": "Indirect questions must not use inverted question order; the subject ('his license') must precede the verb ('was').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 366,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: The doctor said to the patient, 'Take this medicine twice a day.'",
+      "options": [
+        "The doctor advised the patient to take that medicine twice a day.",
+        "The doctor said to the patient that take this medicine twice a day.",
+        "The doctor ordered that the patient took that medicine twice a day.",
+        "The doctor told the patient take that medicine twice a day."
+      ],
+      "correct_answer": "The doctor advised the patient to take that medicine twice a day.",
+      "explanation": "Imperative sentences convert to infinitive construction ('to take').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 367,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: The officer said to the soldiers, 'Halt!'",
+      "options": [
+        "The officer commanded the soldiers to halt.",
+        "The officer said the soldiers to halt.",
+        "The officer requested the soldiers to halt.",
+        "The officer told that the soldiers halted."
+      ],
+      "correct_answer": "The officer commanded the soldiers to halt.",
+      "explanation": "Military commands take 'commanded' followed by infinitive 'to halt'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 368,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: Father said to me, 'Do not waste your time.'",
+      "options": [
+        "Father forbade me to waste my time.",
+        "Father forbade me not to waste my time.",
+        "Father advised me that do not waste my time.",
+        "Father told me to not waste your time."
+      ],
+      "correct_answer": "Father forbade me to waste my time.",
+      "explanation": "'Forbade' carries negative meaning, so 'not' is dropped ('forbade me to waste').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 369,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: 'Hurrah! We have won the match,' shouted the players.",
+      "options": [
+        "The players exclaimed with joy that they had won the match.",
+        "The players shouted that hurrah they had won the match.",
+        "The players exclaimed that we have won the match.",
+        "The players said with joy that they won the match."
+      ],
+      "correct_answer": "The players exclaimed with joy that they had won the match.",
+      "explanation": "'Hurrah' is replaced by 'exclaimed with joy that'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 370,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: 'Alas! I am ruined,' cried the merchant.",
+      "options": [
+        "The merchant exclaimed with sorrow that he was ruined.",
+        "The merchant cried that alas he was ruined.",
+        "The merchant said with sorrow that I am ruined.",
+        "The merchant exclaimed that he had ruined."
+      ],
+      "correct_answer": "The merchant exclaimed with sorrow that he was ruined.",
+      "explanation": "'Alas' expresses grief, becoming 'exclaimed with sorrow that he was ruined'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 371,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: The beggar said, 'Please give me some food.'",
+      "options": [
+        "The beggar requested to give him some food.",
+        "The beggar asked that please give him some food.",
+        "The beggar ordered to give him some food.",
+        "The beggar said please give me some food."
+      ],
+      "correct_answer": "The beggar requested to give him some food.",
+      "explanation": "'Please' is converted into the reporting verb 'requested'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 372,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: He said, 'Let us go for a walk.'",
+      "options": [
+        "He suggested that they should go for a walk.",
+        "He ordered that they go for a walk.",
+        "He asked to let them go for a walk.",
+        "He said that let us go for a walk."
+      ],
+      "correct_answer": "He suggested that they should go for a walk.",
+      "explanation": "'Let us' proposing an activity changes to 'suggested/proposed that they should...'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 373,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: She said, 'What a clever child you are!'",
+      "options": [
+        "She exclaimed that he was a very clever child.",
+        "She asked what a clever child he was.",
+        "She said that what a clever child he was.",
+        "She exclaimed with surprise that you are a clever child."
+      ],
+      "correct_answer": "She exclaimed that he was a very clever child.",
+      "explanation": "Exclamatory structure converts into an assertive clause with 'very'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 374,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: 'Did you see the accident?' the inspector asked.",
+      "options": [
+        "The inspector inquired whether I had seen the accident.",
+        "The inspector asked that did I see the accident.",
+        "The inspector said if I saw the accident.",
+        "The inspector asked whether had I seen the accident."
+      ],
+      "correct_answer": "The inspector inquired whether I had seen the accident.",
+      "explanation": "Simple past ('Did you see') becomes past perfect ('had seen') in indirect speech.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 375,
+      "topic_id": "direct_and_indirect_speech_interrogative_imperative",
+      "type": "multiple_choice",
+      "question": "Change to indirect: 'May you live long!' said the saint.",
+      "options": [
+        "The saint prayed that he might live long.",
+        "The saint wished that he may live long.",
+        "The saint said that he might live long.",
+        "The saint asked may he live long."
+      ],
+      "correct_answer": "The saint prayed that he might live long.",
+      "explanation": "Optative prayers convert using 'prayed that' + 'might'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 376,
+      "topic_id": "conditional_sentences_types",
+      "type": "fill_in_the_blank",
+      "question": "Complete the First Conditional: 'If it rains tomorrow, we _____ the match.'",
+      "options": [
+        "will postpone",
+        "would postpone",
+        "would have postponed",
+        "postponed"
+      ],
+      "correct_answer": "will postpone",
+      "explanation": "First conditional uses Simple Present in the 'if' clause and 'will + verb' in the main clause.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 377,
+      "topic_id": "conditional_sentences_types",
+      "type": "multiple_choice",
+      "question": "Complete the Second Conditional: 'If I _____ a king, I would help the poor.'",
+      "options": [
+        "were",
+        "was",
+        "am",
+        "would be"
+      ],
+      "correct_answer": "were",
+      "explanation": "Unreal subjunctive condition takes 'were' for all persons.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 378,
+      "topic_id": "conditional_sentences_types",
+      "type": "fill_in_the_blank",
+      "question": "Complete the Third Conditional: 'If you had warned me, I _____ the danger.'",
+      "options": [
+        "would have avoided",
+        "would avoid",
+        "will avoid",
+        "had avoided"
+      ],
+      "correct_answer": "would have avoided",
+      "explanation": "Past unreal condition: 'had + past participle' in if-clause requires 'would have + past participle' in main clause.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 379,
+      "topic_id": "conditional_sentences_types",
+      "type": "error_correction",
+      "question": "Find the error: 'If he would have arrived on time, he would not have missed the lecture.'",
+      "options": [
+        "'would have arrived' should be 'had arrived'",
+        "'missed' should be 'missing'",
+        "'on time' should be 'in time'",
+        "There is no error."
+      ],
+      "correct_answer": "'would have arrived' should be 'had arrived'",
+      "explanation": "Never use 'would have' in the conditional 'if' clause. It must be 'If he had arrived'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 380,
+      "topic_id": "conditional_sentences_types",
+      "type": "multiple_choice",
+      "question": "Identify the conditional type: 'If water reaches 100°C, it boils.'",
+      "options": [
+        "Zero Conditional",
+        "First Conditional",
+        "Second Conditional",
+        "Third Conditional"
+      ],
+      "correct_answer": "Zero Conditional",
+      "explanation": "Scientific fact using Present Simple in both clauses.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 381,
+      "topic_id": "conditional_sentences_types",
+      "type": "multiple_choice",
+      "question": "Complete: 'Had I known about the strike, I _____ at home.'",
+      "options": [
+        "would have stayed",
+        "will stay",
+        "would stay",
+        "stayed"
+      ],
+      "correct_answer": "would have stayed",
+      "explanation": "Inverted third conditional ('Had I known' = 'If I had known') takes 'would have stayed'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 382,
+      "topic_id": "conditional_sentences_types",
+      "type": "multiple_choice",
+      "question": "Complete: 'If you heat ice, it _____.'",
+      "options": [
+        "melts",
+        "will melt",
+        "would melt",
+        "melted"
+      ],
+      "correct_answer": "melts",
+      "explanation": "Zero conditional scientific rule: present simple in both clauses.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 383,
+      "topic_id": "conditional_sentences_types",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Unless you work hard, you will not succeed.",
+        "Unless you do not work hard, you will succeed.",
+        "Unless you work hard, you will succeed.",
+        "Unless you will work hard, you will not succeed."
+      ],
+      "correct_answer": "Unless you work hard, you will not succeed.",
+      "explanation": "'Unless' already means 'if not', so its clause must not contain a double negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 384,
+      "topic_id": "conditional_sentences_types",
+      "type": "fill_in_the_blank",
+      "question": "Complete: 'If I _____ your address, I would write to you.'",
+      "options": [
+        "knew",
+        "know",
+        "had known",
+        "would know"
+      ],
+      "correct_answer": "knew",
+      "explanation": "Second conditional (unreal present): past simple 'knew' pairs with 'would write'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 385,
+      "topic_id": "conditional_sentences_types",
+      "type": "multiple_choice",
+      "question": "What is the meaning of: 'If he had invited me, I would have gone'?",
+      "options": [
+        "He did not invite me, so I did not go.",
+        "He invited me, and I went.",
+        "He might invite me, and I might go.",
+        "He will invite me tomorrow."
+      ],
+      "correct_answer": "He did not invite me, so I did not go.",
+      "explanation": "Third conditional expresses an impossible past condition contrary to historical fact.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 386,
+      "topic_id": "conditional_sentences_types",
+      "type": "multiple_choice",
+      "question": "Complete: 'If she _____ harder, she would pass the exam.'",
+      "options": [
+        "studied",
+        "studies",
+        "had studied",
+        "would study"
+      ],
+      "correct_answer": "studied",
+      "explanation": "Second conditional imaginary condition: 'studied' pairs with 'would pass'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 387,
+      "topic_id": "conditional_sentences_types",
+      "type": "multiple_choice",
+      "question": "Inverted conditional: Rewrite 'If you should need any help, call me' without 'if':",
+      "options": [
+        "Should you need any help, call me.",
+        "Would you need any help, call me.",
+        "Had you needed any help, call me.",
+        "Do you need any help, call me."
+      ],
+      "correct_answer": "Should you need any help, call me.",
+      "explanation": "Inversion with 'should' replaces 'if' in formal conditional sentences.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 388,
+      "topic_id": "conditional_sentences_types",
+      "type": "multiple_choice",
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "If I were you, I would accept the offer.",
+        "If I was you, I will accept the offer.",
+        "If I were you, I would have accept the offer.",
+        "If I would be you, I would accept the offer."
+      ],
+      "correct_answer": "If I were you, I would accept the offer.",
+      "explanation": "'If I were you, I would accept...' is the standard second conditional form.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 389,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "multiple_choice",
+      "question": "Identify the correct correlative pair for 'scarcely':",
+      "options": [
+        "when",
+        "than",
+        "then",
+        "that"
+      ],
+      "correct_answer": "when",
+      "explanation": "'Scarcely' and 'Hardly' pair with 'when' or 'before'. 'No sooner' pairs with 'than'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 390,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "error_correction",
+      "question": "Find the error: 'No sooner had the teacher entered the class when the students stood up.'",
+      "options": [
+        "'when' should be 'than'",
+        "'had' should be 'did'",
+        "'entered' should be 'enter'",
+        "There is no error."
+      ],
+      "correct_answer": "'when' should be 'than'",
+      "explanation": "'No sooner' must be followed by 'than', never 'when'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 391,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "multiple_choice",
+      "question": "Choose the correct correlative: 'He is _____ an actor _____ a director.'",
+      "options": [
+        "not only... but also",
+        "either... nor",
+        "neither... or",
+        "both... as well as"
+      ],
+      "correct_answer": "not only... but also",
+      "explanation": "The proper correlative pair is 'not only... but also'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 392,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "multiple_choice",
+      "question": "Which conjunction correctly completes: 'Walk carefully _____ you should stumble.'",
+      "options": [
+        "lest",
+        "unless",
+        "otherwise",
+        "or else"
+      ],
+      "correct_answer": "lest",
+      "explanation": "'Lest' means 'for fear that' and is idiomatically paired with the modal 'should'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 393,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "error_correction",
+      "question": "Spot the error: 'Lest you should not fail, work hard.'",
+      "options": [
+        "'should not' contains a redundant negative because 'lest' is already negative",
+        "'work hard' should be 'hardly work'",
+        "'fail' should be 'failed'",
+        "There is no error."
+      ],
+      "correct_answer": "'should not' contains a redundant negative because 'lest' is already negative",
+      "explanation": "'Lest' means 'for fear that not'; adding 'not' creates an erroneous double negative. Correct: 'Lest you should fail, work hard.'",
+      "difficulty": "hard"
+    },
+    {
+      "id": 394,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "multiple_choice",
+      "question": "Complete the pair: 'Though he was tired, _____ he continued to walk.'",
+      "options": [
+        "yet",
+        "but",
+        "so",
+        "still"
+      ],
+      "correct_answer": "yet",
+      "explanation": "'Though / Although' is traditionally followed by 'yet' (or simply a comma), never by 'but'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 395,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "error_correction",
+      "question": "Identify the parallel structure error: 'He not only lost his ticket, but also his luggage.'",
+      "options": [
+        "It should be: 'He lost not only his ticket, but also his luggage.'",
+        "'his luggage' should be 'the luggages'.",
+        "'not only' should be placed at the start of the sentence.",
+        "There is no error."
+      ],
+      "correct_answer": "It should be: 'He lost not only his ticket, but also his luggage.'",
+      "explanation": "To maintain parallel structure, 'not only' must precede the noun phrase 'his ticket' since 'but also' precedes 'his luggage'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 396,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "multiple_choice",
+      "question": "Fill in the blank: 'He does not know _____ he will be selected or not.'",
+      "options": [
+        "whether",
+        "if",
+        "that",
+        "weather"
+      ],
+      "correct_answer": "whether",
+      "explanation": "When paired with 'or not', 'whether' is standard.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 397,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "multiple_choice",
+      "question": "Complete: 'Both Peter _____ his sister attended the ceremony.'",
+      "options": [
+        "and",
+        "as well as",
+        "along with",
+        "also"
+      ],
+      "correct_answer": "and",
+      "explanation": "'Both' is paired exclusively with 'and', never with 'as well as'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 398,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "Hardly had we arrived at the station when the train pulled in.",
+        "Hardly had we arrived at the station than the train pulled in.",
+        "Hardly we arrived at the station when the train pulled in.",
+        "Hardly did we arrived at the station then the train pulled in."
+      ],
+      "correct_answer": "Hardly had we arrived at the station when the train pulled in.",
+      "explanation": "'Hardly had + subject + past participle' followed by 'when' is the correct correlative construction.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 399,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "multiple_choice",
+      "question": "Complete: 'Neither praise _____ blame seemed to affect him.'",
+      "options": [
+        "nor",
+        "or",
+        "and",
+        "neither"
+      ],
+      "correct_answer": "nor",
+      "explanation": "'Neither' pairs with 'nor'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 400,
+      "topic_id": "conjunctions_and_correlatives",
+      "type": "multiple_choice",
+      "question": "In 'Such was his reputation _____ everyone respected him', the correct conjunction is:",
+      "options": [
+        "that",
+        "as",
+        "than",
+        "so"
+      ],
+      "correct_answer": "that",
+      "explanation": "'Such was... that...' expresses consequence or result.",
+      "difficulty": "medium"
+    }
+  ]
+}

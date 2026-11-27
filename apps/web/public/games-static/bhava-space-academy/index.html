@@ -6,14 +6,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://medhaa.net/medha_logo_transparent.png">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Bhava Space Academy designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Bhava Space Academy is designed for children aged 14 to 17 and focuses on Scientific Curiosity, Systems Diagnosis, Real-World Engineering Knowledge."}}, {"@type": "Question", "name": "Is Bhava Space Academy free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Bhava Space Academy is free to play on Medhaa as part of the STEM Engineering game collection."}}, {"@type": "Question", "name": "What skills does Bhava Space Academy help build?", "acceptedAnswer": {"@type": "Answer", "text": "Bhava Space Academy helps build Scientific Curiosity, Systems Diagnosis, Real-World Engineering Knowledge through interactive, game-based practice."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Bhava Space Academy designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Bhava Space Academy is designed for children aged 14 to 17 and focuses on Scientific Curiosity, Systems Diagnosis, Real-World Engineering Knowledge."}}, {"@type": "Question", "name": "Is Bhava Space Academy free to play?", "acceptedAnswer": {"@type": "Answer", "text": "No. Bhava Space Academy is a Premium game on Medhaa, part of the STEM Engineering game collection. It opens with a Medhaa subscription."}}, {"@type": "Question", "name": "What skills does Bhava Space Academy help build?", "acceptedAnswer": {"@type": "Answer", "text": "Bhava Space Academy helps build Scientific Curiosity, Systems Diagnosis, Real-World Engineering Knowledge through interactive, game-based practice."}}]}
 </script>
 
 <!-- MEDHAA-SEO-INJECTED -->
 <title>Bhava Space Academy – STEM Engineering Game for Kids | Medhaa</title>
-<meta name="description" content="Explore a fully modeled 3D International Space Station module by module, and diagnose real space-station emergencies. Free game for ages 14-17 on Medhaa.">
+<meta name="description" content="Explore a fully modeled 3D International Space Station module by module, and diagnose real space-station emergencies. Premium game for ages 14-17 on Medhaa.">
 <meta property="og:title" content="Bhava Space Academy – STEM Engineering Game for Kids | Medhaa">
-<meta property="og:description" content="Explore a fully modeled 3D International Space Station module by module, and diagnose real space-station emergencies. Free game for ages 14-17 on Medhaa.">
+<meta property="og:description" content="Explore a fully modeled 3D International Space Station module by module, and diagnose real space-station emergencies. Premium game for ages 14-17 on Medhaa.">
 <meta property="og:url" content="https://medhaa.net/games-static/bhava-space-academy/index.html">
 <link rel="canonical" href="https://medhaa.net/games-static/bhava-space-academy/index.html">
 <script type="application/ld+json">
@@ -580,6 +580,27 @@
 <script src="https://unpkg.com/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script src="https://unpkg.com/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
 <script src="https://unpkg.com/three@0.128.0/examples/js/loaders/DRACOLoader.js"></script>
+<script>
+/* 2026-11-26: if unpkg.com is blocked (common on school networks), load the
+   same three.js files from a second CDN, and if that fails too, explain it
+   instead of leaving "Loading…" on screen forever. */
+if (!window.THREE) {
+  ['build/three.min.js','examples/js/controls/OrbitControls.js','examples/js/loaders/GLTFLoader.js','examples/js/loaders/DRACOLoader.js']
+    .forEach(function (f) { document.write('<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/' + f + '"><\/script>'); });
+}
+</script>
+<script>
+if (!window.THREE) {
+  window.addEventListener('DOMContentLoaded', function () {
+    var box = document.getElementById('loadingScreen');
+    if (box) box.innerHTML = '<div style="max-width:420px;margin:auto;padding:24px;text-align:center;color:#e6eefc;font-size:1.05rem;line-height:1.5">' +
+      '<div style="font-size:2.4rem">🛰️</div><b>The 3D space station could not load.</b><br>' +
+      'It needs an internet connection that allows 3D graphics. Check the connection and tap Try again, ' +
+      'or tap <b>Learn ISS</b> to read about the station.<br><br>' +
+      '<button onclick="location.reload()" style="min-height:48px;padding:0 22px;border-radius:12px;border:0;background:#4f8cff;color:#fff;font-size:1rem;font-weight:700">Try again</button></div>';
+  });
+}
+</script>
 
 <script>
 let CATEGORY_COLORS = {};

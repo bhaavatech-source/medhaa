@@ -284,3 +284,39 @@ html::-webkit-scrollbar-track, body::-webkit-scrollbar-track, *::-webkit-scrollb
 }
 #bhava-rotate-block h3 { font-size: 20px; font-weight: 800; margin: 0; }
 #bhava-rotate-block p { font-size: 14px; color: #94a3b8; margin: 0; max-width: 320px; }
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   9. SHORT-SCREEN / LANDSCAPE MODE  (added 2026-11-25)
+   Phones held sideways are ~360–430px tall. Height — not width — is the
+   scarce resource, so bhava-responsive.js adds  html.bhava-short  whenever
+   the visible height is under 560px, and  html.bhava-landscape  for
+   landscape. Everything below only applies on those short screens; tablets,
+   portrait phones and desktops are untouched.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* 9a. The page may always scroll on a short screen, so nothing is ever
+       clipped out of reach (many games set body{overflow:hidden}). */
+html.bhava-short,
+html.bhava-short body {
+  overflow-y: auto !important;
+  height: auto !important;
+  min-height: 100% !important;
+}
+
+/* 9b. Big decorative titles shrink with the screen height. */
+html.bhava-short h1 {
+  font-size: clamp(20px, 7.5vh, 34px) !important;
+  line-height: 1.1 !important;
+  margin-top: 4px !important;
+  margin-bottom: 4px !important;
+}
+html.bhava-short h2 {
+  font-size: clamp(16px, 5.5vh, 26px) !important;
+  line-height: 1.15 !important;
+}
+
+/* 9c. Content centred in a flex box must not lose its top half when taller
+       than the screen ("safe" keeps it reachable by scrolling). JS applies
+       the class to the right elements. */
+.bhava-safe-center { justify-content: safe center !important; }
+.bhava-safe-align  { align-items: safe center !important; }

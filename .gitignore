@@ -118,3 +118,38 @@ apps/android/android/app/build/
 apps/android/android/app/release/
 apps/android/android/.gradle/
 apps/android/android/.idea/
+
+# ---------------------------------------------------------
+# Added 2026-11-26 after a full repository scan
+# ---------------------------------------------------------
+# Android signing keys and release builds — never commit these
+keystore/
+*.jks
+*.keystore
+*.aab
+/*.apk
+
+# Personal data exports
+medhaa_testers.csv
+
+# Leftover copies anywhere (old versions, backups, temp files)
+*_OLD.*
+*_OLD_*.*
+*-OLD.*
+OLD_Files/
+*.responsive_bak
+*.vitebak
+*_Temp.*
+*.orig
+
+# Nothing but the site itself belongs in the public web folder
+apps/web/public/**/*.ps1
+apps/web/public/**/*.py
+apps/web/public/**/*.sh
+apps/web/public/**/package.json
+apps/web/public/**/package-lock.json
+apps/web/public/**/README.md
+apps/web/public/**/_migration-log.txt
+
+# Large local scan reports
+apps/web/brain-image-usages.csv

@@ -6,14 +6,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://medhaa.net/medha_logo_transparent.png">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Likhwell designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Likhwell is designed for children aged 5 to 10 and focuses on Fine Motor Skills, Handwriting Fluency, Self-Tracking Progress."}}, {"@type": "Question", "name": "Is Likhwell free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Likhwell is free to play on Medhaa as part of the Language Learning game collection."}}, {"@type": "Question", "name": "What skills does Likhwell help build?", "acceptedAnswer": {"@type": "Answer", "text": "Likhwell helps build Fine Motor Skills, Handwriting Fluency, Self-Tracking Progress through interactive, game-based practice."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Likhwell designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Likhwell is designed for children aged 5 to 10 and focuses on Fine Motor Skills, Handwriting Fluency, Self-Tracking Progress."}}, {"@type": "Question", "name": "Is Likhwell free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Likhwell is part of Medhaa's free rotation: after the first month it opens free in weekly turns, and it is always open with Medhaa Premium. It belongs to the Language Learning game collection."}}, {"@type": "Question", "name": "What skills does Likhwell help build?", "acceptedAnswer": {"@type": "Answer", "text": "Likhwell helps build Fine Motor Skills, Handwriting Fluency, Self-Tracking Progress through interactive, game-based practice."}}]}
 </script>
 
 <!-- MEDHAA-SEO-INJECTED -->
 <title>Likhwell – Language Learning Game for Kids | Medhaa</title>
-<meta name="description" content="A dedicated handwriting practice tool that tracks your writing history over time. Free game for ages 5-10 on Medhaa.">
+<meta name="description" content="A dedicated handwriting practice tool that tracks your writing history over time. Game for ages 5-10 on Medhaa, free in weekly rotation.">
 <meta property="og:title" content="Likhwell – Language Learning Game for Kids | Medhaa">
-<meta property="og:description" content="A dedicated handwriting practice tool that tracks your writing history over time. Free game for ages 5-10 on Medhaa.">
+<meta property="og:description" content="A dedicated handwriting practice tool that tracks your writing history over time. Game for ages 5-10 on Medhaa, free in weekly rotation.">
 <meta property="og:url" content="https://medhaa.net/games-static/bhava_Tech_Likhwell.html">
 <link rel="canonical" href="https://medhaa.net/games-static/bhava_Tech_Likhwell.html">
 <script type="application/ld+json">
@@ -54,6 +54,10 @@
   }
   h1{ margin:0 0 6px; font-size:28px; }
   .sub{ margin:0; color:var(--muted); line-height:1.5; }
+  /* 2026-11-26: settings for grown-ups are folded away so children see only what to write */
+  .lw-more{grid-column:1/-1;margin-top:4px;}
+  .lw-more > summary{cursor:pointer;font-weight:700;color:#374151;padding:8px 0;list-style-position:inside;}
+  .lw-more-grid{margin-top:8px;}
   .toolbar{
     display:grid;
   grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
@@ -172,7 +176,7 @@
         <h1>Medhā Likh-well</h1>
         <p class="sub">
           Practice lowercase, UPPERCASE, cursive letters, words, and sentences.
-          Draw on the copybook lines, then click Submit to measure accuracy, boundary control, and clarity.
+          Write over the faint letter, then tap Submit to see how neat it is.
         </p>
       </div>
       <button class="secondary" id="homeBtn" style="white-space:nowrap;"></button>
@@ -200,6 +204,13 @@
         <select id="exerciseSelect"></select>
       </div>
 
+      <div class="field">
+        <label>&nbsp;</label>
+        <button class="blue" id="randomBtn">Random exercise</button>
+      </div>
+      <details class="lw-more">
+        <summary>⚙️ More options (for grown-ups)</summary>
+        <div class="toolbar lw-more-grid">
       <div class="field">
         <label>Tracing guide</label>
         <div class="checkline">
@@ -295,45 +306,11 @@
         </select>
       </div>
 
-      <div class="field">
-        <label>&nbsp;</label>
-        <button class="blue" id="randomBtn">Random exercise</button>
-      </div>
+        </div>
+      </details>
     </div>
   </div>
 
-  <div class="card" id="deviceTipsCard">
-    <h3 style="margin:0 0 10px;">Writing on screens vs. paper — how to get closer to real pen feel</h3>
-    <div class="grid" style="grid-template-columns:repeat(3,1fr);">
-      <div class="metric" style="text-align:left;">
-        <div class="label">On a laptop/PC</div>
-        <div style="font-size:14px;color:#374151;line-height:1.5;">
-          A mouse or trackpad has no pressure and moves from the wrist, not the fingers.
-          Use a small USB/Bluetooth <b>pen tablet</b> (e.g. Wacom One, XP-Pen) —
-          it reports real pressure and lets the hand rest naturally like on paper.
-        </div>
-      </div>
-      <div class="metric" style="text-align:left;">
-        <div class="label">On a tablet/phone</div>
-        <div style="font-size:14px;color:#374151;line-height:1.5;">
-          A finger is too smooth and wide. Use a <b>capacitive stylus</b> for casual practice,
-          or a <b>pressure-sensitive pen</b> (S Pen, Apple Pencil) for the closest match
-          to real pencil control and grip.
-        </div>
-      </div>
-      <div class="metric" style="text-align:left;">
-        <div class="label">Best posture &amp; grip</div>
-        <div style="font-size:14px;color:#374151;line-height:1.5;">
-          Hold the stylus like a real pencil, rest your palm on the surface,
-          and keep the screen tilted slightly like a notebook — sitting flat
-          changes the wrist angle compared to real handwriting.
-        </div>
-      </div>
-    </div>
-    <div id="pressureReadout" style="margin-top:12px;font-size:13px;color:#6b7280;">
-      Live input check: draw a small line above to see what device type and pressure level this app is detecting.
-    </div>
-  </div>
 
   <div class="card">
     <div class="prompt">
@@ -342,8 +319,9 @@
         <div class="promptText" id="promptText">a</div>
       </div>
       <div class="legend">
+        Follow the moving red dot and write over the faint letter.
+        <details class="lw-more"><summary>What do the settings do? (for grown-ups)</summary>
         Four-line copybook: top line, dashed middle line, baseline, descender line.<br>
-        The faint blue text and the moving red dot show you where and how to start.<br>
         <b>Letter size (em):</b> makes the target bigger or smaller, like changing font-size — good for younger students who need larger targets.<br>
         <b>Guide fill style:</b> Solid fill colors the whole shape faintly; Outline/Dotted only trace the border; Hollow gives a thin hint line; <b>None</b> removes all guides for true freehand writing practice (scoring still works, just without visual help).<br>
         <b>Ink color:</b> choose the color your writing appears in — great for switching pens between practice sessions or making mistakes easier to spot.<br>
@@ -351,6 +329,7 @@
         <b>Sound effects:</b> plays a cheerful chime for high scores, a soft neutral tone for medium scores, and a gentle try-again tone for low scores.<br>
         <b>Calligraphy modes:</b> hold your stylus at a steady angle — pick the matching Nib angle above.
         Strokes that cross the nib angle come out thick; strokes that run along it stay thin, just like a real broad-nib pen.
+        </details>
       </div>
     </div>
 
@@ -478,6 +457,40 @@
     <div id="sheetResults" style="margin-top:14px;"></div>
   </div>
 
+  <div class="card" id="deviceTipsCard">
+    <details class="lw-more">
+      <summary>✍️ Tips for grown-ups: Writing on screens vs. paper — how to get closer to real pen feel</summary>
+    <div class="grid" style="grid-template-columns:repeat(3,1fr);">
+      <div class="metric" style="text-align:left;">
+        <div class="label">On a laptop/PC</div>
+        <div style="font-size:14px;color:#374151;line-height:1.5;">
+          A mouse or trackpad has no pressure and moves from the wrist, not the fingers.
+          Use a small USB/Bluetooth <b>pen tablet</b> (e.g. Wacom One, XP-Pen) —
+          it reports real pressure and lets the hand rest naturally like on paper.
+        </div>
+      </div>
+      <div class="metric" style="text-align:left;">
+        <div class="label">On a tablet/phone</div>
+        <div style="font-size:14px;color:#374151;line-height:1.5;">
+          A finger is too smooth and wide. Use a <b>capacitive stylus</b> for casual practice,
+          or a <b>pressure-sensitive pen</b> (S Pen, Apple Pencil) for the closest match
+          to real pencil control and grip.
+        </div>
+      </div>
+      <div class="metric" style="text-align:left;">
+        <div class="label">Best posture &amp; grip</div>
+        <div style="font-size:14px;color:#374151;line-height:1.5;">
+          Hold the stylus like a real pencil, rest your palm on the surface,
+          and keep the screen tilted slightly like a notebook — sitting flat
+          changes the wrist angle compared to real handwriting.
+        </div>
+      </div>
+    </div>
+    <div id="pressureReadout" style="display:none;margin-top:12px;font-size:13px;color:#6b7280;">
+      Live input check: draw a small line above to see what device type and pressure level this app is detecting.
+    </div>
+    </details>
+  </div>
 </div>
 
 <script>

@@ -63,6 +63,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setUser(null);
     setAccessToken(null);
     localStorage.removeItem('accessToken');
+    localStorage.removeItem('refreshToken');
     localStorage.removeItem('userEmail'); // Clean up the email
     localStorage.removeItem('bhava_web_user');
     localStorage.removeItem('bhava_web_plays');

@@ -894,6 +894,7 @@ function completeDhyanaSession(){
   Music.duck(false);
   
   logSession('dhyana',{score:Math.round(dTotal),total:Math.round(dTotal),accuracy:100,avgRT:null,stars:5});
+  try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end();}catch(e){}
   setTimeout(()=>showReward('dhyana',
     `<div class="reward-stat"><div class="reward-stat-val">${formatMMSS(dTotal)}</div><div class="reward-stat-lab">Session Length</div></div>
      <div class="reward-stat"><div class="reward-stat-val">${dSeq.length}</div><div class="reward-stat-lab">Steps Guided</div></div>

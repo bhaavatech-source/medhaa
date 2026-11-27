@@ -52,7 +52,11 @@
     const banner = ensureBanner();
     let dismissed = false;
     try { dismissed = sessionStorage.getItem('bhava_rotate_dismissed') === '1'; } catch (e) {}
-    const shouldShow = isSmallScreen() && isPortrait() && !dismissed;
+    // Only suggest rotating for games that are genuinely built for a wide
+    // screen (<html data-bhava-best="landscape">). Most games now fit portrait,
+    // and telling every child to rotate sent them to the hardest layout.
+    const wantsLandscape = document.documentElement.getAttribute('data-bhava-best') === 'landscape';
+    const shouldShow = wantsLandscape && isSmallScreen() && isPortrait() && !dismissed;
     banner.classList.toggle('bhava-show', shouldShow);
   }
 
@@ -173,6 +177,9 @@
       '<button id="bhava-layout-reset" type="button">Reset to defaults</button>';
     document.body.appendChild(controls);
 
+    // Kids don't need a scrollbar-thickness setting; only the build/workspace
+    // games (resizable panels) get the gear button.
+    if (!hasWorkspace) { controls.remove(); return; }
     var toggle = document.createElement('button');
     toggle.id = 'bhava-layout-toggle';
     toggle.type = 'button';
@@ -233,7 +240,93 @@
     });
   }
 
-  // ── Wire it up ───────────────────────────────────────────────────────────
+  // ── Short-screen / landscape support (added 2026-11-25) ──────────────────
+  // Height is what runs out when a phone is held sideways. Mark the page so
+  // the CSS (section 9) and the nav bar can adapt.
+  var SHORT_HEIGHT = 560;
+  function viewportHeight() {
+    return (window.visualViewport && window.visualViewport.height) || window.innerHeight;
+  }
+  function updateShortScreen() {
+    var h = viewportHeight();
+    var root = document.documentElement;
+    root.classList.toggle('bhava-short', h < SHORT_HEIGHT);
+    root.classList.toggle('bhava-landscape', window.innerWidth > window.innerHeight);
+    root.style.setProperty('--bhava-vh', (h / 100) + 'px');
+  }
+
+  // On phones "100vh" is taller than what is actually visible (it ignores the
+  // browser's address bar), which cuts off the bottom of many games. Rewrite
+  // every vh unit in the game's own stylesheets to dvh (dynamic viewport
+  // height) where the browser supports it.
+  var VH_RE = /(\d)vh\b/g;
+  function fixRules(rules) {
+    for (var i = 0; i < rules.length; i++) {
+      var r = rules[i];
+      if (r.cssRules && r.cssRules.length) fixRules(r.cssRules);
+      if (!r.style) continue;
+      for (var j = 0; j < r.style.length; j++) {
+        var prop = r.style[j];
+        var val = r.style.getPropertyValue(prop);
+        if (val && val.indexOf('vh') !== -1 && !/[dsl]vh/.test(val)) {
+          var next = val.replace(VH_RE, '$1dvh');
+          if (next !== val) r.style.setProperty(prop, next, r.style.getPropertyPriority(prop));
+        }
+      }
+    }
+  }
+  function fixViewportUnits() {
+    if (!(window.CSS && CSS.supports && CSS.supports('height', '100dvh'))) return;
+    for (var i = 0; i < document.styleSheets.length; i++) {
+      var sheet = document.styleSheets[i];
+      var rules;
+      try { rules = sheet.cssRules; } catch (e) { continue; } // cross-origin (fonts)
+      if (rules) fixRules(rules);
+    }
+  }
+
+  // A column of content centred with flexbox loses its TOP when it is taller
+  // than the screen — the title and first buttons become unreachable. "safe
+  // center" behaves exactly like center unless that happens.
+  var safeScanTimer = null;
+  var safeObserver = null;
+  function scanSafeCentering() {
+    if (!(window.CSS && CSS.supports && CSS.supports('justify-content', 'safe center'))) return;
+    var els = document.body ? document.body.querySelectorAll('*') : [];
+    var list = [document.body].concat(Array.prototype.slice.call(els));
+    for (var i = 0; i < list.length; i++) {
+      var el = list[i];
+      if (!el || el.id === 'bhava-game-nav' || el.closest('#bhava-game-nav,#bhava-help')) continue;
+      var cs = getComputedStyle(el);
+      if (cs.display !== 'flex' && cs.display !== 'grid') continue;
+      var column = cs.display === 'grid' || cs.flexDirection.indexOf('column') === 0;
+      if (column && cs.justifyContent === 'center' && !el.classList.contains('bhava-safe-center')) el.classList.add('bhava-safe-center');
+      if (!column && cs.alignItems === 'center' && !el.classList.contains('bhava-safe-align') && el.clientHeight >= viewportHeight() * 0.6) el.classList.add('bhava-safe-align');
+    }
+    if (safeObserver) safeObserver.takeRecords();
+  }
+  function queueSafeScan() {
+    clearTimeout(safeScanTimer);
+    safeScanTimer = setTimeout(scanSafeCentering, 120);
+  }
+
+  function initShortScreen() {
+    updateShortScreen();
+    fixViewportUnits();
+    queueSafeScan();
+    // Games switch screens by toggling classes; re-check new screens.
+    if (window.MutationObserver && document.body) {
+      safeObserver = new MutationObserver(queueSafeScan);
+      safeObserver.observe(document.body, { attributes: true, attributeFilter: ['class', 'style', 'hidden'], subtree: true, childList: true });
+    }
+    if (window.visualViewport) window.visualViewport.addEventListener('resize', updateShortScreen);
+    window.addEventListener('resize', updateShortScreen);
+    window.addEventListener('load', function () { fixViewportUnits(); queueSafeScan(); });
+  }
+  // Mark the page as early as possible so CSS applies before first paint.
+  updateShortScreen();
+
+  // ── Wire it up ──────────────────────────────────────────────────────────
   function update() {
     if (mode === 'nudge') { updateBanner(); }
     else if (mode === 'block') { updateBlock(); }
@@ -244,17 +337,18 @@
   window.addEventListener('orientationchange', function () {
     setTimeout(update, 150); // slight delay lets innerWidth/Height settle
   });
-  document.addEventListener('DOMContentLoaded', function () {
+  var _booted = false;
+  function boot() {
+    if (_booted) return;
+    _booted = true;
     update();
     initScrollFades();
     initLayoutControls();
-  });
-  // In case the script loads after DOMContentLoaded already fired
-  if (document.readyState !== 'loading') {
-    update();
-    initScrollFades();
-    initLayoutControls();
+    initShortScreen();
   }
+  document.addEventListener('DOMContentLoaded', boot);
+  // In case the script loads after DOMContentLoaded already fired
+  if (document.readyState !== 'loading') boot();
 
   // ── Public API — for games that want manual control ────────────────────
   window.BhavaResponsive = {

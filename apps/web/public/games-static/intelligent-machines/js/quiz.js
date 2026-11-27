@@ -133,6 +133,7 @@ function runQuizFlow(questions, title, contextId){
       verdict = "👍 Good job! A little more exploring will help.";
     }
 
+    try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(pct);}catch(e){}
     const html = `
       <h2>Quiz complete!</h2>
 

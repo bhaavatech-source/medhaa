@@ -1,6 +1,10 @@
 # medhaa
 "Medhaa – Bhāva Tech's educational gaming platform for cognitive and emotional development" helps anyone (or future you) instantly understand the repo's purpose.
 
+## Game development
+
+See the [Game Development Agent Handbook](docs/game-development-agent-notes.md) for architecture, knowledge coverage planning, game design standards, integration contracts, known failure patterns, and validation checklists.
+
 ## Web sign-in
 
 Student and parent logins support email/password and Google. Email sign-in uses the existing password flow; it does not send a magic link. Apple sign-in is not enabled.

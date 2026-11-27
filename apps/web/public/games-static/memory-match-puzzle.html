@@ -6,14 +6,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://medhaa.net/medha_logo_transparent.png">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Memory Match Puzzle designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Memory Match Puzzle is designed for children aged 5 to 17 and focuses on Visual Memory, Focus, Pattern Recognition."}}, {"@type": "Question", "name": "Is Memory Match Puzzle free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Memory Match Puzzle is free to play on Medhaa as part of the Cognitive Memory game collection."}}, {"@type": "Question", "name": "What skills does Memory Match Puzzle help build?", "acceptedAnswer": {"@type": "Answer", "text": "Memory Match Puzzle helps build Visual Memory, Focus, Pattern Recognition through interactive, game-based practice."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Memory Match Puzzle designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Memory Match Puzzle is designed for children aged 5 to 17 and focuses on Visual Memory, Focus, Pattern Recognition."}}, {"@type": "Question", "name": "Is Memory Match Puzzle free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Memory Match Puzzle is part of Medhaa's free rotation: after the first month it opens free in weekly turns, and it is always open with Medhaa Premium. It belongs to the Cognitive Memory game collection."}}, {"@type": "Question", "name": "What skills does Memory Match Puzzle help build?", "acceptedAnswer": {"@type": "Answer", "text": "Memory Match Puzzle helps build Visual Memory, Focus, Pattern Recognition through interactive, game-based practice."}}]}
 </script>
 
 <!-- MEDHAA-SEO-INJECTED -->
 <title>Memory Match Puzzle – Cognitive Memory Game for Kids | Medhaa</title>
-<meta name="description" content="The foundational memory-match experience: flip picture cards two at a time and find every matching pair before time runs out. Free game for ages 5-17 on Medhaa.">
+<meta name="description" content="The foundational memory-match experience: flip picture cards two at a time and find every matching pair before time runs out. Game for ages 5-17 on Medhaa, free in weekly rotation.">
 <meta property="og:title" content="Memory Match Puzzle – Cognitive Memory Game for Kids | Medhaa">
-<meta property="og:description" content="The foundational memory-match experience: flip picture cards two at a time and find every matching pair before time runs out. Free game for ages 5-17 on Medhaa.">
+<meta property="og:description" content="The foundational memory-match experience: flip picture cards two at a time and find every matching pair before time runs out. Game for ages 5-17 on Medhaa, free in weekly rotation.">
 <meta property="og:url" content="https://medhaa.net/games-static/memory-match-puzzle.html">
 <link rel="canonical" href="https://medhaa.net/games-static/memory-match-puzzle.html">
 <script type="application/ld+json">
@@ -236,6 +236,18 @@
     .win-stat-val   { font-size: 2rem; font-weight: 800; display: block; font-variant-numeric: tabular-nums; }
     .win-stat-label { font-size: .78rem; opacity: .75; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; }
     .win-btns { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+
+    /* ─── Fit the whole board on screen (added 2026-11-25) ───
+       The board is sized from the screen HEIGHT as well as width, so all
+       rows are visible without scrolling — on phones held either way. */
+    .card-grid {
+      --mm-chrome: 190px; /* HUD + buttons + padding + bottom nav */
+      width: min(100%, calc((100dvh - var(--mm-chrome)) * var(--cols, 4) / var(--rows, 4)));
+      margin-left: auto; margin-right: auto;
+    }
+    html.bhava-short.bhava-landscape .card-grid { --mm-chrome: 128px; gap: 8px; }
+    html.bhava-short.bhava-landscape .hud { margin-bottom: 8px; }
+    html.bhava-short.bhava-landscape .hud-chip { padding: 4px 12px; }
 
     /* ─── Responsive ─── */
     @media (max-width: 440px) {
@@ -525,6 +537,9 @@ function restartGame() {
   G.started  = false;
 
   updateHUD();
+  const gridEl = document.getElementById('cardGrid');
+  gridEl.style.setProperty('--cols', diff.cols);
+  gridEl.style.setProperty('--rows', diff.rows);
   buildGrid(diff.cols);
   showScreen('screen-game');
 }

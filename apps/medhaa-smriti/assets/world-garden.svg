@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <path fill="#f2f6e8" d="M0 0h1600v1000H0z"/>
+  <path d="M0 790q350-220 700 0t900-50v260H0" fill="#bdd4ab"/>
+  <path d="M0 915q450-180 880 0t720-70v155H0" fill="#83b194"/>
+  <g transform="translate(1400 480)"><path d="M0 260V-65" stroke="#947157" stroke-width="32"/><path d="M0-240c-145 70-160 215-70 240h145c90-30 55-180-75-240Z" fill="#59988a"/><path d="M0-150v190m0-90-55-40m55 90 55-45" stroke="#39766d" stroke-width="9" fill="none"/></g>
+  <g transform="translate(100 720)"><path d="M0 200V-20" stroke="#567d58" stroke-width="12"/><path d="M0 105q-80-70-75-20 15 60 75 20m0-60q85-65 80-10-25 50-80 10" fill="#709d62"/><g fill="#ecac7c"><ellipse cy="-50" rx="22" ry="40"/><ellipse cx="-40" cy="-10" rx="40" ry="22"/><ellipse cx="40" cy="-10" rx="40" ry="22"/><ellipse cy="30" rx="22" ry="40"/></g><circle cy="-10" r="24" fill="#d9b75a"/></g>
+  <path d="M1480 100q-40 25-60 0m60 0q40 25 60 0M95 200q-25 18-40 0m40 0q25 18 40 0" stroke="#7b9996" stroke-width="5" fill="none"/>
+</svg>

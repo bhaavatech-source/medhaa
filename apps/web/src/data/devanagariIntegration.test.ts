@@ -56,7 +56,7 @@ describe('Devanagari production integration', () => {
   it('uses the IAST name for legacy API titles without renaming other games', () => {
     expect(getGameDisplayTitle('devanagari-game', 'Devanagari Game')).toBe('Akṣarābhyāsaḥ');
     expect(getGameDisplayTitle('devanagari-game', 'Devanagari')).toBe('Akṣarābhyāsaḥ');
-    expect(getGameDisplayTitle('grammar-galaxy', 'Grammar Galaxy')).toBe('Grammar Galaxy');
+    expect(getGameDisplayTitle('grammar-pro', 'Daily English')).toBe('Daily English');
     const seed = readFileSync(resolve(process.cwd(), '../api/prisma/seed.ts'), 'utf8');
     expect(seed).toContain("slug: 'devanagari-game', title: 'Akṣarābhyāsaḥ'");
   });

@@ -51,6 +51,32 @@ describe('game catalog parity', () => {
     expect(new Set(seedSlugs).size).toBe(seedSlugs.length);
   });
 
+  it('publishes all Daily English learning paths under its new title', () => {
+    const staticGamesRoot = resolve(process.cwd(), 'public/games-static');
+    const dailyEnglishRoot = resolve(staticGamesRoot, 'daily-english');
+    const files = [
+      'daily_english_phase1_foundations.json',
+      'daily_english_phase2_building_blocks.json',
+      'daily_english_phase3_verb_mechanics.json',
+      'daily_english_phase4_sentence_architecture.json',
+      'daily_english_phase5_master_rules.json',
+      'daily_english_expansion_punctuation.json',
+      'daily_english_expansion_vocabulary.json',
+      'daily_english_expansion_proofreader.json',
+    ];
+    const activityCount = files.reduce((total, file) => {
+      const bank = JSON.parse(readFileSync(resolve(dailyEnglishRoot, file), 'utf8'));
+      return total + (bank.exercises ?? bank.challenges).length;
+    }, 0);
+
+    expect(GAMES_CATALOG['grammar-pro'].title).toBe('Daily English');
+    expect(GAMES_CATALOG['grammar-pro'].description).toContain('675');
+    expect(activityCount).toBe(675);
+    expect(existsSync(resolve(staticGamesRoot, 'grammar-galaxy.html'))).toBe(false);
+    expect(seededRows.some((game) => game.slug === 'grammar-pro')).toBe(true);
+    expect(seededRows.some((game) => game.slug === 'grammar-galaxy')).toBe(false);
+  });
+
   it('keeps anonymous fallback access tiers aligned with the seed', () => {
     const permanentFreeSlugs = seededRows.filter((row) => row.isFreeTier).map((row) => row.slug);
     const rotatingFreeData = gamesData.split('// Rotating Free')[1]?.split('// Premium Only')[0] ?? '';

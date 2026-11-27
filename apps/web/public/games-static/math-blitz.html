@@ -6,14 +6,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://medhaa.net/medha_logo_transparent.png">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Math Blitz designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Math Blitz is designed for children aged 12 to 17 and focuses on Numerical Fluency, Speed Under Pressure, Mental Math."}}, {"@type": "Question", "name": "Is Math Blitz free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Math Blitz is free to play on Medhaa as part of the Maths Science game collection."}}, {"@type": "Question", "name": "What skills does Math Blitz help build?", "acceptedAnswer": {"@type": "Answer", "text": "Math Blitz helps build Numerical Fluency, Speed Under Pressure, Mental Math through interactive, game-based practice."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Math Blitz designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Math Blitz is designed for children aged 12 to 17 and focuses on Numerical Fluency, Speed Under Pressure, Mental Math."}}, {"@type": "Question", "name": "Is Math Blitz free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Math Blitz is part of Medhaa's free rotation: after the first month it opens free in weekly turns, and it is always open with Medhaa Premium. It belongs to the Maths Science game collection."}}, {"@type": "Question", "name": "What skills does Math Blitz help build?", "acceptedAnswer": {"@type": "Answer", "text": "Math Blitz helps build Numerical Fluency, Speed Under Pressure, Mental Math through interactive, game-based practice."}}]}
 </script>
 
 <!-- MEDHAA-SEO-INJECTED -->
 <title>Math Blitz – Maths Science Game for Kids | Medhaa</title>
-<meta name="description" content="Rapid-fire arithmetic drills that push your mental math speed to the limit. Free game for ages 12-17 on Medhaa.">
+<meta name="description" content="Rapid-fire arithmetic drills that push your mental math speed to the limit. Game for ages 12-17 on Medhaa, free in weekly rotation.">
 <meta property="og:title" content="Math Blitz – Maths Science Game for Kids | Medhaa">
-<meta property="og:description" content="Rapid-fire arithmetic drills that push your mental math speed to the limit. Free game for ages 12-17 on Medhaa.">
+<meta property="og:description" content="Rapid-fire arithmetic drills that push your mental math speed to the limit. Game for ages 12-17 on Medhaa, free in weekly rotation.">
 <meta property="og:url" content="https://medhaa.net/games-static/math-blitz.html">
 <link rel="canonical" href="https://medhaa.net/games-static/math-blitz.html">
 <script type="application/ld+json">
@@ -149,6 +149,11 @@
   }
   .start-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(108,99,255,.6); }
   .start-btn:disabled { opacity: .45; cursor: not-allowed; transform: none; }
+  /* Keep Start always in view on phones, so tapping a topic visibly does something (2026-11-25) */
+  .start-btn { position: sticky; bottom: 10px; z-index: 5; }
+  .start-btn:disabled { opacity: .8; background: #2c2f4a; box-shadow: none; }
+  html.bhava-short .badges { display: none; }
+  @media (max-width: 600px) { .badges { display: none; } }
 
   /* ══ COUNTDOWN ══ */
   .countdown-overlay {
@@ -430,7 +435,7 @@
 <div class="screen active" id="menuScreen">
   <div class="menu-hero">
     <div class="logo">Math Blitz 🔥</div>
-    <p>The ultimate math challenge for sharp minds</p>
+    <p>Answer maths questions before the timer runs out. You have 3 lives.</p>
   </div>
 
   <div class="badges">
@@ -441,7 +446,7 @@
     <span class="badge">🧠 6 Question Types</span>
   </div>
 
-  <div class="section-label">Choose a Topic</div>
+  <div class="section-label">1 · Tap a topic</div>
   <div class="cat-grid" id="catGrid">
     <div class="cat-card" data-cat="algebra" onclick="selectCat(this)">
       <div class="cat-icon">🔢</div>
@@ -475,13 +480,13 @@
     </div>
   </div>
 
-  <div class="section-label">Difficulty</div>
+  <div class="section-label">2 · Difficulty (optional)</div>
   <div class="diff-row">
     <button class="diff-btn selected" data-diff="medium" onclick="selectDiff(this)">🟡 Medium</button>
     <button class="diff-btn" data-diff="hard" onclick="selectDiff(this)">🔴 Hard</button>
   </div>
 
-  <div class="section-label">Number of Questions</div>
+  <div class="section-label">3 · How many questions</div>
   <div class="qcount-row">
     <button class="qcount-btn" data-count="5" onclick="selectCount(this)">5</button>
     <button class="qcount-btn selected" data-count="10" onclick="selectCount(this)">10</button>
@@ -489,7 +494,7 @@
     <button class="qcount-btn" data-count="20" onclick="selectCount(this)">20</button>
   </div>
 
-  <button class="start-btn" id="startBtn" onclick="startGame()" disabled>Select a Topic to Start 🚀</button>
+  <button class="start-btn" id="startBtn" onclick="startGame()" disabled>Tap a topic above first</button>
 </div>
 
 <!-- ════ GAME SCREEN ════ -->
@@ -856,7 +861,9 @@ function selectCat(el) {
   document.querySelectorAll('.cat-card').forEach(c => c.classList.remove('selected'));
   el.classList.add('selected');
   selectedCat = el.dataset.cat;
-  document.getElementById('startBtn').disabled = false;
+  var sb = document.getElementById('startBtn');
+  sb.disabled = false;
+  sb.textContent = '▶ Start ' + (el.querySelector('.cat-name') ? el.querySelector('.cat-name').textContent : '') + ' 🚀';
 }
 
 function selectDiff(el) {

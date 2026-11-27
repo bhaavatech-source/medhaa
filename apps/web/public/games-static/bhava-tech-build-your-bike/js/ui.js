@@ -325,6 +325,7 @@ export class UIManager {
   _finishBuild(bikeTypeId) {
     const result = this.engine.completeBuild();
     if (!result) return;
+    try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end((result && typeof result.score === 'number') ? result.score : undefined);}catch(e){}
     const build = this.engine.currentBuild;
     const usedParts = Object.keys(build.installed);
     const canvasWrap = document.getElementById("bike-canvas-wrap");

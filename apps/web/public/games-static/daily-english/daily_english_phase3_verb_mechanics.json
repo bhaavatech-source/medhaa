@@ -1,0 +1,1784 @@
+{
+  "phase": 3,
+  "level": "Level 3: Verb Mechanics & Agreement (Intermediate)",
+  "description": "Comprehensive grammar modules and 100 exercises covering Tenses, Modals, Active/Passive Voice, Subject-Verb Agreement, and Non-Finites based on Wren & Martin.",
+  "modules": [
+    {
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "module_name": "Tenses: Simple & Continuous (Present & Past)",
+      "book_reference": "Wren & Martin Book I, Chapters 24-25",
+      "level": "intermediate",
+      "target_age": "9-14",
+      "rules": [
+        {
+          "rule_name": "Simple Present for Habitual Actions & Universal Truths",
+          "explanation": "Use Simple Present for regular routines, universal scientific facts, and proverbs: 'The sun rises in the east', 'Water boils at 100°C'. Avoid present continuous for habits.",
+          "examples": [
+            "Correct: The earth revolves around the sun.",
+            "Incorrect: The earth is revolving around the sun."
+          ]
+        },
+        {
+          "rule_name": "Non-Continuous / Stative Verbs",
+          "explanation": "Verbs of perception, cognition, and emotion (see, hear, smell, know, understand, love, hate, want, believe, belong) are normally not used in continuous (-ing) tenses when describing states.",
+          "examples": [
+            "Correct: I understand this lesson.",
+            "Incorrect: I am understanding this lesson."
+          ]
+        },
+        {
+          "rule_name": "Simple Past vs Past Continuous",
+          "explanation": "Simple Past denotes a completed action at a specific time in the past ('He left yesterday'). Past Continuous describes an action in progress when another event interrupted it ('I was reading when the phone rang').",
+          "examples": [
+            "While she was cooking, she burned her hand.",
+            "He arrived ten minutes ago."
+          ]
+        }
+      ],
+      "game_tip": "Watch out for verbs like 'know', 'belong', and 'understand'—in grammar tests, putting them in '-ing' is almost always a trap!"
+    },
+    {
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "module_name": "Tenses: Perfect & Perfect Continuous Aspects",
+      "book_reference": "Wren & Martin Book I, Chapter 26",
+      "level": "intermediate",
+      "target_age": "9-14",
+      "rules": [
+        {
+          "rule_name": "Present Perfect vs Simple Past",
+          "explanation": "Never use the Present Perfect with adverbs of past time (yesterday, last week, ago, in 1990). Present Perfect connects a past action to the present moment.",
+          "examples": [
+            "Correct: I saw him yesterday. (Simple Past)",
+            "Incorrect: I have seen him yesterday.",
+            "Correct: I have lived here for five years. (Still living here)"
+          ]
+        },
+        {
+          "rule_name": "Since vs For",
+          "explanation": "'Since' denotes a specific starting point in time ('since morning', 'since Monday', 'since 2015'). 'For' denotes a duration or period of time ('for three hours', 'for two years'). Both are used with Perfect and Perfect Continuous tenses.",
+          "examples": [
+            "She has been studying since 8 AM.",
+            "They have been playing for two hours."
+          ]
+        },
+        {
+          "rule_name": "Past Perfect for the Earlier of Two Past Actions",
+          "explanation": "When two actions happened in the past, the earlier action takes the Past Perfect ('had + V3') and the subsequent action takes the Simple Past.",
+          "examples": [
+            "The train had already left before we reached the station.",
+            "When the doctor arrived, the patient had died."
+          ]
+        }
+      ],
+      "game_tip": "If a sentence mentions a finished past time word like 'yesterday' or 'in 2010', immediately cross off 'has' and 'have'!"
+    },
+    {
+      "module_id": "lvl3_mod3_future_forms",
+      "module_name": "Future Time Reference & Time Clauses",
+      "book_reference": "Wren & Martin Book I, Chapter 27",
+      "level": "intermediate",
+      "target_age": "9-14",
+      "rules": [
+        {
+          "rule_name": "Shall vs Will Nuances",
+          "explanation": "In traditional grammar, 'shall' is used with 1st person (I, We) for simple future, and 'will' with 2nd/3rd persons (You, He, She, They). To express determination, promise, or threat, the usage is reversed ('I will succeed!', 'You shall obey!').",
+          "examples": [
+            "I shall be twenty next birthday.",
+            "We will fight for our rights."
+          ]
+        },
+        {
+          "rule_name": "No 'Will' in Time and Conditional Clauses",
+          "explanation": "When an adverb clause of time or condition refers to the future, use the Simple Present tense instead of 'will' or 'shall'.",
+          "examples": [
+            "Correct: If it rains, we will cancel the match.",
+            "Incorrect: If it will rain, we will cancel the match.",
+            "Correct: I will call you when I reach home."
+          ]
+        }
+      ],
+      "game_tip": "After 'when', 'if', 'as soon as', and 'until', never put 'will'!"
+    },
+    {
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "module_name": "Modal Auxiliaries & Semi-Modals",
+      "book_reference": "Wren & Martin Book I, Chapter 32",
+      "level": "intermediate",
+      "target_age": "9-14",
+      "rules": [
+        {
+          "rule_name": "Can vs May (Ability vs Permission/Possibility)",
+          "explanation": "'Can' denotes physical or mental ability/capability ('I can swim'). 'May' denotes seeking or granting permission ('May I come in?') or factual possibility ('It may rain').",
+          "examples": [
+            "Can you solve this puzzle? (Ability)",
+            "May I borrow your ruler? (Polite permission)"
+          ]
+        },
+        {
+          "rule_name": "Must vs Should vs Ought To",
+          "explanation": "'Must' expresses strong obligation, legal necessity, or logical certainty ('You must wear a helmet'). 'Should' and 'ought to' express moral duty, advice, or advisability ('You should respect elders; ought to is followed by to').",
+          "examples": [
+            "We ought to respect our national flag.",
+            "You must not smoke here."
+          ]
+        },
+        {
+          "rule_name": "Used To vs Would",
+          "explanation": "'Used to' expresses discontinued past habits or past states ('I used to live in Delhi'). 'Would' expresses repeated past actions but cannot express past states.",
+          "examples": [
+            "He used to have long hair. (State - cannot use would)",
+            "Every summer, grandmother would tell us stories."
+          ]
+        }
+      ],
+      "game_tip": "'Ought' always needs 'to' with its verb ('ought to help'), while 'must' and 'should' take the bare infinitive ('must help')!"
+    },
+    {
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "module_name": "Active & Passive Voice: Rules & Transformations",
+      "book_reference": "Wren & Martin Book I, Chapter 22",
+      "level": "intermediate",
+      "target_age": "9-14",
+      "rules": [
+        {
+          "rule_name": "The Core Transformation Rule",
+          "explanation": "Active: Subject + Verb + Object. Passive: Object becomes Subject + appropriate form of 'be' + Past Participle (V3) + by + original Subject.",
+          "examples": [
+            "Active: The cat killed the mouse.",
+            "Passive: The mouse was killed by the cat.",
+            "Active: She is writing a letter.",
+            "Passive: A letter is being written by her."
+          ]
+        },
+        {
+          "rule_name": "Intransitive Verbs Cannot Form Passives",
+          "explanation": "Verbs without an object (sleep, arrive, die, sit, laugh, happen) cannot be converted into the passive voice.",
+          "examples": [
+            "The boy slept soundly. (Cannot be changed to passive)"
+          ]
+        },
+        {
+          "rule_name": "Imperative Sentences in Passive",
+          "explanation": "Commands and requests are converted to passive using 'Let + Object + be + V3' or 'You are requested / ordered to...'.",
+          "examples": [
+            "Active: Shut the door.",
+            "Passive: Let the door be shut.",
+            "Active: Please help me.",
+            "Passive: You are requested to help me."
+          ]
+        }
+      ],
+      "game_tip": "Every passive sentence MUST contain a form of 'be' (is, am, are, was, were, been, being) followed by the 3rd form of the verb (past participle)!"
+    },
+    {
+      "module_id": "lvl3_mod6_subject_verb_agreement_core",
+      "module_name": "Subject-Verb Agreement: Core Rules",
+      "book_reference": "Wren & Martin Book II, Chapter 17",
+      "level": "intermediate",
+      "target_age": "9-14",
+      "rules": [
+        {
+          "rule_name": "The Fundamental Rule",
+          "explanation": "A singular subject takes a singular verb; a plural subject takes a plural verb.",
+          "examples": [
+            "The dog barks. (Singular)",
+            "The dogs bark. (Plural)"
+          ]
+        },
+        {
+          "rule_name": "Two Singular Subjects Joined by 'And'",
+          "explanation": "Two or more singular subjects joined by 'and' usually take a plural verb. However, if they express a single collective idea or refer to the same person/thing, the verb is singular.",
+          "examples": [
+            "Gold and silver are precious metals. (Plural)",
+            "Bread and butter is wholesome food. (Single idea -> Singular)",
+            "Slow and steady wins the race. (Singular)",
+            "The collector and magistrate has arrived. (One person -> Singular)"
+          ]
+        },
+        {
+          "rule_name": "Intervening Phrases: As well as, Together with, With",
+          "explanation": "When a subject is joined with other nouns by 'as well as', 'with', 'together with', 'in addition to', 'accompanied by', the verb agrees ONLY with the first subject.",
+          "examples": [
+            "The captain, with all his crew, was lost. (Captain is singular)",
+            "Silver, as well as gold, is a precious metal."
+          ]
+        }
+      ],
+      "game_tip": "Ignore phrases between commas like 'as well as his friends' or 'along with her parents'—look only at the very first subject to choose the verb!"
+    },
+    {
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "module_name": "Subject-Verb Agreement: Tricky Correlatives & Indefinites",
+      "book_reference": "Wren & Martin Book II, Chapter 17",
+      "level": "intermediate",
+      "target_age": "9-14",
+      "rules": [
+        {
+          "rule_name": "Either...or / Neither...nor / Or (Rule of Proximity)",
+          "explanation": "When subjects connected by 'either...or' or 'neither...nor' differ in number or person, the verb agrees with the subject nearest to it.",
+          "examples": [
+            "Neither the teacher nor the students were present.",
+            "Neither the students nor the teacher was present.",
+            "Either he or I am mistaken."
+          ]
+        },
+        {
+          "rule_name": "Each, Everyone, Either, Neither Take Singular",
+          "explanation": "'Each', 'every', 'everyone', 'someone', 'nobody', 'either of', 'neither of' require a singular verb, even when followed by a plural prepositional phrase.",
+          "examples": [
+            "Each of these boys has passed the test.",
+            "Neither of the accusations is true."
+          ]
+        },
+        {
+          "rule_name": "Units of Distance, Weight, Time & Sums of Money",
+          "explanation": "Plural quantities representing a single unified amount, distance, duration, or sum take a singular verb.",
+          "examples": [
+            "Ten kilometres is a long walk.",
+            "Fifty thousand rupees was spent on the repairs.",
+            "Three years is a long time."
+          ]
+        }
+      ],
+      "game_tip": "Look out for 'Each of...' or 'Neither of...'! Even though the next word is plural ('boys', 'books'), the verb must be singular ('is', 'has')!"
+    },
+    {
+      "module_id": "lvl3_mod8_non_finites",
+      "module_name": "Non-Finite Verbs: Infinitives, Gerunds & Participles",
+      "book_reference": "Wren & Martin Book I, Chapters 28-30",
+      "level": "intermediate",
+      "target_age": "9-14",
+      "rules": [
+        {
+          "rule_name": "Infinitives: Bare vs To-Infinitive",
+          "explanation": "The infinitive is the base verb form. Verbs like bid, let, make, hear, see, and modal auxiliaries take the 'bare infinitive' (without 'to').",
+          "examples": [
+            "I made him run. (Not: to run)",
+            "Let him go. (Not: to go)",
+            "She wants to learn French."
+          ]
+        },
+        {
+          "rule_name": "Gerund vs Present Participle",
+          "explanation": "Both end in '-ing'. A Gerund functions as a verbal noun ('Swimming is good exercise'). A Participle functions as a verbal adjective ('I saw a running boy').",
+          "examples": [
+            "Hunting tigers is dangerous. (Gerund - noun)",
+            "Look at the smiling baby. (Participle - adjective)"
+          ]
+        },
+        {
+          "rule_name": "Possessive Case Before a Gerund",
+          "explanation": "A noun or pronoun modifying a gerund should be in the possessive case in formal English.",
+          "examples": [
+            "Correct: I was surprised at his coming so late.",
+            "Informal/Incorrect: I was surprised at him coming so late."
+          ]
+        }
+      ],
+      "game_tip": "After 'let' and 'make', drop the word 'to' completely: 'Make him laugh', never 'Make him to laugh'!"
+    }
+  ],
+  "exercises_count": 100,
+  "exercises": [
+    {
+      "id": 201,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence to describe a universal scientific truth:",
+      "options": [
+        "The sun is rising in the east.",
+        "The sun rises in the east.",
+        "The sun will rise in the east.",
+        "The sun has risen in the east."
+      ],
+      "correct_answer": "The sun rises in the east.",
+      "explanation": "Universal truths, permanent facts, and regular habits are expressed in the Simple Present tense.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 202,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "error_correction",
+      "question": "Find the error: 'I am knowing the answer to this difficult question.'",
+      "options": [
+        "I know the answer",
+        "I am know the answer",
+        "I have know the answer",
+        "I was knowing the answer"
+      ],
+      "correct_answer": "I know the answer",
+      "explanation": "'Know' is a stative verb of cognition and is not used in the continuous (-ing) form.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 203,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "fill_in_the_blank",
+      "question": "Water ________ at 100 degrees Celsius.",
+      "options": [
+        "is boiling",
+        "boils",
+        "was boiling",
+        "boiled"
+      ],
+      "correct_answer": "boils",
+      "explanation": "Scientific laws and general facts require the Simple Present tense.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 204,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "multiple_choice",
+      "question": "Which of these sentences is grammatically correct?",
+      "options": [
+        "This house is belonging to my uncle.",
+        "This house belongs to my uncle.",
+        "This house has belonged to my uncle right now.",
+        "This house was belonging to my uncle."
+      ],
+      "correct_answer": "This house belongs to my uncle.",
+      "explanation": "'Belong' indicates possession and cannot be used in continuous tenses.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 205,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "fill_in_the_blank",
+      "question": "While she ________ in the garden, a bee stung her.",
+      "options": [
+        "worked",
+        "was working",
+        "has worked",
+        "is working"
+      ],
+      "correct_answer": "was working",
+      "explanation": "The past continuous is used for an ongoing background action that was interrupted by a single past event.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 206,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "multiple_choice",
+      "question": "Complete the sentence: 'Listen! Someone ________ at the door.'",
+      "options": [
+        "knocks",
+        "is knocking",
+        "knocked",
+        "has been knocked"
+      ],
+      "correct_answer": "is knocking",
+      "explanation": "'Listen!' signals an action happening right at this moment of speaking, requiring the Present Continuous.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 207,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "error_correction",
+      "question": "Identify the incorrect part: 'He is having a large collection of rare stamps.'",
+      "options": [
+        "He is having",
+        "a large collection",
+        "of rare stamps",
+        "No error"
+      ],
+      "correct_answer": "He is having",
+      "explanation": "When 'have' means possession, it cannot be used in the continuous form. It should be 'He has'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 208,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "fill_in_the_blank",
+      "question": "They ________ dinner when the power went out.",
+      "options": [
+        "had",
+        "were having",
+        "have had",
+        "are having"
+      ],
+      "correct_answer": "were having",
+      "explanation": "Past continuous ('were having') describes the activity in progress when the outage occurred.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 209,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "multiple_choice",
+      "question": "Which verb cannot be used in the present continuous tense in standard grammar?",
+      "options": [
+        "Run",
+        "Play",
+        "Believe",
+        "Write"
+      ],
+      "correct_answer": "Believe",
+      "explanation": "'Believe' is a stative verb representing mental belief; you say 'I believe', never 'I am believing'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 210,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "fill_in_the_blank",
+      "question": "My father ________ a newspaper every morning.",
+      "options": [
+        "is reading",
+        "reads",
+        "readed",
+        "has read"
+      ],
+      "correct_answer": "reads",
+      "explanation": "Habitual or daily routines take the Simple Present tense.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 211,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "error_correction",
+      "question": "Correct the sentence: 'Are you smelling something burning?'",
+      "options": [
+        "Do you smell something burning?",
+        "Have you smelling something burning?",
+        "Did you smelt something burning?",
+        "Are you smell something burning?"
+      ],
+      "correct_answer": "Do you smell something burning?",
+      "explanation": "Verbs of sensory perception (smell, hear, see) take the simple aspect, not continuous.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 212,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "sentence_unscramble",
+      "question": "Reorder into a correct past sentence: [when / arrived / we / were / watching / TV / he]",
+      "options": [
+        "We were watching TV when he arrived.",
+        "When he arrived TV were watching we.",
+        "We arrived when he were watching TV.",
+        "TV watching were we when he arrived."
+      ],
+      "correct_answer": "We were watching TV when he arrived.",
+      "explanation": "Ongoing action in past continuous + conjunction 'when' + past simple interrupting event.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 213,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "fill_in_the_blank",
+      "question": "Columbus ________ America more than five hundred years ago.",
+      "options": [
+        "discovered",
+        "has discovered",
+        "had discovered",
+        "was discovering"
+      ],
+      "correct_answer": "discovered",
+      "explanation": "A definite historical point in the past ('five hundred years ago') requires the Simple Past tense.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 214,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "multiple_choice",
+      "question": "Choose the sentence that describes a temporary present activity:",
+      "options": [
+        "I live in Mumbai.",
+        "I am staying with my cousin this week.",
+        "Water freezes at 0°C.",
+        "Cows eat grass."
+      ],
+      "correct_answer": "I am staying with my cousin this week.",
+      "explanation": "Present continuous is used for temporary situations taking place around the current period.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 215,
+      "module_id": "lvl3_mod1_tenses_present_past",
+      "type": "multiple_choice",
+      "question": "Which tense is used in proverbs like 'A stitch in time saves nine'?",
+      "options": [
+        "Simple Present",
+        "Present Continuous",
+        "Present Perfect",
+        "Simple Future"
+      ],
+      "correct_answer": "Simple Present",
+      "explanation": "Proverbs express general life truths and always take the Simple Present tense.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 216,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "multiple_choice",
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "I have received his letter yesterday.",
+        "I received his letter yesterday.",
+        "I had received his letter yesterday.",
+        "I have been receiving his letter yesterday."
+      ],
+      "correct_answer": "I received his letter yesterday.",
+      "explanation": "The present perfect can never be used with adverbs of past time like 'yesterday'; use Simple Past.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 217,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "fill_in_the_blank",
+      "question": "Rohan has been working on this project ________ three hours.",
+      "options": [
+        "since",
+        "for",
+        "from",
+        "in"
+      ],
+      "correct_answer": "for",
+      "explanation": "'For' is used for a duration or period of time ('three hours').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 218,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "fill_in_the_blank",
+      "question": "We have lived in this city ________ 2018.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ],
+      "correct_answer": "since",
+      "explanation": "'Since' denotes a specific starting point in time ('2018').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 219,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "multiple_choice",
+      "question": "Complete the classic sequence: 'The train ________ before we reached the platform.'",
+      "options": [
+        "left",
+        "had left",
+        "has left",
+        "was leaving"
+      ],
+      "correct_answer": "had left",
+      "explanation": "When two past actions occur, the earlier completed action takes the Past Perfect ('had left').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 220,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "error_correction",
+      "question": "Find the error: 'She is living in London since her childhood.'",
+      "options": [
+        "She has been living in London",
+        "She was living in London",
+        "She lived in London",
+        "She had living in London"
+      ],
+      "correct_answer": "She has been living in London",
+      "explanation": "An action that began in the past and continues into the present requires the Present Perfect Continuous.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 221,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "fill_in_the_blank",
+      "question": "By the time the doctor arrived, the patient ________.",
+      "options": [
+        "died",
+        "had died",
+        "has died",
+        "was dying"
+      ],
+      "correct_answer": "had died",
+      "explanation": "The patient's death occurred prior to the doctor's arrival, requiring the Past Perfect.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 222,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "multiple_choice",
+      "question": "Which sentence indicates an action that was just completed moments ago?",
+      "options": [
+        "I had eaten lunch.",
+        "I have just eaten lunch.",
+        "I ate lunch an hour ago.",
+        "I will eat lunch."
+      ],
+      "correct_answer": "I have just eaten lunch.",
+      "explanation": "Present Perfect with 'just' expresses immediate, fresh completion.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 223,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "error_correction",
+      "question": "Correct the error: 'He has passed the matriculation examination in 2020.'",
+      "options": [
+        "He passed the matriculation examination in 2020.",
+        "He had pass the matriculation examination in 2020.",
+        "He is passing the matriculation examination in 2020.",
+        "He was passed the matriculation examination in 2020."
+      ],
+      "correct_answer": "He passed the matriculation examination in 2020.",
+      "explanation": "Definite past time markers ('in 2020') take Simple Past, never Present Perfect.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 224,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "fill_in_the_blank",
+      "question": "It ________ continuously since 6 o'clock this morning.",
+      "options": [
+        "rains",
+        "is raining",
+        "has been raining",
+        "rained"
+      ],
+      "correct_answer": "has been raining",
+      "explanation": "'Since 6 o'clock' indicates an ongoing duration starting from the past, requiring Present Perfect Continuous.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 225,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "multiple_choice",
+      "question": "What is the past participle form of the verb 'shake'?",
+      "options": [
+        "Shaked",
+        "Shook",
+        "Shaken",
+        "Shaking"
+      ],
+      "correct_answer": "Shaken",
+      "explanation": "Shake (V1) -> Shook (V2) -> Shaken (V3, past participle).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 226,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "multiple_choice",
+      "question": "What is the past participle of 'choose'?",
+      "options": [
+        "Chose",
+        "Chosen",
+        "Choosed",
+        "Choosing"
+      ],
+      "correct_answer": "Chosen",
+      "explanation": "Choose (V1) -> Chose (V2) -> Chosen (V3).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 227,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "fill_in_the_blank",
+      "question": "I ________ him for over ten years; he is a trustworthy person.",
+      "options": [
+        "know",
+        "am knowing",
+        "have known",
+        "had known"
+      ],
+      "correct_answer": "have known",
+      "explanation": "'For over ten years' requires Present Perfect; since 'know' cannot take -ing, use 'have known'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 228,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "sentence_unscramble",
+      "question": "Reorder into a correct present perfect sentence: [never / visited / Paris / have / I / before]",
+      "options": [
+        "I have never visited Paris before.",
+        "Never have I Paris visited before.",
+        "I never visited Paris have before.",
+        "Visited I have never Paris before."
+      ],
+      "correct_answer": "I have never visited Paris before.",
+      "explanation": "Subject + auxiliary 'have' + adverb 'never' + past participle 'visited' + object + complement.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 229,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "multiple_choice",
+      "question": "Complete the sentence: 'By next December, we ________ our degree.'",
+      "options": [
+        "will complete",
+        "will have completed",
+        "completed",
+        "have completed"
+      ],
+      "correct_answer": "will have completed",
+      "explanation": "Future Perfect ('will have completed') denotes an action that will be completed by a specific future point.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 230,
+      "module_id": "lvl3_mod2_perfect_tenses",
+      "type": "error_correction",
+      "question": "Spot the error: 'When I reached home, my mother has already prepared dinner.'",
+      "options": [
+        "my mother had already prepared",
+        "my mother prepared already",
+        "my mother was already preparing",
+        "my mother has already prepare"
+      ],
+      "correct_answer": "my mother had already prepared",
+      "explanation": "In a past narrative, the earlier event takes the Past Perfect ('had already prepared').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 231,
+      "module_id": "lvl3_mod3_future_forms",
+      "type": "fill_in_the_blank",
+      "question": "If you ________ hard, you will pass the examination.",
+      "options": [
+        "work",
+        "will work",
+        "worked",
+        "would work"
+      ],
+      "correct_answer": "work",
+      "explanation": "In conditional and time clauses referring to the future, use the Simple Present, not 'will'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 232,
+      "module_id": "lvl3_mod3_future_forms",
+      "type": "error_correction",
+      "question": "Correct the mistake: 'I will phone you when I will arrive at the hotel.'",
+      "options": [
+        "when I arrive at the hotel",
+        "when I arrived at the hotel",
+        "when I will be arrive at the hotel",
+        "when I am arriving at the hotel"
+      ],
+      "correct_answer": "when I arrive at the hotel",
+      "explanation": "Time clauses introduced by 'when' take the Simple Present tense for future events.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 233,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "fill_in_the_blank",
+      "question": "You ________ not walk on the grass; it is strictly forbidden.",
+      "options": [
+        "must",
+        "may",
+        "might",
+        "can"
+      ],
+      "correct_answer": "must",
+      "explanation": "'Must not' expresses strong prohibition or rule enforcement.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 234,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "multiple_choice",
+      "question": "Which modal auxiliary best expresses polite permission?",
+      "options": [
+        "May I leave early today?",
+        "Must I leave early today?",
+        "Will I leave early today?",
+        "Ought I leave early today?"
+      ],
+      "correct_answer": "May I leave early today?",
+      "explanation": "'May' is the formal and polite modal for requesting and granting permission.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 235,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "fill_in_the_blank",
+      "question": "We ________ to respect our elders and teachers.",
+      "options": [
+        "ought",
+        "should",
+        "must",
+        "can"
+      ],
+      "correct_answer": "ought",
+      "explanation": "'Ought' is followed by the particle 'to' to denote moral duty.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 236,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "multiple_choice",
+      "question": "Choose the sentence that correctly expresses past habitual action that no longer exists:",
+      "options": [
+        "He used to smoke, but he has quit.",
+        "He would smoke, but he has quit.",
+        "He had smoked, but he has quit.",
+        "He was smoking, but he has quit."
+      ],
+      "correct_answer": "He used to smoke, but he has quit.",
+      "explanation": "'Used to' expresses a discontinued past habit or state.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 237,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "fill_in_the_blank",
+      "question": "Take an umbrella with you; it ________ rain later this evening.",
+      "options": [
+        "might",
+        "must",
+        "shall",
+        "ought"
+      ],
+      "correct_answer": "might",
+      "explanation": "'Might' or 'may' indicates a possibility.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 238,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "error_correction",
+      "question": "Identify the incorrect usage: 'He said he can lift that 50 kg weight yesterday.'",
+      "options": [
+        "could lift",
+        "can lifted",
+        "might lift",
+        "must lift"
+      ],
+      "correct_answer": "could lift",
+      "explanation": "Past ability requires 'could', not 'can'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 239,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "fill_in_the_blank",
+      "question": "You ________ not worry; everything has been taken care of.",
+      "options": [
+        "need",
+        "dare",
+        "ought",
+        "must"
+      ],
+      "correct_answer": "need",
+      "explanation": "'Need not' indicates absence of necessity.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 240,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "multiple_choice",
+      "question": "Complete the warning: 'Walk carefully lest you ________ stumble.'",
+      "options": [
+        "should",
+        "would",
+        "may",
+        "will"
+      ],
+      "correct_answer": "should",
+      "explanation": "In classical grammar, the conjunction 'lest' is always followed by 'should'.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 241,
+      "module_id": "lvl3_mod3_future_forms",
+      "type": "fill_in_the_blank",
+      "question": "Wait here until I ________ back.",
+      "options": [
+        "come",
+        "will come",
+        "shall come",
+        "came"
+      ],
+      "correct_answer": "come",
+      "explanation": "Clauses introduced by 'until' take the Simple Present tense when referring to future time.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 242,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "multiple_choice",
+      "question": "Which modal expresses logical deduction or certainty?",
+      "options": [
+        "He has been running for an hour; he must be exhausted.",
+        "He has been running for an hour; he might be exhausted.",
+        "He has been running for an hour; he can be exhausted.",
+        "He has been running for an hour; he shall be exhausted."
+      ],
+      "correct_answer": "He has been running for an hour; he must be exhausted.",
+      "explanation": "'Must' is used to state a strong logical deduction.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 243,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "fill_in_the_blank",
+      "question": "How ________ you speak to your teacher in that disrespectful tone?",
+      "options": [
+        "dare",
+        "need",
+        "might",
+        "shall"
+      ],
+      "correct_answer": "dare",
+      "explanation": "'Dare' means having the boldness or audacity to do something.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 244,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "multiple_choice",
+      "question": "Choose the correct advice modal: 'You look tired. You ________ take a short nap.'",
+      "options": [
+        "should",
+        "shall",
+        "dare",
+        "ought"
+      ],
+      "correct_answer": "should",
+      "explanation": "'Should' gives friendly advice or recommendation.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 245,
+      "module_id": "lvl3_mod4_modals_auxiliaries",
+      "type": "error_correction",
+      "question": "Correct the error: 'We ought help the flood victims.'",
+      "options": [
+        "We ought to help",
+        "We ought helping",
+        "We ought to helped",
+        "We ought have help"
+      ],
+      "correct_answer": "We ought to help",
+      "explanation": "'Ought' must always be followed by 'to' before the base verb.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 246,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Convert to Passive Voice: 'The mason is building the wall.'",
+      "options": [
+        "The wall was built by the mason.",
+        "The wall is being built by the mason.",
+        "The wall has been built by the mason.",
+        "The wall is built by the mason."
+      ],
+      "correct_answer": "The wall is being built by the mason.",
+      "explanation": "Present continuous active (is building) -> Present continuous passive (is being built).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 247,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Convert to Passive Voice: 'Who wrote the Ramayana?'",
+      "options": [
+        "By whom was the Ramayana written?",
+        "Who was written by the Ramayana?",
+        "By whom the Ramayana wrote?",
+        "By whom had the Ramayana been written?"
+      ],
+      "correct_answer": "By whom was the Ramayana written?",
+      "explanation": "'Who' transforms into 'By whom', followed by inverted auxiliary 'was' + subject + past participle 'written'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 248,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Change to Passive Voice: 'Post this letter immediately.'",
+      "options": [
+        "Let this letter be posted immediately.",
+        "This letter is posted immediately.",
+        "You post this letter immediately.",
+        "Let post this letter immediately."
+      ],
+      "correct_answer": "Let this letter be posted immediately.",
+      "explanation": "Imperative commands convert to: 'Let + object + be + past participle'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 249,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Convert to Active Voice: 'The bell was rung by the peon.'",
+      "options": [
+        "The peon rang the bell.",
+        "The peon rings the bell.",
+        "The peon was ringing the bell.",
+        "The peon has rung the bell."
+      ],
+      "correct_answer": "The peon rang the bell.",
+      "explanation": "Simple past passive ('was rung') reverts to simple past active ('rang').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 250,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Convert to Passive: 'Someone has stolen my pen.'",
+      "options": [
+        "My pen has been stolen.",
+        "My pen had been stolen.",
+        "My pen was stolen by someone.",
+        "My pen is stolen."
+      ],
+      "correct_answer": "My pen has been stolen.",
+      "explanation": "Present perfect active ('has stolen') becomes 'has been stolen'; vague agents like 'by someone' are conventionally omitted.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 251,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Why can the sentence 'The baby slept soundly' NOT be changed to passive voice?",
+      "options": [
+        "Because 'slept' is an intransitive verb with no direct object.",
+        "Because the subject is a baby.",
+        "Because 'soundly' is an adverb.",
+        "Because it is in the past tense."
+      ],
+      "correct_answer": "Because 'slept' is an intransitive verb with no direct object.",
+      "explanation": "Only transitive verbs taking an object can be transformed into the passive voice.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 252,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Convert to Passive: 'They laughed at him.'",
+      "options": [
+        "He was laughed at by them.",
+        "He was laughed by them.",
+        "He was being laughed by them.",
+        "He had been laughed at by them."
+      ],
+      "correct_answer": "He was laughed at by them.",
+      "explanation": "Prepositional verbs retain their prepositions in passive voice ('was laughed at').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 253,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Change to Passive: 'The chef prepared a wonderful meal.'",
+      "options": [
+        "A wonderful meal was prepared by the chef.",
+        "A wonderful meal had been prepared by the chef.",
+        "A wonderful meal is prepared by the chef.",
+        "A wonderful meal was being prepared by the chef."
+      ],
+      "correct_answer": "A wonderful meal was prepared by the chef.",
+      "explanation": "Simple past active ('prepared') -> Simple past passive ('was prepared').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 254,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Convert to Passive Voice: 'Do not pluck the flowers.'",
+      "options": [
+        "Let the flowers not be plucked.",
+        "Flowers are not plucked.",
+        "Let not pluck the flowers.",
+        "You should not be plucked flowers."
+      ],
+      "correct_answer": "Let the flowers not be plucked.",
+      "explanation": "Negative imperative passive: 'Let + object + not + be + past participle'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 255,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Convert to Passive: 'The doctor examined the patient.'",
+      "options": [
+        "The patient was examined by the doctor.",
+        "The patient is examined by the doctor.",
+        "The patient had been examined by the doctor.",
+        "The patient was being examined by the doctor."
+      ],
+      "correct_answer": "The patient was examined by the doctor.",
+      "explanation": "Subject and object swap places, verb becomes 'was examined'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 256,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "fill_in_the_blank",
+      "question": "Complete the passive sentence: 'America ________ by Christopher Columbus in 1492.'",
+      "options": [
+        "was discovered",
+        "is discovered",
+        "has been discovered",
+        "had discovered"
+      ],
+      "correct_answer": "was discovered",
+      "explanation": "Simple past event in passive voice requires 'was/were + past participle'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 257,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Convert to Passive: 'She gave me a silver watch.'",
+      "options": [
+        "I was given a silver watch by her.",
+        "A silver watch was gave to me by her.",
+        "I am given a silver watch by her.",
+        "A silver watch had been given by her."
+      ],
+      "correct_answer": "I was given a silver watch by her.",
+      "explanation": "With two objects (me, silver watch), the indirect object 'I' is the preferred passive subject.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 258,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "error_correction",
+      "question": "Find the error: 'The work was completed with him on time.'",
+      "options": [
+        "The work was completed by him on time.",
+        "The work is completed with him on time.",
+        "The work had completed by him on time.",
+        "The work completed by him on time."
+      ],
+      "correct_answer": "The work was completed by him on time.",
+      "explanation": "The human agent performing the action in passive voice is introduced by 'by', not 'with'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 259,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Convert to Active: 'The thief was arrested by the police.'",
+      "options": [
+        "The police arrested the thief.",
+        "The police was arresting the thief.",
+        "The police has arrested the thief.",
+        "The police had arrested the thief."
+      ],
+      "correct_answer": "The police arrested the thief.",
+      "explanation": "Straightforward reversal from simple past passive to simple past active.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 260,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Change to Passive: 'We must respect our teachers.'",
+      "options": [
+        "Our teachers must be respected by us.",
+        "Our teachers should be respected.",
+        "Our teachers must respected.",
+        "Our teachers are respected by us."
+      ],
+      "correct_answer": "Our teachers must be respected by us.",
+      "explanation": "Modal passive: 'modal + be + past participle' ('must be respected').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 261,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Convert to Passive: 'Open your books at page 50.'",
+      "options": [
+        "Let your books be opened at page 50.",
+        "You are open your books at page 50.",
+        "Your books may open at page 50.",
+        "Let open your books at page 50."
+      ],
+      "correct_answer": "Let your books be opened at page 50.",
+      "explanation": "Imperative passive formula: 'Let + object + be + past participle'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 262,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "sentence_unscramble",
+      "question": "Arrange into a correct passive sentence: [was / by / the / broken / window / boys / the]",
+      "options": [
+        "The window was broken by the boys.",
+        "The boys was broken by the window.",
+        "By the boys was broken the window.",
+        "The window broken was by the boys."
+      ],
+      "correct_answer": "The window was broken by the boys.",
+      "explanation": "Subject ('The window') + auxiliary ('was') + past participle ('broken') + agent phrase ('by the boys').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 263,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Change to Passive: 'They will build a new bridge across the river.'",
+      "options": [
+        "A new bridge will be built across the river.",
+        "A new bridge will built across the river.",
+        "A new bridge shall be build across the river.",
+        "A new bridge is built across the river."
+      ],
+      "correct_answer": "A new bridge will be built across the river.",
+      "explanation": "Future simple active ('will build') -> Future simple passive ('will be built').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 264,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Convert to Passive: 'Please grant me leave for three days.'",
+      "options": [
+        "You are requested to grant me leave for three days.",
+        "Let leave be granted to me for three days.",
+        "Leave is requested by me for three days.",
+        "You are ordered to grant me leave for three days."
+      ],
+      "correct_answer": "You are requested to grant me leave for three days.",
+      "explanation": "Sentences with 'Please' convert to 'You are requested to + verb'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 265,
+      "module_id": "lvl3_mod5_active_passive_basics",
+      "type": "multiple_choice",
+      "question": "Which of these active sentences cannot be made passive?",
+      "options": [
+        "Birds fly in the sky.",
+        "The hunter shot the tiger.",
+        "She sang a sweet song.",
+        "The boy kicked the football."
+      ],
+      "correct_answer": "Birds fly in the sky.",
+      "explanation": "'Fly' is intransitive here ('in the sky' is an adverbial prepositional phrase, not an object).",
+      "difficulty": "medium"
+    },
+    {
+      "id": 266,
+      "module_id": "lvl3_mod6_subject_verb_agreement_core",
+      "type": "fill_in_the_blank",
+      "question": "Bread and butter ________ wholesome food.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "correct_answer": "is",
+      "explanation": "When two singular nouns together express a single combined dish or collective idea, the verb is singular.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 267,
+      "module_id": "lvl3_mod6_subject_verb_agreement_core",
+      "type": "fill_in_the_blank",
+      "question": "Slow and steady ________ the race.",
+      "options": [
+        "wins",
+        "win",
+        "winning",
+        "have won"
+      ],
+      "correct_answer": "wins",
+      "explanation": "'Slow and steady' functions as a compound unit expressing one singular philosophy.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 268,
+      "module_id": "lvl3_mod6_subject_verb_agreement_core",
+      "type": "fill_in_the_blank",
+      "question": "The captain, as well as the players, ________ honoured at the ceremony.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "have been"
+      ],
+      "correct_answer": "was",
+      "explanation": "When connected by 'as well as', the verb agrees only with the primary first subject ('The captain').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 269,
+      "module_id": "lvl3_mod6_subject_verb_agreement_core",
+      "type": "fill_in_the_blank",
+      "question": "Gold and silver ________ precious metals.",
+      "options": [
+        "are",
+        "is",
+        "was",
+        "has been"
+      ],
+      "correct_answer": "are",
+      "explanation": "Two distinct substances joined by 'and' require a plural verb.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 270,
+      "module_id": "lvl3_mod6_subject_verb_agreement_core",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence regarding titles/officials:",
+      "options": [
+        "The collector and magistrate has arrived.",
+        "The collector and magistrate have arrived.",
+        "The collector and the magistrate has arrived.",
+        "The collector and magistrate are arrived."
+      ],
+      "correct_answer": "The collector and magistrate has arrived.",
+      "explanation": "Because the article 'the' is used only before the first noun, both titles refer to one single individual.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 271,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "fill_in_the_blank",
+      "question": "Neither of the two candidates ________ eligible for the scholarship.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "correct_answer": "is",
+      "explanation": "'Neither of' takes a singular verb.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 272,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "fill_in_the_blank",
+      "question": "Neither the teacher nor the students ________ present in the auditorium.",
+      "options": [
+        "were",
+        "was",
+        "is",
+        "has been"
+      ],
+      "correct_answer": "were",
+      "explanation": "In 'neither...nor', the verb agrees with the closer subject ('the students' -> plural 'were').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 273,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "fill_in_the_blank",
+      "question": "Neither the students nor the teacher ________ present in the auditorium.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "have been"
+      ],
+      "correct_answer": "was",
+      "explanation": "Under the proximity rule, the closer subject is singular ('the teacher'), requiring 'was'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 274,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "fill_in_the_blank",
+      "question": "Ten thousand rupees ________ a reasonable price for this bicycle.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "correct_answer": "is",
+      "explanation": "A specific sum of money considered as a single price takes a singular verb.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 275,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "fill_in_the_blank",
+      "question": "Five miles ________ not a long distance for a trained marathon runner.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "correct_answer": "is",
+      "explanation": "Units of measurement expressing a single total distance take a singular verb.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 276,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "fill_in_the_blank",
+      "question": "Each of the participants ________ given a participation certificate.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "have been"
+      ],
+      "correct_answer": "was",
+      "explanation": "'Each of' is grammatically singular and requires a singular verb.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 277,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "error_correction",
+      "question": "Find the grammatical mistake: 'Every man and woman were given a warm welcome.'",
+      "options": [
+        "was given a warm welcome",
+        "are given a warm welcome",
+        "have been given a warm welcome",
+        "had give a warm welcome"
+      ],
+      "correct_answer": "was given a warm welcome",
+      "explanation": "Nouns qualified by 'every' take a singular verb, even when connected by 'and'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 278,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "fill_in_the_blank",
+      "question": "Either he or I ________ mistaken.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "were"
+      ],
+      "correct_answer": "am",
+      "explanation": "When subjects differ in person, the verb agrees with the nearer subject ('I am').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 279,
+      "module_id": "lvl3_mod6_subject_verb_agreement_core",
+      "type": "fill_in_the_blank",
+      "question": "The quality of these mangoes ________ not good.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "correct_answer": "is",
+      "explanation": "The true subject is the singular noun 'quality', not the plural noun 'mangoes' (Error of Proximity).",
+      "difficulty": "medium"
+    },
+    {
+      "id": 280,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "fill_in_the_blank",
+      "question": "Gulliver's Travels ________ written by Jonathan Swift.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "have been"
+      ],
+      "correct_answer": "was",
+      "explanation": "The title of a book is singular even if its name ends in an 's'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 281,
+      "module_id": "lvl3_mod6_subject_verb_agreement_core",
+      "type": "fill_in_the_blank",
+      "question": "The minister, accompanied by his secretaries, ________ the affected areas.",
+      "options": [
+        "visited",
+        "were visiting",
+        "have visited",
+        "are visiting"
+      ],
+      "correct_answer": "visited",
+      "explanation": "'Accompanied by' phrases do not affect the singular subject 'minister'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 282,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "fill_in_the_blank",
+      "question": "Mathematics ________ an interesting subject when taught with logic.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "correct_answer": "is",
+      "explanation": "'Mathematics' is plural in form but singular in meaning.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 283,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "fill_in_the_blank",
+      "question": "A great deal of time and patience ________ required for this task.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "correct_answer": "is",
+      "explanation": "'A great deal of' expresses an uncountable quantity and takes a singular verb.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 284,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence:",
+      "options": [
+        "One of my friends has gone to Canada.",
+        "One of my friends have gone to Canada.",
+        "One of my friend has gone to Canada.",
+        "One of my friend have gone to Canada."
+      ],
+      "correct_answer": "One of my friends has gone to Canada.",
+      "explanation": "'One of + plural noun' takes a singular verb ('has gone').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 285,
+      "module_id": "lvl3_mod7_subject_verb_agreement_advanced",
+      "type": "fill_in_the_blank",
+      "question": "More than one boy ________ punished for breaking the window.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "have been"
+      ],
+      "correct_answer": "was",
+      "explanation": "The idiom 'More than one + singular noun' takes a singular verb in standard grammar.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 286,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "fill_in_the_blank",
+      "question": "I saw him ________ the road safely.",
+      "options": [
+        "cross",
+        "to cross",
+        "crossed",
+        "was cross"
+      ],
+      "correct_answer": "cross",
+      "explanation": "Verbs of perception (see, hear, notice) take the bare infinitive (cross) without 'to'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 287,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "error_correction",
+      "question": "Correct the error: 'The teacher made us to write the essay twice.'",
+      "options": [
+        "made us write",
+        "made us wrote",
+        "made us writing",
+        "made us to wrote"
+      ],
+      "correct_answer": "made us write",
+      "explanation": "'Make' in active voice takes a bare infinitive ('write', not 'to write').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 288,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "multiple_choice",
+      "question": "In the sentence 'Walking is good for health', what grammatical role does 'Walking' play?",
+      "options": [
+        "A Gerund (acting as a noun)",
+        "A Present Participle (acting as an adjective)",
+        "A finite verb",
+        "An infinitive"
+      ],
+      "correct_answer": "A Gerund (acting as a noun)",
+      "explanation": "'Walking' ends in -ing and acts as the subject noun of the sentence, making it a Gerund.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 289,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "multiple_choice",
+      "question": "In 'I saw a barking dog', what is the word 'barking'?",
+      "options": [
+        "A Present Participle (verbal adjective)",
+        "A Gerund (verbal noun)",
+        "An adverb",
+        "A finite verb"
+      ],
+      "correct_answer": "A Present Participle (verbal adjective)",
+      "explanation": "'Barking' modifies the noun 'dog' as an adjective, so it is a Present Participle.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 290,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "error_correction",
+      "question": "Choose the formally correct construction: 'I objected to ________ coming late.'",
+      "options": [
+        "his",
+        "him",
+        "he",
+        "himself"
+      ],
+      "correct_answer": "his",
+      "explanation": "A gerund ('coming') is traditionally preceded by a possessive pronoun ('his').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 291,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "fill_in_the_blank",
+      "question": "Let him ________ whatever he desires.",
+      "options": [
+        "do",
+        "to do",
+        "doing",
+        "did"
+      ],
+      "correct_answer": "do",
+      "explanation": "'Let' takes an object followed by a bare infinitive without 'to'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 292,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "multiple_choice",
+      "question": "Which sentence contains a 'split infinitive' (which is avoided in classical grammar)?",
+      "options": [
+        "He tried to quickly finish the test.",
+        "He tried to finish the test quickly.",
+        "He quickly tried to finish the test.",
+        "He tried finishing the test quickly."
+      ],
+      "correct_answer": "He tried to quickly finish the test.",
+      "explanation": "Placing the adverb 'quickly' between 'to' and 'finish' splits the infinitive.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 293,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "fill_in_the_blank",
+      "question": "Hearing the loud noise, the child ________.",
+      "options": [
+        "woke up",
+        "to wake up",
+        "waking up",
+        "has wake up"
+      ],
+      "correct_answer": "woke up",
+      "explanation": "'Hearing the loud noise' is a participle phrase; the main clause requires a finite verb 'woke up'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 294,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "error_correction",
+      "question": "Find the misrelated participle: 'Walking along the road, a brick fell on my head.'",
+      "options": [
+        "While I was walking along the road, a brick fell on my head.",
+        "Walking along the road, my head was hit by a brick.",
+        "A brick fell on my head, walking along the road.",
+        "While walking, a brick fell on my head."
+      ],
+      "correct_answer": "While I was walking along the road, a brick fell on my head.",
+      "explanation": "The original makes it sound as if the brick was walking along the road (dangling participle).",
+      "difficulty": "hard"
+    },
+    {
+      "id": 295,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "fill_in_the_blank",
+      "question": "She is looking forward to ________ you again soon.",
+      "options": [
+        "seeing",
+        "see",
+        "saw",
+        "be seen"
+      ],
+      "correct_answer": "seeing",
+      "explanation": "In 'look forward to', 'to' is a preposition, so it must be followed by a gerund ('seeing').",
+      "difficulty": "hard"
+    },
+    {
+      "id": 296,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "fill_in_the_blank",
+      "question": "He was accused of ________ government secrets.",
+      "options": [
+        "selling",
+        "to sell",
+        "sold",
+        "sell"
+      ],
+      "correct_answer": "selling",
+      "explanation": "Prepositions (except the 'to' of an infinitive) are followed by gerunds (-ing form).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 297,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "multiple_choice",
+      "question": "Which sentence correctly uses the bare infinitive?",
+      "options": [
+        "She helped me solve the puzzle.",
+        "She helped me for solving the puzzle.",
+        "She helped me to be solved the puzzle.",
+        "She helped me in solve the puzzle."
+      ],
+      "correct_answer": "She helped me solve the puzzle.",
+      "explanation": "'Help' can take either a bare infinitive ('solve') or a to-infinitive ('to solve').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 298,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "sentence_unscramble",
+      "question": "Arrange into a grammatically correct sentence: [learning / hobby / languages / enjoyable / is / an / new]",
+      "options": [
+        "Learning new languages is an enjoyable hobby.",
+        "New languages learning is an enjoyable hobby.",
+        "An enjoyable hobby is languages new learning.",
+        "Learning languages new is an enjoyable hobby."
+      ],
+      "correct_answer": "Learning new languages is an enjoyable hobby.",
+      "explanation": "Gerund phrase as subject ('Learning new languages') + verb ('is') + complement ('an enjoyable hobby').",
+      "difficulty": "easy"
+    },
+    {
+      "id": 299,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "fill_in_the_blank",
+      "question": "You had better ________ home before the storm breaks.",
+      "options": [
+        "go",
+        "to go",
+        "going",
+        "gone"
+      ],
+      "correct_answer": "go",
+      "explanation": "The idiom 'had better' is followed by a bare infinitive ('go').",
+      "difficulty": "medium"
+    },
+    {
+      "id": 300,
+      "module_id": "lvl3_mod8_non_finites",
+      "type": "multiple_choice",
+      "question": "What is the function of 'To err' in the proverb 'To err is human; to forgive, divine'?",
+      "options": [
+        "Infinitive functioning as the subject of the sentence",
+        "Gerund functioning as an object",
+        "Participle functioning as an adjective",
+        "Adverb modifying divine"
+      ],
+      "correct_answer": "Infinitive functioning as the subject of the sentence",
+      "explanation": "'To err' is an infinitive acting as the nominal subject of the linking verb 'is'.",
+      "difficulty": "easy"
+    }
+  ]
+}

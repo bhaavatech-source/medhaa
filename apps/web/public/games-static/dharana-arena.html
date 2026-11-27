@@ -6,972 +6,687 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://medhaa.net/medha_logo_transparent.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What age groups can play Dhāraṇā Arena?","acceptedAnswer":{"@type":"Answer","text":"Dhāraṇā Arena has age-adaptive games for ages 5–12 and 13–17."}},{"@type":"Question","name":"What games are in Dhāraṇā Arena?","acceptedAnswer":{"@type":"Answer","text":"Dhāraṇā Pulse practises go/no-go impulse control. Dhāraṇā Fusion practises split attention through simultaneous shape and color matching."}},{"@type":"Question","name":"How does difficulty change?","acceptedAnswer":{"@type":"Answer","text":"Pulse changes its target color-and-shape cues by level; Fusion adds shape and color choices and faster rounds."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What age groups can play Dhāraṇā Arena?","acceptedAnswer":{"@type":"Answer","text":"Dhāraṇā Arena adapts to two age groups: 5–12 and 13–17."}},{"@type":"Question","name":"What does Dhāraṇā Arena train?","acceptedAnswer":{"@type":"Answer","text":"It trains focus and self-control: tapping only the right signals, ignoring look-alikes, and paying attention to shape and colour at the same time."}},{"@type":"Question","name":"How is Dhāraṇā Arena organised?","acceptedAnswer":{"@type":"Answer","text":"One journey of 4 worlds with 4 short levels each. Earn stars in a level to unlock the next one."}}]}
 </script>
 
 <!-- MEDHAA-SEO-INJECTED -->
-<title>Dhāraṇā Arena | Pulse &amp; Fusion | Medhā</title>
-<meta name="description" content="Two age-adaptive action games for ages 5–17: react to changing color-and-shape signals in Dhāraṇā Pulse and match shape and color in Dhāraṇā Fusion.">
-<meta property="og:title" content="Dhāraṇā Arena | Pulse &amp; Fusion | Medhā">
-<meta property="og:description" content="Train impulse control and split attention with two longer, age-adaptive action games.">
+<title>Dhāraṇā Arena | Focus Journey | Medhā</title>
+<meta name="description" content="Dhāraṇā Arena is a focus journey for ages 5–17: 4 worlds and 16 short levels that train self-control and attention to shape and colour, with stars, unlocks and age-adapted speed.">
+<meta property="og:title" content="Dhāraṇā Arena | Focus Journey | Medhā">
+<meta property="og:description" content="4 worlds, 16 short levels: tap only the targets, ignore look-alikes, and match shape and colour.">
 <meta property="og:url" content="https://medhaa.net/games-static/dharana-arena.html">
 <link rel="canonical" href="https://medhaa.net/games-static/dharana-arena.html">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LearningResource","name":"Dhāraṇā Arena","description":"Dhāraṇā Pulse practises go/no-go impulse control using changing color and shape cues. Dhāraṇā Fusion practises split attention through simultaneous shape and color matching.","url":"https://medhaa.net/games-static/dharana-arena.html","learningResourceType":"Educational Game","teaches":["Impulse Control","Split Attention","Sustained Attention","Visual Discrimination"],"typicalAgeRange":"5-17","isAccessibleForFree":true,"provider":{"@type":"Organization","name":"Bhava Tech","url":"https://medhaa.net"}}
+{"@context":"https://schema.org","@type":"LearningResource","name":"Dhāraṇā Arena","description":"A focus journey of 4 worlds and 16 short levels that practises impulse control (go/no-go), resisting look-alike distractors and split attention to shape and colour.","url":"https://medhaa.net/games-static/dharana-arena.html","educationalLevel":"Ages 5–17","learningResourceType":"Game","teaches":["Impulse control","Selective attention","Split attention","Cognitive flexibility"]}
 </script>
 
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <link rel="stylesheet" href="bhava-responsive.css">
-
 <style>
-:root {
-  --bg-1: #142b3b; --bg-2: #264c54; --bg-3: #413956;
-  --primary: #66d7c8; --secondary: #ff8f7c; --accent: #facc15;
-  --success: #6bcf7f; --danger: #ff4757; --purple: #a55eea;
-  --pink: #ff6b9d; --green: #26de81; --orange: #fd9644;
-  --text: #ffffff; --text-dim: #b8b8d4;
-  --card-bg: rgba(255,255,255,0.08); --card-border: rgba(255,255,255,0.15);
-  --radius: 16px; --shadow: 0 8px 32px rgba(0,0,0,0.3);
-  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+:root{
+  --bg1:#10283a; --bg2:#1f4a52; --bg3:#3a3256;
+  --card:rgba(255,255,255,.07); --line:rgba(255,255,255,.14); --text:#f3f7fb; --dim:#a9bacb;
+  --brand:#5fd4c4; --gold:#facc15; --ok:#22c55e; --bad:#ef4444;
 }
-* { margin: 0; padding: 0; box-sizing: border-box; }
-body {
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-  background: linear-gradient(135deg, var(--bg-1), var(--bg-2), var(--bg-3));
-  background-size: 400% 400%; animation: bgShift 15s ease infinite;
-  color: var(--text); min-height: 100vh; overflow-x: hidden;
-  user-select: none; -webkit-user-select: none;
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{font-family:'Nunito','Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--text);
+  background:radial-gradient(1200px 700px at 15% 10%,var(--bg2),transparent 60%),radial-gradient(900px 600px at 90% 90%,var(--bg3),transparent 60%),var(--bg1);
+  overflow-x:hidden}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.bg-dots{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.bg-dots span{position:absolute;border-radius:50%;opacity:.18;animation:floatDot linear infinite}
+@keyframes floatDot{from{transform:translateY(0)}to{transform:translateY(-110vh)}}
+.app{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:16px 16px 28px}
+.screen{display:none}
+.screen.on{display:block;animation:fadeUp .35s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* ── Home / map ───────────────────────────────────────── */
+.hero{text-align:center;padding:6px 0 10px}
+.hero h1{font-size:clamp(1.8rem,5vw,2.8rem);font-weight:900;letter-spacing:.01em;
+  background:linear-gradient(90deg,#5fd4c4,#facc15,#ff8fa3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--dim);font-size:1.05rem;margin-top:4px}
+.toprow{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin:12px 0 6px}
+.ages{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px}
+.ages button{border:0;background:transparent;color:var(--dim);font-weight:800;font-size:.95rem;padding:9px 16px;border-radius:999px;min-height:44px}
+.ages button.on{background:var(--brand);color:#0c2430}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-weight:800;min-height:44px}
+.pill b{color:var(--gold)}
+.icon-btn{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;min-width:44px;min-height:44px;font-size:1.1rem}
+.cta{display:flex;justify-content:center;margin:12px 0 18px}
+.big{border:0;border-radius:18px;padding:16px 34px;min-height:58px;font-size:1.2rem;font-weight:900;color:#0c2430;
+  background:linear-gradient(135deg,#5fd4c4,#facc15);box-shadow:0 10px 30px rgba(95,212,196,.3);transition:transform .12s}
+.big:hover{transform:translateY(-2px)}
+.big:active{transform:scale(.97)}
+.big.ghost{background:transparent;color:var(--text);border:2px solid var(--line);box-shadow:none}
+.worlds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.world{position:relative;border-radius:22px;padding:16px;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));
+  border:1px solid var(--line);overflow:hidden}
+.world::before{content:'';position:absolute;inset:auto -40px -60px auto;width:180px;height:180px;border-radius:50%;background:var(--wc);opacity:.16;filter:blur(10px)}
+.world.locked{opacity:.55}
+.world-head{display:flex;align-items:center;gap:10px}
+.world-emoji{font-size:2rem;width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:rgba(255,255,255,.08)}
+.world-name{font-weight:900;font-size:1.15rem}
+.world-skill{color:var(--dim);font-size:.9rem;margin-top:2px}
+.world-stars{margin-left:auto;font-weight:900;color:var(--gold);white-space:nowrap}
+.path{display:flex;justify-content:space-between;align-items:center;margin-top:16px;position:relative;padding:0 6px}
+.path::before{content:'';position:absolute;left:30px;right:30px;top:30px;height:6px;border-radius:6px;background:rgba(255,255,255,.12)}
+.path .fill{position:absolute;left:30px;top:30px;height:6px;border-radius:6px;background:var(--wc);transition:width .8s ease}
+.node{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:0;color:var(--text)}
+.node .dot{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:1.25rem;
+  background:#25384a;border:3px solid rgba(255,255,255,.2);transition:transform .15s}
+.node.done .dot{background:var(--wc);border-color:#fff;color:#0c2430}
+.node.open .dot{background:#fff;color:#0c2430;border-color:var(--wc);animation:nodePulse 1.6s ease-in-out infinite}
+.node.boss .dot{border-radius:18px;transform:rotate(45deg)}
+.node.boss .dot span{transform:rotate(-45deg)}
+.node.locked .dot{color:rgba(255,255,255,.45)}
+.node:not(.locked):hover .dot{transform:scale(1.08)}
+.node.boss:not(.locked):hover .dot{transform:rotate(45deg) scale(1.08)}
+.node .st{font-size:.85rem;letter-spacing:1px;color:var(--gold);min-height:1.1em}
+.node .lbl{font-size:.72rem;color:var(--dim);font-weight:700}
+@keyframes nodePulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.55)}50%{box-shadow:0 0 0 12px rgba(255,255,255,0)}}
+.node.boss.open .dot{animation:nodePulseBoss 1.6s ease-in-out infinite}
+@keyframes nodePulseBoss{0%,100%{box-shadow:0 0 0 0 rgba(250,204,21,.6)}50%{box-shadow:0 0 0 12px rgba(250,204,21,0)}}
+.legend{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;color:var(--dim);font-size:.88rem;margin-top:14px}
+
+/* ── Overlay cards (level intro, world complete) ─────── */
+.overlay{position:fixed;inset:0;z-index:40;display:none;place-items:center;background:rgba(6,14,24,.72);backdrop-filter:blur(5px);padding:16px}
+.overlay.on{display:grid}
+.card{width:min(520px,100%);background:linear-gradient(160deg,#1c3a4a,#16283a);border:1px solid var(--line);border-radius:24px;padding:22px;text-align:center;
+  box-shadow:0 30px 80px rgba(0,0,0,.45);animation:pop .45s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+.kicker{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:900}
+.card h2{font-size:1.7rem;font-weight:900;margin:6px 0 4px}
+.card .em{font-size:3rem;line-height:1.1}
+.card p{color:#d7e2ee;line-height:1.5;font-size:1.02rem}
+.how{display:grid;gap:8px;margin:14px 0;text-align:left}
+.how div{display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.06);border-radius:14px;padding:10px 12px;font-size:1rem}
+.how div i{font-style:normal;font-size:1.4rem}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.chip{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid var(--line);animation:pop .5s ease both}
+.count{width:84px;height:84px;border-radius:50%;margin:10px auto 0;display:grid;place-items:center;font-size:2.4rem;font-weight:900;color:#0c2430;background:var(--gold);animation:pop .45s ease both}
+.row-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+
+/* ── Play screen ─────────────────────────────────────── */
+.hud{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hud .title{font-weight:900;font-size:1.05rem;display:flex;align-items:center;gap:8px;min-width:0}
+.hud .title small{color:var(--dim);font-weight:700}
+.hud .grow{flex:1}
+.bar{height:10px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden;margin:10px 0 12px}
+.bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#5fd4c4,#facc15);transition:width .35s ease}
+.stage{position:relative;min-height:420px;border-radius:24px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border:1px solid var(--line);padding:16px}
+.task{text-align:center;font-weight:800;font-size:1.1rem;color:#e6eef7;min-height:1.6em}
+.task b{color:var(--gold)}
+.toast{position:absolute;left:50%;top:12px;transform:translateX(-50%);font-weight:900;font-size:1.15rem;padding:8px 16px;border-radius:999px;pointer-events:none;opacity:0;z-index:5}
+.toast.show{animation:toast 1s ease both}
+.toast.good{background:rgba(34,197,94,.9);color:#05250f}
+.toast.bad{background:rgba(239,68,68,.92);color:#fff}
+.toast.calm{background:rgba(95,212,196,.92);color:#06262a}
+@keyframes toast{0%{opacity:0;transform:translate(-50%,8px)}15%{opacity:1;transform:translate(-50%,0)}75%{opacity:1}100%{opacity:0;transform:translate(-50%,-10px)}}
+.combo{position:absolute;right:16px;top:12px;font-weight:900;color:var(--gold);font-size:1.05rem}
+
+/* Tap level (go / no-go) */
+.targets{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:10px 0}
+.targets .lab{font-size:.85rem;font-weight:900;color:var(--dim);letter-spacing:.08em;margin-right:4px}
+.targets .chip{width:50px;height:50px}
+.signal{width:min(230px,60vw);height:min(230px,60vw);margin:12px auto 6px;border-radius:50%;display:grid;place-items:center;border:4px solid rgba(255,255,255,.25);
+  background:radial-gradient(circle at 50% 40%,#34465a,#18212e);position:relative;user-select:none;-webkit-tap-highlight-color:transparent;transition:box-shadow .2s,border-color .2s}
+.signal .wait{color:var(--dim);font-weight:900;font-size:1.1rem}
+.signal.showing{border-color:rgba(255,255,255,.75);box-shadow:0 0 40px var(--glow)}
+.signal.good{border-color:var(--ok);box-shadow:0 0 0 10px rgba(34,197,94,.25)}
+.signal.bad{border-color:var(--bad);box-shadow:0 0 0 10px rgba(239,68,68,.25)}
+.signal svg{filter:drop-shadow(0 0 16px var(--glow)) drop-shadow(0 6px 10px rgba(0,0,0,.4))}
+.tapbtn{display:block;margin:6px auto 0;border:0;border-radius:18px;min-height:56px;padding:0 40px;font-size:1.15rem;font-weight:900;color:#0c2430;background:#5fd4c4}
+.hint{text-align:center;color:var(--dim);font-size:.9rem;margin-top:8px}
+
+/* Match level */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
+.panel{border-radius:18px;background:rgba(0,0,0,.14);border:1px solid var(--line);padding:12px;text-align:center}
+.panel h3{font-size:1rem;font-weight:800}
+.panel h3 b{color:var(--gold)}
+.panel .show{height:140px;display:grid;place-items:center}
+.panel .show svg{filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.panel.col .show svg{filter:drop-shadow(0 0 18px var(--glow)) drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.opt{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:6px 14px;border-radius:14px;border:2px solid var(--line);background:rgba(255,255,255,.08);color:var(--text);font-weight:800;font-size:.98rem;
+  animation:optIn .35s ease both;transition:transform .12s,background .15s}
+.opt:hover:not(:disabled){transform:translateY(-2px);background:rgba(255,255,255,.16)}
+.opt:disabled{cursor:default}
+.opt .sw{width:24px;height:24px;border-radius:50%;border:2px solid rgba(255,255,255,.85)}
+.opt.right{background:rgba(34,197,94,.35);border-color:var(--ok)}
+.opt.wrong{background:rgba(239,68,68,.32);border-color:var(--bad);animation:shake .4s ease}
+.opt.reveal{border-color:var(--ok);box-shadow:0 0 0 3px rgba(34,197,94,.4)}
+@keyframes optIn{from{opacity:0;transform:translateY(8px) scale(.92)}to{opacity:1;transform:none}}
+.timer{height:8px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden;margin:6px 0 0}
+.timer i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#22c55e,#facc15,#ef4444)}
+.spinning svg{animation:spinLive 2.6s linear infinite}
+@keyframes spinLive{to{transform:rotate(360deg)}}
+
+/* Entrances */
+.e-pop{animation:ePop .5s cubic-bezier(.2,1.5,.4,1) both}.e-spin{animation:eSpin .55s ease both}.e-drop{animation:eDrop .55s ease both}
+.e-swing{animation:eSwing .55s ease both}.e-zoom{animation:eZoom .45s ease both}.e-flip{animation:eFlip .5s ease both}
+@keyframes ePop{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes eSpin{from{transform:rotate(-220deg) scale(.2);opacity:0}to{transform:none;opacity:1}}
+@keyframes eDrop{0%{transform:translateY(-80px);opacity:0}60%{transform:translateY(8px);opacity:1}100%{transform:none}}
+@keyframes eSwing{0%{transform:translateX(-80px) rotate(-25deg);opacity:0}70%{transform:translateX(6px) rotate(5deg);opacity:1}100%{transform:none}}
+@keyframes eZoom{from{transform:scale(2.2);opacity:0}to{transform:none;opacity:1}}
+@keyframes eFlip{from{transform:perspective(400px) rotateY(90deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-9px)}40%{transform:translateX(9px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.yes{animation:yes .45s ease}@keyframes yes{40%{transform:scale(1.15)}}
+.no{animation:shake .4s ease}
+.spark{position:fixed;width:9px;height:9px;border-radius:50%;pointer-events:none;z-index:60;animation:spark .8s ease-out forwards}
+@keyframes spark{from{transform:translate(0,0) scale(1);opacity:1}to{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
+.switch-banner{position:absolute;inset:0;display:grid;place-items:center;z-index:6;background:rgba(6,14,24,.55);border-radius:24px;animation:fadeUp .25s ease both}
+.switch-banner div{font-size:clamp(1.6rem,5vw,2.4rem);font-weight:900;color:var(--gold);text-shadow:0 4px 20px rgba(0,0,0,.5);animation:pop .4s ease both}
+
+/* Results */
+.stars{display:flex;justify-content:center;gap:10px;margin:8px 0 4px}
+.stars span{font-size:3.2rem;filter:grayscale(1) brightness(.5);transform:scale(.6);transition:all .35s cubic-bezier(.2,1.6,.4,1)}
+.stars span.lit{filter:none;transform:scale(1)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.stats div{background:rgba(255,255,255,.06);border-radius:14px;padding:10px 6px}
+.stats b{display:block;font-size:1.35rem;color:#fff}
+.stats small{color:var(--dim);font-weight:700}
+.confetti{position:fixed;top:-12px;width:10px;height:14px;z-index:70;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+
+@media (max-width:720px){
+  .worlds{grid-template-columns:1fr}
+  .duo{grid-template-columns:1fr;gap:8px}
+  .panel .show{height:104px}
+  .panel .show svg{width:86px;height:86px}
+  .stage{min-height:0;padding:12px}
+  .node .dot{width:52px;height:52px}
+  .path::before,.path .fill{top:26px}
 }
-@keyframes bgShift { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
-#particles { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
-.particle { position: absolute; border-radius: 50%; opacity: 0.15; animation: floatUp linear infinite; }
-@keyframes floatUp { from { transform: translateY(100vh) scale(0); } to { transform: translateY(-10vh) scale(1); } }
-.screen { display: none; position: relative; z-index: 1; min-height: 100vh; padding: 20px; animation: fadeIn 0.5s ease; }
-.screen.active { display: flex; flex-direction: column; align-items: center; }
-@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-
-/* HOME */
-#homeScreen { justify-content: center; }
-.logo-container { text-align: center; margin-bottom: 16px; }
-.logo { font-size: 3rem; font-weight: 800; background: linear-gradient(135deg, var(--primary), var(--purple), var(--pink)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: 2px; animation: glowPulse 3s ease infinite; }
-@keyframes glowPulse { 0%, 100% { filter: drop-shadow(0 0 10px rgba(0,212,255,0.5)); } 50% { filter: drop-shadow(0 0 25px rgba(165,94,234,0.7)); } }
-.tagline { font-size: 1.05rem; color: var(--text-dim); margin-top: 8px; letter-spacing: 1px; }
-.brand { font-size: 0.85rem; color: var(--accent); margin-top: 8px; font-weight: 600; letter-spacing: 2px; }
-.version-tag { font-size: 0.7rem; color: var(--calm); margin-top: 4px; }
-
-.home-stats { display: flex; gap: 14px; margin: 14px 0; flex-wrap: wrap; justify-content: center; }
-.home-stat { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 14px; padding: 10px 18px; text-align: center; backdrop-filter: blur(10px); min-width: 90px; }
-.home-stat .hs-icon { font-size: 1.4rem; }
-.home-stat .hs-val { font-size: 1.3rem; font-weight: 800; color: var(--accent); }
-.home-stat .hs-label { font-size: 0.68rem; color: var(--text-dim); }
-
-.age-select { display: flex; gap: 18px; margin: 16px 0; flex-wrap: wrap; justify-content: center; }
-.age-card { background: var(--card-bg); border: 2px solid var(--card-border); border-radius: var(--radius); padding: 18px 28px; cursor: pointer; text-align: center; transition: var(--transition); backdrop-filter: blur(10px); position: relative; overflow: hidden; color: inherit; font: inherit; }
-.age-card::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent); transform: rotate(45deg) translateX(-100%); transition: 0.6s; }
-.age-card:hover::before { transform: rotate(45deg) translateX(100%); }
-.age-card:hover { transform: translateY(-5px) scale(1.03); border-color: var(--primary); box-shadow: 0 12px 40px rgba(0,212,255,0.3); }
-.age-card.selected { border-color: var(--accent); background: rgba(255,217,61,0.15); box-shadow: 0 12px 40px rgba(255,217,61,0.3); }
-.age-icon { font-size: 2.3rem; margin-bottom: 6px; }
-.age-title { font-size: 1.1rem; font-weight: 700; }
-.age-range { font-size: 0.85rem; color: var(--text-dim); margin-top: 4px; }
-
-.mode-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 820px; width: 100%; margin: 14px 0; }
-.mode-card { min-height: 260px; display: grid; grid-template-rows: 48px 30px 18px 44px 46px; align-content: space-between; justify-items: center; background: var(--card-bg); border: 2px solid var(--card-border); border-radius: var(--radius); padding: 22px 20px; text-align: center; transition: var(--transition); backdrop-filter: blur(10px); position: relative; overflow: hidden; }
-.mode-card:hover { border-color: var(--mode-color, var(--primary)); box-shadow: 0 8px 30px rgba(0,0,0,0.4); }
-.mode-play { width: 100px; height: 46px; margin: 0; padding: 8px 24px; border: 0; border-radius: 8px; background: var(--mode-color, var(--primary)); color: #101426; font: inherit; font-weight: 800; cursor: pointer; }
-.mode-play:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-.mode-card .mode-icon { display: grid; place-items: center; width: 48px; height: 48px; margin: 0; font-size: 2.4rem; animation: bounceIcon 2s ease infinite; }
-@keyframes bounceIcon { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-.mode-card .mode-name { margin: 0; font-size: 1.05rem; font-weight: 700; }
-.level-select-label { margin: 0; color: var(--text-dim); font-size: .72rem; font-weight: 700; }
-.level-select { display: flex; justify-content: center; gap: 6px; width: 100%; height: 44px; }
-.level-option { width: 44px; min-height: 40px; flex: 0 0 44px; border: 1px solid var(--card-border); border-radius: 8px; background: rgba(0,0,0,.16); color: var(--text); font: inherit; font-size: .78rem; font-weight: 800; cursor: pointer; }
-.level-option[aria-pressed="true"] { border-color: var(--accent); background: rgba(250,204,21,.2); color: var(--accent); box-shadow: 0 0 12px rgba(250,204,21,.2); }
-.level-option:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
-
-/* CUSTOM MODIFIERS */
-.custom-controls { margin: 15px 0; padding: 15px; background: var(--card-bg); border-radius: var(--radius); border: 1px solid var(--card-border); max-width: 900px; width: 100%; backdrop-filter: blur(10px); }
-.custom-controls h3 { font-size: 1rem; color: var(--accent); margin-bottom: 12px; text-align: center; }
-.slider-group { display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; align-items: center; }
-.slider-label { display: flex; flex-direction: column; align-items: center; font-size: 0.85rem; color: var(--text-dim); }
-.slider-label strong { color: var(--text); margin-bottom: 6px; }
-
-.btn { padding: 13px 32px; border: none; border-radius: 30px; font-size: 1rem; font-weight: 700; cursor: pointer; transition: var(--transition); font-family: inherit; letter-spacing: 1px; }
-.btn-primary { background: linear-gradient(135deg, var(--primary), var(--purple)); color: #fff; box-shadow: 0 6px 20px rgba(0,212,255,0.4); }
-.btn-primary:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 10px 30px rgba(0,212,255,0.6); }
-.btn-secondary { background: var(--card-bg); color: var(--text); border: 2px solid var(--card-border); }
-.btn-secondary:hover { border-color: var(--primary); background: rgba(0,212,255,0.1); }
-.btn-icon { width: 42px; height: 42px; border-radius: 50%; border: 2px solid var(--card-border); background: var(--card-bg); color: var(--text); font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: var(--transition); }
-.btn-icon:hover { border-color: var(--primary); transform: scale(1.1); }
-.home-actions { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; justify-content: center; }
-
-.home-intro { max-width: 620px; margin: 4px auto 10px; text-align: center; color: var(--text-dim); line-height: 1.5; }
-.challenge-label { max-width: 700px; margin: 0 auto 12px; text-align: center; color: var(--text-dim); line-height: 1.6; }
-.challenge-label { display: inline-block; margin: 4px 0 0; color: var(--text-dim); font-size: .78rem; }
-
-/* GAME SCREEN */
-#gameScreen { padding: 10px; }
-.game-header { width: 100%; max-width: 900px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px; }
-.game-title-bar { display: flex; align-items: center; gap: 8px; }
-.game-title-bar .mode-emoji { font-size: 1.7rem; }
-.game-title-bar h2 { font-size: 1.2rem; font-weight: 700; }
-.diff-indicator { font-size: 0.72rem; background: rgba(0,0,0,0.3); border: 1px solid var(--accent); border-radius: 10px; padding: 2px 8px; color: var(--accent); font-weight: 600; }
-.stats-bar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.stat-pill { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 20px; padding: 5px 12px; font-size: 0.82rem; font-weight: 600; display: flex; align-items: center; gap: 5px; backdrop-filter: blur(10px); }
-.stat-pill .stat-icon { font-size: 1rem; }
-.stat-pill .stat-val { color: var(--accent); font-weight: 800; }
-#timerPill .stat-val { color: var(--primary); }
-#streakPill .stat-val { color: var(--pink); }
-.timer-bar-container { width: 100%; max-width: 900px; height: 5px; background: rgba(255,255,255,0.1); border-radius: 10px; margin-bottom: 10px; overflow: hidden; }
-#timerBar { height: 100%; width: 100%; background: linear-gradient(90deg, var(--green), var(--accent), var(--danger)); border-radius: 10px; transition: width 0.1s linear; }
-.game-area { width: 100%; max-width: 900px; background: var(--card-bg); border: 2px solid var(--card-border); border-radius: var(--radius); padding: 22px; min-height: 360px; display: flex; flex-direction: column; align-items: center; justify-content: center; backdrop-filter: blur(10px); box-shadow: var(--shadow); position: relative; overflow: hidden; }
-.instruction-text { text-align: center; font-size: 1rem; color: var(--text-dim); margin-bottom: 14px; line-height: 1.6; }
-.instruction-text strong { color: var(--accent); }
-.countdown-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); display: flex; align-items: center; justify-content: center; z-index: 10; border-radius: var(--radius); }
-.countdown-number { font-size: 5.5rem; font-weight: 800; color: var(--primary); animation: countdownPop 1s ease; }
-@keyframes countdownPop { 0% { transform: scale(0); opacity: 0; } 50% { transform: scale(1.3); opacity: 1; } 100% { transform: scale(1); opacity: 0.8; } }
-
-/* SIGNAL */
-.signal-display { width: 170px; height: 170px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 4rem; margin: 14px auto; transition: all 0.15s ease; cursor: pointer; border: 4px solid var(--card-border); background: var(--card-bg); }
-.signal-cue { background: var(--signal-color); border-color: rgba(255,255,255,.85); color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,.45); box-shadow: 0 0 34px var(--signal-color); animation: signalCueIn .2s ease-out; }
-.signal-cue.cue-circle { border-radius: 50%; }
-.signal-cue.cue-square { border-radius: 16px; }
-.signal-cue.cue-triangle { border: 0; border-radius: 0; clip-path: polygon(50% 3%, 98% 94%, 2% 94%); }
-.signal-cue.cue-diamond { border-radius: 14px; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
-.signal-cue.cue-star { border-radius: 0; clip-path: polygon(50% 0, 62% 34%, 98% 35%, 70% 57%, 80% 94%, 50% 72%, 20% 94%, 30% 57%, 2% 35%, 38% 34%); }
-.signal-target-panel { width: 100%; margin-bottom: 10px; padding: 10px 12px; border: 1px solid var(--card-border); border-radius: 12px; background: rgba(0,0,0,.12); text-align: center; }
-.signal-target-label { margin-bottom: 8px; color: var(--text-dim); font-size: .8rem; font-weight: 700; }
-.signal-targets { display: flex; justify-content: center; flex-wrap: wrap; gap: 7px; }
-.signal-target-cue { width: 34px; height: 34px; display: grid; place-items: center; background: var(--signal-color); border: 2px solid rgba(255,255,255,.85); color: #fff; font-size: 1.35rem; font-weight: 900; text-shadow: 0 1px 4px rgba(0,0,0,.5); }
-.signal-target-cue.cue-circle { border-radius: 50%; }
-.signal-target-cue.cue-square { border-radius: 7px; }
-.signal-target-cue.cue-triangle { border: 0; clip-path: polygon(50% 3%, 98% 94%, 2% 94%); }
-.signal-target-cue.cue-diamond { border-radius: 5px; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
-.signal-target-cue.cue-star { border: 0; clip-path: polygon(50% 0, 62% 34%, 98% 35%, 70% 57%, 80% 94%, 50% 72%, 20% 94%, 30% 57%, 2% 35%, 38% 34%); }
-.signal-neutral { background: radial-gradient(circle, #57606f, #2f3542); border-color: #57606f; }
-@keyframes signalCueIn { from { transform: scale(.86); opacity: .55; } to { transform: scale(1); opacity: 1; } }
-.tap-hint { text-align: center; margin-top: 10px; font-size: 0.82rem; color: var(--text-dim); }
-
-.dual-container { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; width: 100%; }
-.dual-panel { min-width: 0; padding: 14px; border: 1px solid var(--card-border); border-radius: 14px; background: rgba(0,0,0,.12); text-align: center; }
-.dual-panel h3 { margin-bottom: 4px; font-size: 1rem; }
-.panel-score { min-height: 1.4em; color: var(--accent); font-weight: 800; }
-.dual-target { width: 112px; height: 112px; display: grid; place-items: center; margin: 14px auto; background: rgba(255,255,255,.12); border: 3px solid rgba(255,255,255,.82); color: #fff; font-size: 3.4rem; font-weight: 900; text-shadow: 0 2px 8px rgba(0,0,0,.4); }
-.dual-target.circle { border-radius: 50%; }
-.dual-target.square { border-radius: 16px; }
-.dual-target.triangle { border: 0; border-radius: 0; clip-path: polygon(50% 3%, 98% 94%, 2% 94%); }
-.dual-target.diamond { border-radius: 14px; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
-.dual-target.color-target { border: 4px solid rgba(255,255,255,.9); background: var(--target-color); border-radius: 50%; box-shadow: 0 0 30px var(--target-color); }
-.dual-shape-btns, .dual-color-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
-.dual-btn { min-height: 42px; padding: 8px 12px; border: 1px solid var(--card-border); border-radius: 9px; background: rgba(255,255,255,.1); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
-.dual-btn:hover, .dual-btn:focus-visible { border-color: var(--primary); outline: 2px solid var(--primary); outline-offset: 2px; }
-.dual-btn:disabled { opacity: .55; cursor: default; }
-.dual-feedback { min-height: 1.4em; margin-top: 6px; font-weight: 800; }
-.dual-feedback.correct { color: var(--success); }
-.dual-feedback.wrong { color: var(--accent); }
-
-/* FEEDBACK */
-.feedback-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; z-index: 100; pointer-events: none; }
-.feedback-pop { max-width: 90vw; padding: 10px 18px; border-radius: 14px; background: rgba(20,43,59,.94); font-size: 1.25rem; font-weight: 800; text-align: center; animation: feedbackPop 0.8s ease forwards; }
-@keyframes feedbackPop { 0% { transform: scale(0) rotate(-10deg); opacity: 0; } 30% { transform: scale(1.3) rotate(5deg); opacity: 1; } 70% { transform: scale(1) rotate(0); opacity: 1; } 100% { transform: scale(1.5) rotate(0); opacity: 0; } }
-.confetti { position: fixed; width: 10px; height: 10px; z-index: 200; pointer-events: none; animation: confettiFall 2s linear forwards; }
-@keyframes confettiFall { 0% { transform: translateY(0) rotate(0deg); opacity: 1; } 100% { transform: translateY(100vh) rotate(720deg); opacity: 0; } }
-.diff-up-banner { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, var(--accent), var(--orange)); color: #000; padding: 10px 26px; border-radius: 30px; font-size: 0.95rem; font-weight: 700; z-index: 300; box-shadow: 0 8px 30px rgba(255,217,61,0.5); animation: bannerSlide 3s ease forwards; }
-@keyframes bannerSlide { 0% { transform: translateX(-50%) translateY(-80px); opacity: 0; } 15% { transform: translateX(-50%) translateY(0); opacity: 1; } 85% { transform: translateX(-50%) translateY(0); opacity: 1; } 100% { transform: translateX(-50%) translateY(-80px); opacity: 0; } }
-
-/* RESULTS */
-#resultsScreen { justify-content: center; }
-.results-card { background: var(--card-bg); border: 2px solid var(--card-border); border-radius: 20px; padding: 32px; max-width: 500px; width: 90%; text-align: center; backdrop-filter: blur(10px); box-shadow: var(--shadow); }
-.results-card h2 { font-size: 1.7rem; margin-bottom: 14px; background: linear-gradient(135deg, var(--accent), var(--orange)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-.results-score { font-size: 3.2rem; font-weight: 800; color: var(--primary); margin: 14px 0; animation: scoreReveal 1s ease; }
-@keyframes scoreReveal { 0% { transform: scale(0); opacity: 0; } 60% { transform: scale(1.2); } 100% { transform: scale(1); opacity: 1; } }
-.results-breakdown { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin: 14px 0; }
-.breakdown-item { text-align: center; }
-.breakdown-item .breakdown-val { font-size: 1.5rem; font-weight: 700; color: var(--accent); }
-.breakdown-item .breakdown-label { font-size: 0.72rem; color: var(--text-dim); }
-.rating-stars { font-size: 1.7rem; margin: 10px 0; letter-spacing: 5px; }
-.results-message { font-size: 0.95rem; color: var(--text-dim); margin: 10px 0; line-height: 1.6; }
-.journey-update { background: rgba(0,212,255,0.1); border: 1px solid var(--primary); border-radius: 12px; padding: 10px; margin: 12px 0; font-size: 0.85rem; }
-.journey-update .ju-title { color: var(--primary); font-weight: 700; margin-bottom: 4px; }
-.journey-bar { height: 7px; background: rgba(255,255,255,0.1); border-radius: 10px; overflow: hidden; margin-top: 6px; }
-.journey-bar-fill { height: 100%; background: linear-gradient(90deg, var(--primary), var(--purple)); border-radius: 10px; transition: width 0.8s ease; }
-.results-actions { display: flex; gap: 10px; justify-content: center; margin-top: 18px; flex-wrap: wrap; }
-
-/* PROGRESS DASHBOARD */
-#progressScreen { justify-content: flex-start; padding-top: 30px; }
-.progress-container { max-width: 800px; width: 100%; }
-.progress-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 8px; }
-.progress-header h2 { font-size: 1.7rem; font-weight: 800; background: linear-gradient(135deg, var(--primary), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-.progress-overview { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; margin-bottom: 20px; }
-.overview-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 16px; text-align: center; backdrop-filter: blur(10px); }
-.overview-card .oc-icon { font-size: 1.6rem; margin-bottom: 4px; }
-.overview-card .oc-val { font-size: 1.6rem; font-weight: 800; color: var(--accent); }
-.overview-card .oc-label { font-size: 0.75rem; color: var(--text-dim); margin-top: 2px; }
-.journey-section, .diff-section, .chart-section, .history-section { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 18px; margin-bottom: 16px; backdrop-filter: blur(10px); }
-.journey-section h3, .diff-section h3, .chart-section h3, .history-section h3 { font-size: 1.05rem; margin-bottom: 10px; color: var(--accent); }
-.journey-path { display: grid; grid-template-columns: repeat(8, 1fr); gap: 6px; }
-.journey-node { aspect-ratio: 1; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700; border: 2px solid var(--card-border); background: rgba(255,255,255,0.05); transition: var(--transition); }
-.journey-node.completed { background: linear-gradient(135deg, var(--success), var(--green)); border-color: var(--success); color: #000; box-shadow: 0 0 12px rgba(107,207,127,0.4); }
-.journey-node.current { background: linear-gradient(135deg, var(--accent), var(--orange)); border-color: var(--accent); color: #000; animation: currentPulse 1.5s ease infinite; box-shadow: 0 0 15px rgba(255,217,61,0.6); }
-@keyframes currentPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
-.journey-node.locked { opacity: 0.4; }
-.diff-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
-.diff-item { background: rgba(255,255,255,0.05); border: 1px solid var(--card-border); border-radius: 10px; padding: 10px; text-align: center; }
-.diff-item .di-name { font-size: 0.8rem; font-weight: 600; margin-bottom: 4px; }
-.diff-dots { display: flex; gap: 3px; justify-content: center; }
-.diff-dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.15); }
-.diff-dot.filled { background: var(--accent); box-shadow: 0 0 6px rgba(255,217,61,0.5); }
-.chart-canvas { width: 100%; height: 150px; border-radius: 10px; background: rgba(0,0,0,0.2); }
-.chart-empty { text-align: center; color: var(--text-dim); font-size: 0.85rem; padding: 25px; }
-.history-list { max-height: 280px; overflow-y: auto; }
-.history-item { display: flex; justify-content: space-between; align-items: center; padding: 8px 10px; border-bottom: 1px solid rgba(255,255,255,0.05); font-size: 0.82rem; }
-.history-item:last-child { border-bottom: none; }
-.history-item .hi-mode { font-weight: 600; }
-.history-item .hi-stats { display: flex; gap: 8px; color: var(--text-dim); }
-.history-item .hi-stats .hi-acc { color: var(--success); font-weight: 600; }
-.history-empty { text-align: center; color: var(--text-dim); font-size: 0.85rem; padding: 18px; }
-.progress-actions { display: flex; gap: 10px; justify-content: center; margin-top: 10px; flex-wrap: wrap; }
-.btn-danger { background: rgba(255,71,87,0.15); color: var(--danger); border: 2px solid rgba(255,71,87,0.3); }
-
-@media (max-width: 600px) {
-  .logo { font-size: 2rem; }
-  .mode-grid { grid-template-columns: 1fr; }
-  .mode-card { min-height: 240px; padding: 20px 16px; }
-  .mode-card .mode-icon { font-size: 1.8rem; }
-  .mode-card .mode-name { font-size: 0.88rem; }
-  .signal-display { width: 135px; height: 135px; font-size: 3.2rem; }
-  .stat-pill { font-size: 0.75rem; padding: 4px 10px; }
-  .game-area { padding: 14px; }
-  .journey-path { grid-template-columns: repeat(6, 1fr); }
-  .results-card { padding: 22px; }
-  .progress-overview { grid-template-columns: 1fr 1fr; }
-}
-
-@media (max-width: 720px) { .mode-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 520px) { .mode-grid { grid-template-columns: 1fr; } .dual-container { grid-template-columns: 1fr; } }
+html.bhava-short.bhava-landscape .app{padding-top:6px}
+html.bhava-short.bhava-landscape .duo{grid-template-columns:1fr 1fr}
+html.bhava-short.bhava-landscape .panel{display:grid;grid-template-columns:92px 1fr;align-items:center;column-gap:8px;padding:8px}
+html.bhava-short.bhava-landscape .panel h3{grid-column:1/-1}
+html.bhava-short.bhava-landscape .panel .show{height:88px}
+html.bhava-short.bhava-landscape .panel .show svg{width:76px;height:76px}
+html.bhava-short.bhava-landscape .opt span{display:none}
+html.bhava-short.bhava-landscape .opt{min-width:50px;justify-content:center;padding:6px}
+html.bhava-short.bhava-landscape .signal{width:150px;height:150px;margin:4px auto}
+html.bhava-short.bhava-landscape .stage{min-height:0;padding:10px}
+.card{max-height:calc(100dvh - 32px);overflow:auto}
+html.bhava-short.bhava-landscape .card{padding:12px 16px;width:min(680px,100%)}
+html.bhava-short.bhava-landscape .card .em{font-size:1.8rem}
+html.bhava-short.bhava-landscape .card h2{font-size:1.25rem;margin:2px 0}
+html.bhava-short.bhava-landscape .how{grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+html.bhava-short.bhava-landscape .how div{padding:6px 8px;font-size:.85rem;flex-direction:column;text-align:center;gap:2px}
+html.bhava-short.bhava-landscape .chip{width:42px;height:42px}
+html.bhava-short.bhava-landscape .row-btns{margin-top:8px}
+html.bhava-short.bhava-landscape .big{min-height:46px;padding:10px 22px;font-size:1rem}
+html.bhava-short.bhava-landscape .tapbtn{display:none}
+html.bhava-short.bhava-landscape .targets{margin:4px 0}
+html.bhava-short.bhava-landscape .task{font-size:.95rem}
+html.bhava-short.bhava-landscape .stars span{font-size:2.2rem}
+html.bhava-short.bhava-landscape .stats{margin:6px 0}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
 </style>
 </head>
 <body>
+<div class="bg-dots" id="bgDots" aria-hidden="true"></div>
+<div class="app">
 
-<div id="particles"></div>
+  <!-- HOME / MAP -->
+  <section class="screen on" id="home" aria-labelledby="homeTitle">
+    <div class="hero">
+      <h1 id="homeTitle">Dhāraṇā Arena</h1>
+      <p>A focus journey: 4 worlds, 16 short levels. Earn stars to unlock the next level.</p>
+    </div>
+    <div class="toprow">
+      <div class="ages" role="group" aria-label="Age group">
+        <button type="button" data-age="junior">🧒 Ages 5–12</button>
+        <button type="button" data-age="teen">🧑 Ages 13–17</button>
+      </div>
+      <span class="pill">⭐ <b id="starTotal">0</b> / 48</span>
+      <button type="button" class="icon-btn" id="soundBtn" aria-label="Sound on" title="Sound">🔊</button>
+    </div>
+    <div class="cta"><button type="button" class="big" id="continueBtn">▶ Play</button></div>
+    <div class="worlds" id="worlds"></div>
+    <div class="legend"><span>👆 Tap = tap only the targets</span><span>🎨 Match = shape + colour</span><span>🔀 Switch = both</span><span>👑 Boss = world final</span></div>
+  </section>
 
-<!-- HOME -->
-<div class="screen active" id="homeScreen">
-  <div class="logo-container">
-    <div class="logo">Dhāraṇā Arena</div>
-    <div class="brand">⚡ Medhā</div>
-  </div>
-  <p class="home-intro">Two focused action games. React to changing signals or match two visual cues at once.</p>
-  <p class="challenge-label" id="ageHint">Juniors selected by default. Choose an age group to tune the cues, pace and session length.</p>
-  <div class="home-stats" id="homeStatsBar"></div>
-  <div class="age-select">
-    <button type="button" class="age-card selected" data-age="junior" aria-pressed="true" onclick="selectAge('junior')"><div class="age-icon">🧒</div><div class="age-title">Juniors</div><div class="age-range">Ages 5–12</div></button>
-    <button type="button" class="age-card" data-age="teen" aria-pressed="false" onclick="selectAge('teen')"><div class="age-icon">🧑</div><div class="age-title">Teens</div><div class="age-range">Ages 13–17</div></button>
-  </div>
-  <div class="mode-grid" id="modeGrid"></div>
-  <div class="home-actions">
-    <button class="btn btn-secondary" onclick="showProgress()">📊 My Progress</button>
-  </div>
+  <!-- PLAY -->
+  <section class="screen" id="play" aria-labelledby="levelTitle">
+    <div class="hud">
+      <button type="button" class="icon-btn" id="quitBtn" aria-label="Back to the map" title="Back to the map">🗺️</button>
+      <div class="title" id="levelTitle"></div>
+      <div class="grow"></div>
+      <span class="pill">⭐ <b id="scoreTxt">0</b></span>
+      <span class="pill" id="roundTxt">1 / 20</span>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="progBar"></i></div>
+    <div class="stage" id="stage">
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <div class="combo" id="combo" aria-live="polite"></div>
+      <div id="arena"></div>
+    </div>
+  </section>
 </div>
 
-<!-- GAME -->
-<div class="screen" id="gameScreen">
-  <div class="game-header">
-    <div class="game-title-bar">
-      <button class="btn-icon" onclick="goHome()">⬅️</button>
-      <span class="mode-emoji" id="modeEmoji">🚦</span>
-      <h2 id="modeTitle">Dhāraṇā Pulse</h2>
-      <span class="diff-indicator" id="diffIndicator">Level 1/2</span>
-    </div>
-    <div class="stats-bar">
-      <div class="stat-pill"><span class="stat-icon">⭐</span> <span class="stat-val" id="scoreVal">0</span></div>
-      <div class="stat-pill"><span class="stat-icon">🎯</span> <span class="stat-val" id="roundVal">1</span>/<span id="totalRounds">90</span></div>
-      <div class="stat-pill" id="streakPill"><span class="stat-icon">🔥</span> <span class="stat-val" id="streakVal">0</span></div>
-      <div class="stat-pill" id="timerPill"><span class="stat-icon">⏱️</span> <span class="stat-val" id="timerVal">0s</span></div>
-    </div>
-  </div>
-  <div class="timer-bar-container"><div id="timerBar"></div></div>
-  <div class="game-area" id="gameArea">
-    <div class="instruction-text" id="instructionText">Tap the target signal. Hold when it is a distractor.</div>
-    <div id="gameContent"></div>
-  </div>
-</div>
-
-<!-- RESULTS -->
-<div class="screen" id="resultsScreen">
-  <div class="results-card">
-    <h2 id="resultsTitle">Game Complete!</h2>
-    <div class="rating-stars" id="ratingStars">⭐⭐⭐</div>
-    <div class="results-score" id="finalScore">0</div>
-    <div class="results-breakdown" id="resultsBreakdown"></div>
-    <div class="journey-update" id="journeyUpdate"></div>
-    <div class="results-message" id="resultsMessage"></div>
-    <div class="results-actions">
-      <button class="btn btn-primary" onclick="replayGame()">🔄 Play Again</button>
-      <button class="btn btn-secondary" onclick="showProgress()">📊 Progress</button>
-      <button class="btn btn-secondary" onclick="goHome()">🏠 Home</button>
-    </div>
-  </div>
-</div>
-
-<!-- PROGRESS -->
-<div class="screen" id="progressScreen">
-  <div class="progress-container">
-    <div class="progress-header">
-      <h2>📊 My Attention Journey</h2>
-      <button class="btn-icon" onclick="goHome()">⬅️</button>
-    </div>
-    <div class="progress-overview" id="progressOverview"></div>
-    <div class="journey-section"><h3>🗺️ 24-Session Journey</h3><div class="journey-path" id="journeyPath"></div></div>
-    <div class="diff-section"><h3>⚡ Difficulty Levels</h3><div class="diff-grid" id="diffGrid"></div></div>
-    <div class="chart-section"><h3>📈 Accuracy Trend</h3><canvas class="chart-canvas" id="accuracyChart"></canvas><div class="chart-empty" id="accuracyEmpty" style="display:none;">Play more sessions to see your accuracy trend!</div></div>
-    <div class="chart-section"><h3>⚡ Response Time Trend</h3><canvas class="chart-canvas" id="rtChart"></canvas><div class="chart-empty" id="rtEmpty" style="display:none;">Play more sessions to see your response time trend!</div></div>
-    <div class="history-section"><h3>📋 Session History</h3><div class="history-list" id="historyList"></div></div>
-    <div class="progress-actions">
-      <button class="btn btn-secondary" onclick="goHome()">🏠 Home</button>
-      <button class="btn btn-danger" onclick="resetProgress()">🗑️ Reset All Data</button>
-    </div>
-  </div>
-</div>
-
-<div class="feedback-overlay" id="feedbackOverlay"></div>
+<!-- Level intro / results / world complete -->
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="ovTitle"><div class="card" id="ovCard"></div></div>
 
 <script>
-// ============================================================
-// Dhāraṇā Arena — Signal Rush and Dual Dash
-// Medhā | Single-file vanilla HTML/CSS/JS
-// Two age-adaptive attention challenges with longer sessions.
-// ============================================================
+(function () {
+  'use strict';
+  // ── Data ───────────────────────────────────────────────────────────────
+  var SHAPES = [
+    ['circle', 'Circle', '<circle cx="50" cy="50" r="42"/>'],
+    ['square', 'Square', '<rect x="10" y="10" width="80" height="80" rx="10"/>'],
+    ['triangle', 'Triangle', '<polygon points="50,6 95,90 5,90"/>'],
+    ['star', 'Star', '<polygon points="50,4 62,36 96,37 69,58 79,92 50,72 21,92 31,58 4,37 38,36"/>'],
+    ['heart', 'Heart', '<path d="M50 90 C14 66 4 46 12 28 C20 12 42 10 50 28 C58 10 80 12 88 28 C96 46 86 66 50 90Z"/>'],
+    ['diamond', 'Diamond', '<polygon points="50,4 94,50 50,96 6,50"/>'],
+    ['moon', 'Moon', '<path d="M64 8 A44 44 0 1 0 92 70 A36 36 0 1 1 64 8Z"/>'],
+    ['oval', 'Oval', '<ellipse cx="50" cy="50" rx="45" ry="29"/>'],
+    ['hexagon', 'Hexagon', '<polygon points="27,8 73,8 96,50 73,92 27,92 4,50"/>'],
+    ['plus', 'Plus', '<polygon points="36,6 64,6 64,36 94,36 94,64 64,64 64,94 36,94 36,64 6,64 6,36 36,36"/>'],
+    ['pentagon', 'Pentagon', '<polygon points="50,5 95,38 78,93 22,93 5,38"/>'],
+    ['arrow', 'Arrow', '<polygon points="6,36 56,36 56,14 95,50 56,86 56,64 6,64"/>']
+  ];
+  var COLORS = [
+    ['red', 'Red', '#ef4444'], ['blue', 'Blue', '#3b82f6'], ['yellow', 'Yellow', '#facc15'], ['green', 'Green', '#22c55e'],
+    ['orange', 'Orange', '#f97316'], ['purple', 'Purple', '#a855f7'], ['pink', 'Pink', '#ec4899'], ['brown', 'Brown', '#92400e'],
+    ['sky', 'Sky blue', '#38bdf8'], ['grey', 'Grey', '#9ca3af']
+  ];
+  var ENTRANCES = ['e-pop', 'e-spin', 'e-drop', 'e-swing', 'e-zoom', 'e-flip'];
 
-const State = {
-  age: 'junior', mode: 'signal', score: 0, round: 1, totalRounds: 90,
-  streak: 0, maxStreak: 0, correctCount: 0, wrongCount: 0,
-  reactionTimes: [], timer: null, roundStartTime: 0, isPlaying: false,
-  _keyHandler: null, _currentConfig: null, _sessionId: 0, _timeouts: new Set(),
-  _nextRoundPending: false, _ended: false, _answered: false, _startedAt: 0
-};
-
-// PROGRESS SYSTEM
-const STORAGE_KEY = 'dharana_arena_v4_progress';
-const LEGACY_STORAGE_KEY = 'dharana_arena_v3_progress';
-const TOTAL_JOURNEY_SESSIONS = 24;
-function maxLevelForAge(age) { return age === 'junior' ? 2 : 5; }
-
-function emptyProgress() {
-  return { sessions: [], dayStreak: 0, lastPlayDate: null, totalSessions: 0, totalPlayTime: 0, bestScores: {}, difficulty: { signal: 1, dual: 1 }, difficultyByAge: { junior: { signal: 1, dual: 1 }, teen: { signal: 1, dual: 1 } }, journeyCompleted: 0 };
-}
-function loadProgress() {
-  const defaults = emptyProgress();
-  try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY));
-    if (saved) {
-      const migrated = { ...saved };
-      delete migrated.breathingCount;
-      delete migrated.physicalCount;
-      const oldDifficulty = saved.difficulty || {};
-      const oldByAge = saved.difficultyByAge || {};
-      const juniorDefault = { signal: Math.min(oldDifficulty.signal || 1, 2), dual: Math.min(oldDifficulty.dual || 1, 2) };
-      const teenDefault = { signal: oldDifficulty.signal || 1, dual: oldDifficulty.dual || 1 };
-      migrated.difficultyByAge = {
-        junior: {
-          signal: Math.min(oldByAge.junior?.signal ?? juniorDefault.signal, 2),
-          dual: Math.min(oldByAge.junior?.dual ?? juniorDefault.dual, 2),
-        },
-        teen: { ...teenDefault, ...(oldByAge.teen || {}) },
-      };
-      return { ...defaults, ...migrated, difficulty: { ...defaults.difficulty, ...oldDifficulty } };
-    }
-  } catch(e) {}
-  return defaults;
-}
-function saveProgress(d) { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(d)); } catch(e) {} }
-function getTodayStr() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0'); }
-function getDaysBetween(d1, d2) { const a = new Date(d1+'T00:00:00'); const b = new Date(d2+'T00:00:00'); return Math.round((b - a) / 86400000); }
-function updateDayStreak(p) { const today = getTodayStr(); if (p.lastPlayDate === today) return; if (p.lastPlayDate) { const gap = getDaysBetween(p.lastPlayDate, today); if (gap === 1) p.dayStreak++; else if (gap > 1) p.dayStreak = 1; } else p.dayStreak = 1; p.lastPlayDate = today; }
-
-function recordSession(mode, age, score, accuracy, avgRT, maxStreak) {
-  const p = loadProgress(); updateDayStreak(p);
-  const maxLevel = maxLevelForAge(age);
-  const currentLevel = Math.min(p.difficultyByAge[age][mode] || 1, maxLevel);
-  p.difficultyByAge[age][mode] = currentLevel;
-  const session = { date: getTodayStr(), timestamp: Date.now(), mode, age, score, accuracy, avgRT, maxStreak, difficulty: currentLevel };
-  p.sessions.push(session); p.totalSessions++;
-  if (!p.bestScores[mode] || score > p.bestScores[mode]) p.bestScores[mode] = score;
-  if (p.journeyCompleted < TOTAL_JOURNEY_SESSIONS) p.journeyCompleted++;
-  let diffChanged = false, diffDirection = '', oldDiff = currentLevel;
-  if (accuracy >= 85 && currentLevel < maxLevel) { p.difficultyByAge[age][mode]++; diffChanged = true; diffDirection = 'up'; }
-  else if (accuracy < 50 && currentLevel > 1) { p.difficultyByAge[age][mode]--; diffChanged = true; diffDirection = 'down'; }
-  p.difficulty[mode] = p.difficultyByAge[age][mode];
-
-  saveProgress(p);
-  return { diffChanged, diffDirection, oldDiff, newDiff: p.difficultyByAge[age][mode], journeyCompleted: p.journeyCompleted };
-}
-
-// ADAPTIVE DIFFICULTY
-const BaseConfig = {
-  junior: {
-    signal: { rounds: 90, showTime: 1300, gapTime: 700, goRatio: 0.58 },
-    dual: { rounds: 64, responseTime: 9500, gapTime: 900 },
-  },
-  teen: {
-    signal: { rounds: 110, showTime: 950, gapTime: 500, goRatio: 0.52 },
-    dual: { rounds: 80, responseTime: 7000, gapTime: 700 },
-  },
-};
-const DualOptionsByLevel = {
-  junior: [
-    { shapes: ['circle', 'square'], colors: ['blue', 'red', 'yellow'] },
-    { shapes: ['circle', 'square', 'triangle'], colors: ['blue', 'red', 'yellow'] },
-    { shapes: ['circle', 'square', 'triangle'], colors: ['blue', 'red', 'yellow', 'green'] },
-    { shapes: ['circle', 'square', 'triangle', 'diamond'], colors: ['blue', 'red', 'yellow', 'green'] },
-    { shapes: ['circle', 'square', 'triangle', 'diamond'], colors: ['blue', 'red', 'yellow', 'green', 'purple'] },
-  ],
-  teen: [
-    { shapes: ['circle', 'square', 'triangle'], colors: ['blue', 'red', 'yellow'] },
-    { shapes: ['circle', 'square', 'triangle'], colors: ['blue', 'red', 'yellow', 'green'] },
-    { shapes: ['circle', 'square', 'triangle', 'diamond'], colors: ['blue', 'red', 'yellow', 'green'] },
-    { shapes: ['circle', 'square', 'triangle', 'diamond'], colors: ['blue', 'red', 'yellow', 'green', 'purple'] },
-    { shapes: ['circle', 'square', 'triangle', 'diamond', 'star'], colors: ['blue', 'red', 'yellow', 'green', 'purple'] },
-  ],
-};
-function getAdaptiveConfig(mode, age, dl) {
-  const config = { ...BaseConfig[age][mode] };
-  if (mode === 'signal') {
-    config.rounds += (dl - 1) * 8;
-    config.showTime = Math.max(560, config.showTime - (dl - 1) * 120);
-    config.gapTime = Math.max(300, config.gapTime - (dl - 1) * 60);
-    config.goRatio = Math.max(0.34, config.goRatio - (dl - 1) * 0.035);
-  } else {
-    config.rounds += (dl - 1) * 4;
-    config.responseTime = Math.max(4000, config.responseTime - (dl - 1) * 500);
-    config.gapTime = Math.max(400, config.gapTime - (dl - 1) * 80);
-    config.shapes = [...DualOptionsByLevel[age][dl - 1].shapes];
-    config.colors = [...DualOptionsByLevel[age][dl - 1].colors];
-  }
-  return config;
-}
-
-const SignalLevelProfiles = {
-  junior: [
-    { targets: 3, shapes: ['circle', 'square'], colors: ['green', 'red', 'yellow'] },
-    { targets: 5, shapes: ['circle', 'square', 'triangle'], colors: ['green', 'red', 'yellow'] },
-    { targets: 7, shapes: ['circle', 'square', 'triangle'], colors: ['green', 'red', 'yellow', 'blue'] },
-    { targets: 9, shapes: ['circle', 'square', 'triangle', 'diamond'], colors: ['green', 'red', 'yellow', 'blue'] },
-    { targets: 12, shapes: ['circle', 'square', 'triangle', 'diamond'], colors: ['green', 'red', 'yellow', 'blue', 'purple'] },
-  ],
-  teen: [
-    { targets: 3, shapes: ['circle', 'square', 'triangle'], colors: ['green', 'red', 'blue'] },
-    { targets: 5, shapes: ['circle', 'square', 'triangle'], colors: ['green', 'red', 'blue', 'yellow'] },
-    { targets: 7, shapes: ['circle', 'square', 'triangle', 'diamond'], colors: ['green', 'red', 'blue', 'yellow'] },
-    { targets: 10, shapes: ['circle', 'square', 'triangle', 'diamond'], colors: ['green', 'red', 'blue', 'yellow', 'purple'] },
-    { targets: 14, shapes: ['circle', 'square', 'triangle', 'diamond', 'star'], colors: ['green', 'red', 'blue', 'yellow', 'purple'] },
-  ],
-};
-
-// Fisher-Yates shuffle used by the anti-repetition bags below
-function shuffleArray(arr) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-function getCurrentDifficulty(mode, age = State.age) { return Math.min(loadProgress().difficultyByAge[age][mode] || 1, maxLevelForAge(age)); }
-
-// AUDIO ENGINE
-let audioCtx = null;
-function initAudio() { if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); if (audioCtx.state === 'suspended') audioCtx.resume(); }
-function playTone(f, d, t='sine', v=0.15) { if (!audioCtx) return; const o = audioCtx.createOscillator(); const g = audioCtx.createGain(); o.type = t; o.frequency.value = f; g.gain.setValueAtTime(v, audioCtx.currentTime); g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + d); o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime + d); }
-function playCorrect() { playTone(523.25,0.12); setTimeout(()=>playTone(659.25,0.12),80); setTimeout(()=>playTone(783.99,0.15),160); }
-function playClick() { playTone(800,0.05,'square',0.08); }
-function playLevelUp() { [523,659,784,1047,1319].forEach((f,i)=>setTimeout(()=>playTone(f,0.15,'sine',0.13),i*100)); }
-function playCountdown(n) { if (n>0) playTone(440,0.15); else playTone(880,0.3); }
-function playFinish() { [523,659,784,1047,1319].forEach((f,i)=>setTimeout(()=>playTone(f,0.2,'sine',0.12),i*120)); }
-
-// PARTICLES
-function createParticles() { const c = document.getElementById('particles'); const cols = ['#00d4ff','#a55eea','#ff6b9d','#ffd93d','#6bcf7f']; for (let i=0;i<25;i++) { const p=document.createElement('div'); p.className='particle'; const s=Math.random()*20+10; p.style.width=s+'px'; p.style.height=s+'px'; p.style.left=Math.random()*100+'%'; p.style.background=cols[Math.floor(Math.random()*cols.length)]; p.style.animationDuration=(Math.random()*10+8)+'s'; p.style.animationDelay=(Math.random()*10)+'s'; c.appendChild(p); } }
-createParticles();
-
-// NAVIGATION
-function clearTransientEffects() {
-  for (const timer of State._timeouts) clearTimeout(timer);
-  State._timeouts.clear();
-  document.getElementById('feedbackOverlay')?.replaceChildren();
-  document.querySelectorAll('.confetti, .diff-up-banner').forEach((el) => el.remove());
-  const gameContent = document.getElementById('gameContent');
-  if (gameContent) gameContent.replaceChildren();
-}
-function scheduleGame(callback, delay) {
-  const sessionId = State._sessionId;
-  const timer = setTimeout(() => {
-    State._timeouts.delete(timer);
-    if (sessionId === State._sessionId) callback();
-  }, delay);
-  State._timeouts.add(timer);
-  return timer;
-}
-function cancelGameTimer(timer) { if (timer) { clearTimeout(timer); State._timeouts.delete(timer); } }
-function showScreen(id) { document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active')); document.getElementById(id).classList.add('active'); }
-function selectAge(age) { initAudio(); State.age = age; document.querySelectorAll('.age-card').forEach(c=>{const selected=c.dataset.age===age;c.classList.toggle('selected',selected);c.setAttribute('aria-pressed',String(selected));}); document.getElementById('ageHint').textContent = age === 'junior' ? 'Ages 5–12: larger cues, more response time, and two starter shapes.' : 'Ages 13–17: faster cues, longer sessions, and more shape/color choices.'; renderModeGrid(); playClick(); }
-function stopActiveSession() {
-  State._sessionId++;
-  if (State.timer) { clearInterval(State.timer); State.timer = null; }
-  if (State._keyHandler) { document.removeEventListener('keydown', State._keyHandler); State._keyHandler = null; }
-  State.isPlaying = false;
-  State._ended = true;
-  State._nextRoundPending = false;
-  clearTransientEffects();
-}
-function goHome() { stopActiveSession(); renderHomeStats(); renderModeGrid(); showScreen('homeScreen'); window.BhavaNav?.clearScreenHistory?.(); }
-document.addEventListener('bhava:screen-restored', (event) => {
-  if (event.target?.id !== 'homeScreen') return;
-  stopActiveSession();
-  renderHomeStats();
-  renderModeGrid();
-});
-
-// HOME RENDERING
-const ModeInfo = {
-  signal: { emoji:'🚦', name:'Dhāraṇā Pulse', color:'#6bcf7f' },
-  dual: { emoji:'⚡', name:'Dhāraṇā Fusion', color:'#ff6b9d' },
-};
-
-function renderHomeStats() {
-  const p = loadProgress();
-  document.getElementById('homeStatsBar').innerHTML = `
-    <div class="home-stat"><div class="hs-icon">🎮</div><div class="hs-val">${p.totalSessions}</div><div class="hs-label">Sessions played</div></div>
-    <div class="home-stat"><div class="hs-icon">🔥</div><div class="hs-val">${p.dayStreak}</div><div class="hs-label">Day streak</div></div>`;
-}
-function renderModeGrid() {
-  const g = document.getElementById('modeGrid'); g.innerHTML = '';
-  const maxLevel = maxLevelForAge(State.age);
-  Object.keys(ModeInfo).forEach(mode => { const info = ModeInfo[mode];
-    const c = document.createElement('div'); c.className='mode-card'; c.style.setProperty('--mode-color', info.color);
-    const selectedLevel = getCurrentDifficulty(mode, State.age);
-    c.innerHTML = `<span class="mode-icon">${info.emoji}</span><div class="mode-name">${info.name}</div><div class="level-select-label">LEVEL</div><div class="level-select" role="group" aria-label="${info.name} level">${Array.from({length:maxLevel},(_,index)=>index+1).map(level => `<button type="button" class="level-option" data-mode="${mode}" data-level="${level}" aria-label="${info.name} Level ${level}" aria-pressed="${level === selectedLevel}">L${level}</button>`).join('')}</div><button type="button" class="mode-play" aria-label="Play ${info.name}">Play</button>`;
-    c.querySelectorAll('.level-option').forEach((button) => button.addEventListener('click', () => {
-      const level = Number(button.dataset.level);
-      const progress = loadProgress();
-      progress.difficultyByAge[State.age][mode] = level;
-      progress.difficulty[mode] = level;
-      saveProgress(progress);
-      c.querySelectorAll('.level-option').forEach((option) => option.setAttribute('aria-pressed', String(option === button)));
-    }));
-    c.querySelector('.mode-play').addEventListener('click', () => { initAudio(); startGame(mode); });
-    g.appendChild(c);
-  });
-}
-
-// GAME FLOW: Choose age -> Choose challenge -> Countdown -> Short session -> Results
-function startGame(mode) {
-  State._sessionId++;
-  clearTransientEffects();
-  State.mode = mode; State.score = 0; State.round = 1; State.streak = 0; State.maxStreak = 0;
-  State.correctCount = 0; State.wrongCount = 0; State.reactionTimes = [];
-  State._nextRoundPending = false; State._ended = false; State._answered = false;
-
-  const dl = Math.min(getCurrentDifficulty(mode, State.age), maxLevelForAge(State.age));
-  const cfg = getAdaptiveConfig(mode, State.age, dl);
-  State._currentConfig = cfg; State.totalRounds = cfg.rounds;
-  State._startedAt = Date.now();
-  if (State.timer) clearInterval(State.timer);
-  State.timer = setInterval(() => {
-    if (!State.isPlaying) return;
-    const elapsed = Math.floor((Date.now() - State._startedAt) / 1000);
-    document.getElementById('timerVal').textContent = `${Math.floor(elapsed / 60)}:${String(elapsed % 60).padStart(2, '0')}`;
-  }, 1000);
-  const info = ModeInfo[mode];
-  document.getElementById('modeEmoji').textContent = info.emoji;
-  document.getElementById('modeTitle').textContent = info.name;
-  document.getElementById('diffIndicator').textContent = `Level ${dl}/${maxLevelForAge(State.age)}`;
-  document.getElementById('totalRounds').textContent = cfg.rounds;
-  enterGame();
-}
-
-function enterGame() {
-  showScreen('gameScreen');
-  updateStats();
-  showCountdown(() => { State.isPlaying = true; runRound(); });
-}
-
-function showCountdown(cb) {
-  const ga = document.getElementById('gameArea');
-  const sessionId = State._sessionId;
-  let count = 3;
-  const ov = document.createElement('div'); ov.className = 'countdown-overlay'; ga.appendChild(ov);
-  function tick() {
-    if (sessionId !== State._sessionId) { ov.remove(); return; }
-    if (count > 0) { ov.innerHTML = `<div class="countdown-number">${count}</div>`; playCountdown(count); count--; scheduleGame(tick, 800); }
-    else { ov.innerHTML = `<div class="countdown-number">Go!</div>`; playCountdown(0); scheduleGame(() => { ov.remove(); cb(); }, 600); }
-  }
-  tick();
-}
-
-// GAME ROUND DISPATCHER
-function runRound() {
-  runGameRound();
-}
-
-function runGameRound() {
-  if (State.mode === 'signal') runSignalRound(State._currentConfig);
-  else if (State.mode === 'dual') runDualRound(State._currentConfig);
-}
-
-// COMMON GAME FUNCTIONS
-function updateStats() { document.getElementById('scoreVal').textContent = State.score; document.getElementById('roundVal').textContent = State.round; document.getElementById('streakVal').textContent = State.streak; }
-function startTimer(s, cb) { if (State.timer) clearInterval(State.timer); const st = Date.now(); const tm = s*1000; State.roundStartTime = st; State.timer = setInterval(() => { const e = Date.now()-st; const r = Math.max(0, tm-e); document.getElementById('timerBar').style.width = (r/tm*100)+'%'; document.getElementById('timerVal').textContent = Math.ceil(r/1000)+'s'; if (r<=0) { clearInterval(State.timer); State.timer=null; if(cb) cb(); } }, 50); }
-function stopTimer() { if (State.timer) { clearInterval(State.timer); State.timer=null; } }
-function recordReactionTime() { State.reactionTimes.push(Date.now() - State.roundStartTime); }
-function handleCorrect(p, notify = true) { State.score+=p; State.streak++; State.maxStreak=Math.max(State.maxStreak,State.streak); State.correctCount++; recordReactionTime(); playCorrect(); if (notify) showFeedback('Nice focus!','var(--success)'); updateStats(); }
-function handleWrong(notify = true) { State.streak=0; State.wrongCount++; if (notify) showFeedback('Reset and focus','var(--accent)'); updateStats(); }
-function showFeedback(t,c) { if (!State.isPlaying) return; const o=document.getElementById('feedbackOverlay'); const p=document.createElement('div'); p.className='feedback-pop'; p.textContent=t; p.style.color=c; o.appendChild(p); scheduleGame(()=>p.remove(),800); }
-function burstConfetti(n) { const cols=['#00d4ff','#ff6b6b','#ffd93d','#6bcf7f','#a55eea','#ff6b9d']; for(let i=0;i<n;i++){const c=document.createElement('div'); c.className='confetti'; c.style.left=(40+Math.random()*20)+'%'; c.style.top=(40+Math.random()*20)+'%'; c.style.background=cols[Math.floor(Math.random()*cols.length)]; c.style.animationDuration=(1+Math.random())+'s'; c.style.animationDelay=(Math.random()*0.3)+'s'; document.body.appendChild(c); setTimeout(()=>c.remove(),2500);} }
-function showDiffUpBanner(mode, nl) { const b=document.createElement('div'); b.className='diff-up-banner'; b.innerHTML=`⚡ Difficulty Up! ${ModeInfo[mode].emoji} ${ModeInfo[mode].name} → Level ${nl}/${maxLevelForAge(State.age)}`; document.body.appendChild(b); playLevelUp(); burstConfetti(20); setTimeout(()=>b.remove(),3000); }
-function nextRound() {
-  if (!State.isPlaying || State._nextRoundPending || State._ended) return;
-  State._nextRoundPending = true;
-  scheduleGame(() => {
-    State._nextRoundPending = false;
-    if (!State.isPlaying || State._ended) return;
-    State.round++;
-    if (State.round > State.totalRounds) { endGame(); return; }
-    updateStats();
-    runRound();
-  }, 500);
-}
-
-// END GAME -> RESULTS
-function endGame() {
-  if (State._ended) return;
-  State._ended = true; State.isPlaying = false; stopTimer();
-  if (State._keyHandler) { document.removeEventListener('keydown', State._keyHandler); State._keyHandler = null; }
-  playFinish(); burstConfetti(30);
-  showResults();
-}
-
-// RESULTS
-function showResults() {
-  const avgRT = State.reactionTimes.length > 0 ? Math.round(State.reactionTimes.reduce((a,b)=>a+b,0) / State.reactionTimes.length / 10) / 100 : 0;
-  const accuracy = State.correctCount + State.wrongCount > 0 ? Math.round(State.correctCount / (State.correctCount + State.wrongCount) * 100) : 0;
-
-  let stars = '⭐';
-  if (accuracy >= 90) stars = '⭐⭐⭐⭐⭐';
-  else if (accuracy >= 75) stars = '⭐⭐⭐⭐';
-  else if (accuracy >= 60) stars = '⭐⭐⭐';
-  else if (accuracy >= 40) stars = '⭐⭐';
-
-  let message = '';
-  if (accuracy >= 90) message = 'Outstanding focus! Your attention skills are razor-sharp. 🌟';
-  else if (accuracy >= 75) message = 'Strong focus. You kept your responses controlled.';
-  else if (accuracy >= 60) message = 'Good practice. Use the level cue and keep building consistency.';
-  else message = 'Take a short pause, then try again when you are ready.';
-
-  const result = recordSession(State.mode, State.age, State.score, accuracy, avgRT, State.maxStreak);
-
-  document.getElementById('resultsTitle').textContent = ModeInfo[State.mode].name + ' Complete!';
-  document.getElementById('ratingStars').textContent = stars;
-  document.getElementById('finalScore').textContent = State.score;
-  document.getElementById('resultsBreakdown').innerHTML = `
-    <div class="breakdown-item"><div class="breakdown-val">${State.correctCount}</div><div class="breakdown-label">Correct</div></div>
-    <div class="breakdown-item"><div class="breakdown-val">${accuracy}%</div><div class="breakdown-label">Accuracy</div></div>
-    <div class="breakdown-item"><div class="breakdown-val">${State.maxStreak}</div><div class="breakdown-label">Best Streak</div></div>
-    <div class="breakdown-item"><div class="breakdown-val">${avgRT}s</div><div class="breakdown-label">Avg Response</div></div>`;
-
-  const jp = Math.round((result.journeyCompleted / TOTAL_JOURNEY_SESSIONS) * 100);
-  let jh = `<div class="ju-title">🗺️ Journey Progress</div>Session ${result.journeyCompleted} of ${TOTAL_JOURNEY_SESSIONS} (${jp}%)<div class="journey-bar"><div class="journey-bar-fill" style="width:${jp}%"></div></div>`;
-  if (result.diffChanged && result.diffDirection === 'up') jh += `<div style="margin-top:6px;color:var(--accent);font-weight:700;">⚡ Difficulty increased to Level ${result.newDiff}/${maxLevelForAge(State.age)}!</div>`;
-  else if (result.diffChanged && result.diffDirection === 'down') jh += `<div style="margin-top:6px;color:var(--primary);">📉 Difficulty adjusted to Level ${result.newDiff}/${maxLevelForAge(State.age)}.</div>`;
-  else if (result.newDiff < maxLevelForAge(State.age) && accuracy < 85 && accuracy >= 50) jh += `<div style="margin-top:6px;color:var(--text-dim);">Reach 85% accuracy to unlock the next level!</div>`;
-  document.getElementById('journeyUpdate').innerHTML = jh;
-
-  document.getElementById('resultsMessage').textContent = message;
-  window.BhavaSession?.end?.(accuracy);
-
-  scheduleGame(() => {
-    showScreen('resultsScreen');
-    if (result.diffChanged && result.diffDirection === 'up') { scheduleGame(() => showDiffUpBanner(State.mode, result.newDiff), 500); }
-  }, 500);
-}
-
-function replayGame() { startGame(State.mode); }
-
-// ====== GAME MODES ======
-function runSignalRound(cfg) {
-  let responded = false;
-  let currentIsGo = false;
-  let signalTimer = null;
-  let completed = 0;
-  let lastCue = '';
-  const level = Math.min(getCurrentDifficulty('signal'), 5);
-  const profile = SignalLevelProfiles[State.age][level - 1];
-  const symbols = { circle: '●', square: '■', triangle: '▲', diamond: '◆', star: '✦' };
-  const colors = { green: '#26de81', red: '#ff4757', blue: '#378bff', orange: '#fd9644', yellow: '#facc15', purple: '#a55eea', cyan: '#18b7c8', pink: '#ff6b9d' };
-  const allCues = shuffleArray(profile.shapes.flatMap((shape) => profile.colors.map((color) => ({ shape, color }))));
-  const targetCues = allCues.slice(0, profile.targets);
-  const distractorCues = allCues.slice(profile.targets);
-  const targetKeys = new Set(targetCues.map((cue) => `${cue.shape}:${cue.color}`));
-  let cueDeck = shuffleArray(allCues);
-  let cueDeckIndex = 0;
-  const content = document.getElementById('gameContent');
-  document.getElementById('instructionText').textContent = `Tap any of the ${targetCues.length} target cues shown. Ignore every other signal.`;
-  content.innerHTML = `<div class="signal-target-panel"><div class="signal-target-label">TARGET CUES</div><div class="signal-targets">${targetCues.map((cue) => `<span class="signal-target-cue cue-${cue.shape}" style="--signal-color:${colors[cue.color]}" aria-label="${cue.color} ${cue.shape}">${symbols[cue.shape]}</span>`).join('')}</div></div><div class="signal-display signal-neutral" id="signalDisplay" role="button" tabindex="0" aria-label="Signal, waiting">Ready</div><div class="tap-hint">Tap a cue from the target set · Hold on every other cue · SPACE also works</div>`;
-  const display = document.getElementById('signalDisplay');
-  State.round = 1;
-  State.totalRounds = cfg.rounds;
-  document.getElementById('roundVal').textContent = '1';
-  document.getElementById('totalRounds').textContent = cfg.rounds;
-
-  function nextSignal() {
-    if (!State.isPlaying || State._ended) return;
-    if (completed >= cfg.rounds) { endGame(); return; }
-    State.round = completed + 1;
-    updateStats();
-    responded = false;
-    if (cueDeckIndex >= cueDeck.length) {
-      cueDeck = shuffleArray(allCues);
-      if (cueDeck.length > 1 && `${cueDeck[0].shape}:${cueDeck[0].color}` === lastCue) [cueDeck[0], cueDeck[1]] = [cueDeck[1], cueDeck[0]];
-      cueDeckIndex = 0;
-    }
-    const cue = cueDeck[cueDeckIndex++];
-    const { shape, color } = cue;
-    lastCue = `${shape}:${color}`;
-    currentIsGo = targetKeys.has(lastCue);
-    display.className = 'signal-display signal-neutral';
-    display.textContent = 'Ready';
-    display.style.removeProperty('--signal-color');
-    display.setAttribute('aria-label', 'Signal, waiting');
-    scheduleGame(() => {
-      if (!State.isPlaying || responded) return;
-      display.className = `signal-display signal-cue cue-${shape}`;
-      display.style.setProperty('--signal-color', colors[color]);
-      display.textContent = symbols[shape];
-      display.setAttribute('aria-label', `${color} ${shape}. ${currentIsGo ? 'Tap now' : 'Do not tap'}`);
-      State.roundStartTime = Date.now();
-      signalTimer = scheduleGame(() => {
-        signalTimer = null;
-        if (responded || !State.isPlaying) return;
-        responded = true;
-        if (currentIsGo) {
-          handleWrong(false);
-        } else {
-          handleCorrect(6 + State.streak, false);
-        }
-        completed++;
-        scheduleGame(nextSignal, cfg.gapTime);
-      }, cfg.showTime);
-    }, cfg.gapTime + Math.random() * 500);
-  }
-
-  function respond() {
-    if (!State.isPlaying || responded) return;
-    if (!display.classList.contains('signal-cue')) return;
-    responded = true;
-    cancelGameTimer(signalTimer);
-    signalTimer = null;
-    if (currentIsGo) handleCorrect(10 + State.streak * 2);
-    else handleWrong();
-    completed++;
-    scheduleGame(nextSignal, cfg.gapTime);
-  }
-
-  display.addEventListener('click', respond);
-  const keyHandler = (event) => {
-    if (event.code === 'Space' && State.isPlaying && State.mode === 'signal') {
-      event.preventDefault();
-      respond();
-    }
+  // 4 worlds × 4 levels. type: tap (go/no-go), match (shape + colour), switch (both, in blocks), boss (switch, longer, harder).
+  var WORLDS = [
+    { name: 'Calm Start', emoji: '🌱', color: '#22c55e', skill: 'Tap only the targets. Name the shape and colour.' },
+    { name: 'Sharp Eyes', emoji: '🎯', color: '#38bdf8', skill: 'More targets, more shapes, more choices.' },
+    { name: 'Trick Lake', emoji: '🎭', color: '#a855f7', skill: 'Look-alikes and tricky colours. Don’t be fooled!' },
+    { name: 'Lightning Peak', emoji: '⚡', color: '#f59e0b', skill: 'Faster signals and spinning shapes. Stay calm!' }
+  ];
+  // World settings: shapes/colours in play, number of targets, look-alike share, trick colours, spin, speed multiplier, answer choices.
+  var WSET = [
+    { shapes: 4, colors: 4, targets: 2, look: 0, trick: false, spin: false, speed: 1.15, so: 3, co: 3 },
+    { shapes: 7, colors: 6, targets: 3, look: 0.25, trick: false, spin: false, speed: 1.0, so: 4, co: 4 },
+    { shapes: 10, colors: 8, targets: 3, look: 0.7, trick: true, spin: false, speed: 1.0, so: 4, co: 5 },
+    { shapes: 12, colors: 10, targets: 4, look: 0.5, trick: true, spin: true, speed: 0.8, so: 5, co: 5 }
+  ];
+  var LEVEL_TYPES = ['tap', 'match', 'switch', 'boss'];
+  var TYPE_INFO = {
+    tap: { icon: '👆', name: 'Tap', rounds: 20 },
+    match: { icon: '🎨', name: 'Match', rounds: 12 },
+    switch: { icon: '🔀', name: 'Switch', rounds: 16 },
+    boss: { icon: '👑', name: 'Boss', rounds: 24 }
   };
-  document.addEventListener('keydown', keyHandler);
-  State._keyHandler = keyHandler;
-  nextSignal();
-}
-
-function runDualRound(cfg) {
-  const shapes = {
-    circle: { label: 'Circle', symbol: '●' },
-    square: { label: 'Square', symbol: '■' },
-    triangle: { label: 'Triangle', symbol: '▲' },
-    diamond: { label: 'Diamond', symbol: '◆' },
-    star: { label: 'Star', symbol: '★' },
+  var AGE = {
+    junior: { show: 1500, gap: 750, answer: 9000, go: 0.5, optAdj: -1, targetAdj: -1 },
+    teen: { show: 1050, gap: 550, answer: 6500, go: 0.42, optAdj: 0, targetAdj: 0 }
   };
-  const colors = {
-    blue: { label: 'Blue', symbol: '🔵', value: '#378bff' },
-    red: { label: 'Red', symbol: '🔴', value: '#ff6b6b' },
-    yellow: { label: 'Yellow', symbol: '🟡', value: '#ffd93d' },
-    green: { label: 'Green', symbol: '🟢', value: '#6bcf7f' },
-    purple: { label: 'Purple', symbol: '🟣', value: '#a55eea' },
-  };
-  const content = document.getElementById('gameContent');
-  document.getElementById('instructionText').textContent = 'Match both cues before the round timer runs out.';
-  content.innerHTML = `
-    <div class="dual-container">
-      <section class="dual-panel" aria-labelledby="dual-shape-heading">
-        <h3 id="dual-shape-heading">Match the shape</h3>
-        <div class="dual-target" id="dualShapeTarget" aria-label="Target shape"></div>
-        <div class="dual-shape-btns">${cfg.shapes.map((shape) => `<button type="button" class="dual-btn" data-panel="shape" data-answer="${shape}">${shapes[shape].symbol} ${shapes[shape].label}</button>`).join('')}</div>
-        <div class="dual-feedback" id="dualShapeFeedback" aria-live="polite"></div>
-      </section>
-      <section class="dual-panel" aria-labelledby="dual-color-heading">
-        <h3 id="dual-color-heading">Match the color</h3>
-        <div class="dual-target color-target" id="dualColorTarget" aria-label="Target color"></div>
-        <div class="dual-color-btns">${cfg.colors.map((color) => `<button type="button" class="dual-btn" data-panel="color" data-answer="${color}">${colors[color].symbol} ${colors[color].label}</button>`).join('')}</div>
-        <div class="dual-feedback" id="dualColorFeedback" aria-live="polite"></div>
-      </section>
-    </div>
-    <p class="dual-round-hint" id="dualRoundHint"></p>`;
 
-  const shapeTarget = document.getElementById('dualShapeTarget');
-  const colorTarget = document.getElementById('dualColorTarget');
-  const shapeFeedback = document.getElementById('dualShapeFeedback');
-  const colorFeedback = document.getElementById('dualColorFeedback');
-  const roundHint = document.getElementById('dualRoundHint');
-  const buttons = [...content.querySelectorAll('.dual-btn')];
-  let completed = 0;
-  let shapeOpen = false;
-  let colorOpen = false;
-  let shapeCorrect = false;
-  let colorCorrect = false;
-  let roundResolved = false;
-  let expectedShape = '';
-  let expectedColor = '';
-  let deadlineAt = 0;
-  let countdownTimer = null;
-  let lastCombo = '';
-  let comboDeck = shuffleArray(cfg.shapes.flatMap((shape) => cfg.colors.map((color) => `${shape}:${color}`)));
-  let comboIndex = 0;
+  // ── State & storage ────────────────────────────────────────────────────
+  var KEY = 'dharana_journey_v1';
+  var store = load();
+  var age = store.age || 'junior';
+  var soundOn = store.sound !== false;
+  var run = null;       // current level run
+  var token = 0;        // cancels timers when leaving a level
+  var timers = [];
 
-  State.totalRounds = cfg.rounds;
-  document.getElementById('totalRounds').textContent = cfg.rounds;
+  function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+  function save() { store.age = age; store.sound = soundOn; try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+  function prog() { store[age] = store[age] || { stars: {}, best: {} }; return store[age]; }
+  function starsOf(i) { return prog().stars[i] || 0; }
+  function unlocked(i) { return i === 0 || starsOf(i - 1) > 0; }
+  function nextOpen() { for (var i = 0; i < 16; i++) { if (!starsOf(i)) return unlocked(i) ? i : Math.max(0, i - 1); } return 15; }
+  function totalStars() { var t = 0; for (var i = 0; i < 16; i++) t += starsOf(i); return t; }
 
-  function nextCombo() {
-    if (comboIndex >= comboDeck.length) {
-      comboDeck = shuffleArray(cfg.shapes.flatMap((shape) => cfg.colors.map((color) => `${shape}:${color}`)));
-      if (comboDeck.length > 1 && comboDeck[0] === lastCombo) [comboDeck[0], comboDeck[1]] = [comboDeck[1], comboDeck[0]];
-      comboIndex = 0;
+  function later(fn, ms) { var my = token; var id = setTimeout(function () { if (my === token) fn(); }, ms); timers.push(id); return id; }
+  function clearAll() { token++; timers.forEach(clearTimeout); timers = []; }
+  function $(id) { return document.getElementById(id); }
+  function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function svg(shape, fill, size) {
+    var s = SHAPES.find(function (x) { return x[0] === shape; }) || SHAPES[0];
+    return '<svg viewBox="0 0 100 100" width="' + size + '" height="' + size + '" aria-hidden="true" style="fill:' + fill + ';overflow:visible">' + s[2] + '</svg>';
+  }
+  function colorHex(k) { return (COLORS.find(function (c) { return c[0] === k; }) || COLORS[0])[2]; }
+  function colorName(k) { return (COLORS.find(function (c) { return c[0] === k; }) || COLORS[0])[1]; }
+  function shapeName(k) { return (SHAPES.find(function (s) { return s[0] === k; }) || SHAPES[0])[1]; }
+
+  // ── Sound ──────────────────────────────────────────────────────────────
+  var actx = null;
+  function tone(f, d, type, vol) {
+    if (!soundOn) return;
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      var o = actx.createOscillator(), g = actx.createGain();
+      o.type = type || 'sine'; o.frequency.value = f; g.gain.value = vol || 0.12;
+      o.connect(g); g.connect(actx.destination);
+      g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime + d);
+      o.start(); o.stop(actx.currentTime + d);
+    } catch (e) {}
+  }
+  function sGood() { tone(660, 0.12); setTimeout(function () { tone(880, 0.14); }, 80); }
+  function sBad() { tone(200, 0.2, 'triangle', 0.1); }
+  function sWin() { [523, 659, 784, 1047].forEach(function (f, i) { setTimeout(function () { tone(f, 0.18); }, i * 110); }); }
+  function say(t) { try { if (!soundOn || !('speechSynthesis' in window)) return; speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(t); u.lang = 'en-IN'; u.rate = 0.95; speechSynthesis.speak(u); } catch (e) {} }
+
+  // ── Effects ────────────────────────────────────────────────────────────
+  function sparkle(el, color) {
+    var r = el.getBoundingClientRect();
+    for (var i = 0; i < 14; i++) {
+      var d = document.createElement('span'), a = Math.random() * Math.PI * 2, dist = 40 + Math.random() * 70;
+      d.className = 'spark';
+      d.style.cssText = 'left:' + (r.left + r.width / 2) + 'px;top:' + (r.top + r.height / 2) + 'px;background:' + color + ';--dx:' + Math.cos(a) * dist + 'px;--dy:' + Math.sin(a) * dist + 'px';
+      document.body.appendChild(d); (function (n) { setTimeout(function () { n.remove(); }, 820); })(d);
     }
-    lastCombo = comboDeck[comboIndex++];
-    return lastCombo.split(':');
+  }
+  function confetti(n) {
+    var cols = ['#5fd4c4', '#facc15', '#ff8fa3', '#a855f7', '#38bdf8', '#22c55e'];
+    for (var i = 0; i < n; i++) {
+      var c = document.createElement('div'); c.className = 'confetti';
+      c.style.left = Math.random() * 100 + 'vw'; c.style.background = pick(cols);
+      c.style.animationDuration = (1.6 + Math.random() * 1.6) + 's'; c.style.animationDelay = Math.random() * 0.4 + 's';
+      document.body.appendChild(c); (function (n2) { setTimeout(function () { n2.remove(); }, 3600); })(c);
+    }
+  }
+  function toast(text, kind) { var t = $('toast'); t.className = 'toast'; void t.offsetWidth; t.textContent = text; t.className = 'toast show ' + kind; }
+  function animate(el, cls) { ENTRANCES.concat(['yes', 'no']).forEach(function (c) { el.classList.remove(c); }); void el.offsetWidth; el.classList.add(cls); }
+  (function bgDots() {
+    var box = $('bgDots'), cols = ['#5fd4c4', '#facc15', '#ff8fa3', '#38bdf8', '#a855f7'];
+    for (var i = 0; i < 18; i++) {
+      var s = document.createElement('span'), size = 6 + Math.random() * 22;
+      s.style.cssText = 'width:' + size + 'px;height:' + size + 'px;left:' + Math.random() * 100 + '%;top:' + (100 + Math.random() * 40) + '%;background:' + pick(cols) + ';animation-duration:' + (18 + Math.random() * 22) + 's;animation-delay:-' + Math.random() * 30 + 's';
+      box.appendChild(s);
+    }
+  })();
+
+  // ── Map ────────────────────────────────────────────────────────────────
+  function renderHome() {
+    document.querySelectorAll('.ages button').forEach(function (b) { b.classList.toggle('on', b.dataset.age === age); b.setAttribute('aria-pressed', b.dataset.age === age); });
+    $('starTotal').textContent = totalStars();
+    $('soundBtn').textContent = soundOn ? '🔊' : '🔇';
+    $('soundBtn').setAttribute('aria-label', soundOn ? 'Sound on' : 'Sound off');
+    var n = nextOpen();
+    $('continueBtn').textContent = totalStars() ? '▶ Continue: World ' + (Math.floor(n / 4) + 1) + ', Level ' + (n % 4 + 1) : '▶ Start the journey';
+    $('worlds').innerHTML = WORLDS.map(function (w, wi) {
+      var ws = 0, done = 0, html = '';
+      for (var li = 0; li < 4; li++) {
+        var i = wi * 4 + li, st = starsOf(i), open = unlocked(i), type = LEVEL_TYPES[li], ti = TYPE_INFO[type];
+        ws += st; if (st) done++;
+        var cls = 'node' + (type === 'boss' ? ' boss' : '') + (st ? ' done' : open ? ' open' : ' locked');
+        html += '<button type="button" class="' + cls + '" data-level="' + i + '" ' + (open ? '' : 'disabled') +
+          ' aria-label="World ' + (wi + 1) + ' level ' + (li + 1) + ', ' + ti.name + (open ? (st ? ', ' + st + ' stars' : ', ready') : ', locked') + '">' +
+          '<span class="dot"><span>' + (open ? ti.icon : '🔒') + '</span></span>' +
+          '<span class="st">' + (st ? '★'.repeat(st) + '☆'.repeat(3 - st) : '') + '</span><span class="lbl">' + ti.name + '</span></button>';
+      }
+      var wlocked = !unlocked(wi * 4);
+      return '<div class="world' + (wlocked ? ' locked' : '') + '" style="--wc:' + w.color + '"><div class="world-head"><div class="world-emoji">' + (wlocked ? '🔒' : w.emoji) + '</div>' +
+        '<div><div class="world-name">World ' + (wi + 1) + ': ' + w.name + '</div><div class="world-skill">' + w.skill + '</div></div>' +
+        '<div class="world-stars">⭐ ' + ws + '/12</div></div>' +
+        '<div class="path"><i class="fill" style="width:calc((100% - 60px) * ' + Math.min(done, 3) / 3 + ')"></i>' + html + '</div></div>';
+    }).join('');
+  }
+  $('worlds').addEventListener('click', function (e) { var b = e.target.closest('.node'); if (b && !b.disabled) openIntro(+b.dataset.level); });
+  $('continueBtn').addEventListener('click', function () { openIntro(nextOpen()); });
+  document.querySelectorAll('.ages button').forEach(function (b) { b.addEventListener('click', function () { age = b.dataset.age; save(); renderHome(); }); });
+  $('soundBtn').addEventListener('click', function () { soundOn = !soundOn; save(); renderHome(); });
+  $('quitBtn').addEventListener('click', function () { clearAll(); show('home'); renderHome(); });
+
+  function show(id) { ['home', 'play'].forEach(function (s) { $(s).classList.toggle('on', s === id); }); window.scrollTo(0, 0); }
+  function overlay(html) { $('ovCard').innerHTML = html; $('overlay').classList.add('on'); var f = $('ovCard').querySelector('button'); if (f) f.focus({ preventScroll: true }); }
+  function closeOverlay() { $('overlay').classList.remove('on'); }
+
+  // ── Level setup ────────────────────────────────────────────────────────
+  function levelConfig(i) {
+    var wi = Math.floor(i / 4), li = i % 4, w = WSET[wi], a = AGE[age], type = LEVEL_TYPES[li];
+    var boss = type === 'boss';
+    var cfg = {
+      index: i, world: wi, type: type, rounds: TYPE_INFO[type].rounds,
+      shapes: SHAPES.slice(0, w.shapes).map(function (s) { return s[0]; }),
+      colors: COLORS.slice(0, w.colors).map(function (c) { return c[0]; }),
+      targets: Math.max(2, w.targets + a.targetAdj + (boss ? 1 : 0)),
+      look: w.look, trick: w.trick, spin: w.spin && age === 'teen' || (w.spin && boss),
+      so: Math.max(3, Math.min(6, w.so + a.optAdj + (boss ? 1 : 0))), co: Math.max(3, Math.min(6, w.co + a.optAdj + (boss ? 1 : 0))),
+      show: Math.round(a.show * w.speed * (boss ? 0.92 : 1)), gap: Math.round(a.gap * w.speed),
+      answer: Math.round(a.answer * w.speed * (boss ? 0.9 : 1)), go: a.go
+    };
+    // Targets for tap rounds: different shapes, so each is easy to tell apart.
+    var all = shuffle(cfg.shapes.reduce(function (acc, s) { return acc.concat(cfg.colors.map(function (c) { return { s: s, c: c }; })); }, []));
+    var t = [], used = {};
+    all.forEach(function (c) { if (t.length < cfg.targets && !used[c.s]) { t.push(c); used[c.s] = 1; } });
+    cfg.targetList = t;
+    return cfg;
   }
 
+  function openIntro(i) {
+    var cfg = levelConfig(i), w = WORLDS[cfg.world], ti = TYPE_INFO[cfg.type];
+    var how = {
+      tap: ['👀 Remember the target shapes below.', '👆 Tap the big circle ONLY when a target appears.', '✋ Anything else? Wait! Waiting is also a point.'],
+      match: ['🔷 Left box: which SHAPE is it?', '🎨 Right box: which COLOUR is it?', '⏱️ Answer both before the bar runs out.'],
+      switch: ['🔀 Tap rounds and Match rounds take turns.', '👆 Tap: only the targets below.', '🎨 Match: name the shape and the colour.'],
+      boss: ['👑 The world final: Tap and Match mixed, a bit faster.', '🎯 Stay calm and be accurate.', '⭐ Win it to open the next world!']
+    }[cfg.type];
+    if (cfg.trick && (cfg.type !== 'tap')) how[cfg.type === 'match' ? 2 : 2] = '🎭 Careful: shapes wear the WRONG colour to trick you!';
+    if (cfg.look > 0.5 && cfg.type === 'tap') how[2] = '🎭 Look-alikes! Same shape OR same colour is not enough. Both must match.';
+    var chips = (cfg.type !== 'match') ? '<div class="chips" aria-label="Targets">' + cfg.targetList.map(function (t, k) {
+      return '<span class="chip" style="animation-delay:' + k * 0.08 + 's" aria-label="' + colorName(t.c) + ' ' + shapeName(t.s) + '">' + svg(t.s, colorHex(t.c), 38) + '</span>'; }).join('') + '</div>' : '';
+    overlay('<div class="kicker">World ' + (cfg.world + 1) + ' · Level ' + (cfg.index % 4 + 1) + ' · ' + w.name + '</div>' +
+      '<div class="em">' + ti.icon + '</div><h2 id="ovTitle">' + ti.name + (cfg.type === 'boss' ? ' Battle' : ' Level') + '</h2>' +
+      '<div class="how">' + how.map(function (h) { var p = h.split(' '); return '<div><i>' + p.shift() + '</i><span>' + p.join(' ') + '</span></div>'; }).join('') + '</div>' +
+      chips + '<div class="row-btns"><button type="button" class="big" id="goBtn">Let’s go!</button><button type="button" class="big ghost" id="mapBtn">Map</button></div>');
+    say(ti.name + ' level. ' + how.map(function (h) { return h.split(' ').slice(1).join(' '); }).join(' '));
+    $('goBtn').addEventListener('click', function () { countdown(function () { startLevel(cfg); }); });
+    $('mapBtn').addEventListener('click', function () { closeOverlay(); try { speechSynthesis.cancel(); } catch (e) {} });
+  }
+  function countdown(cb) {
+    try { speechSynthesis.cancel(); } catch (e) {}
+    var n = 3;
+    overlay('<div class="kicker">Get ready</div><div class="count" id="cnt">3</div>');
+    tone(520, 0.08);
+    (function tick() { setTimeout(function () { n--; if (n > 0) { $('cnt').textContent = n; $('cnt').style.animation = 'none'; void $('cnt').offsetWidth; $('cnt').style.animation = ''; tone(520, 0.08); tick(); } else { tone(880, 0.15); closeOverlay(); cb(); } }, 650); })();
+  }
+
+  // ── Play ───────────────────────────────────────────────────────────────
+  function startLevel(cfg) {
+    clearAll();
+    document.querySelectorAll('.switch-banner').forEach(function (n) { n.remove(); });
+    mt = null; tap = null;
+    run = { cfg: cfg, round: 0, correct: 0, total: 0, score: 0, streak: 0, best: 0, rts: [], mode: null };
+    window.MEDHAA_SUPPRESS_END_CARD = true;
+    $('levelTitle').innerHTML = TYPE_INFO[cfg.type].icon + ' ' + TYPE_INFO[cfg.type].name + ' <small>World ' + (cfg.world + 1) + ' · L' + (cfg.index % 4 + 1) + '</small>';
+    show('play');
+    nextRound();
+  }
+  function hud() {
+    $('scoreTxt').textContent = run.score;
+    $('roundTxt').textContent = Math.min(run.round, run.cfg.rounds) + ' / ' + run.cfg.rounds;
+    $('progBar').style.width = (run.round / run.cfg.rounds * 100) + '%';
+    $('combo').textContent = run.streak >= 3 ? '🔥 ' + run.streak + ' in a row' : '';
+  }
+  function scoreRound(ok, rt) {
+    run.total++;
+    if (ok) { run.correct++; run.streak++; run.best = Math.max(run.best, run.streak); run.score += 10 + Math.min(run.streak, 10); if (rt) run.rts.push(rt); }
+    else run.streak = 0;
+    if (ok && run.streak > 0 && run.streak % 5 === 0) { toast('🔥 ' + run.streak + ' in a row!', 'good'); tone(990, 0.2); }
+    hud();
+  }
+  // Which kind of round comes next. Switch/boss alternate in blocks of 4 with a banner.
+  function modeFor(r) {
+    var t = run.cfg.type;
+    if (t === 'tap' || t === 'match') return t;
+    return Math.floor(r / 4) % 2 === 0 ? 'tap' : 'match';
+  }
   function nextRound() {
-    if (!State.isPlaying || State._ended) return;
-    if (completed >= cfg.rounds) { endGame(); return; }
-    State.round = completed + 1;
-    updateStats();
-    [expectedShape, expectedColor] = nextCombo();
-    shapeTarget.className = `dual-target ${expectedShape}`;
-    shapeTarget.textContent = shapes[expectedShape].symbol;
-    colorTarget.style.setProperty('--target-color', colors[expectedColor].value);
-    shapeOpen = true;
-    colorOpen = true;
-    shapeCorrect = false;
-    colorCorrect = false;
-    roundResolved = false;
-    shapeFeedback.textContent = '';
-    colorFeedback.textContent = '';
-    shapeFeedback.className = 'dual-feedback';
-    colorFeedback.className = 'dual-feedback';
-    buttons.forEach((button) => { button.disabled = false; button.classList.remove('is-correct', 'is-missed'); });
-    deadlineAt = Date.now() + cfg.responseTime;
-    State.roundStartTime = Date.now();
-    updateRoundCountdown();
-  }
-
-  function updateRoundCountdown() {
-    if (roundResolved || !State.isPlaying) return;
-    const secondsLeft = Math.ceil((deadlineAt - Date.now()) / 1000);
-    if (secondsLeft <= 0) { finishRound(true); return; }
-    roundHint.textContent = `Round ${State.round} · ${secondsLeft}s left to match both`;
-    countdownTimer = scheduleGame(updateRoundCountdown, 200);
-  }
-
-  function finishRound(timedOut = false) {
-    if (roundResolved) return;
-    roundResolved = true;
-    if (countdownTimer) { cancelGameTimer(countdownTimer); countdownTimer = null; }
-    shapeOpen = false;
-    colorOpen = false;
-    buttons.forEach((button) => { button.disabled = true; });
-    if (timedOut) {
-      if (!shapeCorrect) shapeFeedback.textContent = 'Time';
-      if (!colorCorrect) colorFeedback.textContent = 'Time';
+    if (run.round >= run.cfg.rounds) { finishLevel(); return; }
+    var m = modeFor(run.round);
+    run.round++; hud();
+    if (m !== run.mode) {
+      var first = run.mode === null; run.mode = m;
+      buildArena(m);
+      if (!first) {
+        var b = document.createElement('div'); b.className = 'switch-banner';
+        b.innerHTML = '<div>' + (m === 'tap' ? '👆 Switch to TAP!' : '🎨 Switch to MATCH!') + '</div>';
+        $('stage').appendChild(b); tone(740, 0.12); later(function () { tone(990, 0.12); }, 140);
+        later(function () { b.remove(); m === 'tap' ? tapRound() : matchRound(); }, 1100);
+        return;
+      }
     }
-    if (shapeCorrect && colorCorrect) handleCorrect(12 + State.streak * 2);
-    else { recordReactionTime(); handleWrong(); }
-    completed++;
-    scheduleGame(nextRound, cfg.gapTime);
+    m === 'tap' ? tapRound() : matchRound();
+  }
+  function buildArena(m) {
+    var cfg = run.cfg;
+    if (m === 'tap') {
+      $('arena').innerHTML = '<div class="task">Tap only when a <b>target</b> appears</div>' +
+        '<div class="targets"><span class="lab">TARGETS</span>' + cfg.targetList.map(function (t) {
+          return '<span class="chip" aria-label="' + colorName(t.c) + ' ' + shapeName(t.s) + '">' + svg(t.s, colorHex(t.c), 32) + '</span>'; }).join('') + '</div>' +
+        '<div class="signal" id="signal" role="button" tabindex="0" aria-label="Signal"><span class="wait">Get ready…</span></div>' +
+        '<button type="button" class="tapbtn" id="tapBtn">TAP</button><div class="hint">Tap the circle or the TAP button · Wait when it is not a target · SPACE works too</div>';
+      $('signal').addEventListener('pointerdown', function (e) { e.preventDefault(); tapNow(); });
+      $('tapBtn').addEventListener('click', tapNow);
+    } else {
+      $('arena').innerHTML = '<div class="task">Name the <b>shape</b> and the <b>colour</b></div><div class="timer"><i id="tbar"></i></div>' +
+        '<div class="duo"><section class="panel"><h3>Which <b>shape</b>?</h3><div class="show" id="shShow"></div><div class="opts" id="shOpts"></div></section>' +
+        '<section class="panel col"><h3>Which <b>colour</b>?</h3><div class="show" id="coShow"></div><div class="opts" id="coOpts"></div></section></div>';
+    }
   }
 
-  buttons.forEach((button) => {
-    button.addEventListener('click', () => {
-      if (!State.isPlaying || button.disabled) return;
-      const isShape = button.dataset.panel === 'shape';
-      const isOpen = isShape ? shapeOpen : colorOpen;
-      if (!isOpen) return;
-      const correct = button.dataset.answer === (isShape ? expectedShape : expectedColor);
-      const feedback = isShape ? shapeFeedback : colorFeedback;
-      if (isShape) { shapeOpen = false; shapeCorrect = correct; }
-      else { colorOpen = false; colorCorrect = correct; }
-      content.querySelectorAll(`.dual-btn[data-panel="${isShape ? 'shape' : 'color'}"]`).forEach((option) => { option.disabled = true; });
-      button.classList.add(correct ? 'is-correct' : 'is-missed');
-      feedback.textContent = correct ? 'Matched' : 'Next pair';
-      feedback.classList.add(correct ? 'correct' : 'wrong');
-      if (correct) playTone(isShape ? 700 : 820, 0.12);
-      if (!shapeOpen && !colorOpen) finishRound();
-    });
-  });
+  // Tap (go / no-go)
+  var tap = null;
+  function tapRound() {
+    var cfg = run.cfg, sig = $('signal');
+    var go = Math.random() < cfg.go, c, guard = 0, keyOf = function (x) { return x.s + ':' + x.c; };
+    var tkeys = cfg.targetList.map(keyOf);
+    do {
+      if (go) c = pick(cfg.targetList);
+      else if (Math.random() < cfg.look) {
+        var t = pick(cfg.targetList);
+        c = Math.random() < 0.5 ? { s: t.s, c: pick(cfg.colors.filter(function (x) { return x !== t.c; })) } : { s: pick(cfg.shapes.filter(function (x) { return x !== t.s; })), c: t.c };
+      } else c = { s: pick(cfg.shapes), c: pick(cfg.colors) };
+      guard++;
+    } while (((!go && tkeys.indexOf(keyOf(c)) >= 0) || (tap && tap.last === keyOf(c))) && guard < 40);
+    // Each round keeps its own state object, so a timer left over from an earlier
+    // round can never answer this one.
+    var me = tap = { go: go, live: false, answered: false, last: keyOf(c), t0: 0, endTimer: null };
+    sig.className = 'signal'; sig.innerHTML = '<span class="wait">•••</span>';
+    sig.setAttribute('aria-label', 'Wait for the next shape');
+    later(function () {
+      if (me !== tap || me.answered) return;
+      me.live = true; me.t0 = Date.now();
+      sig.className = 'signal showing ' + pick(ENTRANCES) + (cfg.spin ? ' spinning' : '');
+      sig.style.setProperty('--glow', colorHex(c.c));
+      sig.innerHTML = svg(c.s, colorHex(c.c), 130);
+      sig.setAttribute('aria-label', colorName(c.c) + ' ' + shapeName(c.s) + (go ? '. Tap now' : '. Wait'));
+      me.endTimer = later(function () {
+        if (me !== tap || me.answered) return;
+        me.answered = true; me.live = false;
+        if (go) { sBad(); sig.classList.add('bad'); toast('Missed it!', 'bad'); scoreRound(false); }
+        else { sig.classList.add('good'); toast('✓ Good waiting', 'calm'); scoreRound(true); }
+        later(nextRound, cfg.gap);
+      }, cfg.show);
+    }, cfg.gap + Math.random() * 450);
+  }
+  function tapNow() {
+    if (!run || run.mode !== 'tap' || !tap || !tap.live || tap.answered) return;
+    tap.answered = true; tap.live = false;
+    if (tap.endTimer) clearTimeout(tap.endTimer);
+    var sig = $('signal');
+    if (tap.go) { sGood(); sig.classList.add('good'); animate(sig, 'yes'); sparkle(sig, '#facc15'); toast('Great tap!', 'good'); scoreRound(true, Date.now() - tap.t0); }
+    else { sBad(); sig.classList.add('bad'); animate(sig, 'no'); toast('Not a target!', 'bad'); scoreRound(false); }
+    later(nextRound, run.cfg.gap);
+  }
+  document.addEventListener('keydown', function (e) { if (e.code === 'Space' && run && $('play').classList.contains('on') && run.mode === 'tap') { e.preventDefault(); tapNow(); } });
 
-  nextRound();
-}
+  // Match (shape + colour)
+  var mt = null;
+  function choices(pool, ans, n) { return shuffle([ans].concat(shuffle(pool.filter(function (x) { return x !== ans; })).slice(0, n - 1))); }
+  function matchRound() {
+    var cfg = run.cfg;
+    var s = pick(cfg.shapes.filter(function (x) { return !mt || x !== mt.s; }));
+    var c = pick(cfg.colors.filter(function (x) { return !mt || x !== mt.c; }));
+    mt = { s: s, c: c, sOk: null, cOk: null, done: false, t0: Date.now() };
+    var shapeFill = cfg.trick ? colorHex(pick(cfg.colors.filter(function (x) { return x !== c; }))) : '#ffffff';
+    var colorShape = cfg.trick ? pick(cfg.shapes.filter(function (x) { return x !== s; })) : 'circle';
+    var sh = $('shShow'), co = $('coShow');
+    sh.innerHTML = svg(s, shapeFill, 112); co.innerHTML = svg(colorShape, colorHex(c), 112);
+    co.style.setProperty('--glow', colorHex(c));
+    sh.className = 'show ' + pick(ENTRANCES) + (cfg.spin ? ' spinning' : ''); co.className = 'show ' + pick(ENTRANCES) + (cfg.spin ? ' spinning' : '');
+    $('shOpts').innerHTML = choices(cfg.shapes, s, cfg.so).map(function (x, k) {
+      return '<button type="button" class="opt" data-k="s" data-v="' + x + '" style="animation-delay:' + k * 0.04 + 's" aria-label="' + shapeName(x) + '">' + svg(x, '#fff', 28) + '<span>' + shapeName(x) + '</span></button>'; }).join('');
+    $('coOpts').innerHTML = choices(cfg.colors, c, cfg.co).map(function (x, k) {
+      return '<button type="button" class="opt" data-k="c" data-v="' + x + '" style="animation-delay:' + k * 0.04 + 's" aria-label="' + colorName(x) + '"><i class="sw" style="background:' + colorHex(x) + '"></i><span>' + colorName(x) + '</span></button>'; }).join('');
+    var bar = $('tbar'); bar.style.transition = 'none'; bar.style.width = '100%'; void bar.offsetWidth;
+    bar.style.transition = 'width ' + cfg.answer + 'ms linear'; bar.style.width = '0%';
+    var me = mt;
+    mt.timer = later(function () { if (me === mt && !mt.done) endMatch(true); }, cfg.answer);
+  }
+  $('arena').addEventListener('click', function (e) { if (run && run.mode === 'match') matchClick(e); });
+  function matchClick(e) {
+    var b = e.target.closest('.opt'); if (!b || !mt || mt.done || b.disabled) return;
+    var isS = b.dataset.k === 's', ok = b.dataset.v === (isS ? mt.s : mt.c);
+    if (isS ? mt.sOk !== null : mt.cOk !== null) return;
+    if (isS) mt.sOk = ok; else mt.cOk = ok;
+    var box = isS ? $('shOpts') : $('coOpts');
+    box.querySelectorAll('.opt').forEach(function (o) { o.disabled = true; });
+    b.classList.add(ok ? 'right' : 'wrong');
+    if (ok) { tone(isS ? 700 : 820, 0.1); sparkle(b, isS ? '#ffffff' : colorHex(mt.c)); }
+    else { sBad(); var r = box.querySelector('.opt[data-v="' + (isS ? mt.s : mt.c) + '"]'); if (r) r.classList.add('reveal'); }
+    animate(isS ? $('shShow') : $('coShow'), ok ? 'yes' : 'no');
+    if (mt.sOk !== null && mt.cOk !== null) endMatch(false);
+  }
+  function endMatch(timedOut) {
+    mt.done = true; clearTimeout(mt.timer);
+    $('arena').querySelectorAll('.opt').forEach(function (o) { o.disabled = true; });
+    var bar = $('tbar'); if (bar) bar.style.transition = 'none';
+    var ok = mt.sOk === true && mt.cOk === true;
+    if (ok) { sGood(); toast('Both right!', 'good'); }
+    else if (timedOut) { sBad(); toast('⏰ Time!', 'bad'); }
+    else toast('Almost! Check both', 'bad');
+    scoreRound(ok, ok ? Date.now() - mt.t0 : 0);
+    later(nextRound, 900);
+  }
 
-// PROGRESS DASHBOARD
-function showProgress() { renderProgressDashboard(); showScreen('progressScreen'); }
-function renderProgressDashboard() {
-  const p = loadProgress();
-  document.getElementById('progressOverview').innerHTML = `
-    <div class="overview-card"><div class="oc-icon">🔥</div><div class="oc-val">${p.dayStreak}</div><div class="oc-label">Day Streak</div></div>
-    <div class="overview-card"><div class="oc-icon">🎮</div><div class="oc-val">${p.totalSessions}</div><div class="oc-label">Total Sessions</div></div>
-    <div class="overview-card"><div class="oc-icon">🗺️</div><div class="oc-val">${p.journeyCompleted}/${TOTAL_JOURNEY_SESSIONS}</div><div class="oc-label">Journey Done</div></div>
-    <div class="overview-card"><div class="oc-icon">🏆</div><div class="oc-val">${Object.keys(ModeInfo).map(mode => p.bestScores[mode] || 0).reduce((a,b)=>Math.max(a,b),0)}</div><div class="oc-label">Best Score</div></div>`;
-  const jp=document.getElementById('journeyPath');jp.innerHTML='';
-  for(let i=0;i<TOTAL_JOURNEY_SESSIONS;i++){const n=document.createElement('div');n.className='journey-node';if(i<p.journeyCompleted){n.classList.add('completed');n.innerHTML='✓';}else if(i===p.journeyCompleted){n.classList.add('current');n.innerHTML='▶';}else{n.classList.add('locked');n.innerHTML=i+1;}jp.appendChild(n);}
-  const dg=document.getElementById('diffGrid');dg.innerHTML='';
-  Object.keys(ModeInfo).forEach(mode=>{const max=maxLevelForAge(State.age);const lv=getCurrentDifficulty(mode,State.age);let dots='';for(let i=0;i<max;i++){dots+=`<div class="diff-dot ${i<lv?'filled':''}"></div>`;}const it=document.createElement('div');it.className='diff-item';it.innerHTML=`<div class="di-name">${ModeInfo[mode].emoji} ${ModeInfo[mode].name} · ${lv}/${max}</div><div class="diff-dots">${dots}</div>`;dg.appendChild(it);});
-  const activeSessions = p.sessions.filter((session) => Object.prototype.hasOwnProperty.call(ModeInfo, session.mode));
-  drawTrendChart('accuracyChart','accuracyEmpty',activeSessions,'accuracy','%','#6bcf7f',100);
-  drawTrendChart('rtChart','rtEmpty',activeSessions,'avgRT','s','#00d4ff',null,true);
-  renderHistory(activeSessions);
-}
-function drawTrendChart(cid,eid,sessions,metric,unit,color,maxVal,lowerIsBetter) {
-  const cv=document.getElementById(cid);const ee=document.getElementById(eid);
-  if(sessions.length===0){cv.style.display='none';ee.style.display='block';return;}
-  cv.style.display='block';ee.style.display='none';
-  const data=sessions.map(s=>s[metric]);const recent=data.slice(-15);const dpr=window.devicePixelRatio||1;const w=cv.offsetWidth;const h=150;cv.width=w*dpr;cv.height=h*dpr;const ctx=cv.getContext('2d');ctx.scale(dpr,dpr);ctx.clearRect(0,0,w,h);
-  const pad={t:12,r:12,b:22,l:32};const cw=w-pad.l-pad.r;const ch2=h-pad.t-pad.b;const dMax=Math.max(...recent);const dMin=Math.min(...recent);const rng=dMax-dMin||1;const yMax=maxVal||(dMax+rng*0.2);const yMin=lowerIsBetter?Math.max(0,dMin-rng*0.2):0;
-  ctx.strokeStyle='rgba(255,255,255,0.08)';ctx.lineWidth=1;
-  for(let i=0;i<=4;i++){const y=pad.t+(ch2/4)*i;ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke();const val=yMax-((yMax-yMin)/4)*i;ctx.fillStyle='rgba(255,255,255,0.3)';ctx.font='9px sans-serif';ctx.textAlign='right';ctx.fillText(val.toFixed(1)+unit,pad.l-5,y+3);}
-  if(recent.length===1){ctx.fillStyle=color;ctx.beginPath();ctx.arc(pad.l+cw/2,pad.t+ch2/2,5,0,Math.PI*2);ctx.fill();}
-  else{ctx.strokeStyle=color;ctx.lineWidth=2.5;ctx.lineJoin='round';ctx.beginPath();
-  recent.forEach((v,i)=>{const x=pad.l+(cw/(recent.length-1))*i;const n=(v-yMin)/(yMax-yMin);const y=pad.t+ch2-(n*ch2);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);});ctx.stroke();
-  ctx.lineTo(pad.l+cw,pad.t+ch2);ctx.lineTo(pad.l,pad.t+ch2);ctx.closePath();const grad=ctx.createLinearGradient(0,pad.t,0,pad.t+ch2);grad.addColorStop(0,color+'40');grad.addColorStop(1,color+'00');ctx.fillStyle=grad;ctx.fill();
-  recent.forEach((v,i)=>{const x=pad.l+(cw/(recent.length-1))*i;const n=(v-yMin)/(yMax-yMin);const y=pad.t+ch2-(n*ch2);ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,3,0,Math.PI*2);ctx.fill();});}
-  ctx.fillStyle='rgba(255,255,255,0.3)';ctx.font='8px sans-serif';ctx.textAlign='center';ctx.fillText('1',pad.l,h-8);ctx.fillText(recent.length.toString(),w-pad.r,h-8);ctx.textAlign='left';ctx.fillText('Sessions →',pad.l,h-5);
-}
-function renderHistory(sessions) {
-  const list=document.getElementById('historyList');
-  if(sessions.length===0){list.innerHTML='<div class="history-empty">No sessions yet. Play your first game! 🎮</div>';return;}
-  const recent=sessions.slice(-20).reverse();
-  list.innerHTML=recent.map(s=>{const info=ModeInfo[s.mode]||{emoji:'🎮',name:s.mode};return `<div class="history-item"><div class="hi-mode">${info.emoji} ${info.name} <span style="color:var(--text-dim);font-size:0.75rem;">(Lv${s.difficulty})</span></div><div class="hi-stats"><span>⭐ ${s.score}</span><span class="hi-acc">${s.accuracy}%</span><span>⚡ ${s.avgRT}s</span><span style="color:var(--text-dim);font-size:0.72rem;">${s.date}</span></div></div>`;}).join('');
-}
-function resetProgress() { if(confirm('Delete ALL progress, history, streaks, and difficulty levels? This cannot be undone.')){localStorage.removeItem(STORAGE_KEY);localStorage.removeItem(LEGACY_STORAGE_KEY);localStorage.removeItem('dharana_settings_v3');renderProgressDashboard();renderHomeStats();renderModeGrid();alert('All progress data reset. Fresh start! 🌱');} }
+  // ── Results ────────────────────────────────────────────────────────────
+  function finishLevel() {
+    clearAll();
+    var cfg = run.cfg, acc = run.total ? Math.round(run.correct / run.total * 100) : 0;
+    var stars = acc >= 90 ? 3 : acc >= 75 ? 2 : acc >= 60 ? 1 : 0;
+    var p = prog(), prev = starsOf(cfg.index);
+    if (stars > prev) p.stars[cfg.index] = stars;
+    p.best[cfg.index] = Math.max(p.best[cfg.index] || 0, run.score);
+    save();
+    var worldDone = cfg.type === 'boss' && stars > 0;
+    var avg = run.rts.length ? (run.rts.reduce(function (a, b) { return a + b; }, 0) / run.rts.length / 1000).toFixed(2) + 's' : '–';
+    var msg = stars === 3 ? 'Perfect focus! 🌟' : stars === 2 ? 'Great job!' : stars === 1 ? 'Level cleared!' : 'So close! Try again: you need 60% to pass.';
+    var next = cfg.index + 1 < 16 && stars > 0;
+    overlay('<div class="kicker">World ' + (cfg.world + 1) + ' · Level ' + (cfg.index % 4 + 1) + '</div><h2 id="ovTitle">' + msg + '</h2>' +
+      '<div class="stars" id="stars"><span>⭐</span><span>⭐</span><span>⭐</span></div>' +
+      '<div class="stats"><div><b>' + acc + '%</b><small>Correct</small></div><div><b>' + run.best + '</b><small>Best streak</small></div><div><b>' + avg + '</b><small>Avg. speed</small></div></div>' +
+      (prev && stars <= prev ? '<p>Your best here: ' + '★'.repeat(prev) + '</p>' : '') +
+      '<div class="row-btns">' + (next ? '<button type="button" class="big" id="nextBtn">Next level ▶</button>' : '') +
+      '<button type="button" class="big' + (next ? ' ghost' : '') + '" id="againBtn">↻ Play again</button><button type="button" class="big ghost" id="homeBtn">🗺️ Map</button></div>');
+    [0, 1, 2].forEach(function (k) { if (k < stars) setTimeout(function () { var s = $('stars'); if (s) { s.children[k].classList.add('lit'); tone(660 + k * 180, 0.15); } }, 350 + k * 350); });
+    if (stars === 3) setTimeout(function () { confetti(60); sWin(); }, 1300); else if (stars) setTimeout(sWin, 1200); else sBad();
+    say(msg.replace(/[🌟]/g, ''));
+    if (next) $('nextBtn').addEventListener('click', function () { closeOverlay(); openIntro(cfg.index + 1); });
+    $('againBtn').addEventListener('click', function () { closeOverlay(); openIntro(cfg.index); });
+    $('homeBtn').addEventListener('click', function () { closeOverlay(); show('home'); renderHome(); });
+    // Save the result; show Medhā's "well done / next game" card only when a whole world is finished.
+    window.MEDHAA_SUPPRESS_END_CARD = !worldDone;
+    try { if (window.BhavaSession && typeof BhavaSession.end === 'function') BhavaSession.end(acc); } catch (e) {}
+    if (worldDone && !prev) setTimeout(function () {
+      if (cfg.world < 3) toast('🎉 World ' + (cfg.world + 2) + ' unlocked: ' + WORLDS[cfg.world + 1].name + '!', 'good');
+      confetti(80);
+    }, 1600);
+  }
 
-// INIT
-document.querySelector('[data-age="junior"]').classList.add('selected');
-document.querySelector('[data-age="junior"]').setAttribute('aria-pressed', 'true');
-document.getElementById('ageHint').textContent = 'Ages 5–12: larger cues, more response time, and two starter shapes.';
-renderHomeStats(); renderModeGrid();
+  renderHome();
+})();
 </script>
-
-  <!-- Medhā Session Tracker -->
-  <script>document.title = "Dhāraṇā Arena | Pulse & Fusion | Medhā";</script>
-  <script src="bhava-bridge.js"></script>
+<script src="bhava-bridge.js"></script>
 <script src="bhava-session.js"></script>
 <script src="bhava-game-nav.js"></script>
-  <script src="bhava-responsive.js"></script>
+<script src="bhava-responsive.js"></script>
 </body>
 </html>

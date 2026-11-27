@@ -66,12 +66,37 @@ interface AgeProfile {
 
 
 type AgeGroup = '5-9' | '10-13' | '14-17' | 'aspirants';
-type CatalogKindFilter = 'all' | 'game' | 'activity';
-const CATALOG_KIND_OPTIONS: { value: CatalogKindFilter; label: string }[] = [
-  { value: 'all', label: 'All' },
-  { value: 'game', label: 'Games' },
-  { value: 'activity', label: 'Activities' },
+/**
+ * Learning areas shown as one-tap buttons above the catalogue (added
+ * 2026-11-25 for school demos). Each area groups one or more catalogue
+ * domains, so a teacher sees at a glance how much Medhā covers and can open
+ * one area with a single click. Any new domain that is not listed here
+ * appears automatically under "More".
+ */
+interface LearningArea {
+  key: string;
+  label: string;
+  emoji: string;
+  blurb: string;
+  domains: string[];
+}
+const LEARNING_AREAS: LearningArea[] = [
+  { key: 'memory', label: 'Memory', emoji: '🧠', blurb: 'Remember pictures, sequences and positions.', domains: ['cognitive-memory'] },
+  { key: 'focus', label: 'Focus & Attention', emoji: '🎯', blurb: 'Stay on task, react to the right signal, ignore distractions.', domains: ['cognitive-focus'] },
+  { key: 'logic', label: 'Logic & Reasoning', emoji: '🧩', blurb: 'Patterns, puzzles, spatial thinking and problem solving.', domains: ['cognitive-logic'] },
+  { key: 'maths', label: 'Maths', emoji: '🔢', blurb: 'Number sense, operations, percentages and quick calculation.', domains: ['cognitive-math'] },
+  { key: 'language', label: 'Languages & Reading', emoji: '📖', blurb: 'English grammar, Hindi and Telugu scripts, reading and recall.', domains: ['language-english', 'language-hindi', 'language-telugu', 'reading'] },
+  { key: 'feelings', label: 'Feelings & Values', emoji: '💖', blurb: 'Empathy, kindness, self-control and emotional awareness.', domains: ['emotional-intel'] },
+  { key: 'life', label: 'Life Skills', emoji: '🌱', blurb: 'Daily habits, money sense, citizenship and career choices.', domains: ['life-skills', 'finance', 'civics', 'career'] },
+  { key: 'stem', label: 'Science & Engineering', emoji: '🔧', blurb: 'How machines, devices, the internet and nature work.', domains: ['stem-engineering', 'environment', 'digital-literacy'] },
+  { key: 'creative', label: 'Creativity & Music', emoji: '🎨', blurb: 'Imagination, art and music.', domains: ['creativity', 'music'] },
+  { key: 'assessment', label: 'Brain Check', emoji: '📊', blurb: 'Short check-ins that show strengths across thinking skills.', domains: ['cognitive-assessment'] },
 ];
+const OTHER_AREA: LearningArea = { key: 'other', label: 'More', emoji: '✨', blurb: 'More things to explore.', domains: [] };
+
+function learningAreaFor(domain: string): LearningArea {
+  return LEARNING_AREAS.find((area) => area.domains.includes(domain)) ?? OTHER_AREA;
+}
 const AGE_PROFILES: Record<AgeGroup, AgeProfile> = {
   '5-9': {
     label: '5–9 years',
@@ -200,7 +225,7 @@ const CURATED_GAME_SLUGS: Record<Exclude<AgeGroup, 'aspirants'>, string[]> = {
     'day-hero-game',
     'day-super-hero',
     'number-garden-quest',
-    'grammar-galaxy',
+    'grammar-pro',
     'imaginia-quest',
     'nadopaasana',
   ],
@@ -952,7 +977,7 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
   const [catalogError, setCatalogError] = useState('');
   const [catalogReload, setCatalogReload] = useState(0);
   const [expanded, setExpanded] = useState(false);
-  const [catalogKindFilter, setCatalogKindFilter] = useState<CatalogKindFilter>('all');
+  const [learningArea, setLearningArea] = useState<string>('all');
   const [myMedhaaOpen, setMyMedhaaOpen] = useState(false);
   const [gameSearch, setGameSearch] = useState('');
   const [activeFeature, setActiveFeature] = useState<FeatureKey | null>(null);
@@ -1035,7 +1060,7 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
           useFallbackGames();
           return;
         }
-        const data = await res.json(); 
+        const data = await res.json();
         const allGames: GameWithAccess[] = (data.games ?? []).map((game: GameWithAccess) => ({
           ...game,
           kind: game.kind ?? getCatalogEntry(game.slug)?.kind ?? 'game',
@@ -1168,7 +1193,7 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
     const query = gameSearch.trim().toLowerCase();
     return games.filter((game) => {
       if (!isGameVisible(game)) return false;
-      if (catalogKindFilter !== 'all' && game.kind !== catalogKindFilter) return false;
+      if (learningArea !== 'all' && learningAreaFor(game.domain).key !== learningArea) return false;
       if (!query) return true;
       const catalog = getCatalogEntry(game.slug);
       return [
@@ -1180,12 +1205,42 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
         catalog?.tagline || '',
       ].join(' ').toLowerCase().includes(query);
     });
-  }, [games, gameSearch, catalogKindFilter]);
+  }, [games, gameSearch, learningArea]);
 
-  const filteredRecommendedGames = useMemo(
-    () => recommendedGames.filter((game) => catalogKindFilter === 'all' || game.kind === catalogKindFilter),
-    [recommendedGames, catalogKindFilter],
-  );
+  const filteredRecommendedGames = recommendedGames;
+
+  // Learning areas that actually have games right now, with counts, in a
+  // fixed teaching order ("More" last).
+  const learningAreaCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    games.filter(isGameVisible).forEach((game) => {
+      const key = learningAreaFor(game.domain).key;
+      counts.set(key, (counts.get(key) ?? 0) + 1);
+    });
+    return [...LEARNING_AREAS, OTHER_AREA]
+      .filter((area) => (counts.get(area.key) ?? 0) > 0)
+      .map((area) => ({ area, count: counts.get(area.key) ?? 0 }));
+  }, [games]);
+  const totalVisibleGames = useMemo(() => games.filter(isGameVisible).length, [games]);
+  const activeArea = learningArea === 'all' ? null : (learningAreaCounts.find((item) => item.area.key === learningArea)?.area ?? null);
+
+  // Inside one learning area, show games suited to the chosen age first.
+  const areaGames = useMemo(() => {
+    if (!activeArea) return [];
+    const list = filteredGames.slice();
+    if (ageGroup && ageGroup !== 'aspirants') {
+      const group = ageGroup;
+      list.sort((a, b) => Number(isAgeEligible(b, group)) - Number(isAgeEligible(a, group)));
+    }
+    return list;
+  }, [activeArea, filteredGames, ageGroup]);
+
+  function chooseLearningArea(key: string) {
+    playClick();
+    setLearningArea(key);
+    setGameSearch('');
+    window.setTimeout(() => document.getElementById('student-games')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 0);
+  }
 
   const filteredGrouped = useMemo(() => filteredGames.reduce<Record<string, GameWithAccess[]>>((acc, game) => {
     (acc[game.domain] ??= []).push(game);
@@ -1492,27 +1547,44 @@ const disclaimerBanner = (
   <div className="student-section-heading student-section-heading--games">
     <div>
       <h2>
-        {catalogKindFilter === 'activity' ? 'Activities' : catalogKindFilter === 'game' ? 'Games' : 'Games & activities'}
-        {expanded ? '' : ' for you'}
+        {activeArea ? `${activeArea.emoji} ${activeArea.label}` : `Games & activities${expanded ? '' : ' for you'}`}
       </h2>
+      <p className="learning-area-summary">
+        {activeArea
+          ? <>{activeArea.blurb} <strong>{areaGames.length} {areaGames.length === 1 ? 'game' : 'games'}</strong></>
+          : <><strong>{learningAreaCounts.length} learning areas</strong> · <strong>{totalVisibleGames} games &amp; activities</strong> — tap an area to see its games.</>}
+      </p>
     </div>
   </div>
 
-  <div className="student-catalog-kind-filter" role="group" aria-label="Filter games and activities">
-    {CATALOG_KIND_OPTIONS.map((option) => (
+  <div className="learning-area-bar" role="group" aria-label="Choose a learning area">
+    <button
+      type="button"
+      className={`learning-area-chip learning-area-chip--all ${learningArea === 'all' ? 'is-active' : ''}`}
+      aria-pressed={learningArea === 'all'}
+      onClick={() => chooseLearningArea('all')}
+    >
+      <span className="learning-area-chip__emoji" aria-hidden="true">🌈</span>
+      <span className="learning-area-chip__label">All</span>
+      <span className="learning-area-chip__count">{totalVisibleGames}</span>
+    </button>
+    {learningAreaCounts.map(({ area, count }) => (
       <button
-        key={option.value}
+        key={area.key}
         type="button"
-        className={catalogKindFilter === option.value ? 'is-active' : ''}
-        aria-pressed={catalogKindFilter === option.value}
-        onClick={() => { playClick(); setCatalogKindFilter(option.value); }}
+        className={`learning-area-chip ${learningArea === area.key ? 'is-active' : ''}`}
+        aria-pressed={learningArea === area.key}
+        title={area.blurb}
+        onClick={() => chooseLearningArea(area.key)}
       >
-        {option.label}
+        <span className="learning-area-chip__emoji" aria-hidden="true">{area.emoji}</span>
+        <span className="learning-area-chip__label">{area.label}</span>
+        <span className="learning-area-chip__count">{count}</span>
       </button>
     ))}
   </div>
 
-  {expanded && (
+  {expanded && !activeArea && (
     <div className="games-search-bar" role="search">
       <span aria-hidden="true">⌕</span>
       <input
@@ -1529,27 +1601,44 @@ const disclaimerBanner = (
   )}
 
   <div className="games-grid-wrap student-games-wrap">
-    {!expanded && catalogKindFilter === 'all' && getLastPlayedSlug() && (
+    {!expanded && !activeArea && getLastPlayedSlug() && (
       <SimilarGames
         games={games}
         currentSlug={getLastPlayedSlug()!}
         onPlay={handlePlay}
         apiUrl={apiUrl}
         excludeSlugs={new Set(filteredRecommendedGames.map((game) => game.slug))}
-        accessPending={accessPending || (isLoggedIn && !!catalogError)}
+        accessPending={accessPending}
+        accessUnavailable={isLoggedIn && !!catalogError}
       />
     )}
 
-    {!expanded ? (
+    {activeArea ? (
+      <>
+        <div className="games-grid games-grid--library learning-area-grid">
+          {areaGames.map((game) => {
+            const cat = getCatalogEntry(game.slug);
+            return <GameCard key={game.slug} {...game} emoji={cat?.emoji} kind={game.kind} onPlay={handlePlay} apiUrl={apiUrl} accessPending={accessPending} accessUnavailable={isLoggedIn && !!catalogError} />;
+          })}
+        </div>
+        <button
+          type="button"
+          className="student-explore-games student-explore-games--back"
+          onClick={() => chooseLearningArea('all')}
+        >
+          ← Show all learning areas
+        </button>
+      </>
+    ) : !expanded ? (
       <>
         <div className="games-grid games-grid--recommended">
           {filteredRecommendedGames.map((game) => {
             const cat = getCatalogEntry(game.slug);
-            return <GameCard key={game.slug} {...game} emoji={cat?.emoji} kind={game.kind} onPlay={handlePlay} apiUrl={apiUrl} accessPending={accessPending || (isLoggedIn && !!catalogError)} />;
+            return <GameCard key={game.slug} {...game} emoji={cat?.emoji} kind={game.kind} onPlay={handlePlay} apiUrl={apiUrl} accessPending={accessPending} accessUnavailable={isLoggedIn && !!catalogError} />;
           })}
         </div>
         {!filteredRecommendedGames.length && (
-          <div className="games-search-empty">No {catalogKindFilter === 'activity' ? 'activities' : 'games'} are recommended for this age group yet.</div>
+          <div className="games-search-empty">No games are recommended for this age group yet.</div>
         )}
         <button
           type="button"
@@ -1572,13 +1661,13 @@ const disclaimerBanner = (
             <div className="games-grid games-grid--library">
               {domainGames.map((game) => {
                 const cat = getCatalogEntry(game.slug);
-                return <GameCard key={game.slug} {...game} emoji={cat?.emoji} kind={game.kind} onPlay={handlePlay} apiUrl={apiUrl} accessPending={accessPending || (isLoggedIn && !!catalogError)} />;
+                return <GameCard key={game.slug} {...game} emoji={cat?.emoji} kind={game.kind} onPlay={handlePlay} apiUrl={apiUrl} accessPending={accessPending} accessUnavailable={isLoggedIn && !!catalogError} />;
               })}
             </div>
           </section>
         ))}
         {!filteredGames.length && (
-          <div className="games-search-empty">No {catalogKindFilter === 'activity' ? 'activities' : catalogKindFilter === 'game' ? 'games' : 'games or activities'} match “{gameSearch}”. Try a different title, skill or domain.</div>
+          <div className="games-search-empty">No games or activities match “{gameSearch}”. Try a different title, skill or domain.</div>
         )}
         <button
           type="button"

@@ -1,0 +1,1390 @@
+{
+  "pack_name": "Level 6: Vocabulary, Idioms & Word Power",
+  "description": "Comprehensive expansion covering Phrasal Verbs, Words Often Confused/Homophones, Everyday Idioms, One-Word Substitutions, and Root Formations based on Wren & Martin Book II.",
+  "modules": [
+    {
+      "module_id": "phrasal_verbs",
+      "title": "Phrasal Verbs & Prepositional Idioms",
+      "book_reference": "Wren & Martin Book II: Phrasal Verbs & Verbal Idioms",
+      "rule_summary": "A phrasal verb combines a verb with an adverb or preposition, altering its base meaning completely (e.g., 'give up' = surrender/quit; 'look into' = investigate).",
+      "game_tip": "Do not translate phrasal verbs word-for-word. Treat the verb and particle as a single unit with a new figurative meaning!"
+    },
+    {
+      "module_id": "words_often_confused",
+      "title": "Words Often Confused & Homophones",
+      "book_reference": "Wren & Martin Book II: Words Often Confused & Misused",
+      "rule_summary": "Homophones and paronyms sound similar or look identical but have completely distinct spellings, parts of speech, and definitions (e.g., 'affect' is a verb; 'effect' is a noun).",
+      "game_tip": "Check the part of speech needed in the sentence: if an action is happening, choose 'affect' or 'advise'; if it is a result or thing, choose 'effect' or 'advice'!"
+    },
+    {
+      "module_id": "idioms_and_phrases",
+      "title": "Everyday Idioms & Figurative Expressions",
+      "book_reference": "Wren & Martin Book II: Idiomatic Expressions & Figures of Speech",
+      "rule_summary": "Idioms are fixed figurative expressions whose collective meanings cannot be deduced from their individual words (e.g., 'once in a blue moon' means very rarely).",
+      "game_tip": "Notice how idioms paint a mental picture. Using them correctly brings storytelling and dialogue to life!"
+    },
+    {
+      "module_id": "one_word_substitution",
+      "title": "One-Word Substitution & Word Roots",
+      "book_reference": "Wren & Martin Book II: One-Word Substitutes & Prefixes/Suffixes",
+      "rule_summary": "Replacing a descriptive phrase with a single precise noun or adjective enriches style, prevents wordiness, and sharpens vocabulary (e.g., 'one who looks on the bright side' = 'optimist').",
+      "game_tip": "Look at Greek and Latin roots: 'omni' means all ('omniscient'), 'bio' means life ('biography'), and 'in-'/'im-' often mean not ('incorrigible')!"
+    }
+  ],
+  "total_exercises": 100,
+  "exercises": [
+    {
+      "id": 501,
+      "type": "multiple_choice",
+      "question": "The firefighters worked for three hours to ______ the raging blaze.",
+      "options": [
+        "put out",
+        "put off",
+        "put up",
+        "put on"
+      ],
+      "correct_answer": "put out",
+      "explanation": "To 'put out' means to extinguish a fire.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 502,
+      "type": "multiple_choice",
+      "question": "Due to heavy rainfall, the cricket match was ______ until next weekend.",
+      "options": [
+        "called off",
+        "put off",
+        "taken off",
+        "given off"
+      ],
+      "correct_answer": "put off",
+      "explanation": "To 'put off' means to postpone or delay an event.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 503,
+      "type": "multiple_choice",
+      "question": "The inspector promised to ______ the allegations of cheating thoroughly.",
+      "options": [
+        "look into",
+        "look after",
+        "look down",
+        "look up"
+      ],
+      "correct_answer": "look into",
+      "explanation": "To 'look into' means to investigate.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 504,
+      "type": "multiple_choice",
+      "question": "The patient was advised by the doctor never to ______ hope.",
+      "options": [
+        "give up",
+        "give in",
+        "give out",
+        "give away"
+      ],
+      "correct_answer": "give up",
+      "explanation": "To 'give up' means to surrender or lose hope.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 505,
+      "type": "multiple_choice",
+      "question": "After hours of intense questioning, the suspect finally ______ and confessed.",
+      "options": [
+        "gave in",
+        "gave out",
+        "gave off",
+        "gave up"
+      ],
+      "correct_answer": "gave in",
+      "explanation": "To 'give in' means to yield or surrender under pressure.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 506,
+      "type": "multiple_choice",
+      "question": "Who will ______ the family pets while everyone is on vacation?",
+      "options": [
+        "look after",
+        "look into",
+        "look for",
+        "look over"
+      ],
+      "correct_answer": "look after",
+      "explanation": "To 'look after' means to take care of someone or something.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 507,
+      "type": "multiple_choice",
+      "question": "Suddenly, a loud fire broke ______ in the abandoned warehouse.",
+      "options": [
+        "out",
+        "up",
+        "down",
+        "into"
+      ],
+      "correct_answer": "out",
+      "explanation": "A fire, war, or epidemic 'breaks out' (erupts suddenly).",
+      "difficulty": "medium"
+    },
+    {
+      "id": 508,
+      "type": "multiple_choice",
+      "question": "Our old school bus ______ on the highway, causing everyone to be late.",
+      "options": [
+        "broke down",
+        "broke up",
+        "broke out",
+        "broke through"
+      ],
+      "correct_answer": "broke down",
+      "explanation": "A machine or vehicle 'breaks down' when it stops functioning.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 509,
+      "type": "multiple_choice",
+      "question": "The young applicant had to ______ the lucrative job offer because of family obligations.",
+      "options": [
+        "turn down",
+        "turn off",
+        "turn up",
+        "turn over"
+      ],
+      "correct_answer": "turn down",
+      "explanation": "To 'turn down' an offer means to reject or decline it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 510,
+      "type": "multiple_choice",
+      "question": "I happened to ______ an old diary while tidying up the attic.",
+      "options": [
+        "come across",
+        "come by",
+        "come into",
+        "come round"
+      ],
+      "correct_answer": "come across",
+      "explanation": "To 'come across' means to find or encounter by chance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 511,
+      "type": "multiple_choice",
+      "question": "She always ______ her grandfather, who was a decorated pilot.",
+      "options": [
+        "looks up to",
+        "looks down on",
+        "looks out for",
+        "looks around"
+      ],
+      "correct_answer": "looks up to",
+      "explanation": "To 'look up to' someone means to respect and admire them.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 512,
+      "type": "multiple_choice",
+      "question": "The meeting was unexpectedly ______ because the director fell ill.",
+      "options": [
+        "called off",
+        "called out",
+        "called for",
+        "called on"
+      ],
+      "correct_answer": "called off",
+      "explanation": "To 'call off' means to cancel completely.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 513,
+      "type": "multiple_choice",
+      "question": "It took her several weeks to ______ the severe flu.",
+      "options": [
+        "get over",
+        "get along",
+        "get through",
+        "get by"
+      ],
+      "correct_answer": "get over",
+      "explanation": "To 'get over' an illness means to recover from it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 514,
+      "type": "multiple_choice",
+      "question": "Do you ______ well with your classmates?",
+      "options": [
+        "get along",
+        "get over",
+        "get by",
+        "get into"
+      ],
+      "correct_answer": "get along",
+      "explanation": "To 'get along' with someone means to have a harmonious relationship.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 515,
+      "type": "multiple_choice",
+      "question": "Please ______ the lights before going to sleep.",
+      "options": [
+        "turn off",
+        "turn down",
+        "turn on",
+        "turn in"
+      ],
+      "correct_answer": "turn off",
+      "explanation": "To 'turn off' means to switch off an electrical appliance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 516,
+      "type": "multiple_choice",
+      "question": "The brave soldiers vowed to ______ the rebel attacks.",
+      "options": [
+        "hold off",
+        "hold up",
+        "hold on",
+        "hold out"
+      ],
+      "correct_answer": "hold off",
+      "explanation": "To 'hold off' means to resist or keep at a distance.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 517,
+      "type": "multiple_choice",
+      "question": "He decided to ______ jogging to improve his cardiovascular stamina.",
+      "options": [
+        "take up",
+        "take on",
+        "take off",
+        "take after"
+      ],
+      "correct_answer": "take up",
+      "explanation": "To 'take up' a hobby or sport means to begin practicing it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 518,
+      "type": "multiple_choice",
+      "question": "The aircraft is scheduled to ______ at exactly 08:00 hours.",
+      "options": [
+        "take off",
+        "take in",
+        "take out",
+        "take up"
+      ],
+      "correct_answer": "take off",
+      "explanation": "An aeroplane 'takes off' when it leaves the ground and starts flying.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 519,
+      "type": "multiple_choice",
+      "question": "He ______ his father in his keen interest in mathematics and astronomy.",
+      "options": [
+        "takes after",
+        "takes to",
+        "takes on",
+        "takes in"
+      ],
+      "correct_answer": "takes after",
+      "explanation": "To 'take after' means to resemble a parent in appearance or character.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 520,
+      "type": "multiple_choice",
+      "question": "The factory ______ hazardous chemical fumes into the atmosphere.",
+      "options": [
+        "gives off",
+        "gives away",
+        "gives up",
+        "gives out"
+      ],
+      "correct_answer": "gives off",
+      "explanation": "To 'give off' means to emit gas, heat, or odour.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 521,
+      "type": "multiple_choice",
+      "question": "The chief guest graciously agreed to ______ the academic prizes.",
+      "options": [
+        "give away",
+        "give off",
+        "give over",
+        "give in"
+      ],
+      "correct_answer": "give away",
+      "explanation": "To 'give away' prizes means to distribute them formally.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 522,
+      "type": "multiple_choice",
+      "question": "We must learn to ______ unexpected hardships with courage and patience.",
+      "options": [
+        "bear with",
+        "bear down",
+        "bear out",
+        "bear up"
+      ],
+      "correct_answer": "bear with",
+      "explanation": "To 'bear with' means to tolerate or endure patiently.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 523,
+      "type": "multiple_choice",
+      "question": "The evidence presented by the scientist ______ his original hypothesis.",
+      "options": [
+        "bears out",
+        "bears off",
+        "bears away",
+        "bears in"
+      ],
+      "correct_answer": "bears out",
+      "explanation": "To 'bear out' means to confirm, support, or corroborate a claim.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 524,
+      "type": "multiple_choice",
+      "question": "The detective promised not to ______ until the stolen artifact was located.",
+      "options": [
+        "give up",
+        "back out",
+        "break in",
+        "call off"
+      ],
+      "correct_answer": "give up",
+      "explanation": "To 'give up' means to abandon efforts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 525,
+      "type": "multiple_choice",
+      "question": "You must ______ the instructions carefully before attempting the exam paper.",
+      "options": [
+        "read through",
+        "read out",
+        "read off",
+        "read into"
+      ],
+      "correct_answer": "read through",
+      "explanation": "To 'read through' means to read completely from start to finish.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 526,
+      "type": "multiple_choice",
+      "question": "The harsh climate had a noticeable ______ on the harvest.",
+      "options": [
+        "effect",
+        "affect"
+      ],
+      "correct_answer": "effect",
+      "explanation": "'Effect' is a noun meaning the result or consequence; 'affect' is a verb.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 527,
+      "type": "multiple_choice",
+      "question": "Smoking will adversely ______ your lung capacity over time.",
+      "options": [
+        "affect",
+        "effect"
+      ],
+      "correct_answer": "affect",
+      "explanation": "'Affect' is an action verb meaning to influence or alter.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 528,
+      "type": "multiple_choice",
+      "question": "The school ______ addressed the assembly regarding discipline.",
+      "options": [
+        "principal",
+        "principle"
+      ],
+      "correct_answer": "principal",
+      "explanation": "'Principal' is the chief administrator; 'principle' is a moral rule or fundamental truth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 529,
+      "type": "multiple_choice",
+      "question": "A person of firm ______ will never compromise on honesty.",
+      "options": [
+        "principle",
+        "principal"
+      ],
+      "correct_answer": "principle",
+      "explanation": "A 'principle' is a fundamental guiding rule of conduct.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 530,
+      "type": "multiple_choice",
+      "question": "All the students attended the field trip ______ Rahul, who was indisposed.",
+      "options": [
+        "except",
+        "accept"
+      ],
+      "correct_answer": "except",
+      "explanation": "'Except' means with the exclusion of; 'accept' is a verb meaning to receive gladly.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 531,
+      "type": "multiple_choice",
+      "question": "She was delighted to ______ the prestigious award on stage.",
+      "options": [
+        "accept",
+        "except"
+      ],
+      "correct_answer": "accept",
+      "explanation": "'Accept' is the verb meaning to receive willingly.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 532,
+      "type": "multiple_choice",
+      "question": "I bought notebooks, pens, and paper clips from the local ______ store.",
+      "options": [
+        "stationery",
+        "stationary"
+      ],
+      "correct_answer": "stationery",
+      "explanation": "'Stationery' with an 'e' refers to writing materials; 'stationary' with an 'a' means standing still.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 533,
+      "type": "multiple_choice",
+      "question": "The radar tracked a ______ weather balloon that was not moving.",
+      "options": [
+        "stationary",
+        "stationery"
+      ],
+      "correct_answer": "stationary",
+      "explanation": "'Stationary' means unmoving or fixed in one position.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 534,
+      "type": "multiple_choice",
+      "question": "He received a wonderful ______ on his articulate presentation.",
+      "options": [
+        "compliment",
+        "complement"
+      ],
+      "correct_answer": "compliment",
+      "explanation": "A 'compliment' is an expression of praise; a 'complement' is something that completes or pairs well.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 535,
+      "type": "multiple_choice",
+      "question": "Strawberries and fresh cream ______ each other delightfully.",
+      "options": [
+        "complement",
+        "compliment"
+      ],
+      "correct_answer": "complement",
+      "explanation": "'Complement' means to complete or enhance by pairing harmoniously.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 536,
+      "type": "multiple_choice",
+      "question": "His shirt buttons were hanging ______ and required re-stitching.",
+      "options": [
+        "loose",
+        "lose"
+      ],
+      "correct_answer": "loose",
+      "explanation": "'Loose' means not tight; 'lose' means to misplace or suffer defeat.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 537,
+      "type": "multiple_choice",
+      "question": "Be careful not to ______ your library card during the trip.",
+      "options": [
+        "lose",
+        "loose"
+      ],
+      "correct_answer": "lose",
+      "explanation": "'Lose' is the verb meaning to misplace or be deprived of.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 538,
+      "type": "multiple_choice",
+      "question": "The wise elder gave us sound ______ regarding our career choices.",
+      "options": [
+        "advice",
+        "advise"
+      ],
+      "correct_answer": "advice",
+      "explanation": "'Advice' with a 'c' is the noun; 'advise' with an 's' is the verb.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 539,
+      "type": "multiple_choice",
+      "question": "Doctors strongly ______ regular exercise and a balanced diet.",
+      "options": [
+        "advise",
+        "advice"
+      ],
+      "correct_answer": "advise",
+      "explanation": "'Advise' is the verb denoting the action of counseling.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 540,
+      "type": "multiple_choice",
+      "question": "London is the ______ city of the United Kingdom.",
+      "options": [
+        "capital",
+        "capitol"
+      ],
+      "correct_answer": "capital",
+      "explanation": "'Capital' refers to a chief city, wealth, or uppercase letter; 'capitol' refers specifically to a legislative building.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 541,
+      "type": "multiple_choice",
+      "question": "Protesters gathered on the steps of the state ______ building.",
+      "options": [
+        "capitol",
+        "capital"
+      ],
+      "correct_answer": "capitol",
+      "explanation": "'Capitol' (with an 'o') designates a building where a legislative body meets.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 542,
+      "type": "multiple_choice",
+      "question": "The desert is arid, whereas after dinner we enjoyed a delicious frozen ______.",
+      "options": [
+        "dessert",
+        "desert"
+      ],
+      "correct_answer": "dessert",
+      "explanation": "'Dessert' (with double 's') is the sweet course eaten at the end of a meal.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 543,
+      "type": "multiple_choice",
+      "question": "Camels are uniquely adapted to survive in the arid ______.",
+      "options": [
+        "desert",
+        "dessert"
+      ],
+      "correct_answer": "desert",
+      "explanation": "A 'desert' (single 's') is a dry, barren geographical region.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 544,
+      "type": "multiple_choice",
+      "question": "The municipal ______ convened to vote on the new public library budget.",
+      "options": [
+        "council",
+        "counsel"
+      ],
+      "correct_answer": "council",
+      "explanation": "A 'council' is an administrative or legislative assembly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 545,
+      "type": "multiple_choice",
+      "question": "The attorney provided valuable legal ______ to the defendant.",
+      "options": [
+        "counsel",
+        "council"
+      ],
+      "correct_answer": "counsel",
+      "explanation": "'Counsel' means advice or the legal representative giving it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 546,
+      "type": "multiple_choice",
+      "question": "The hikers checked ______ backpacks before beginning the mountain ascent.",
+      "options": [
+        "their",
+        "there",
+        "they're"
+      ],
+      "correct_answer": "their",
+      "explanation": "'Their' is the third-person plural possessive pronoun.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 547,
+      "type": "multiple_choice",
+      "question": "Put the books over ______ on the wooden desk.",
+      "options": [
+        "there",
+        "their",
+        "they're"
+      ],
+      "correct_answer": "there",
+      "explanation": "'There' indicates place or direction.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 548,
+      "type": "multiple_choice",
+      "question": "______ planning to visit the science museum tomorrow morning.",
+      "options": [
+        "They're",
+        "Their",
+        "There"
+      ],
+      "correct_answer": "They're",
+      "explanation": "'They're' is the contraction for 'they are'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 549,
+      "type": "multiple_choice",
+      "question": "The bird injured ______ wing while navigating through the dense branches.",
+      "options": [
+        "its",
+        "it's"
+      ],
+      "correct_answer": "its",
+      "explanation": "'Its' without an apostrophe is the possessive pronoun; 'it's' means 'it is'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 550,
+      "type": "multiple_choice",
+      "question": "Look at the sky; ______ going to rain heavily this afternoon.",
+      "options": [
+        "it's",
+        "its"
+      ],
+      "correct_answer": "it's",
+      "explanation": "'It's' with an apostrophe is the contraction for 'it is'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 551,
+      "type": "multiple_choice",
+      "question": "An uncle who visits only 'once in a blue moon' visits ______.",
+      "options": [
+        "very rarely",
+        "every full moon",
+        "very frequently",
+        "at midnight"
+      ],
+      "correct_answer": "very rarely",
+      "explanation": "'Once in a blue moon' is an idiom meaning happening extremely seldom.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 552,
+      "type": "multiple_choice",
+      "question": "She let the cat out of the bag regarding the surprise party, which means she ______.",
+      "options": [
+        "revealed the secret unintentionally",
+        "lost her beloved pet",
+        "bought a new kitten",
+        "abandoned the celebration"
+      ],
+      "correct_answer": "revealed the secret unintentionally",
+      "explanation": "To 'let the cat out of the bag' means to disclose a secret, often inadvertently.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 553,
+      "type": "multiple_choice",
+      "question": "Solving that elementary arithmetic riddle was a 'piece of cake', meaning it was ______.",
+      "options": [
+        "extremely easy",
+        "sweet and tasty",
+        "difficult to swallow",
+        "expensive"
+      ],
+      "correct_answer": "extremely easy",
+      "explanation": "A 'piece of cake' describes a simple, effortless task.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 554,
+      "type": "multiple_choice",
+      "question": "To 'burn the midnight oil' means to ______.",
+      "options": [
+        "work or study late into the night",
+        "waste expensive fuel",
+        "start a fire accidentally",
+        "sleep restfully"
+      ],
+      "correct_answer": "work or study late into the night",
+      "explanation": "'Burn the midnight oil' means to work hard late into the night.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 555,
+      "type": "multiple_choice",
+      "question": "True friends stand by one another 'through thick and thin', which means ______.",
+      "options": [
+        "under all circumstances, good or bad",
+        "only when they are healthy",
+        "when traveling long distances",
+        "during winter months"
+      ],
+      "correct_answer": "under all circumstances, good or bad",
+      "explanation": "'Through thick and thin' means through all hardships and favorable times alike.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 556,
+      "type": "multiple_choice",
+      "question": "When faced with the bitter medicine, the boy had to 'bite the bullet', meaning to ______.",
+      "options": [
+        "face a grim situation with fortitude",
+        "chew on hard metal",
+        "complain loudly",
+        "run away"
+      ],
+      "correct_answer": "face a grim situation with fortitude",
+      "explanation": "'Bite the bullet' means to endure a painful or unavoidable reality courageously.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 557,
+      "type": "multiple_choice",
+      "question": "The disputed ancestral land proved to be an 'apple of discord', meaning it was ______.",
+      "options": [
+        "a cause of quarrel or jealousy",
+        "a delicious fruit",
+        "a prized possession",
+        "a peaceful retreat"
+      ],
+      "correct_answer": "a cause of quarrel or jealousy",
+      "explanation": "An 'apple of discord' denotes a foundation or subject of dispute and strife.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 558,
+      "type": "multiple_choice",
+      "question": "Don't 'cry over spilt milk'; instead, focus on ______.",
+      "options": [
+        "useless regret over what cannot be undone",
+        "cleaning the kitchen floor",
+        "buying more dairy products",
+        "blaming others"
+      ],
+      "correct_answer": "useless regret over what cannot be undone",
+      "explanation": "'Cry over spilt milk' means to indulge in fruitless regret over past mistakes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 559,
+      "type": "multiple_choice",
+      "question": "The negotiations succeeded at the 'eleventh hour', which means ______.",
+      "options": [
+        "at the very last possible moment",
+        "at 11:00 AM sharp",
+        "late in the morning",
+        "after eleven days"
+      ],
+      "correct_answer": "at the very last possible moment",
+      "explanation": "'At the eleventh hour' means at the very last moment before it is too late.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 560,
+      "type": "multiple_choice",
+      "question": "To 'smell a rat' in a suspicious transaction means to ______.",
+      "options": [
+        "suspect deceit or foul play",
+        "detect an unpleasant odor",
+        "see a rodent running",
+        "catch an intruder"
+      ],
+      "correct_answer": "suspect deceit or foul play",
+      "explanation": "To 'smell a rat' means to have an intuitive suspicion of dishonesty.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 561,
+      "type": "multiple_choice",
+      "question": "His wild scheme to build a palace on clouds was a mere 'castle in the air', meaning ______.",
+      "options": [
+        "an impractical, visionary daydream",
+        "a tall skyscraper",
+        "a flying fortress",
+        "a sturdy monument"
+      ],
+      "correct_answer": "an impractical, visionary daydream",
+      "explanation": "A 'castle in the air' is an unrealisable daydream or fanciful scheme.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 562,
+      "type": "multiple_choice",
+      "question": "To 'turn over a new leaf' signifies ______.",
+      "options": [
+        "changing one's conduct for the better",
+        "raking fallen autumn leaves",
+        "turning pages of a textbook",
+        "gardening in spring"
+      ],
+      "correct_answer": "changing one's conduct for the better",
+      "explanation": "To 'turn over a new leaf' means to reform and start behaving honorably.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 563,
+      "type": "multiple_choice",
+      "question": "He is always 'sitting on the fence' during debates, meaning he ______.",
+      "options": [
+        "refuses to take a definite side",
+        "climbs over boundary walls",
+        "observes from above",
+        "agrees with everyone"
+      ],
+      "correct_answer": "refuses to take a definite side",
+      "explanation": "'Sitting on the fence' means remaining uncommitted or neutral between opposing parties.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 564,
+      "type": "multiple_choice",
+      "question": "The courageous soldier fought 'tooth and nail', meaning ______.",
+      "options": [
+        "with fierce energy and determination",
+        "using primitive weapons",
+        "without safety armor",
+        "in close hand combat"
+      ],
+      "correct_answer": "with fierce energy and determination",
+      "explanation": "To fight 'tooth and nail' means to struggle with all one's resources and utmost vigour.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 565,
+      "type": "multiple_choice",
+      "question": "The sudden cancellation of the train came like a 'bolt from the blue', which means ______.",
+      "options": [
+        "a total, startling surprise",
+        "a thunderstorm",
+        "an expected announcement",
+        "a blue signal light"
+      ],
+      "correct_answer": "a total, startling surprise",
+      "explanation": "A 'bolt from the blue' is an entirely unforeseen and shocking occurrence.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 566,
+      "type": "multiple_choice",
+      "question": "To 'bury the hatchet' between two rival factions means to ______.",
+      "options": [
+        "make peace and end hostilities",
+        "conceal a dangerous weapon",
+        "prepare for conflict",
+        "dig a garden trench"
+      ],
+      "correct_answer": "make peace and end hostilities",
+      "explanation": "To 'bury the hatchet' means to settle grievances and establish peace.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 567,
+      "type": "multiple_choice",
+      "question": "She possesses 'the gift of the gab', which means she has ______.",
+      "options": [
+        "the talent for speaking eloquently and persuasively",
+        "a generous spirit",
+        "a penchant for giving gifts",
+        "an exceptional singing voice"
+      ],
+      "correct_answer": "the talent for speaking eloquently and persuasively",
+      "explanation": "'Gift of the gab' refers to natural eloquence and fluency in speech.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 568,
+      "type": "multiple_choice",
+      "question": "A 'white elephant' is a possession that is ______.",
+      "options": [
+        "costly to maintain but of little practical use",
+        "a sacred albino animal",
+        "an exceptionally rare prize",
+        "huge and extremely helpful"
+      ],
+      "correct_answer": "costly to maintain but of little practical use",
+      "explanation": "A 'white elephant' is an expensive burden that yields no worthwhile utility.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 569,
+      "type": "multiple_choice",
+      "question": "He was 'down in the dumps' after receiving his report card, meaning he felt ______.",
+      "options": [
+        "depressed and dejected",
+        "covered in dust",
+        "energetic and excited",
+        "careless and indifferent"
+      ],
+      "correct_answer": "depressed and dejected",
+      "explanation": "'Down in the dumps' describes a state of melancholy or sadness.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 570,
+      "type": "multiple_choice",
+      "question": "To 'hit the nail on the head' means to ______.",
+      "options": [
+        "state a fact with exact accuracy",
+        "strike a wooden board",
+        "cause physical injury",
+        "hammer quickly"
+      ],
+      "correct_answer": "state a fact with exact accuracy",
+      "explanation": "'Hit the nail on the head' means to identify or say the exact truth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 571,
+      "type": "multiple_choice",
+      "question": "He left no stone unturned to find his lost passport, which means he ______.",
+      "options": [
+        "tried every possible means available",
+        "searched under rocks",
+        "gave up immediately",
+        "employed a metal detector"
+      ],
+      "correct_answer": "tried every possible means available",
+      "explanation": "To 'leave no stone unturned' means to exhaust every conceivable effort.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 572,
+      "type": "multiple_choice",
+      "question": "They are 'at loggerheads' over the boundary line, meaning they are ______.",
+      "options": [
+        "in strong, bitter disagreement",
+        "measuring timber together",
+        "constructing a fence",
+        "sitting side by side"
+      ],
+      "correct_answer": "in strong, bitter disagreement",
+      "explanation": "'At loggerheads' means engaged in stubborn dispute or enmity.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 573,
+      "type": "multiple_choice",
+      "question": "To 'take something with a grain of salt' means to ______.",
+      "options": [
+        "view it with a degree of skepticism",
+        "add seasoning to food",
+        "accept it blindly",
+        "reject it angrily"
+      ],
+      "correct_answer": "view it with a degree of skepticism",
+      "explanation": "Taking something with a grain of salt means not believing it completely without proof.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 574,
+      "type": "multiple_choice",
+      "question": "Her explanation was a 'cock and bull story', meaning it was ______.",
+      "options": [
+        "an absurd and improbable fabrication",
+        "a traditional countryside fable",
+        "a story about farm animals",
+        "a true historical report"
+      ],
+      "correct_answer": "an absurd and improbable fabrication",
+      "explanation": "A 'cock and bull story' is an unbelievable, concocted excuse.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 575,
+      "type": "multiple_choice",
+      "question": "To 'spill the beans' means to ______.",
+      "options": [
+        "divulge a secret prematurely",
+        "scatter vegetables on the floor",
+        "cook a meal clumsily",
+        "waste precious supplies"
+      ],
+      "correct_answer": "divulge a secret prematurely",
+      "explanation": "To 'spill the beans' means to leak confidential information.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 576,
+      "type": "multiple_choice",
+      "question": "A person who looks on the bright and positive side of things is called an ______.",
+      "options": [
+        "optimist",
+        "pessimist",
+        "altruist",
+        "egoist"
+      ],
+      "correct_answer": "optimist",
+      "explanation": "An 'optimist' expects the most favorable outcome.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 577,
+      "type": "multiple_choice",
+      "question": "A person who consistently expects the worst outcome is known as a ______.",
+      "options": [
+        "pessimist",
+        "stoic",
+        "sceptic",
+        "cynic"
+      ],
+      "correct_answer": "pessimist",
+      "explanation": "A 'pessimist' habitually anticipates bad results.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 578,
+      "type": "multiple_choice",
+      "question": "The written life history of a person written by themselves is called an ______.",
+      "options": [
+        "autobiography",
+        "biography",
+        "memoir",
+        "chronicle"
+      ],
+      "correct_answer": "autobiography",
+      "explanation": "'Auto' (self) + 'bio' (life) + 'graphy' (writing) = autobiography.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 579,
+      "type": "multiple_choice",
+      "question": "A person who cannot make a mistake or err in judgement is ______.",
+      "options": [
+        "infallible",
+        "immortal",
+        "invincible",
+        "incorrigible"
+      ],
+      "correct_answer": "infallible",
+      "explanation": "'Infallible' means completely free from error.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 580,
+      "type": "multiple_choice",
+      "question": "A medicine or remedy that cures all diseases is called a ______.",
+      "options": [
+        "panacea",
+        "tonic",
+        "placebo",
+        "sedative"
+      ],
+      "correct_answer": "panacea",
+      "explanation": "'Panacea' (from Greek pan = all + akos = cure) means a universal remedy.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 581,
+      "type": "multiple_choice",
+      "question": "Something that cannot be seen through or penetrated by light is ______.",
+      "options": [
+        "opaque",
+        "transparent",
+        "translucent",
+        "luminous"
+      ],
+      "correct_answer": "opaque",
+      "explanation": "'Opaque' objects do not permit light to pass through.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 582,
+      "type": "multiple_choice",
+      "question": "A handwriting or script that is impossible to read or decipher is ______.",
+      "options": [
+        "illegible",
+        "ineligible",
+        "illiterate",
+        "imperceptible"
+      ],
+      "correct_answer": "illegible",
+      "explanation": "'Illegible' refers to unreadable writing.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 583,
+      "type": "multiple_choice",
+      "question": "One who speaks two languages fluently is ______.",
+      "options": [
+        "bilingual",
+        "monolingual",
+        "polyglot",
+        "linguist"
+      ],
+      "correct_answer": "bilingual",
+      "explanation": "'Bi-' (two) + 'lingual' (tongues/languages).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 584,
+      "type": "multiple_choice",
+      "question": "An author who publishes a book without disclosing their true name uses an ______ pen.",
+      "options": [
+        "anonymous",
+        "ubiquitous",
+        "unanimous",
+        "eponymous"
+      ],
+      "correct_answer": "anonymous",
+      "explanation": "'Anonymous' means without a declared name or identity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 585,
+      "type": "multiple_choice",
+      "question": "A speech delivered spontaneously without any prior preparation is ______.",
+      "options": [
+        "extempore",
+        "maiden",
+        "verbatim",
+        "soliloquy"
+      ],
+      "correct_answer": "extempore",
+      "explanation": "An 'extempore' or impromptu speech is given without rehearsed notes.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 586,
+      "type": "multiple_choice",
+      "question": "A creature that lives both on land and in water is an ______.",
+      "options": [
+        "amphibian",
+        "aquatic",
+        "mammal",
+        "reptile"
+      ],
+      "correct_answer": "amphibian",
+      "explanation": "Amphibians (like frogs) are adapted to live in water and on land.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 587,
+      "type": "multiple_choice",
+      "question": "A person who eats no animal flesh or meat is a ______.",
+      "options": [
+        "vegetarian",
+        "carnivore",
+        "herbivore",
+        "omnivore"
+      ],
+      "correct_answer": "vegetarian",
+      "explanation": "A vegetarian diet excludes meat and fish.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 588,
+      "type": "multiple_choice",
+      "question": "An animal that feeds exclusively on other animals' meat is a ______.",
+      "options": [
+        "carnivore",
+        "herbivore",
+        "omnivore",
+        "cannibal"
+      ],
+      "correct_answer": "carnivore",
+      "explanation": "Carnivores are meat-eating animals.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 589,
+      "type": "multiple_choice",
+      "question": "A plant or organism that lasts or recurs year after year is ______.",
+      "options": [
+        "perennial",
+        "annual",
+        "biennial",
+        "seasonal"
+      ],
+      "correct_answer": "perennial",
+      "explanation": "'Perennial' means enduring throughout the years or continually recurring.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 590,
+      "type": "multiple_choice",
+      "question": "An assembly of people gathered together to listen to a lecture or concert is an ______.",
+      "options": [
+        "audience",
+        "spectators",
+        "congregation",
+        "mob"
+      ],
+      "correct_answer": "audience",
+      "explanation": "An 'audience' gathers to listen/watch; a 'congregation' is a religious assembly.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 591,
+      "type": "multiple_choice",
+      "question": "A person who readily believes anything told to them without proof is ______.",
+      "options": [
+        "credulous",
+        "credible",
+        "gullible",
+        "skeptical"
+      ],
+      "correct_answer": "credulous",
+      "explanation": "'Credulous' describes a disposition to believe on slight evidence.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 592,
+      "type": "multiple_choice",
+      "question": "Something that cannot be corrected or reformed is ______.",
+      "options": [
+        "incorrigible",
+        "irreparable",
+        "incurable",
+        "immutable"
+      ],
+      "correct_answer": "incorrigible",
+      "explanation": "'Incorrigible' describes habits or persons that cannot be improved.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 593,
+      "type": "multiple_choice",
+      "question": "What prefix can be added to the adjective 'regular' to express its exact opposite?",
+      "options": [
+        "ir-",
+        "un-",
+        "in-",
+        "dis-"
+      ],
+      "correct_answer": "ir-",
+      "explanation": "'Ir-' is added to 'regular' to produce 'irregular'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 594,
+      "type": "multiple_choice",
+      "question": "What suffix can turn the abstract noun 'glory' into an adjective?",
+      "options": [
+        "-ous",
+        "-ful",
+        "-ly",
+        "-ment"
+      ],
+      "correct_answer": "-ous",
+      "explanation": "Adding '-ous' forms the adjective 'glorious'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 595,
+      "type": "multiple_choice",
+      "question": "Convert the adjective 'pure' into an action verb using a suffix:",
+      "options": [
+        "purify",
+        "pureness",
+        "purely",
+        "purism"
+      ],
+      "correct_answer": "purify",
+      "explanation": "Adding '-ify' converts adjectives to causative verbs ('purify' = to make pure).",
+      "difficulty": "easy"
+    },
+    {
+      "id": 596,
+      "type": "multiple_choice",
+      "question": "What is the noun form derived from the verb 'perform'?",
+      "options": [
+        "performance",
+        "performing",
+        "performed",
+        "performer"
+      ],
+      "correct_answer": "performance",
+      "explanation": "The suffix '-ance' derives abstract action nouns from verbs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 597,
+      "type": "multiple_choice",
+      "question": "A government ruled by a single monarch or king is a ______.",
+      "options": [
+        "monarchy",
+        "democracy",
+        "oligarchy",
+        "anarchy"
+      ],
+      "correct_answer": "monarchy",
+      "explanation": "'Monarchy' denotes rule by a king, queen, or emperor.",
+      "difficulty": "easy"
+    },
+    {
+      "id": 598,
+      "type": "multiple_choice",
+      "question": "A state of lawlessness resulting from total absence of governmental authority is ______.",
+      "options": [
+        "anarchy",
+        "autocracy",
+        "bureaucracy",
+        "aristocracy"
+      ],
+      "correct_answer": "anarchy",
+      "explanation": "'Anarchy' (an- = without + archos = ruler) is total disorder.",
+      "difficulty": "hard"
+    },
+    {
+      "id": 599,
+      "type": "multiple_choice",
+      "question": "One who has an excessive, selfish preoccupation with one's own importance is an ______.",
+      "options": [
+        "egoist",
+        "altruist",
+        "introvert",
+        "extrovert"
+      ],
+      "correct_answer": "egoist",
+      "explanation": "An 'egoist' is habitually focused on their self-interest and vanity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": 600,
+      "type": "multiple_choice",
+      "question": "A post or employment that provides a salary without requiring real work is a ______.",
+      "options": [
+        "sinecure",
+        "honorary",
+        "mercenary",
+        "pension"
+      ],
+      "correct_answer": "sinecure",
+      "explanation": "A 'sinecure' provides revenue with few or no active duties.",
+      "difficulty": "hard"
+    }
+  ]
+}

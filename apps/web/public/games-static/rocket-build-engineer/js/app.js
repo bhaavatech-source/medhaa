@@ -349,6 +349,7 @@ class App {
         const scoreResult = ScoringEngine.score(this.rocket.installed, issues);
         const totalCost = Object.values(this.rocket.installed).reduce((s, c) => s + (c.cost || 0), 0);
         this.ui.toast(`Launch successful! Engineering Score: ${scoreResult.total} (${scoreResult.grade})`, "success", 4000);
+        try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(scoreResult.total);}catch(e){}
         this.state.recordDeviceBuilt();
         this.state.addXP(80);
         this.state.unlockAchievement("first_launch");

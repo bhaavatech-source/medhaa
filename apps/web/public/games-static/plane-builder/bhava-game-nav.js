@@ -7,6 +7,8 @@
 (function () {
   'use strict';
 
+  var NAV_SCRIPT_SRC = (document.currentScript && document.currentScript.src) || '';
+
   const style = document.createElement('style');
   style.textContent = [
     '#bhava-game-nav{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:9999;display:flex;',
@@ -117,6 +119,72 @@
     '.bgnav-info{text-align:center;color:#475569;font-size:13px;',
     'padding:18px;border:1px dashed rgba(255,255,255,.08);border-radius:12px;}',
     '.bgnav-loading{text-align:center;color:#475569;font-size:13px;padding:18px 0;}',
+
+    // ── Help ("How to play") button + card  (added 2026-11-25) ──────────────
+    '#bhava-game-nav .bgnav-help{border-radius:8px;background:#f6dc83;color:#17323b;',
+    'font-size:13px;padding:5px 12px;}',
+    '#bhava-game-nav .bgnav-help:hover{background:#ffe9a3;}',
+    '#bhava-game-nav .bgnav-help.bgnav-hidden{display:none;}',
+    '#bhava-help{display:none;position:fixed;inset:0;z-index:10002;align-items:center;',
+    'justify-content:safe center;padding:16px;overflow-y:auto;',
+    'background:rgba(6,14,24,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);',
+    "font-family:'Poppins','Inter',system-ui,sans-serif;}",
+    '#bhava-help.bhelp-open{display:flex;flex-direction:column;}',
+    '#bhava-help .bhelp-card{width:100%;max-width:480px;margin:auto;background:#fffdf6;color:#17323b;',
+    'border-radius:22px;padding:22px 22px 18px;box-shadow:0 24px 64px rgba(0,0,0,.45);}',
+    '#bhava-help .bhelp-kicker{font-size:12px;font-weight:800;letter-spacing:.08em;',
+    'text-transform:uppercase;color:#0a6e72;margin:0 0 4px;}',
+    '#bhava-help h2.bhelp-title{font-size:22px !important;line-height:1.2 !important;margin:0 0 6px !important;color:#17323b;}',
+    '#bhava-help .bhelp-goal{font-size:16px;line-height:1.45;margin:0 0 14px;color:#1d3a44;}',
+    '#bhava-help ol{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:8px;}',
+    '#bhava-help li{display:flex;align-items:center;gap:12px;padding:10px 12px;',
+    'border-radius:14px;background:#eef8f6;font-size:15px;line-height:1.35;}',
+    '#bhava-help li .bhelp-n{flex:0 0 30px;height:30px;border-radius:50%;display:grid;',
+    'place-items:center;background:#0a6e72;color:#fff;font-weight:800;font-size:14px;}',
+    '#bhava-help li .bhelp-i{font-size:24px;flex:0 0 auto;}',
+    '#bhava-help .bhelp-tip{font-size:13px;color:#5b6b70;margin:0 0 14px;}',
+    '#bhava-help .bhelp-go{width:100%;min-height:50px;border:0;border-radius:14px;cursor:pointer;',
+    'font-family:inherit;font-weight:800;font-size:17px;line-height:1;color:#fff;background:linear-gradient(135deg,#0a6e72,#08a8b0);}',
+    '#bhava-help .bhelp-go:focus-visible{outline:3px solid #f6dc83;outline-offset:2px;}',
+    // Landscape phones: two-column card so it fits the short screen
+    'html.bhava-short #bhava-help{padding:8px;}',
+    'html.bhava-short #bhava-help .bhelp-card{max-width:760px;padding:14px 16px;display:grid;',
+    'grid-template-columns:1fr 1.25fr;gap:4px 18px;align-items:start;}',
+    'html.bhava-short #bhava-help .bhelp-head{grid-column:1;}',
+    'html.bhava-short #bhava-help ol{grid-column:2;grid-row:1 / span 2;margin:0;gap:6px;}',
+    'html.bhava-short #bhava-help li{padding:7px 10px;font-size:14px;}',
+    'html.bhava-short #bhava-help .bhelp-foot{grid-column:1;}',
+    'html.bhava-short #bhava-help .bhelp-goal{font-size:15px;margin-bottom:8px;}',
+    'html.bhava-short:not(.bhava-landscape) #bhava-help .bhelp-card{display:block;}',
+
+    // ── Landscape phones: the nav becomes a slim rail on the right, so the
+    //    game keeps its full height (added 2026-11-25) ───────────────────────
+    'html.bhava-short.bhava-landscape #bhava-game-nav{top:0;bottom:0;left:auto;right:0;',
+    'width:calc(64px + env(safe-area-inset-right));height:auto;flex-direction:column;',
+    'align-items:stretch;justify-content:flex-start;gap:6px;',
+    'padding:calc(6px + env(safe-area-inset-top)) calc(5px + env(safe-area-inset-right)) 6px 5px;',
+    'border-top:0;border-left:1px solid rgba(165,221,220,.2);}',
+    'html.bhava-short.bhava-landscape #bhava-game-nav .bgnav-journey{flex-direction:column;}',
+    'html.bhava-short.bhava-landscape #bhava-game-nav .bgnav-home{border-left:0;border-top:1px solid rgba(193,226,226,.22);}',
+    'html.bhava-short.bhava-landscape #bhava-game-nav .bgnav-btn{justify-content:center;',
+    'font-size:12px;padding:8px 2px;min-height:40px;height:auto;max-height:52px;min-width:0;width:100%;flex:0 0 auto;}',
+    'html.bhava-short.bhava-landscape #bhava-game-nav .bgnav-title{display:none;}',
+    'html.bhava-short.bhava-landscape #bhava-game-nav .bgnav-report{margin:0 !important;}',
+    'html.bhava-short.bhava-landscape #bhava-game-nav .bgnav-report-label{display:none;}',
+    'html.bhava-short.bhava-landscape #bhava-game-nav .bgnav-help-label{display:none;}',
+    'html.bhava-short.bhava-landscape #bhava-game-nav .bgnav-help{font-size:18px;}',
+    'html.bhava-short.bhava-landscape body.bgnav-has-nav{',
+    'padding-bottom:var(--bgnav-original-bottom-padding,0px) !important;',
+    'padding-right:calc(64px + env(safe-area-inset-right)) !important;}',
+    'html.bhava-short.bhava-landscape #medhaa-music-control,',
+    'html.bhava-short.bhava-landscape .medhaa-site-music-toggle{right:10px !important;',
+    'bottom:10px !important;}',
+    // Full-screen fixed layers in games must stop where the nav starts
+    '.bgnav-fit-b{bottom:calc(52px + env(safe-area-inset-bottom)) !important;height:auto !important;max-height:none !important;}',
+    'html.bhava-short.bhava-landscape .bgnav-fit-b{bottom:0 !important;}',
+    'html.bhava-short.bhava-landscape .bgnav-fit-b,.bgnav-fit-r{right:calc(64px + env(safe-area-inset-right)) !important;width:auto !important;}',
+    '.bgnav-scroll{overflow-y:auto !important;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;}',
+    'html.bhava-short.bhava-landscape .bgnav-shift-l{translate:calc(-64px - env(safe-area-inset-right)) 0 !important;}',
   ].join('');
   document.head.appendChild(style);
 
@@ -133,6 +201,7 @@
     '</div>' +
     '<button class="bgnav-btn bgnav-next bgnav-hidden" id="bgnav-next" aria-label="Next">Next &#8594;</button>' +
     '<span class="bgnav-title">' + gameTitle + '</span>' +
+    '<button class="bgnav-btn bgnav-help bgnav-hidden" id="bgnav-help" aria-label="How to play">? <span class="bgnav-help-label">How to play</span></button>' +
     '<button class="bgnav-btn bgnav-report bgnav-hidden" id="bgnav-report" aria-label="My report">&#128202;<span class="bgnav-report-label"> My Report</span></button>';
 
   // Insert nav at top — use body padding instead of a spacer div so game
@@ -378,6 +447,156 @@
     if (checkReady() || ++checks > 40) clearInterval(poll);
   }, 250);
 
+  // ── How-to-play card (added 2026-11-25) ────────────────────────────────────
+  // Content lives in bhava-game-help.js (one entry per game, keyed by file
+  // name). The card opens automatically the first time a child opens a game,
+  // and any time from the "? How to play" button.
+  var helpEl = null;
+  var helpData = null;
+  var helpReturnFocus = null;
+  function gameKey() {
+    var path = (location.pathname || '').replace(/\/index\.html?$/i, '').replace(/\/$/, '');
+    var last = path.split('/').pop() || '';
+    return decodeURIComponent(last).replace(/\.html?$/i, '').toLowerCase();
+  }
+  function esc(t) { var d = document.createElement('div'); d.textContent = t == null ? '' : String(t); return d.innerHTML; }
+  function buildHelp(h) {
+    helpEl = document.createElement('div');
+    helpEl.id = 'bhava-help';
+    helpEl.setAttribute('role', 'dialog');
+    helpEl.setAttribute('aria-modal', 'true');
+    helpEl.setAttribute('aria-labelledby', 'bhelp-title');
+    var steps = (h.steps || []).map(function (st, i) {
+      var icon = Array.isArray(st) ? st[0] : '';
+      var text = Array.isArray(st) ? st[1] : st;
+      return '<li><span class="bhelp-n">' + (i + 1) + '</span>' +
+        (icon ? '<span class="bhelp-i" aria-hidden="true">' + esc(icon) + '</span>' : '') +
+        '<span>' + esc(text) + '</span></li>';
+    }).join('');
+    helpEl.innerHTML =
+      '<div class="bhelp-card">' +
+        '<div class="bhelp-head">' +
+          '<p class="bhelp-kicker">How to play</p>' +
+          '<h2 class="bhelp-title" id="bhelp-title">' + esc(h.title || gameTitle) + '</h2>' +
+          '<p class="bhelp-goal">' + esc(h.goal) + '</p>' +
+        '</div>' +
+        '<ol>' + steps + '</ol>' +
+        '<div class="bhelp-foot">' +
+          (h.tip ? '<p class="bhelp-tip">💡 ' + esc(h.tip) + '</p>' : '') +
+          '<button type="button" class="bhelp-go" id="bhelp-go">Got it — let\'s play!</button>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(helpEl);
+    document.getElementById('bhelp-go').addEventListener('click', closeHelp);
+    helpEl.addEventListener('click', function (e) { if (e.target === helpEl) closeHelp(); });
+  }
+  function openHelp() {
+    if (!helpData) return;
+    if (!helpEl) buildHelp(helpData);
+    helpReturnFocus = document.activeElement;
+    helpEl.classList.add('bhelp-open');
+    var go = document.getElementById('bhelp-go');
+    if (go) go.focus({ preventScroll: true });
+  }
+  function closeHelp() {
+    if (!helpEl) return;
+    helpEl.classList.remove('bhelp-open');
+    try { localStorage.setItem('bhava-help-seen:' + gameKey(), '1'); } catch (e) {}
+    if (helpReturnFocus && helpReturnFocus.focus) helpReturnFocus.focus({ preventScroll: true });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && helpEl && helpEl.classList.contains('bhelp-open')) closeHelp();
+  });
+  document.getElementById('bgnav-help').addEventListener('click', openHelp);
+  function initHelp() {
+    var all = window.BHAVA_GAME_HELP || {};
+    helpData = all[gameKey()] || null;
+    if (!helpData) return;
+    document.getElementById('bgnav-help').classList.remove('bgnav-hidden');
+    var seen = false;
+    try { seen = localStorage.getItem('bhava-help-seen:' + gameKey()) === '1'; } catch (e) {}
+    if (!seen && helpData.auto !== false && document.documentElement.getAttribute('data-bhava-help') !== 'manual') openHelp();
+  }
+  if (window.BHAVA_GAME_HELP) {
+    initHelp();
+  } else if (NAV_SCRIPT_SRC) {
+    var helpScript = document.createElement('script');
+    helpScript.src = NAV_SCRIPT_SRC.replace(/bhava-game-nav\.js(\?.*)?$/, 'bhava-game-help.js');
+    helpScript.onload = initHelp;
+    // Games in their own sub-folder share the one help file in the folder above.
+    helpScript.onerror = function () {
+      var up = document.createElement('script');
+      up.src = helpScript.src.replace(/[^\/]+\/bhava-game-help\.js$/, 'bhava-game-help.js');
+      up.onload = initHelp;
+      if (up.src !== helpScript.src) document.head.appendChild(up);
+    };
+    document.head.appendChild(helpScript);
+  }
+
+  // ── Keep full-screen game layers clear of the nav bar (added 2026-11-25) ──
+  // Some games put each screen in a position:fixed; inset:0 layer, which
+  // ignores body padding, so the nav covered their bottom buttons.
+  var fitTimer = null;
+  function fitFixedLayers() {
+    var vw = window.innerWidth, vh = window.innerHeight;
+    var els = document.body.querySelectorAll('*');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      if (el.id === 'bhava-game-nav' || el.id === 'bhava-help' || el.id === 'bgnav-modal' ||
+          el.id === 'bhava-rotate-block' || el.closest('#bhava-game-nav,#bhava-help,#bgnav-modal')) continue;
+      if (el.classList.contains('bgnav-fit-b')) continue;
+      var cs = getComputedStyle(el);
+      if (cs.position !== 'fixed' || cs.display === 'none' || cs.pointerEvents === 'none') continue;
+      var r = el.getBoundingClientRect();
+      if (r.top <= 1 && r.width >= vw * 0.9 && r.height >= vh * 0.9) el.classList.add('bgnav-fit-b');
+    }
+    // A full-screen layer whose content is taller than the screen can't be
+    // scrolled (its buttons were simply cut off) — let it scroll.
+    document.querySelectorAll('.bgnav-fit-b').forEach(function (layer) {
+      if (layer.classList.contains('bgnav-scroll')) return;
+      var oy = getComputedStyle(layer).overflowY;
+      if ((oy === 'visible' || oy === 'hidden') && layer.scrollHeight > layer.clientHeight + 2) layer.classList.add('bgnav-scroll');
+    });
+  }
+  // Mark short / landscape screens here too, so the rail works even in the
+  // few games that don't load bhava-responsive.js.
+  function markShort() {
+    var h = (window.visualViewport && window.visualViewport.height) || window.innerHeight;
+    document.documentElement.classList.toggle('bhava-short', h < 560);
+    document.documentElement.classList.toggle('bhava-landscape', window.innerWidth > window.innerHeight);
+  }
+  markShort();
+  window.addEventListener('resize', markShort);
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', markShort);
+
+  // In rail mode, small floating buttons pinned to the right edge (sound,
+  // settings…) would sit under the rail — nudge them left.
+  function shiftRightEdgeButtons() {
+    var root = document.documentElement;
+    var prev = Array.prototype.slice.call(document.querySelectorAll('.bgnav-shift-l'));
+    prev.forEach(function (el) { el.classList.remove('bgnav-shift-l'); });
+    var want = [];
+    if (!(root.classList.contains('bhava-short') && root.classList.contains('bhava-landscape'))) return;
+    var vw = window.innerWidth;
+    var els = document.body.querySelectorAll('*');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      if (el.closest('#bhava-game-nav,#bhava-help,#bgnav-modal')) continue;
+      var cs = getComputedStyle(el);
+      if (cs.position !== 'fixed' || cs.display === 'none' || cs.visibility === 'hidden') continue;
+      if (el.parentElement && el.parentElement.closest('.bgnav-shift-l')) continue;
+      var r = el.getBoundingClientRect();
+      if (r.width > 0 && r.width < vw * 0.4 && r.right > vw - 70) want.push(el);
+    }
+    want.forEach(function (el) { el.classList.add('bgnav-shift-l'); });
+  }
+  function queueFit() { clearTimeout(fitTimer); fitTimer = setTimeout(function () { fitFixedLayers(); shiftRightEdgeButtons(); if (fitObserver) fitObserver.takeRecords(); }, 150); }
+  queueFit();
+  window.addEventListener('load', queueFit);
+  window.addEventListener('resize', queueFit);
+  var fitObserver = new MutationObserver(queueFit);
+  fitObserver.observe(document.body, { attributes: true, attributeFilter: ['class', 'style', 'hidden'], subtree: true, childList: true });
+
   // ── Public API ─────────────────────────────────────────────────────────────
   window.BhavaNav = {
     setStudent: function (id) {
@@ -386,6 +605,7 @@
       document.getElementById('bgnav-report').classList.remove('bgnav-hidden');
     },
     openReport: openReport,
+    openHelp:   openHelp,
     goHome:     goHome,
     goBack:     goBack,
     // Register an extra screen-toggle convention for the in-game Back stack

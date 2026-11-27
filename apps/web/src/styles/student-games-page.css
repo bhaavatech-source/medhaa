@@ -1920,3 +1920,21 @@
 @media (prefers-reduced-motion: reduce) {
   .age-picker-art { animation: none; }
 }
+/* ── Learning-area buttons above the catalogue (added 2026-11-25) ──────────
+   Replace the old All / Games / Activities switch: one tap shows every game
+   in an area, and the counts show how much Medhā covers at a glance. */
+.learning-area-summary{margin:8px 0 0;color:var(--muted);font-size:15px;line-height:1.45;max-width:70ch}
+.learning-area-summary strong{color:var(--ink);font-weight:800}
+.learning-area-bar{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 28px;position:relative;z-index:2}
+.learning-area-chip{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:7px 8px 7px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.9);color:var(--ink);font-weight:700;font-size:15px;line-height:1.1;cursor:pointer;box-shadow:0 6px 16px rgba(29,49,91,.06);transition:transform .18s ease,border-color .18s ease,background .18s ease,box-shadow .18s ease}
+.learning-area-chip:hover{transform:translateY(-2px);border-color:var(--brand);box-shadow:0 10px 22px rgba(29,49,91,.1)}
+.learning-area-chip:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.learning-area-chip__emoji{font-size:20px;line-height:1}
+.learning-area-chip__count{min-width:28px;height:28px;padding:0 8px;border-radius:999px;display:grid;place-items:center;background:rgba(22,33,61,.07);color:var(--brand);font-size:13px;font-weight:800}
+.learning-area-chip.is-active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;box-shadow:0 10px 22px rgba(20,100,150,.22)}
+.learning-area-chip.is-active .learning-area-chip__count{background:rgba(255,255,255,.28);color:#fff}
+@media (max-width:640px){
+  .learning-area-bar{flex-wrap:nowrap;overflow-x:auto;margin-left:-16px;margin-right:-16px;padding:2px 16px 10px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+  .learning-area-chip{flex:0 0 auto;scroll-snap-align:start;font-size:14px;min-height:44px}
+  .learning-area-summary{font-size:14px}
+}

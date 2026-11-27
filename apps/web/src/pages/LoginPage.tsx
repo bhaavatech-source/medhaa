@@ -113,6 +113,7 @@ export function LoginPage({ role: roleProp }: { role?: string }) {
       if (!res.ok) throw new Error(data.error || 'Login failed');
       const payload = JSON.parse(atob(data.accessToken.split('.')[1]));
       login({ id: payload.id, email, role: payload.role }, data.accessToken);
+      localStorage.setItem('refreshToken', data.refreshToken);
       navigate(`/${payload.role}`);
     } catch (err: any) {
       setError(err.message);

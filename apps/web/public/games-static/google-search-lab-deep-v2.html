@@ -6,14 +6,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://medhaa.net/medha_logo_transparent.png">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Know Google Lab designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Know Google Lab is designed for children aged 11 to 17 and focuses on Computational Thinking, Digital Literacy, Systems Understanding."}}, {"@type": "Question", "name": "Is Know Google Lab free to play?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Know Google Lab is free to play on Medhaa as part of the Digital Literacy game collection."}}, {"@type": "Question", "name": "What skills does Know Google Lab help build?", "acceptedAnswer": {"@type": "Answer", "text": "Know Google Lab helps build Computational Thinking, Digital Literacy, Systems Understanding through interactive, game-based practice."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What age group is Know Google Lab designed for?", "acceptedAnswer": {"@type": "Answer", "text": "Know Google Lab is designed for children aged 11 to 17 and focuses on Computational Thinking, Digital Literacy, Systems Understanding."}}, {"@type": "Question", "name": "Is Know Google Lab free to play?", "acceptedAnswer": {"@type": "Answer", "text": "No. Know Google Lab is a Premium game on Medhaa, part of the Digital Literacy game collection. It opens with a Medhaa subscription."}}, {"@type": "Question", "name": "What skills does Know Google Lab help build?", "acceptedAnswer": {"@type": "Answer", "text": "Know Google Lab helps build Computational Thinking, Digital Literacy, Systems Understanding through interactive, game-based practice."}}]}
 </script>
 
 <!-- MEDHAA-SEO-INJECTED -->
 <title>Know Google Lab – Digital Literacy Game for Kids | Medhaa</title>
-<meta name="description" content="Follow a search query through the real four-layer pipeline of a modern search engine. Free game for ages 11-17 on Medhaa.">
+<meta name="description" content="Follow a search query through the real four-layer pipeline of a modern search engine. Premium game for ages 11-17 on Medhaa.">
 <meta property="og:title" content="Know Google Lab – Digital Literacy Game for Kids | Medhaa">
-<meta property="og:description" content="Follow a search query through the real four-layer pipeline of a modern search engine. Free game for ages 11-17 on Medhaa.">
+<meta property="og:description" content="Follow a search query through the real four-layer pipeline of a modern search engine. Premium game for ages 11-17 on Medhaa.">
 <meta property="og:url" content="https://medhaa.net/games-static/google-search-lab-deep-v2.html">
 <link rel="canonical" href="https://medhaa.net/games-static/google-search-lab-deep-v2.html">
 <script type="application/ld+json">
@@ -741,6 +741,7 @@
                 if (isVaultQuiz) {
                   isVaultQuiz = false;
                   updateInspector('Quiz Vault complete! Great review of the engineering vocabulary.');
+                  try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end();}catch(e){}
                 } else {
                   handleChapterAdvance(targetNextChapter);
                 }
