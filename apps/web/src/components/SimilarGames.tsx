@@ -22,9 +22,10 @@ interface SimilarGamesProps {
   excludeSlugs?: Set<string>;
   accessPending?: boolean;
   accessUnavailable?: boolean;
+  onRetryAccess?: () => void;
 }
 
-export function SimilarGames({ games, currentSlug, onPlay, apiUrl, excludeSlugs, accessPending, accessUnavailable }: SimilarGamesProps) {
+export function SimilarGames({ games, currentSlug, onPlay, apiUrl, excludeSlugs, accessPending, accessUnavailable, onRetryAccess }: SimilarGamesProps) {
   const current = games.find((game) => game.slug === currentSlug);
   if (!current) return null;
 
@@ -54,6 +55,7 @@ export function SimilarGames({ games, currentSlug, onPlay, apiUrl, excludeSlugs,
               apiUrl={apiUrl}
               accessPending={accessPending}
               accessUnavailable={accessUnavailable}
+              onRetryAccess={onRetryAccess}
             />
           );
         })}

@@ -3,6 +3,6 @@ export interface GameVisibilityState {
   access: { allowed: boolean };
 }
 
-export function isGameVisible(game: GameVisibilityState): boolean {
-  return game.tier !== 'rotating-free' || game.access.allowed;
+export function isGameVisible(_game: GameVisibilityState): boolean {
+  return true;
 }

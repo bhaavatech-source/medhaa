@@ -390,6 +390,14 @@
   padding: 11px 18px 18px;
 }
 
+.game-card-access-feedback {
+  display: block;
+  margin-top: 8px;
+  color: #68758b;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
 .btn-play,
 .btn-locked {
   width: 100%;

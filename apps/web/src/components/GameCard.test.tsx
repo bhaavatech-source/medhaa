@@ -2,7 +2,9 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 import { GameCard } from './GameCard';
 
-vi.mock('./UpgradeModal', () => ({ UpgradeModal: () => null }));
+vi.mock('./UpgradeModal', () => ({
+  UpgradeModal: ({ gameTitle }: { gameTitle: string }) => <div role="dialog">{gameTitle}</div>,
+}));
 
 beforeAll(() => {
   vi.stubGlobal('matchMedia', () => ({
@@ -67,16 +69,55 @@ describe('GameCard access labels', () => {
     expect(preview.querySelector('video')).not.toBeInTheDocument();
   });
 
-  it('does not offer a premium upgrade while access is still being checked', () => {
+  it('shows Play Now while access is being checked and explains the pending check after a click', () => {
     render(<GameCard {...game} access={{ allowed: false, reason: 'Premium game', daysSinceSignup: 20 }} accessPending />);
+    fireEvent.click(screen.getByRole('button', { name: 'Play Now' }));
+    expect(screen.getByRole('status')).toHaveTextContent('Checking access…');
     expect(screen.getByRole('button', { name: 'Checking access…' })).toBeDisabled();
-    expect(screen.queryByRole('button', { name: /Upgrade/ })).not.toBeInTheDocument();
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
   });
 
-  it('does not leave access in a checking state after the lookup fails', () => {
-    render(<GameCard {...game} access={{ allowed: false, reason: 'Premium game', daysSinceSignup: 20 }} accessUnavailable />);
-    expect(screen.getByRole('button', { name: 'Access unavailable' })).toBeDisabled();
-    expect(screen.queryByRole('button', { name: 'Checking access…' })).not.toBeInTheDocument();
-    expect(screen.queryByRole('button', { name: /Upgrade/ })).not.toBeInTheDocument();
+  it('starts the game after a requested access check succeeds', () => {
+    const onPlay = vi.fn();
+    const props = { ...game, onPlay };
+    const { rerender } = render(<GameCard {...props} access={{ allowed: false, reason: 'Premium game', daysSinceSignup: 20 }} accessPending />);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Play Now' }));
+    rerender(<GameCard {...props} access={{ allowed: true, reason: 'premium subscriber', daysSinceSignup: 20 }} />);
+
+    expect(onPlay).toHaveBeenCalledWith(game.slug);
+  });
+
+  it('shows Play Now and retries access after a failed lookup', () => {
+    const onRetryAccess = vi.fn();
+    const props = { ...game, access: { allowed: false, reason: 'Premium game', daysSinceSignup: 20 } };
+    const { rerender } = render(<GameCard {...props} accessUnavailable onRetryAccess={onRetryAccess} />);
+    onRetryAccess.mockImplementation(() => {
+      rerender(<GameCard {...props} accessPending onRetryAccess={onRetryAccess} />);
+    });
+
+    fireEvent.click(screen.getByRole('button', { name: 'Play Now' }));
+
+    expect(onRetryAccess).toHaveBeenCalledOnce();
+    expect(screen.getByRole('status')).toHaveTextContent('Checking access…');
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+  });
+
+  it('shows Play Now for a locked premium game but keeps access gated until clicked', () => {
+    const onPlay = vi.fn();
+    render(<GameCard {...game} onPlay={onPlay} access={{ allowed: false, reason: 'Premium game', daysSinceSignup: 20 }} />);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Play Now' }));
+
+    expect(screen.getByRole('dialog')).toHaveTextContent(game.title);
+    expect(onPlay).not.toHaveBeenCalled();
+  });
+
+  it('explains when a rotating game is not yet unlocked', () => {
+    render(<GameCard {...game} tier="rotating-free" access={{ allowed: false, reason: 'unlocks on day 31', daysSinceSignup: 20 }} />);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Play Now' }));
+
+    expect(screen.getByRole('status')).toHaveTextContent('unlocks on day 31');
   });
 });

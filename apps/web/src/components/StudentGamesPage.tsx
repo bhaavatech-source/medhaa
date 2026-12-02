@@ -973,7 +973,7 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
   const [lastCheckInAt, setLastCheckInAt] = useState<string | null>(null);
   const [subscription, setSubscription] = useState<{ status: string; plan: string; trialEndsAt: string | null } | null>(null);
   const [loading, setLoading] = useState(true);
-  const [accessPending, setAccessPending] = useState(false);
+  const [accessPending, setAccessPending] = useState(true);
   const [catalogError, setCatalogError] = useState('');
   const [catalogReload, setCatalogReload] = useState(0);
   const [expanded, setExpanded] = useState(false);
@@ -1035,7 +1035,7 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
 
         setGames(buildFallbackGames());
         setLoading(false);
-        setAccessPending(!!token);
+        setAccessPending(true);
 
         // "/student/preview" is meant for anonymous/public visitors only — if
         // there's no logged-in token, show the locked demo catalogue. But if
@@ -1108,6 +1108,7 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
   function retryCatalogLoad() {
     setCatalogError('');
     setLoading(true);
+    setAccessPending(true);
     setCatalogReload((value) => value + 1);
   }
 
@@ -1609,7 +1610,8 @@ const disclaimerBanner = (
         apiUrl={apiUrl}
         excludeSlugs={new Set(filteredRecommendedGames.map((game) => game.slug))}
         accessPending={accessPending}
-        accessUnavailable={isLoggedIn && !!catalogError}
+        accessUnavailable={!!catalogError}
+        onRetryAccess={retryCatalogLoad}
       />
     )}
 
@@ -1618,7 +1620,7 @@ const disclaimerBanner = (
         <div className="games-grid games-grid--library learning-area-grid">
           {areaGames.map((game) => {
             const cat = getCatalogEntry(game.slug);
-            return <GameCard key={game.slug} {...game} emoji={cat?.emoji} kind={game.kind} onPlay={handlePlay} apiUrl={apiUrl} accessPending={accessPending} accessUnavailable={isLoggedIn && !!catalogError} />;
+            return <GameCard key={game.slug} {...game} emoji={cat?.emoji} kind={game.kind} onPlay={handlePlay} apiUrl={apiUrl} accessPending={accessPending} accessUnavailable={!!catalogError} onRetryAccess={retryCatalogLoad} />;
           })}
         </div>
         <button
@@ -1634,7 +1636,7 @@ const disclaimerBanner = (
         <div className="games-grid games-grid--recommended">
           {filteredRecommendedGames.map((game) => {
             const cat = getCatalogEntry(game.slug);
-            return <GameCard key={game.slug} {...game} emoji={cat?.emoji} kind={game.kind} onPlay={handlePlay} apiUrl={apiUrl} accessPending={accessPending} accessUnavailable={isLoggedIn && !!catalogError} />;
+            return <GameCard key={game.slug} {...game} emoji={cat?.emoji} kind={game.kind} onPlay={handlePlay} apiUrl={apiUrl} accessPending={accessPending} accessUnavailable={!!catalogError} onRetryAccess={retryCatalogLoad} />;
           })}
         </div>
         {!filteredRecommendedGames.length && (
@@ -1661,7 +1663,7 @@ const disclaimerBanner = (
             <div className="games-grid games-grid--library">
               {domainGames.map((game) => {
                 const cat = getCatalogEntry(game.slug);
-                return <GameCard key={game.slug} {...game} emoji={cat?.emoji} kind={game.kind} onPlay={handlePlay} apiUrl={apiUrl} accessPending={accessPending} accessUnavailable={isLoggedIn && !!catalogError} />;
+                return <GameCard key={game.slug} {...game} emoji={cat?.emoji} kind={game.kind} onPlay={handlePlay} apiUrl={apiUrl} accessPending={accessPending} accessUnavailable={!!catalogError} onRetryAccess={retryCatalogLoad} />;
               })}
             </div>
           </section>

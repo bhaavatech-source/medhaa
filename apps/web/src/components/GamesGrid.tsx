@@ -62,10 +62,7 @@ export function GamesGrid({ apiUrl, domainFilter = null, excludeDomains = null }
     ? games.filter((g) => !excludeDomains.includes(g.domain))
     : games;
 
-  const visibleGames = filteredGames.filter((g) => {
-    if (g.tier === 'rotating-free') return g.access.allowed;
-    return true;
-  });
+  const visibleGames = filteredGames;
 
   const grouped = visibleGames.reduce<Record<string, GameWithAccess[]>>((acc, g) => {
     (acc[g.domain] ??= []).push(g);

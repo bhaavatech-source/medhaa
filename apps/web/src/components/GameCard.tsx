@@ -22,6 +22,7 @@ interface GameCardProps {
   kind?: 'game' | 'activity';
   accessPending?: boolean;
   accessUnavailable?: boolean;
+  onRetryAccess?: () => void;
 }
 
 const ROTATING_FREE_UNLOCK_DAY = 31;
@@ -152,18 +153,57 @@ export function GameCard({
   kind = 'game',
   accessPending = false,
   accessUnavailable = false,
+  onRetryAccess,
 }: GameCardProps) {
   const [showUpgrade, setShowUpgrade] = useState(false);
   const [previewActive, setPreviewActive] = useState(false);
+  const [accessFeedback, setAccessFeedback] = useState('');
+  const [playRequested, setPlayRequested] = useState(false);
   const badge = getBadge(tier, access);
   const displayTitle = displayGameTitle(getGameDisplayTitle(slug, title));
-const playLabel = kind === 'activity' ? 'Start Now' : 'Play Now';
+  const playLabel = kind === 'activity' ? 'Start Now' : 'Play Now';
+  const isCheckingRequestedPlay = playRequested && accessPending;
   const visibleSkills = skills.slice(0, 3);
 
-  function handleLockedClick() {
+  useEffect(() => {
+    if (!playRequested || accessPending) return;
+
+    setPlayRequested(false);
+    if (accessUnavailable) {
+      setAccessFeedback('Could not verify access. Tap Play to try again.');
+      return;
+    }
+
+    setAccessFeedback('');
+    if (access.allowed) {
+      onPlay(slug);
+    } else if (tier === 'premium-only') {
+      setShowUpgrade(true);
+    } else {
+      setAccessFeedback(access.reason || 'This game is not unlocked yet.');
+    }
+  }, [access.allowed, access.reason, accessPending, accessUnavailable, onPlay, playRequested, slug, tier]);
+
+  function handlePlayClick() {
+    if (accessPending || accessUnavailable) {
+      setPlayRequested(true);
+      setAccessFeedback('Checking access…');
+      if (!accessPending) onRetryAccess?.();
+      return;
+    }
+
+    setAccessFeedback('');
+    if (access.allowed) {
+      onPlay(slug);
+      return;
+    }
+
     if (tier === 'premium-only') {
       setShowUpgrade(true);
+      return;
     }
+
+    setAccessFeedback(access.reason || 'This game is not unlocked yet.');
   }
 
   return (
@@ -222,38 +262,14 @@ const playLabel = kind === 'activity' ? 'Start Now' : 'Play Now';
         </div>
 
         <div className="game-card-footer">
-          {access.allowed ? (
-            <button
-              type="button"
-              className="btn-play"
-              onClick={() => onPlay(slug)}
-            >
-              <span>{playLabel}</span>
-              <span className="btn-play-arrow" aria-hidden="true">→</span>
-            </button>
-          ) : accessPending ? (
-            <button type="button" className="btn-locked" disabled>Checking access…</button>
-          ) : accessUnavailable ? (
-            <button type="button" className="btn-locked" disabled title="Retry loading the game list to check access.">
-              Access unavailable
-            </button>
-          ) : (
-            <button
-              type="button"
-              className="btn-locked"
-              onClick={handleLockedClick}
-              title={access.reason}
-              disabled={tier === 'rotating-free'}
-            >
-              <span>
-                {tier === 'rotating-free'
-                  ? 'Available later'
-                  : 'Upgrade to play'}
-              </span>
-              <span aria-hidden="true">
-                {tier === 'rotating-free' ? '◷' : '→'}
-              </span>
-            </button>
+          <button type="button" className="btn-play" onClick={handlePlayClick} disabled={isCheckingRequestedPlay}>
+            <span>{isCheckingRequestedPlay ? 'Checking access…' : playLabel}</span>
+            {!isCheckingRequestedPlay && <span className="btn-play-arrow" aria-hidden="true">→</span>}
+          </button>
+          {accessFeedback && (
+            <span className="game-card-access-feedback" role="status">
+              {accessFeedback}
+            </span>
           )}
         </div>
       </article>
