@@ -40,7 +40,7 @@ describe('Daily English pronunciation guide', () => {
     const { scripts } = loadTransliteration();
 
     expect(scripts.map(({ id }) => id)).toEqual([
-      'off', 'deva', 'telu', 'knda', 'mlym', 'beng', 'orya', 'gujr',
+      'off', 'deva', 'telu', 'knda', 'mlym', 'beng', 'orya', 'gujr', 'taml', 'arab', 'pinyin',
     ]);
   });
 });
