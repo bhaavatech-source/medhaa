@@ -124,6 +124,13 @@ export const GAMES_CATALOG: Record<string, CatalogEntry> = {
     secondary: 'Problem-Solving', skillsBuilt: ['Systems Thinking', 'Debugging', 'Engineering Trade-offs'],
     ageMin: 11, ageMax: 18, color: '#8e6bd8', domain: 'stem-engineering', emoji: '📱',
   },
+  'build-anything': {
+    slug: 'build-anything', title: 'Build Anything',
+    tagline: 'Invent the Future',
+    description: 'Explore a technology library, assemble inventions in a drag-and-drop engineering sandbox, complete optional missions, evaluate your design, and test what you learned in the Quiz Zone.',
+    secondary: 'Creative Engineering', skillsBuilt: ['Engineering Design', 'Systems Thinking', 'Technology Literacy'],
+    ageMin: 10, ageMax: 17, color: '#0f766e', domain: 'stem-engineering', emoji: '🛠️',
+  },
   'secret-of-silicon-game': {
     slug: 'secret-of-silicon-game', title: 'Chip Detective',
     tagline: "What's really inside a chip?",
@@ -426,11 +433,18 @@ export const GAMES_CATALOG: Record<string, CatalogEntry> = {
     secondary: 'Script Literacy', skillsBuilt: ['Script Recognition', 'Handwriting & Stroke Order', 'Sound–Script Mapping'],
     ageMin: 6, ageMax: 17, color: '#f0a13c', domain: 'language-hindi', emoji: '🅰️',
   },
+  'samskritam-play': {
+    slug: 'samskritam-play', title: 'Saṃskṛtamedhā',
+    tagline: 'Learn Saṃskṛtam by playing',
+    description: 'A three-level Sanskrit learning journey through vocabulary, noun forms, verb forms, participles, indeclinables and sentence-building, with interactive practice plus reference declension and conjugation tables.',
+    secondary: 'Sanskrit Language', skillsBuilt: ['Sanskrit Vocabulary', 'Grammar', 'Sentence Construction'],
+    ageMin: 8, ageMax: 17, color: '#b7791f', domain: 'language-sanskrit', emoji: '📜',
+  },
   'grammar-pro': {
     slug: 'grammar-pro', title: 'Daily English',
     tagline: 'Play with words, sentences and stories',
-    description: 'Play 675 word games in eight paths. Build sentences, fill gaps, find words that fit and fix mistakes in short stories. You can listen to each question.',
-    secondary: 'English & Words', skillsBuilt: ['Build Sentences', 'Use Words Well', 'Find the Right Word', 'Fix Story Mistakes'],
+    description: 'Play 1,457 activities across 14 paths. Build sentences, grow vocabulary from A1 to C1, master spelling patterns and fix mistakes in short stories.',
+    secondary: 'English & Words', skillsBuilt: ['Build Sentences', 'Grow Vocabulary', 'Spell with Confidence', 'Find the Right Word', 'Fix Story Mistakes'],
     ageMin: 8, ageMax: 17, color: '#4d60d3', domain: 'language-english', emoji: '📘',
   },
   'english-grammar-lab': {

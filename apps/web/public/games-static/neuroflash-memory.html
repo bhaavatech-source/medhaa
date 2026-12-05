@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark" data-bhava-game="NeuroFlash Memory" data-bhava-mobile="nudge">
+<html data-bhava-laptop="off" data-bhava-readable="off" lang="en" data-theme="dark" data-bhava-game="NeuroFlash Memory" data-bhava-mobile="nudge">
 <head>
 <!-- MEDHAA-SEO-EXTRA-INJECTED -->
 <meta property="og:image" content="https://medhaa.net/medha_logo_transparent.png">
@@ -208,6 +208,24 @@ html.bhava-short.bhava-landscape .tile-grid { --nf-chrome: 150px; }
   .stat-value { font-size: var(--text-base); }
   .logo { font-size: var(--text-lg); }
   .tagline { font-size: 0.55rem; }
+}
+/* Readability (5 Dec 2026): the small grey labels were hard to read on every screen */
+:root {
+  --color-muted: #a9a9d8;
+  --color-border: rgba(255,255,255,0.22);
+  --text-xs: clamp(0.78rem, 0.74rem + 0.2vw, 0.9rem);
+  --text-sm: clamp(0.9rem, 0.86rem + 0.2vw, 1.02rem);
+  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.12rem);
+}
+.tagline { font-size: 0.8rem !important; letter-spacing: 0.14em; }
+.stat-label { font-size: 0.72rem !important; }
+.bar-label { font-size: 0.68rem; }
+.diff-btn { min-height: 44px; font-weight: 700; letter-spacing: 0.06em; color: #d6d6f2; }
+.overlay-sub { color: #c9c9ea; }
+@media (min-width: 1000px) and (min-height: 600px) {
+  .overlay-title { font-size: 3.2rem; }
+  .overlay-sub { font-size: 1.15rem; max-width: 40ch; }
+  .diff-btn { font-size: 1rem; padding: 10px 20px; }
 }
 </style>
 </head>

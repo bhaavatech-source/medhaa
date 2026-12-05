@@ -1,0 +1,22 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build Medhaa Android Debug APK",
+			"type": "shell",
+			"command": "powershell.exe",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"Set-Location 'E:\\medhaa'; npm --prefix apps\\web run build; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; Set-Location 'E:\\medhaa\\apps\\android'; npx cap sync android; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; Set-Location 'E:\\medhaa\\apps\\android\\android'; .\\gradlew.bat assembleDebug; exit $LASTEXITCODE"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$tsc"
+			],
+			"group": "build"
+		}
+	]
+}

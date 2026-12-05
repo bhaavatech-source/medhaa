@@ -566,7 +566,7 @@ atomData: {
 .option-card.wrong{animation:shakeX 0.35s ease;}
 .silicon-celebration{margin-top:18px; display:none; grid-template-columns:1fr; gap:14px; justify-items:center;}
 .silicon-core{position:relative; width:160px; height:160px; display:grid; place-items:center;}
-.silicon-glow{position:absolute; inset:20px; border-radius:50%; background:radial-gradient(circle, color-mix(in oklab, var(--color-primary) 35%, transparent), transparent 70%)
+.silicon-glow{position:absolute; inset:20px; border-radius:50%; background:radial-gradient(circle, color-mix(in oklab, var(--color-primary) 35%, transparent), transparent 70%);}  /* 5 Dec 2026: this rule was never closed, so the Sound button styles below were ignored */
 .sound-toggle{
   margin-left: 10px;
   padding: 10px 14px;
@@ -587,4 +587,12 @@ atomData: {
 
 .sound-toggle:active{
   transform: translateY(0);
+}
+/* 5 Dec 2026: on tablets held upright the long level list took a third of the screen.
+   Up to 900 px wide it becomes one scrolling row of level buttons above the lesson. */
+@media (max-width: 900px){
+  .layout{flex-direction:column;}
+  .level-nav{width:100%;max-height:none;border-right:none;border-bottom:1px solid var(--border);}
+  .level-nav ol{flex-direction:row;overflow-x:auto;padding-bottom:4px;}
+  .level-item{flex-shrink:0;max-width:220px;}
 }

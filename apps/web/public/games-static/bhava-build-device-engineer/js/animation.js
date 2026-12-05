@@ -146,8 +146,9 @@ export class CelebrationEngine {
     this.overlay.querySelector(".celebration-done").addEventListener("click", close);
   }
 
-  show(deviceType, score, level, onClose) {
-    if (!this.overlay) return;
+  // 5 Dec 2026: shows the parts the child fitted; the button opens the report (onClose).
+  show(deviceType, score, level, onClose, partsHTML = "") {
+    if (!this.overlay) { if (onClose) onClose(); return; }
     const icon = deviceType === "Laptop" ? "💻" : "📱";
     const title = deviceType === "Laptop" ? "Laptop Online!" : "Phone Online!";
     const pieces = ["✨","🎉","⚡","🌟","💜","🔷","🎊","💫","🟡","🚀","✨","🎉"];
@@ -160,10 +161,12 @@ export class CelebrationEngine {
         <h2>${title}</h2>
         <p>Your Level ${level} build passed the boot test.</p>
         <div class="celebration-score">⚡ ${score} Engineering Score</div>
-        <button class="btn btn-primary celebration-done">Keep Building</button>
+        ${partsHTML}
+        <button class="btn btn-primary celebration-done">See my ${deviceType === "Laptop" ? "laptop" : "phone"} report →</button>
       </div>`;
     this.overlay.classList.add("active");
-    const close = () => { this.overlay.classList.remove("active"); this.overlay.innerHTML = ""; if (onClose) onClose(); };
+    let closed = false;
+    const close = () => { if (closed) return; closed = true; this.overlay.classList.remove("active"); this.overlay.innerHTML = ""; if (onClose) onClose(); };
     this.overlay.querySelector(".celebration-close").addEventListener("click", close);
     this.overlay.querySelector(".celebration-done").addEventListener("click", close);
   }

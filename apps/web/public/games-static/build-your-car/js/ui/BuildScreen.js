@@ -97,79 +97,199 @@ function createPartArt(part) {
   return svg;
 }
 
+// Which extra-part groups the child has opened (kept while the list is redrawn).
+const openSystems = new Set();
+
+function buildPartCard(part, installedIds, requiredIds, onToggle) {
+  const installed = installedIds.has(part.id);
+  const required = requiredIds.has(part.id);
+  const article = document.createElement('article');
+  article.className = 'part-card ' + (installed ? 'installed' : '');
+  article.dataset.partId = part.id;
+
+  const copy = document.createElement('div');
+  copy.className = 'part-card-copy';
+  const art = createPartArt(part);
+  const status = document.createElement('span');
+  status.className = 'part-requirement ' + (required ? 'required' : 'optional');
+  status.textContent = installed ? '✓ Fitted' : (required ? 'Needed' : 'Option');
+  const name = document.createElement('h4');
+  name.textContent = part.name;
+  copy.append(status, name);
+
+  const meta = document.createElement('div');
+  meta.className = 'part-meta';
+  ['Cost ' + part.cost, part.massKg + ' kg', 'Reliability ' + part.reliability].forEach(value => {
+    const detail = document.createElement('span');
+    detail.textContent = value;
+    meta.appendChild(detail);
+  });
+
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.setAttribute('aria-pressed', String(installed));
+  button.setAttribute('aria-label', (installed ? 'Remove ' : 'Install ') + part.name);
+  button.textContent = installed ? 'Remove' : 'Install';
+  button.addEventListener('click', () => onToggle(part.id));
+
+  if (art) article.appendChild(art);
+  article.append(copy, meta, button);
+  return article;
+}
+
+export function systemFor(category) {
+  return SYSTEMS.find(system => system.id === category) || { id: category, title: String(category).replace(/-/g, ' '), icon: '🔧' };
+}
+
+// 5 Dec 2026: the parts needed for this level come first, in build order.
+// Extra parts sit in closed groups, so the list is short and nothing is hidden.
 export function renderParts(parts, installedIds, onToggle, mission) {
   const grid = document.getElementById('partsGrid');
   grid.replaceChildren();
-  const requiredIds = new Set(mission?.requiredParts || []);
+  const requiredList = (mission?.requiredParts || []).map(id => parts.find(part => part.id === id)).filter(Boolean);
+  const requiredIds = new Set(requiredList.map(part => part.id));
+  const fitted = requiredList.filter(part => installedIds.has(part.id)).length;
 
-  const guide = document.createElement('p');
-  guide.className = 'parts-build-guide';
-  guide.innerHTML = 'Start with every <strong>Required</strong> part for this level. The other cards are system options and upgrades.';
-  grid.appendChild(guide);
+  const needed = document.createElement('section');
+  needed.className = 'part-system-group needed-group';
+  needed.innerHTML = '<div class="part-system-heading"><span class="part-system-icon" aria-hidden="true">🧰</span><div class="part-system-title"><h4>Needed for Level ' + (mission?.level || 1) + '</h4><span>' + fitted + ' of ' + requiredList.length + ' fitted</span></div></div>';
+  const neededCards = document.createElement('div');
+  neededCards.className = 'parts-grid part-system-cards';
+  requiredList.forEach(part => neededCards.appendChild(buildPartCard(part, installedIds, requiredIds, onToggle)));
+  needed.appendChild(neededCards);
+  grid.appendChild(needed);
+
+  const extrasHead = document.createElement('p');
+  extrasHead.className = 'parts-build-guide extras-head';
+  extrasHead.innerHTML = '<strong>Extra parts and upgrades</strong> — optional. Open a group to see its parts.';
+  grid.appendChild(extrasHead);
 
   const systems = [...SYSTEMS];
   const knownSystems = new Set(systems.map(system => system.id));
   for (const category of new Set(parts.map(part => part.category))) {
-    if (!knownSystems.has(category)) systems.push({ id: category, title: category.replace(/-/g, ' '), icon: '🔧' });
+    if (!knownSystems.has(category)) systems.push(systemFor(category));
   }
-
   systems.forEach(system => {
     const systemParts = parts
-      .filter(part => part.category === system.id)
-      .sort((first, second) => Number(requiredIds.has(second.id)) - Number(requiredIds.has(first.id)) || first.name.localeCompare(second.name));
+      .filter(part => part.category === system.id && !requiredIds.has(part.id))
+      .sort((first, second) => first.name.localeCompare(second.name));
     if (!systemParts.length) return;
-
-    const requiredCount = systemParts.filter(part => requiredIds.has(part.id)).length;
-    const section = document.createElement('section');
-    section.className = 'part-system-group';
-
-    const heading = document.createElement('div');
-    heading.className = 'part-system-heading';
-    heading.innerHTML = '<span class="part-system-icon" aria-hidden="true">' + system.icon + '</span><div class="part-system-title"><h4>' + system.title + '</h4><span>' + (requiredCount ? requiredCount + ' required · ' + (systemParts.length - requiredCount) + ' options' : systemParts.length + ' options') + '</span></div>';
-
+    const fittedHere = systemParts.filter(part => installedIds.has(part.id)).length;
+    const group = document.createElement('details');
+    group.className = 'part-system-group extra-group';
+    group.open = openSystems.has(system.id);
+    group.addEventListener('toggle', () => { if (group.open) openSystems.add(system.id); else openSystems.delete(system.id); });
+    const summary = document.createElement('summary');
+    summary.className = 'part-system-heading';
+    summary.innerHTML = '<span class="part-system-icon" aria-hidden="true">' + system.icon + '</span><div class="part-system-title"><h4>' + system.title + '</h4><span>' + systemParts.length + ' option' + (systemParts.length === 1 ? '' : 's') + (fittedHere ? ' · ' + fittedHere + ' fitted' : '') + '</span></div><span class="extra-toggle" aria-hidden="true">▾</span>';
     const cards = document.createElement('div');
     cards.className = 'parts-grid part-system-cards';
-    systemParts.forEach(part => {
-      const installed = installedIds.has(part.id);
-      const required = requiredIds.has(part.id);
-      const article = document.createElement('article');
-      article.className = 'part-card ' + (installed ? 'installed' : '');
-
-      const copy = document.createElement('div');
-      copy.className = 'part-card-copy';
-      const art = createPartArt(part);
-      const status = document.createElement('span');
-      status.className = 'part-requirement ' + (required ? 'required' : 'optional');
-      status.textContent = required ? 'Required' : 'Option';
-      const name = document.createElement('h4');
-      name.textContent = part.name;
-      copy.append(status, name);
-
-      const meta = document.createElement('div');
-      meta.className = 'part-meta';
-      [
-        'Cost ' + part.cost,
-        part.massKg + ' kg',
-        'Reliability ' + part.reliability,
-      ].forEach(value => {
-        const detail = document.createElement('span');
-        detail.textContent = value;
-        meta.appendChild(detail);
-      });
-
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.setAttribute('aria-pressed', String(installed));
-      button.setAttribute('aria-label', (installed ? 'Remove ' : 'Install ') + part.name);
-      button.textContent = installed ? 'Remove' : 'Install';
-      button.addEventListener('click', () => onToggle(part.id));
-
-      if (art) article.appendChild(art);
-      article.append(copy, meta, button);
-      cards.appendChild(article);
-    });
-
-    section.append(heading, cards);
-    grid.appendChild(section);
+    systemParts.forEach(part => cards.appendChild(buildPartCard(part, installedIds, requiredIds, onToggle)));
+    group.append(summary, cards);
+    grid.appendChild(group);
   });
+}
+
+// ── Next step bar + finish (5 Dec 2026) ──────────────────────────────────────
+// Sits under the car picture, which stays in view on phones while building.
+export function renderNextStep({ parts, installedIds, mission, failures = [], onFit, onTest }) {
+  const panel = document.getElementById('assemblyPanel');
+  if (!panel) return;
+  let bar = document.getElementById('carNextStep');
+  if (!bar) {
+    bar = document.createElement('div');
+    bar.id = 'carNextStep';
+    bar.setAttribute('aria-live', 'polite');
+    panel.appendChild(bar);
+  }
+  const required = (mission?.requiredParts || []).map(id => parts.find(part => part.id === id)).filter(Boolean);
+  const missing = required.filter(part => !installedIds.has(part.id));
+  const done = required.length - missing.length;
+  const pct = Math.round((done / Math.max(1, required.length)) * 100);
+  let step, text, label, action, ready = false;
+  if (missing.length) {
+    const next = missing[0];
+    const system = systemFor(next.category);
+    step = 'Step ' + (done + 1) + ' of ' + required.length;
+    text = 'Next: ' + system.icon + ' <strong>' + next.name + '</strong> <span class="ns-hint">(' + system.title + ')</span>';
+    label = 'Fit ' + next.name + ' ✓';
+    action = () => onFit(next.id);
+  } else if (problemFix(parts, installedIds, failures)) {
+    // All needed parts are in, but a test drive would stop: show the one part that fixes it.
+    const fix = problemFix(parts, installedIds, failures);
+    const system = systemFor(fix.part.category);
+    step = '⚠️ One problem to fix';
+    text = fix.why + ' Add ' + system.icon + ' <strong>' + fix.part.name + '</strong>.';
+    label = 'Fit ' + fix.part.name + ' ✓';
+    action = () => onFit(fix.part.id);
+  } else {
+    ready = true;
+    step = 'All ' + required.length + ' needed parts fitted!';
+    text = 'Your car is ready. Take it for a test drive.';
+    label = '🏁 Start Test Drive';
+    action = onTest;
+  }
+  bar.className = ready ? 'ready' : '';
+  bar.innerHTML = '<div class="ns-text"><span class="ns-step">' + step + '</span><span class="ns-main">' + text + '</span>' +
+    '<span class="ns-bar" aria-hidden="true"><span style="width:' + pct + '%"></span></span></div>' +
+    '<button type="button" class="ns-go">' + label + '</button>';
+  bar.querySelector('.ns-go').addEventListener('click', action);
+}
+
+// The part that solves the first problem that would stop the test drive.
+function problemFix(parts, installedIds, failures) {
+  const has = (id) => installedIds.has(id);
+  const find = (id) => parts.find(part => part.id === id);
+  const ids = new Set((failures || []).map(failure => failure.id));
+  const pick = (list) => list.map(find).find(part => part && !has(part.id));
+  if (ids.has('engine_overheating')) {
+    const part = pick(['performance_radiator', 'radiator_small']);
+    if (part) return { part, why: 'The engine makes more heat than the radiator can cool.' };
+  }
+  if (ids.has('battery_weak')) {
+    const part = pick(['battery_12v_plus', 'battery_12v_touring', 'long_range_battery', 'battery_dual_pack']);
+    if (part) return { part, why: 'The battery is too weak for all the electric parts.' };
+  }
+  if (ids.has('brakes_undersized')) {
+    const part = pick(['sport_brakes', 'abs_module', 'tire_upgrade']);
+    if (part) return { part, why: 'The brakes are not strong enough to stop safely.' };
+  }
+  return null;
+}
+
+// Celebration after a good test drive: the finished car first, then the "Well done" card.
+export function showCarCelebration({ parts, installedIds, score, level, onDone }) {
+  document.getElementById('carCelebration')?.remove();
+  const svg = document.querySelector('#assemblyPanel .car-replica-svg');
+  const clone = svg ? svg.cloneNode(true) : null;
+  if (clone) {
+    clone.querySelectorAll('[id]').forEach(el => { if (/^(layer|label)/.test(el.id)) el.removeAttribute('id'); });
+    clone.removeAttribute('id');
+  }
+  const chips = parts.filter(part => installedIds.has(part.id)).map(part => {
+    const system = systemFor(part.category);
+    return '<span class="bp-chip"><span aria-hidden="true">' + system.icon + '</span> ' + part.name + '</span>';
+  }).join('');
+  const overlay = document.createElement('div');
+  overlay.id = 'carCelebration';
+  overlay.setAttribute('role', 'dialog');
+  overlay.setAttribute('aria-label', 'Test drive passed');
+  overlay.innerHTML = '<div class="cc-card"><div class="cc-confetti" aria-hidden="true">🎉 ✨ 🏁 ✨ 🎉</div>' +
+    '<div class="cc-car"></div>' +
+    '<p class="cc-kicker">TEST DRIVE PASSED</p><h2>Your car drives!</h2>' +
+    '<p class="cc-sub">You built a working Level ' + level + ' car.</p>' +
+    '<div class="cc-score">⚡ ' + score + ' Engineering Score</div>' +
+    '<p class="cc-parts-title">Your car is built from</p><div class="cc-parts">' + chips + '</div>' +
+    '<button type="button" class="cc-done">Finish ✓</button>' +
+    '<button type="button" class="cc-more">Keep building</button></div>';
+  if (clone) overlay.querySelector('.cc-car').appendChild(clone);
+  document.body.appendChild(overlay);
+  let closed = false;
+  const close = (finish) => {
+    if (closed) return; closed = true;
+    overlay.remove();
+    if (finish && onDone) onDone();
+  };
+  overlay.querySelector('.cc-done').addEventListener('click', () => close(true));
+  overlay.querySelector('.cc-more').addEventListener('click', () => close(false));
 }

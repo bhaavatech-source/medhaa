@@ -2,6 +2,28 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { GAMES_CATALOG } from './gamesCatalog';
+import { GAME_ENTRY_PATHS } from './gameEntryPaths';
+
+type DailyEnglishChallenge = {
+  correct_answer?: string;
+  correct?: string;
+  options: string[];
+};
+
+type DailyEnglishWord = {
+  interactive_game_challenges?: DailyEnglishChallenge[];
+  challenges?: DailyEnglishChallenge[];
+};
+
+type DailyEnglishCluster = {
+  words: DailyEnglishWord[];
+};
+
+type DailyEnglishCurriculum = {
+  phases?: { thematic_clusters: DailyEnglishCluster[] }[];
+  thematic_clusters?: DailyEnglishCluster[];
+  modules?: { challenges: DailyEnglishChallenge[] }[];
+};
 
 const seedSource = readFileSync(
   resolve(process.cwd(), '../../apps/api/prisma/seed.ts'),
@@ -51,6 +73,15 @@ describe('game catalog parity', () => {
     expect(new Set(seedSlugs).size).toBe(seedSlugs.length);
   });
 
+  it('routes Build Anything and Samskritam Play to their own static games', () => {
+    const staticGamesRoot = resolve(process.cwd(), 'public/games-static');
+    for (const slug of ['build-anything', 'samskritam-play']) {
+      const seededEntry = seededRows.find((game) => game.slug === slug)?.entryPath;
+      expect(GAME_ENTRY_PATHS[slug]).toBe(seededEntry);
+      expect(existsSync(resolve(staticGamesRoot, GAME_ENTRY_PATHS[slug]))).toBe(true);
+    }
+  });
+
   it('publishes all Daily English learning paths under its new title', () => {
     const staticGamesRoot = resolve(process.cwd(), 'public/games-static');
     const dailyEnglishRoot = resolve(staticGamesRoot, 'daily-english');
@@ -70,11 +101,54 @@ describe('game catalog parity', () => {
     }, 0);
 
     expect(GAMES_CATALOG['grammar-pro'].title).toBe('Daily English');
-    expect(GAMES_CATALOG['grammar-pro'].description).toContain('675');
+    expect(GAMES_CATALOG['grammar-pro'].description).toContain('1,457');
     expect(activityCount).toBe(675);
     expect(existsSync(resolve(staticGamesRoot, 'grammar-galaxy.html'))).toBe(false);
     expect(seededRows.some((game) => game.slug === 'grammar-pro')).toBe(true);
     expect(seededRows.some((game) => game.slug === 'grammar-galaxy')).toBe(false);
+  });
+
+  it('loads all supplied vocabulary and spelling curricula as playable activities', () => {
+    const dailyEnglishRoot = resolve(process.cwd(), 'public/games-static/daily-english');
+    const gameSource = readFileSync(resolve(dailyEnglishRoot, 'game.js'), 'utf8');
+    const packs = [
+      { file: 'daily_english_vocab_phase1_a1_a2.json', kind: 'vocabulary', count: 101 },
+      { file: 'daily_english_vocab_phase2_b1.json', kind: 'vocabulary', count: 100 },
+      { file: 'daily_english_vocab_phase4_c1.json', kind: 'vocabulary', count: 100 },
+      { file: 'daily_english_spelling_phase1.json', kind: 'spelling', count: 40 },
+      { file: 'daily_english_spelling_phase2.json', kind: 'spelling', count: 40 },
+      { file: 'daily_english_vocab_complete_master.json', kind: 'master', count: 401 },
+    ];
+    let activityCount = 0;
+
+    for (const pack of packs) {
+      expect(gameSource).toContain(pack.file);
+      const data = JSON.parse(readFileSync(resolve(dailyEnglishRoot, pack.file), 'utf8')) as DailyEnglishCurriculum;
+      const clusters = pack.kind === 'master'
+        ? (data.phases ?? []).flatMap((phase) => phase.thematic_clusters)
+        : data.thematic_clusters ?? [];
+      const challenges = pack.kind === 'spelling'
+        ? (data.modules ?? []).flatMap((module) => module.challenges)
+        : clusters.flatMap((cluster) => cluster.words.flatMap(
+          (word) => word.interactive_game_challenges ?? word.challenges ?? [],
+        ));
+
+      expect(challenges).toHaveLength(pack.count);
+      for (const challenge of challenges) {
+        const correctAnswer = challenge.correct_answer ?? challenge.correct;
+        expect(typeof correctAnswer).toBe('string');
+        if (typeof correctAnswer !== 'string') continue;
+        const normalizeAnswer = (value: string) => value
+          .trim()
+          .replace(/\s+/g, ' ')
+          .replace(/[.!?]+$/, '')
+          .toLocaleLowerCase();
+        expect(challenge.options.map(normalizeAnswer)).toContain(normalizeAnswer(correctAnswer));
+      }
+      activityCount += challenges.length;
+    }
+
+    expect(activityCount).toBe(782);
   });
 
   it('keeps anonymous fallback access tiers aligned with the seed', () => {

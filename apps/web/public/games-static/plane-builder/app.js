@@ -170,8 +170,15 @@ function renderParts() {
   if (!el.partsGrid) return;
   const mission = currentMission();
   const filtered = state.filter === 'all' ? db.parts : db.parts.filter(p => p.type === state.filter);
+  // 5 Dec 2026: show the parts this mission needs first, then useful ones, then the rest.
+  const rank = (part) => {
+    if (mission && state.mode === 'mission' && mission.required.includes(part.id)) return 0;
+    if (mission && state.mode !== 'training' && mission.tags.some(tag => part.tags.includes(tag))) return 1;
+    return 2;
+  };
+  const ordered = [...filtered].sort((a, b) => rank(a) - rank(b));
   el.partsGrid.innerHTML = '';
-  filtered.forEach(part => {
+  ordered.forEach(part => {
     const card = document.createElement('article');
     const active = state.installed.has(part.id);
     const isRequired = mission && state.mode === 'mission' && mission.required.includes(part.id);

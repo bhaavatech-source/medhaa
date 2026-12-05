@@ -1,0 +1,1042 @@
+{
+  "engine_name": "Medh\u0101 English Spelling & Phonetics Engine",
+  "phase": "Phase 1 of 3",
+  "title": "The Golden Spelling Rules & The Silent Letter Mystery Map",
+  "description": "Comprehensive pedagogical guide, mental models, memory hacks, and interactive game challenges decoding the core mechanics of English orthography and silent consonants.",
+  "target_audience": "Children and learners advancing from basic phonics to confident spelling mastery",
+  "pedagogical_framework": {
+    "dual_coding": "Pairing phonetic grapheme-phoneme patterns with visual icons and sensory cues",
+    "morphological_awareness": "Understanding root words, base shifts, and prefix/suffix dynamics",
+    "etymological_anchoring": "Explaining the historical reasons (Germanic, Old French, Latin, Greek) behind silent letters so they feel logical instead of random",
+    "decision_algorithms": "Step-by-step 3-step decision flowcharts for kids in exam/writing moments"
+  },
+  "modules": [
+    {
+      "module_id": "SP_M01_DOUBLING_RULES",
+      "module_name": "The 1-1-1 and 2-1-1 Consonant Doubling Rules",
+      "concept_overview": "Why do we write 'hop \u2794 hopping' with two Ps, but 'hope \u2794 hoping' with only one? Consonant doubling protects short vowels from being stretched into long vowels by incoming suffixes.",
+      "linguistic_mechanics": {
+        "the_1_1_1_rule": "In a 1-syllable word, with 1 short vowel, ending in 1 consonant (CVC): DOUBLE the final consonant before adding a suffix that begins with a vowel (-ed, -ing, -er, -est).",
+        "the_2_1_1_accent_rule": "In a 2-syllable word, DOUBLE the final consonant ONLY if the stress/accent falls on the LAST syllable (e.g., oc-CUR \u2794 occurred; pre-FER \u2794 preferred). If the stress falls on the FIRST syllable, do NOT double (e.g., HAP-pen \u2794 happened; VIS-it \u2794 visited).",
+        "british_vs_american_l": "In British English, final 'L' is always doubled after a single vowel regardless of stress (travel \u2794 travelled; cancel \u2794 cancelled). In American English, it follows the stress rule (travel \u2794 traveled)."
+      },
+      "decision_algorithm": [
+        "Step 1: Check the word's syllables and vowel. Is it 1 syllable with 1 short vowel, or 2 syllables stressed on the end?",
+        "Step 2: Does it end in a single consonant (not w, x, y)?",
+        "Step 3: Does the suffix start with a vowel (-ing, -ed, -er)? If YES to all, DOUBLE IT! (run \u2794 running; skip \u2794 skipped)."
+      ],
+      "kid_memory_hack": "\ud83d\udee1\ufe0f The Bodyguard Rule: The short vowel is a little baby! When the big suffix comes in, you need TWO consonant bodyguards to protect its short sound (rob \u2794 robbing). If you only leave one, the vowel stretches out (robing)!",
+      "traps_and_exceptions": [
+        "Words ending in W, X, or Y never double because they already make semi-vowel or compound sounds (box \u2794 boxing; snow \u2794 snowing; play \u2794 playing).",
+        "Words with two vowels together do NOT double because the vowel team is already strong (meet \u2794 meeting; clean \u2794 cleaned)."
+      ],
+      "word_bank": [
+        {
+          "base": "run",
+          "transformed": "running",
+          "phonetic": "/\u02c8r\u028cn.\u026a\u014b/",
+          "type": "1-1-1 short vowel doubling"
+        },
+        {
+          "base": "hop",
+          "transformed": "hopping",
+          "phonetic": "/\u02c8h\u0252p.\u026a\u014b/",
+          "contrast": "hoping (/\u02c8h\u0259\u028a.p\u026a\u014b/)",
+          "type": "short vs long vowel contrast"
+        },
+        {
+          "base": "occur",
+          "transformed": "occurred",
+          "phonetic": "/\u0259\u02c8k\u025c\u02d0d/",
+          "type": "2-1-1 stressed syllable doubling"
+        },
+        {
+          "base": "happen",
+          "transformed": "happened",
+          "phonetic": "/\u02c8h\u00e6p.\u0259nd/",
+          "type": "unstressed second syllable (no doubling)"
+        },
+        {
+          "base": "begin",
+          "transformed": "beginner",
+          "phonetic": "/b\u026a\u02c8\u0261\u026an.\u0259r/",
+          "type": "2-1-1 doubling with -er"
+        },
+        {
+          "base": "travel",
+          "transformed": "travelling",
+          "phonetic": "/\u02c8tr\u00e6v.\u0259l.\u026a\u014b/",
+          "type": "British English 'L' doubling"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_001",
+          "type": "spelling_doctor",
+          "question": "Which sentence has the correct spelling of the verb 'occur'?",
+          "options": [
+            "The accident occured late at night.",
+            "The accident occurred late at night.",
+            "The accident ocured late at night.",
+            "The accident occoured late at night."
+          ],
+          "correct_answer": "The accident occurred late at night.",
+          "explanation": "Because 'occur' is a two-syllable word stressed on the second syllable (oc-CUR), the final 'r' must be doubled before adding '-ed'."
+        },
+        {
+          "id": "SP_CH_002",
+          "type": "contrast_puzzle",
+          "question": "Choose the word that means 'jumping on one foot':",
+          "options": [
+            "hoping",
+            "hopping",
+            "hopeing",
+            "hoppng"
+          ],
+          "correct_answer": "hopping",
+          "explanation": "'Hopping' has two 'p's to keep the vowel short (/\u0252/). 'Hoping' comes from 'hope' and has a long vowel (/\u0259\u028a/)."
+        },
+        {
+          "id": "SP_CH_017",
+          "type": "spelling_doctor",
+          "question": "Which sentence has the correct spelling of the past tense of 'prefer'?",
+          "options": [
+            "She prefered hot tea over iced coffee.",
+            "She preferred hot tea over iced coffee.",
+            "She preferred hot tea over iced coffee.",
+            "She preffered hot tea over iced coffee."
+          ],
+          "correct_answer": "She preferred hot tea over iced coffee.",
+          "explanation": "'Prefer' has 2 syllables and the stress is on the second syllable (pre-FER), so final 'r' is doubled before '-ed' (preferred)."
+        },
+        {
+          "id": "SP_CH_018",
+          "type": "contrast_puzzle",
+          "question": "Select the correct spelling for visiting someone in the past tense:",
+          "options": [
+            "visited",
+            "visitted",
+            "visittede",
+            "vissited"
+          ],
+          "correct_answer": "visited",
+          "explanation": "In 'visit', the stress is on the FIRST syllable (VIS-it), so the final 't' is NOT doubled before '-ed'."
+        },
+        {
+          "id": "SP_CH_019",
+          "type": "rule_identifier",
+          "question": "Why is the 'n' doubled in 'beginner'?",
+          "options": [
+            "Because 'begin' ends in consonant-vowel-consonant and is stressed on the last syllable",
+            "Because English always doubles letters before '-er'",
+            "Because 'begin' is a noun",
+            "Because of Latin grammar"
+          ],
+          "correct_answer": "Because 'begin' ends in consonant-vowel-consonant and is stressed on the last syllable",
+          "explanation": "be-GIN is stressed on the second syllable, so final 'n' must double before vowel suffix '-er'."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M02_MAGIC_E_RULES",
+      "module_name": "The Magic Silent 'E' (Bossy E) & The Drop-or-Keep Rule",
+      "concept_overview": "Silent 'E' is the most powerful letter in English spelling. Sitting quietly at the end of a word, it reaches back over one consonant to make the vowel say its long alphabet name (a, e, i, o, u).",
+      "linguistic_mechanics": {
+        "the_vce_pattern": "Vowel + Consonant + E (VCe): hat \u2794 hate, pet \u2794 Pete, kit \u2794 kite, not \u2794 note, tub \u2794 tube.",
+        "the_drop_e_rule": "When adding a suffix that begins with a VOWEL (-ing, -ed, -able, -ous), DROP the silent 'E' (make \u2794 making; fame \u2794 famous; value \u2794 valuable).",
+        "the_keep_e_rule": "When adding a suffix that begins with a CONSONANT (-ful, -less, -ment, -ly), KEEP the silent 'E' (hope \u2794 hopeful; care \u2794 careless; excite \u2794 excitement).",
+        "the_soft_protector_exception": "If a word ends in -ce or -ge, KEEP the silent 'E' before suffixes starting with 'a' or 'o' (-able, -ous) to protect the soft sound! (notice \u2794 noticeable; courage \u2794 courageous; change \u2794 changeable). Without the 'E', they would sound like /k/ and /g/!"
+      },
+      "decision_algorithm": [
+        "Step 1: Does the base word end in silent 'E'?",
+        "Step 2: Look at the suffix. Does it start with a VOWEL or a CONSONANT?",
+        "Step 3: If suffix starts with VOWEL \u2794 DROP 'E' (write \u2794 writing). If CONSONANT \u2794 KEEP 'E' (care \u2794 careful). If -ce/-ge + 'a'/'o' \u2794 KEEP IT (noticeable)!"
+      ],
+      "kid_memory_hack": "\ud83e\ude84 The Magic Wand Rule: Silent E doesn't say a word. It just points its magic wand back and makes the vowel shout its own name! But when another vowel suffix knocks on the door, silent E bows and leaves the room!",
+      "traps_and_exceptions": [
+        "Truly (from true) and Duly (from due) drop the 'e' even before '-ly'!",
+        "Argument (from argue) drops the 'e' before '-ment'!",
+        "Dyeing (coloring cloth) keeps the 'e' so it doesn't get confused with 'dying' (stopping living)!"
+      ],
+      "word_bank": [
+        {
+          "base": "make",
+          "transformed": "making",
+          "phonetic": "/\u02c8me\u026a.k\u026a\u014b/",
+          "type": "drop E before vowel suffix"
+        },
+        {
+          "base": "hope",
+          "transformed": "hopeful",
+          "phonetic": "/\u02c8h\u0259\u028ap.f\u0259l/",
+          "type": "keep E before consonant suffix"
+        },
+        {
+          "base": "notice",
+          "transformed": "noticeable",
+          "phonetic": "/\u02c8n\u0259\u028a.t\u026a.s\u0259.b\u0259l/",
+          "type": "keep E to protect soft 'C'"
+        },
+        {
+          "base": "courage",
+          "transformed": "courageous",
+          "phonetic": "/k\u0259\u02c8re\u026a.d\u0292\u0259s/",
+          "type": "keep E to protect soft 'G'"
+        },
+        {
+          "base": "argue",
+          "transformed": "argument",
+          "phonetic": "/\u02c8\u0251\u02d0\u0261.j\u0259.m\u0259nt/",
+          "type": "irregular drop of E before -ment"
+        },
+        {
+          "base": "true",
+          "transformed": "truly",
+          "phonetic": "/\u02c8tru\u02d0.li/",
+          "type": "irregular drop of E before -ly"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_003",
+          "type": "error_elimination",
+          "question": "Which of the following words is spelled INCORRECTLY?",
+          "options": [
+            "Careless",
+            "Hopeful",
+            "Noticable",
+            "Changeable"
+          ],
+          "correct_answer": "Noticable",
+          "explanation": "'Noticeable' must retain the 'e' after 'c' to protect the soft /s/ sound before the suffix '-able'."
+        },
+        {
+          "id": "SP_CH_004",
+          "type": "spelling_doctor",
+          "question": "Select the correct spelling of the noun formed from 'argue' + 'ment':",
+          "options": [
+            "arguement",
+            "argument",
+            "argumant",
+            "arguemint"
+          ],
+          "correct_answer": "argument",
+          "explanation": "'Argument' drops the silent 'e' when adding '-ment'\u2014it is one of the most famous test traps!"
+        },
+        {
+          "id": "SP_CH_020",
+          "type": "spelling_doctor",
+          "question": "Choose the correct spelling of 'courage' + 'ous':",
+          "options": [
+            "couragous",
+            "courageous",
+            "couragus",
+            "courageus"
+          ],
+          "correct_answer": "courageous",
+          "explanation": "'Courage' retains the silent 'e' before '-ous' to protect the soft 'g' sound (/d\u0292/). Without 'e', it would sound like a hard /g/."
+        },
+        {
+          "id": "SP_CH_021",
+          "type": "error_hunter",
+          "question": "Which word correctly keeps the silent 'e' before the suffix?",
+          "options": [
+            "Hopeing",
+            "Makeing",
+            "Peaceable",
+            "Takeing"
+          ],
+          "correct_answer": "Peaceable",
+          "explanation": "'Peaceable' keeps 'e' after 'c' to protect the soft /s/ sound before '-able'."
+        },
+        {
+          "id": "SP_CH_022",
+          "type": "spelling_doctor",
+          "question": "Choose the correct spelling for 'in a true manner':",
+          "options": [
+            "truely",
+            "truly",
+            "truelly",
+            "trueley"
+          ],
+          "correct_answer": "truly",
+          "explanation": "'Truly' is an irregular exception that drops the silent 'e' before '-ly'."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M03_Y_TO_I_CONVERSION",
+      "module_name": "The Y-to-I Transformation & Suffix Dynamics",
+      "concept_overview": "Why is 'happy + ly = happily', but 'play + ed = played'? The letter 'Y' is chameleon-like: it behaves like a vowel at the end of words, but its transformation depends strictly on the letter sitting right before it.",
+      "linguistic_mechanics": {
+        "consonant_plus_y": "If a word ends in a CONSONANT + Y, change the 'Y' to 'I' before ANY suffix (except -ing): baby \u2794 babies, carry \u2794 carried, happy \u2794 happiness, dry \u2794 dried.",
+        "vowel_plus_y": "If a word ends in a VOWEL + Y, keep the 'Y' untouched! (play \u2794 played; boy \u2794 boys; enjoy \u2794 enjoyable; delay \u2794 delayed).",
+        "the_double_i_ban": "English spelling dislikes having two 'i's side by side (except in Latin loans like 'skiing'). Therefore, before '-ing', the 'Y' NEVER changes to 'I'! (cry \u2794 crying, not criing; copy \u2794 copying, not copiin!).",
+        "the_ie_to_y_rule": "Words ending in -ie change to 'Y' before '-ing' to prevent three vowels in a row: die \u2794 dying, lie \u2794 lying, tie \u2794 tying."
+      },
+      "decision_algorithm": [
+        "Step 1: Look at the letter directly before the final 'Y'.",
+        "Step 2: Is it a VOWEL? If yes \u2794 DO NOTHING! Just add the suffix (play \u2794 played).",
+        "Step 3: Is it a CONSONANT? If yes \u2794 Check suffix. If suffix is '-ing', keep 'Y' (crying). If any other suffix, CHANGE 'Y' TO 'I' (happily, carried)!"
+      ],
+      "kid_memory_hack": "\ud83d\udc6d The Friendship Rule: Vowels stick together! If 'Y' already has a vowel buddy before it (boy, play), it feels safe and stays 'Y'. If it only has a consonant, it gets lonely and transforms into its vowel twin 'I'!",
+      "traps_and_exceptions": [
+        "Pay \u2794 Paid, Lay \u2794 Laid, Say \u2794 Said (irregular vowel+y shifts to 'i').",
+        "Day \u2794 Daily (consonant-like shift from vowel+y)."
+      ],
+      "word_bank": [
+        {
+          "base": "happy",
+          "transformed": "happiness",
+          "phonetic": "/\u02c8h\u00e6p.i.n\u0259s/",
+          "type": "consonant + y changes to i"
+        },
+        {
+          "base": "carry",
+          "transformed": "carried",
+          "phonetic": "/\u02c8k\u00e6r.id/",
+          "type": "consonant + y changes to i before -ed"
+        },
+        {
+          "base": "play",
+          "transformed": "played",
+          "phonetic": "/ple\u026ad/",
+          "type": "vowel + y stays unchanged"
+        },
+        {
+          "base": "cry",
+          "transformed": "crying",
+          "phonetic": "/\u02c8kra\u026a.\u026a\u014b/",
+          "type": "y preserved before -ing to prevent 'ii'"
+        },
+        {
+          "base": "lie",
+          "transformed": "lying",
+          "phonetic": "/\u02c8la\u026a.\u026a\u014b/",
+          "type": "-ie changes to y before -ing"
+        },
+        {
+          "base": "busy",
+          "transformed": "business",
+          "phonetic": "/\u02c8b\u026az.n\u026as/",
+          "type": "busy + ness with phonetic vowel reduction"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_005",
+          "type": "fill_in_the_blank",
+          "question": "The children were ________ with excitement while opening their gifts.",
+          "options": [
+            "criying",
+            "crying",
+            "cring",
+            "cryinge"
+          ],
+          "correct_answer": "crying",
+          "explanation": "Before '-ing', the letter 'y' never changes to 'i' because English avoids writing 'ii'."
+        },
+        {
+          "id": "SP_CH_006",
+          "type": "spelling_doctor",
+          "question": "Choose the correctly spelled word for 'the state of being beautiful':",
+          "options": [
+            "beautifullness",
+            "beautiness",
+            "prettyness",
+            "prettiness"
+          ],
+          "correct_answer": "prettiness",
+          "explanation": "Pretty ends in consonant + y, so 'y' turns into 'i' before '-ness' (prettiness)."
+        },
+        {
+          "id": "SP_CH_023",
+          "type": "fill_in_the_blank",
+          "question": "The boy ________ his sister with his funny magic tricks.",
+          "options": [
+            "amuzed",
+            "amused",
+            "amuseed",
+            "amusied"
+          ],
+          "correct_answer": "amused",
+          "explanation": "Amuse ends in silent 'e', which is dropped before vowel suffix '-ed' (amused)."
+        },
+        {
+          "id": "SP_CH_024",
+          "type": "spelling_doctor",
+          "question": "What is the correct plural of 'monkey'?",
+          "options": [
+            "monkies",
+            "monkeys",
+            "monkeyes",
+            "monkeis"
+          ],
+          "correct_answer": "monkeys",
+          "explanation": "Monkey ends in vowel + y (-ey), so we simply add 's' without changing 'y' to 'i'."
+        },
+        {
+          "id": "SP_CH_025",
+          "type": "spelling_doctor",
+          "question": "What is the correct spelling for 'tell untruths' with '-ing'?",
+          "options": [
+            "lieing",
+            "lying",
+            "liing",
+            "lyeing"
+          ],
+          "correct_answer": "lying",
+          "explanation": "Words ending in -ie (lie, die, tie) change -ie to 'y' before '-ing' (lying, dying, tying)."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M04_I_BEFORE_E_RULE",
+      "module_name": "The 'I Before E Except After C' Rule & Its Famous Exceptions",
+      "concept_overview": "One of the most famous rhymes in the English language: 'I before E, except after C, or when sounding like A, as in neighbor and weigh.' But why do exceptions like 'weird' exist?",
+      "linguistic_mechanics": {
+        "the_classic_rule": "When the sound is long /i\u02d0/ (as in 'see'), use 'IE': believe, relief, chief, niece, piece, field.",
+        "the_after_c_rule": "If the long /i\u02d0/ sound comes immediately after the letter 'C', flip it to 'EI': receive, ceiling, deceive, receipt, conceit.",
+        "the_sounding_like_a_rule": "When the letters sound like /e\u026a/ (long A), use 'EI': neighbor, weigh, freight, vein, rein, sleigh.",
+        "the_weird_exceptions": "Words where 'EI' makes an /i\u02d0/ sound without a 'C', or an /a\u026a/ sound: weird, seize, leisure, neither, foreign, sovereign, height."
+      },
+      "decision_algorithm": [
+        "Step 1: Does it make the /e\u026a/ sound like 'hay'? If YES \u2794 Use EI (weigh, neighbor).",
+        "Step 2: Does it make the long /i\u02d0/ sound like 'bee'?",
+        "Step 3: Is it immediately AFTER the letter 'C'? If YES \u2794 Use EI (receive). If NO \u2794 Use IE (believe)!",
+        "Step 4: Check the 'Weird Five' memory sentence for exceptions!"
+      ],
+      "kid_memory_hack": "\ud83e\udde0 The Weird Sentence Hack: Memorize this silly story to catch the exceptions: 'NEITHER WEIRD FOREIGNER could SEIZE the LEISURE at that HEIGHT!' Every capitalized word breaks the rule with EI!",
+      "traps_and_exceptions": [
+        "Science and Species: In 'science' and 'species', 'c' is followed by 'ie' because they are two distinct phonetic syllables, not a single vowel digraph!",
+        "Sufficient and Ancient: Followed by 'ie' because the 'c' makes an /\u0283/ ('sh') sound."
+      ],
+      "word_bank": [
+        {
+          "word": "believe",
+          "phonetic": "/b\u026a\u02c8li\u02d0v/",
+          "rule": "I before E (long /i\u02d0/)"
+        },
+        {
+          "word": "piece",
+          "phonetic": "/pi\u02d0s/",
+          "rule": "I before E (long /i\u02d0/)"
+        },
+        {
+          "word": "receive",
+          "phonetic": "/r\u026a\u02c8si\u02d0v/",
+          "rule": "EI after C (long /i\u02d0/)"
+        },
+        {
+          "word": "ceiling",
+          "phonetic": "/\u02c8si\u02d0.l\u026a\u014b/",
+          "rule": "EI after C (long /i\u02d0/)"
+        },
+        {
+          "word": "neighbor",
+          "phonetic": "/\u02c8ne\u026a.b\u0259r/",
+          "rule": "EI sounding like /e\u026a/"
+        },
+        {
+          "word": "weight",
+          "phonetic": "/we\u026at/",
+          "rule": "EI sounding like /e\u026a/"
+        },
+        {
+          "word": "weird",
+          "phonetic": "/w\u026a\u0259d/",
+          "rule": "Famous exception (EI without C)"
+        },
+        {
+          "word": "seize",
+          "phonetic": "/si\u02d0z/",
+          "rule": "Famous exception (EI making /i\u02d0/)"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_007",
+          "type": "error_hunter",
+          "question": "Spot the word with the INCORRECT spelling:",
+          "options": [
+            "Relief",
+            "Deceive",
+            "Beleive",
+            "Receipt"
+          ],
+          "correct_answer": "Beleive",
+          "explanation": "It should be 'Believe' (I before E, because it makes the long /i\u02d0/ sound and does not follow 'C')."
+        },
+        {
+          "id": "SP_CH_008",
+          "type": "spelling_doctor",
+          "question": "Which word is an exception where 'ei' comes before a letter other than 'c'?",
+          "options": [
+            "Piece",
+            "Thief",
+            "Weird",
+            "Grief"
+          ],
+          "correct_answer": "Weird",
+          "explanation": "'Weird' is a famous rule-breaker spelled with 'ei' instead of 'ie'."
+        },
+        {
+          "id": "SP_CH_026",
+          "type": "error_hunter",
+          "question": "Which of these words is spelled INCORRECTLY?",
+          "options": [
+            "Ceiling",
+            "Receipt",
+            "Percieve",
+            "Deceit"
+          ],
+          "correct_answer": "Percieve",
+          "explanation": "After 'c', the letters must be 'ei' (perceive, not percieve)."
+        },
+        {
+          "id": "SP_CH_027",
+          "type": "spelling_doctor",
+          "question": "Choose the correct spelling for 'free time / rest':",
+          "options": [
+            "liesure",
+            "leisure",
+            "leasure",
+            "leeshure"
+          ],
+          "correct_answer": "leisure",
+          "explanation": "'Leisure' is a famous exception to the 'i before e' rule and is spelled with 'ei'."
+        },
+        {
+          "id": "SP_CH_028",
+          "type": "spelling_doctor",
+          "question": "Choose the correct spelling of the person who lives next door:",
+          "options": [
+            "nieghbor",
+            "neighbor",
+            "neibor",
+            "naighbor"
+          ],
+          "correct_answer": "neighbor",
+          "explanation": "When sounding like /e\u026a/ (long A), use 'ei' (neighbor, weigh)."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M05_HARD_AND_SOFT_C_G",
+      "module_name": "Hard and Soft 'C' and 'G': The Vowel Trigger Formula",
+      "concept_overview": "Why does 'cat' sound like /k/, but 'city' sounds like /s/? Why does 'gap' sound like /g/, but 'gem' sounds like /d\u0292/? The vowel that follows 'C' or 'G' acts like an electrical switch.",
+      "linguistic_mechanics": {
+        "the_trigger_vowels": "The vowels E, I, and Y turn 'C' and 'G' into their SOFT sounds.",
+        "soft_c": "C + (E, I, Y) = /s/ sound: cell, center, city, cinema, cycle, cylinder, fancy.",
+        "hard_c": "C + (A, O, U or Consonant) = /k/ sound: cat, cold, cup, crash, climb.",
+        "soft_g": "G + (E, I, Y) = /d\u0292/ sound (like J): gem, gentle, giant, giraffe, gym, gymnastics.",
+        "hard_g": "G + (A, O, U or Consonant) = /g/ sound: game, gold, gum, green, glad.",
+        "the_silent_protectors": "Notice why we need silent letters! In 'guest' or 'guide', the silent 'U' is placed after 'G' to prevent 'E' or 'I' from making it soft! Without 'U', 'guest' would sound like 'jest'!"
+      },
+      "decision_algorithm": [
+        "Step 1: Circle the letter immediately AFTER the 'C' or 'G'.",
+        "Step 2: Is that letter E, I, or Y?",
+        "Step 3: If YES \u2794 It is SOFT! (C = /s/, G = /j/). If NO (A, O, U or consonant) \u2794 It is HARD! (C = /k/, G = /g/)."
+      ],
+      "kid_memory_hack": "\ud83c\udf66 The Ice Cream Switch: E, I, and Y are soft and sweet like Ice Cream! When C and G touch them, they melt into soft sounds (/s/ and /j/)!",
+      "traps_and_exceptions": [
+        "Get, Give, Girl: Old Norse/Germanic loanwords that kept their hard /g/ sound even before 'e' and 'i'!",
+        "Geese, Gift, Giggle: Retain hard /g/ due to early Germanic roots."
+      ],
+      "word_bank": [
+        {
+          "word": "city",
+          "phonetic": "/\u02c8s\u026at.i/",
+          "type": "soft C before I"
+        },
+        {
+          "word": "cat",
+          "phonetic": "/k\u00e6t/",
+          "type": "hard C before A"
+        },
+        {
+          "word": "giant",
+          "phonetic": "/\u02c8d\u0292a\u026a.\u0259nt/",
+          "type": "soft G before I"
+        },
+        {
+          "word": "game",
+          "phonetic": "/\u0261e\u026am/",
+          "type": "hard G before A"
+        },
+        {
+          "word": "gym",
+          "phonetic": "/d\u0292\u026am/",
+          "type": "soft G before Y"
+        },
+        {
+          "word": "cycle",
+          "phonetic": "/\u02c8sa\u026a.k\u0259l/",
+          "type": "soft C (cy) + hard C (cl)"
+        },
+        {
+          "word": "guide",
+          "phonetic": "/\u0261a\u026ad/",
+          "type": "silent U protecting hard G from I"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_009",
+          "type": "sound_sorter",
+          "question": "In which of these words does the letter 'c' make the soft /s/ sound?",
+          "options": [
+            "Cabbage",
+            "Curious",
+            "Cinema",
+            "Camera"
+          ],
+          "correct_answer": "Cinema",
+          "explanation": "Because 'c' is followed by 'i', it turns into the soft /s/ sound."
+        },
+        {
+          "id": "SP_CH_010",
+          "type": "phonetic_detective",
+          "question": "Why is there a letter 'u' in the word 'guitar'?",
+          "options": [
+            "To make the word look longer",
+            "To keep the 'g' hard so it doesn't sound like 'jitar'",
+            "Because 'u' is a vowel suffix",
+            "Because it comes from Latin"
+          ],
+          "correct_answer": "To keep the 'g' hard so it doesn't sound like 'jitar'",
+          "explanation": "The silent 'u' acts as a shield, preventing the 'i' from softening the 'g' into a /d\u0292/ sound."
+        },
+        {
+          "id": "SP_CH_029",
+          "type": "sound_sorter",
+          "question": "In which word does 'g' make the soft /d\u0292/ (J) sound?",
+          "options": [
+            "Garden",
+            "Gorilla",
+            "Gentle",
+            "Goldfish"
+          ],
+          "correct_answer": "Gentle",
+          "explanation": "When 'g' is followed by 'e', 'i', or 'y', it turns soft (gentle, giant, gym)."
+        },
+        {
+          "id": "SP_CH_030",
+          "type": "sound_sorter",
+          "question": "In which word does 'c' make the hard /k/ sound?",
+          "options": [
+            "Circle",
+            "Century",
+            "Cucumber",
+            "Cereal"
+          ],
+          "correct_answer": "Cucumber",
+          "explanation": "C followed by 'u' is hard (/k/). C followed by 'e' or 'i' is soft (/s/)."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M06_SILENT_GERMANIC_CONSONANTS",
+      "module_name": "The Silent Letter Mystery Map: Germanic Ghost Letters (K, W, B)",
+      "concept_overview": "Why do we spell 'knight' with a K and GH, when it sounds just like 'night'? 600 years ago, Anglo-Saxon speakers pronounced every single letter: 'k-neecht'! The pronunciation became faster and smoother, but the spelling stayed frozen in time.",
+      "linguistic_mechanics": {
+        "silent_k_before_n": "At the start of a word, K is completely SILENT when followed by N: knee, knife, knight, know, knock, knot, knuckle, kneel.",
+        "silent_w_before_r": "At the start of a word, W is SILENT before R: write, wrong, wrist, wrap, wreck, wrinkle, sword, answer, two.",
+        "silent_b_after_m": "At the end of a syllable or word, B is SILENT after M: climb, thumb, bomb, lamb, comb, crumb, limb, numb, tomb, dumb.",
+        "silent_b_before_t": "B is SILENT before T in Latin loanwords where scholars inserted 'b' to show historical roots: debt, doubt, subtle."
+      },
+      "decision_algorithm": [
+        "Step 1: Do you hear /n/ at the start of a word about cutting, moving, or metal armor? Look for SILENT K (knife, knee, knight).",
+        "Step 2: Do you hear /r/ at the start of a word about twisting, lettering, or damaging? Look for SILENT W (write, wrist, wrong, wreck).",
+        "Step 3: Do you hear /m/ at the end of a word about hands, sheep, or hair grooming? Look for SILENT B (thumb, lamb, comb)!"
+      ],
+      "kid_memory_hack": "\ud83d\udc7b The Ghost Letter Secret: These letters aren't useless\u2014they are the ghosts of ancient warriors! The Knight's Knife has a silent K. The Writer's Wrist has a silent W. The Climber's Thumb has a silent B!",
+      "traps_and_exceptions": [
+        "In compound words where K and N belong to different syllables, both are pronounced: un-known, bank-note.",
+        "Number words: Two has a silent W, but it links to 'twin' and 'twenty'!"
+      ],
+      "word_bank": [
+        {
+          "word": "knight",
+          "phonetic": "/na\u026at/",
+          "ghost_letter": "Silent K & Silent GH",
+          "meaning": "armored warrior"
+        },
+        {
+          "word": "knife",
+          "phonetic": "/na\u026af/",
+          "ghost_letter": "Silent K",
+          "meaning": "cutting tool"
+        },
+        {
+          "word": "wrist",
+          "phonetic": "/r\u026ast/",
+          "ghost_letter": "Silent W",
+          "meaning": "joint below the hand"
+        },
+        {
+          "word": "wrong",
+          "phonetic": "/r\u0252\u014b/",
+          "ghost_letter": "Silent W",
+          "meaning": "not correct"
+        },
+        {
+          "word": "climb",
+          "phonetic": "/kla\u026am/",
+          "ghost_letter": "Silent B after M",
+          "meaning": "ascend upwards"
+        },
+        {
+          "word": "thumb",
+          "phonetic": "/\u03b8\u028cm/",
+          "ghost_letter": "Silent B after M",
+          "meaning": "first finger on hand"
+        },
+        {
+          "word": "doubt",
+          "phonetic": "/da\u028at/",
+          "ghost_letter": "Silent B before T",
+          "meaning": "uncertainty"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_011",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is completely silent in the word 'DOUBT'?",
+          "options": [
+            "D",
+            "O",
+            "U",
+            "B"
+          ],
+          "correct_answer": "B",
+          "explanation": "The 'b' is completely silent before 't' in 'doubt'."
+        },
+        {
+          "id": "SP_CH_012",
+          "type": "spelling_doctor",
+          "question": "Choose the correct spelling for the joint between your arm and hand:",
+          "options": [
+            "Rist",
+            "Wrist",
+            "Wryst",
+            "Rhrist"
+          ],
+          "correct_answer": "Wrist",
+          "explanation": "'Wrist' starts with a silent 'w' before 'r'."
+        },
+        {
+          "id": "SP_CH_031",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is silent in 'KNITTING'?",
+          "options": [
+            "K",
+            "N",
+            "I",
+            "T"
+          ],
+          "correct_answer": "K",
+          "explanation": "The 'k' is completely silent before 'n' at the start of 'knitting'."
+        },
+        {
+          "id": "SP_CH_032",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is silent in 'THUMB' and 'LAMB'?",
+          "options": [
+            "T",
+            "H",
+            "U",
+            "B"
+          ],
+          "correct_answer": "B",
+          "explanation": "The final 'b' after 'm' is completely silent (pronounced /\u03b8\u028cm/ and /l\u00e6m/)."
+        },
+        {
+          "id": "SP_CH_033",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is silent in 'SWORD'?",
+          "options": [
+            "S",
+            "W",
+            "O",
+            "R"
+          ],
+          "correct_answer": "W",
+          "explanation": "'Sword' is pronounced /s\u0254\u02d0d/ with a silent 'w'."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M07_SILENT_LATIN_FRENCH_CONSONANTS",
+      "module_name": "The Silent Letter Mystery Map: Latin & French Heritage (L, H, T)",
+      "concept_overview": "Why don't we say the 'L' in 'salmon' or 'walk'? Why don't we hear the 'H' in 'honest' or 'hour'? When the Norman French conquered England in 1066, they brought hundreds of French court words with unpronounced letters.",
+      "linguistic_mechanics": {
+        "silent_l": "L is SILENT before K, M, F, and D in many common Anglo-Saxon and French words: walk, talk, chalk, calm, palm, balm, half, calf, could, would, should, salmon (/\u02c8s\u00e6m.\u0259n/).",
+        "silent_h": "H is SILENT in words borrowed from Old French: hour, honest, honor, heir, vehicle (/\u02c8vi\u02d0.\u026a.k\u0259l/). It is also silent after 'R' in Greek words: rhythm, rhyme, rhinoceros.",
+        "silent_t": "T is SILENT in the letter clusters -sten, -stle, and -ften: castle, whistle, thistle, listen, fasten, soften, often, mortgage (/\u02c8m\u0254\u02d0.\u0261\u026ad\u0292/), ballet (/\u02c8b\u00e6l.e\u026a/)."
+      },
+      "decision_algorithm": [
+        "Step 1: If a word ends in -stle or -sten (castle, listen), NEVER pronounce the 'T'!",
+        "Step 2: If a word starts with H meaning truth, time, or inheritance (honest, hour, heir), MUTE THE 'H' and use article 'AN'!",
+        "Step 3: In calm, salmon, half, and walk, let the 'L' remain completely quiet."
+      ],
+      "kid_memory_hack": "\ud83c\udff0 The Whispering Castle: In an old CASTLE, we LISTEN to the birds WHISTLE while we WALK down a CALM path to buy SALMON for an HOUR with an HONEST friend!",
+      "traps_and_exceptions": [
+        "Pronouncing the L in 'salmon' is one of the most common restaurant pronunciation blunders! It is 'SAM-un'.",
+        "Often: Both /\u02c8\u0252f.\u0259n/ (silent t) and /\u02c8\u0252f.t\u0259n/ (voiced t) are acceptable today, but silent 't' is the traditional classical form."
+      ],
+      "word_bank": [
+        {
+          "word": "salmon",
+          "phonetic": "/\u02c8s\u00e6m.\u0259n/",
+          "ghost_letter": "Silent L",
+          "meaning": "pink river fish"
+        },
+        {
+          "word": "calm",
+          "phonetic": "/k\u0251\u02d0m/",
+          "ghost_letter": "Silent L",
+          "meaning": "peaceful without storm"
+        },
+        {
+          "word": "castle",
+          "phonetic": "/\u02c8k\u0251\u02d0.s\u0259l/",
+          "ghost_letter": "Silent T in -stle",
+          "meaning": "fortified stone palace"
+        },
+        {
+          "word": "listen",
+          "phonetic": "/\u02c8l\u026as.\u0259n/",
+          "ghost_letter": "Silent T in -sten",
+          "meaning": "pay attention with ears"
+        },
+        {
+          "word": "hour",
+          "phonetic": "/a\u028a\u0259r/",
+          "ghost_letter": "Silent H",
+          "meaning": "sixty minutes"
+        },
+        {
+          "word": "honest",
+          "phonetic": "/\u02c8\u0252n.\u026ast/",
+          "ghost_letter": "Silent H",
+          "meaning": "truthful, sincere"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_013",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is silent in the word 'SALMON'?",
+          "options": [
+            "S",
+            "A",
+            "L",
+            "M"
+          ],
+          "correct_answer": "L",
+          "explanation": "'Salmon' is pronounced /\u02c8s\u00e6m.\u0259n/ with a completely silent 'L'."
+        },
+        {
+          "id": "SP_CH_014",
+          "type": "phonetic_detective",
+          "question": "Why do we say 'AN hour' and 'AN honest man' instead of 'A'?",
+          "options": [
+            "Because 'h' is always a vowel in British English",
+            "Because the 'h' is silent, so the word starts with a vowel sound",
+            "Because of Latin grammar rules",
+            "It is just a spelling mistake"
+          ],
+          "correct_answer": "Because the 'h' is silent, so the word starts with a vowel sound",
+          "explanation": "The 'h' is completely silent, so the ear hears an open vowel sound (/a\u028a/ and /\u0252/), requiring 'an'."
+        },
+        {
+          "id": "SP_CH_034",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is silent in 'WHISTLE' and 'LISTEN'?",
+          "options": [
+            "W",
+            "H",
+            "S",
+            "T"
+          ],
+          "correct_answer": "T",
+          "explanation": "The 't' is silent in -stle and -sten clusters (pronounced /\u02c8w\u026as.\u0259l/ and /\u02c8l\u026as.\u0259n/)."
+        },
+        {
+          "id": "SP_CH_035",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is silent in 'CHALK' and 'HALF'?",
+          "options": [
+            "C",
+            "H",
+            "L",
+            "K"
+          ],
+          "correct_answer": "L",
+          "explanation": "'L' is silent before 'k' and 'f' in chalk (/t\u0283\u0254\u02d0k/) and half (/h\u0251\u02d0f/)."
+        },
+        {
+          "id": "SP_CH_036",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is silent in 'HEIR' (the person inheriting property)?",
+          "options": [
+            "H",
+            "E",
+            "I",
+            "R"
+          ],
+          "correct_answer": "H",
+          "explanation": "'Heir' has a silent 'h' and is pronounced exactly like 'air' (/e\u0259r/), requiring 'an heir'."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M08_SILENT_GREEK_AND_CLUSTER_LETTERS",
+      "module_name": "The Silent Letter Mystery Map: Greek Roots & Rare Clusters (P, G, GH, S)",
+      "concept_overview": "Why is there an 'S' in 'island'? Why do words like 'psychology' and 'pneumonia' begin with a silent 'P'? Learn how scholars deliberately created these spellings to honor ancient Greek and Latin roots.",
+      "linguistic_mechanics": {
+        "silent_p_in_greek_roots": "In scientific and medical terms derived from Greek, P is SILENT when paired with N, S, or T at the start of words: psychology (/sa\u026a\u02c8k\u0252l.\u0259.d\u0292i/), pneumonia (/nju\u02d0\u02c8m\u0259\u028a.ni.\u0259/), pseudonym (/\u02c8sju\u02d0.d\u0259.n\u026am/), pterodactyl (/\u02ccter.\u0259\u02c8d\u00e6k.t\u026al/). Also in French loans: receipt (/r\u026a\u02c8si\u02d0t/), cupboard (/\u02c8k\u028cb.\u0259d/).",
+        "silent_g_and_gh": "G is SILENT before N at the start or end of words: gnat, gnaw, sign, design, campaign, foreign, sovereign. GH is SILENT after a vowel: high, light, night, fight, thought, through, daughter.",
+        "silent_s": "S is SILENT in island (/\u02c8a\u026a.l\u0259nd/), aisle (/a\u026al/), and debris (/\u02c8deb.ri\u02d0/)."
+      },
+      "decision_algorithm": [
+        "Step 1: If a word is about the mind (psycho-) or lungs (pneumo-), MUTE the initial 'P'!",
+        "Step 2: In 'sign', 'design', and 'campaign', mute the 'G' before 'N'.",
+        "Step 3: Remember: An 'ISLAND' has water around it, and its 'S' is as silent as the calm ocean!"
+      ],
+      "kid_memory_hack": "\ud83e\udde0 The Cupboard & Receipt Secret: You put CUPS on a BOARD, so it's spelled CUP-BOARD (say KUB-erd). You receive a paper proof, so you get a RECEIPT with a silent P!",
+      "traps_and_exceptions": [
+        "Island vs. Isle: Both have a silent 'S'. The 's' was inserted by 16th-century printers who mistakenly thought the Old English word 'iland' came from Latin 'insula'!",
+        "Cough, Tough, Rough: Here, GH turns into an /f/ sound instead of being silent!"
+      ],
+      "word_bank": [
+        {
+          "word": "receipt",
+          "phonetic": "/r\u026a\u02c8si\u02d0t/",
+          "ghost_letter": "Silent P",
+          "meaning": "printed proof of payment"
+        },
+        {
+          "word": "cupboard",
+          "phonetic": "/\u02c8k\u028cb.\u0259d/",
+          "ghost_letter": "Silent P (p+b becomes b)",
+          "meaning": "cabinet for dishes"
+        },
+        {
+          "word": "psychology",
+          "phonetic": "/sa\u026a\u02c8k\u0252l.\u0259.d\u0292i/",
+          "ghost_letter": "Silent P in ps-",
+          "meaning": "study of mind and behavior"
+        },
+        {
+          "word": "sign",
+          "phonetic": "/sa\u026an/",
+          "ghost_letter": "Silent G before N",
+          "meaning": "mark or indicator"
+        },
+        {
+          "word": "daughter",
+          "phonetic": "/\u02c8d\u0254\u02d0.t\u0259r/",
+          "ghost_letter": "Silent GH",
+          "meaning": "female child"
+        },
+        {
+          "word": "island",
+          "phonetic": "/\u02c8a\u026a.l\u0259nd/",
+          "ghost_letter": "Silent S",
+          "meaning": "land surrounded by water"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_015",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is silent in the word 'RECEIPT'?",
+          "options": [
+            "C",
+            "E",
+            "I",
+            "P"
+          ],
+          "correct_answer": "P",
+          "explanation": "'Receipt' is pronounced /r\u026a\u02c8si\u02d0t/ with a completely silent 'P'."
+        },
+        {
+          "id": "SP_CH_016",
+          "type": "spelling_doctor",
+          "question": "Select the correct spelling of the piece of land completely surrounded by water:",
+          "options": [
+            "Iland",
+            "Island",
+            "Ilend",
+            "Iseland"
+          ],
+          "correct_answer": "Island",
+          "explanation": "'Island' contains a silent 's' (pronounced /\u02c8a\u026a.l\u0259nd/)."
+        },
+        {
+          "id": "SP_CH_037",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is silent in 'PNEUMONIA'?",
+          "options": [
+            "P",
+            "N",
+            "E",
+            "U"
+          ],
+          "correct_answer": "P",
+          "explanation": "Initial 'p' before 'n' in Greek roots is silent (pronounced /nju\u02d0\u02c8m\u0259\u028a.ni.\u0259/)."
+        },
+        {
+          "id": "SP_CH_038",
+          "type": "ghost_letter_hunter",
+          "question": "Which letters are silent in 'DAUGHTER' and 'THOUGHT'?",
+          "options": [
+            "D",
+            "A",
+            "GH",
+            "T"
+          ],
+          "correct_answer": "GH",
+          "explanation": "'GH' after vowels is silent in daughter and thought."
+        },
+        {
+          "id": "SP_CH_039",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is silent in 'AISLE' (the corridor between seats)?",
+          "options": [
+            "A",
+            "I",
+            "S",
+            "L"
+          ],
+          "correct_answer": "S",
+          "explanation": "'Aisle' has a silent 's' and sounds identical to 'isle' and 'I'll' (/a\u026al/)."
+        },
+        {
+          "id": "SP_CH_040",
+          "type": "ghost_letter_hunter",
+          "question": "Which letter is silent in 'GNAT' and 'DESIGN'?",
+          "options": [
+            "G",
+            "N",
+            "A",
+            "T"
+          ],
+          "correct_answer": "G",
+          "explanation": "'G' is silent before 'n' at the start or end of words (gnat = /n\u00e6t/, design = /d\u026a\u02c8za\u026an/)."
+        }
+      ]
+    }
+  ],
+  "global_academic_references": {
+    "wren_and_martin": "Wren & Martin High School English Grammar and Composition: Book I Chapter 7 (Spelling of Plurals and -es additions), Book I Chapter 14 (Silent letters and phonetic article rules for 'an honest man', 'an hour', 'receipt'), Book II Chapter 26 (Punctuation and capitalization mechanics).",
+    "cambridge_vocabulary_in_use": "Michael McCarthy & Felicity O'Dell: English Vocabulary in Use (Elementary & Intermediate): Units on Word Formation, Suffix rules (-ing, -ed, -ly), and Words with Silent Letters.",
+    "dk_english_for_everyone": "DK English for Everyone Vocabulary Builder: Illustrated phonetic cues, spelling patterns, and irregular silent letter directories.",
+    "cefr_orthography_standards": "Common European Framework of Reference for Languages (A1-C1 Orthographic Control & Phonological Control Standards)."
+  },
+  "total_modules": 8,
+  "total_challenges": 40
+}

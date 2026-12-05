@@ -31,4 +31,13 @@ describe('LoginPricingModal', () => {
     expect(onClose).toHaveBeenCalledOnce();
     expect(mocks.navigate).toHaveBeenCalledWith('/subscribe');
   });
+
+  it('closes from the Escape key and keeps the close control accessible', () => {
+    const onClose = vi.fn();
+    render(<LoginPricingModal onClose={onClose} />);
+
+    expect(screen.getByRole('button', { name: 'Close' })).toHaveFocus();
+    fireEvent.keyDown(document, { key: 'Escape' });
+    expect(onClose).toHaveBeenCalledOnce();
+  });
 });

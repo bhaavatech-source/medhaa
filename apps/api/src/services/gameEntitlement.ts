@@ -7,6 +7,7 @@ export const ASSESSMENT_TOOLS = [
 export const PERMANENT_FREE_GAMES = [
   'bhava-build-device-engineer',
   'bhava-smriti',
+  'build-anything',
   'build-your-car',
   'focus-flash',
   'life-strategist-starter',
@@ -19,6 +20,7 @@ export const PERMANENT_FREE_GAMES = [
   'good-habits',                          // NEW
   'medha-read-anybook-in-3hrs',           // NEW
   'brain-of-all-machines',                // FIX 2026-11-25: seed marks it free but it was missing here
+  'samskritam-play',
 ];
 
 export const ROTATING_FREE_BATCHES: string[][] = [

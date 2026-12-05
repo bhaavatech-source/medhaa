@@ -1,0 +1,3922 @@
+{
+  "engine_name": "Medh\u0101 Daily English Vocabulary Engine",
+  "phase": "Phase 1: Tier 1 & Tier 2 Foundations (A1 & A2)",
+  "description": "Comprehensive, memory-anchored vocabulary curriculum designed for children, featuring dual coding visual icons, collocations, story context, word families, and gamified challenges.",
+  "target_age_group": "Ages 6 - 10",
+  "total_thematic_clusters": 10,
+  "thematic_clusters": [
+    {
+      "cluster_id": "CL01_FAMILY_HOME",
+      "cluster_name": "Family, Home & Daily Routines",
+      "cefr_level": "A1-A2",
+      "description": "Essential words for relationships, household spaces, and daily morning-to-night routines.",
+      "words": [
+        {
+          "word": "family",
+          "cefr_level": "A1",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8f\u00e6m.\u0259l.i/",
+          "kid_friendly_definition": "A group of people who are related to each other, like parents, children, and grandparents.",
+          "visual_cue_icon": "icon_family_holding_hands",
+          "collocations": [
+            "close family",
+            "family member",
+            "start a family",
+            "family dinner"
+          ],
+          "word_family": {
+            "noun": "family",
+            "adjective": "familiar",
+            "verb": "familiarize",
+            "adverb": "familiarly"
+          },
+          "memory_anchor_technique": "Think of 'Father And Mother, I Love You' (F-A-M-I-L-Y)!",
+          "story_context": "Every Sunday, Leo's entire family gathers at grandmother's house. They cook soup together and share stories around the dining table.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Connect the matching partner for: 'a close _______'",
+              "options": [
+                "family",
+                "ceiling",
+                "clock",
+                "traffic"
+              ],
+              "correct_answer": "family",
+              "explanation": "'Close family' is a natural collocation meaning relatives who love and care for each other."
+            },
+            {
+              "type": "story_fill_in",
+              "prompt": "Leo's _______ cooked a delicious meal together.",
+              "options": [
+                "family",
+                "furniture",
+                "forecast",
+                "factory"
+              ],
+              "correct_answer": "family",
+              "explanation": "'Family' fits the context of people cooking and eating together."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 1 (Talking About Yourself & Family)",
+            "CEFR English Wordlist A1: Section 'People and Family'",
+            "English Vocabulary in Use Elementary: Unit 30 (The Family)"
+          ]
+        },
+        {
+          "word": "sibling",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8s\u026ab.l\u026a\u014b/",
+          "kid_friendly_definition": "A brother or a sister.",
+          "visual_cue_icon": "icon_brother_sister_sharing",
+          "collocations": [
+            "older sibling",
+            "younger sibling",
+            "sibling rivalry",
+            "have siblings"
+          ],
+          "word_family": {
+            "noun": "sibling",
+            "adjective": "sibling-like"
+          },
+          "memory_anchor_technique": "Sound clue: 'Sib' sounds like 'sister' + 'brother' combined into one neat word!",
+          "story_context": "Maya has one younger sibling named Arjun. Although they sometimes argue over building blocks, they love building robots together.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "Which word means either a brother or a sister?",
+              "options": [
+                "sibling",
+                "cousin",
+                "nephew",
+                "neighbor"
+              ],
+              "correct_answer": "sibling",
+              "explanation": "'Sibling' is the gender-neutral term for a brother or sister."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 1",
+            "CEFR English Wordlist A2: Section 'Family & Relatives'"
+          ]
+        },
+        {
+          "word": "routine",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/ru\u02d0\u02c8ti\u02d0n/",
+          "kid_friendly_definition": "Things you do regularly and in the same order every day.",
+          "visual_cue_icon": "icon_daily_clock_schedule",
+          "collocations": [
+            "daily routine",
+            "morning routine",
+            "follow a routine",
+            "break the routine"
+          ],
+          "word_family": {
+            "noun": "routine",
+            "adjective": "routine",
+            "adverb": "routinely"
+          },
+          "memory_anchor_technique": "Think of a 'route' you travel every single morning from your bed to the breakfast table.",
+          "story_context": "Kavi's morning routine is simple: he brushes his teeth, stretches for five minutes, and packs his school bag before breakfast.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Complete the natural phrase: 'brushing teeth is part of my morning _______'",
+              "options": [
+                "routine",
+                "recipe",
+                "railway",
+                "recreation"
+              ],
+              "correct_answer": "routine",
+              "explanation": "'Morning routine' describes the set of regular habits you do every morning."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 2 (Daily Routines)",
+            "CEFR English Wordlist A2: Section 'Daily Life & Habits'",
+            "English Vocabulary in Use Elementary: Unit 34 (Everyday Things)"
+          ]
+        },
+        {
+          "word": "neighbor",
+          "cefr_level": "A1",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8ne\u026a.b\u0259r/",
+          "kid_friendly_definition": "A person who lives near or next door to your house.",
+          "visual_cue_icon": "icon_two_houses_friendly_fence",
+          "collocations": [
+            "friendly neighbor",
+            "next-door neighbor",
+            "good neighbor"
+          ],
+          "word_family": {
+            "noun": "neighbor / neighborhood",
+            "adjective": "neighborly"
+          },
+          "memory_anchor_technique": "A neighbor is 'near-by' you!",
+          "story_context": "Our next-door neighbor, Mrs. Sen, helps water our flower garden whenever we travel during summer.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "The person who lives in the house next to yours is your _______.",
+              "options": [
+                "neighbor",
+                "stranger",
+                "customer",
+                "passenger"
+              ],
+              "correct_answer": "neighbor",
+              "explanation": "A 'neighbor' lives next door or close by."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A1: Section 'Home and Community'",
+            "English for Everyone English Vocabulary Builder: Unit 25"
+          ]
+        },
+        {
+          "word": "kitchen",
+          "cefr_level": "A1",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8k\u026at\u0283.\u0259n/",
+          "kid_friendly_definition": "The room in a house where food is kept, prepared, and cooked.",
+          "visual_cue_icon": "icon_kitchen_stove_pot",
+          "collocations": [
+            "kitchen table",
+            "kitchen counter",
+            "modern kitchen",
+            "clean the kitchen"
+          ],
+          "word_family": {
+            "noun": "kitchen",
+            "noun_compound": "kitchenware"
+          },
+          "memory_anchor_technique": "Where does the chef 'kick' off dinner? In the kitchen!",
+          "story_context": "The warm smell of toasted bread and cinnamon filled the kitchen as father cooked Sunday breakfast.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "Where do you boil water in a kettle?",
+              "options": [
+                "kitchen",
+                "bedroom",
+                "balcony",
+                "garage"
+              ],
+              "correct_answer": "kitchen",
+              "explanation": "A kettle is used to boil water in the kitchen."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 5 (In the Kitchen)",
+            "CEFR English Wordlist A1: Section 'The House'",
+            "English Vocabulary in Use Elementary: Unit 31 (Rooms in the House)"
+          ]
+        },
+        {
+          "word": "chores",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/t\u0283\u0254\u02d0rz/",
+          "kid_friendly_definition": "Small, regular jobs around the house, like washing dishes or sweeping the floor.",
+          "visual_cue_icon": "icon_broom_and_dustpan",
+          "collocations": [
+            "household chores",
+            "do your chores",
+            "finish chores",
+            "daily chores"
+          ],
+          "word_family": {
+            "noun": "chore"
+          },
+          "memory_anchor_technique": "'Chores' sounds like 'cheers' when you finish them all and get free play time!",
+          "story_context": "Before the twins could go to the playground, they had to finish their household chores by making their beds and watering the plants.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Which verb completes the phrase: 'I must _______ my household chores before playing'?",
+              "options": [
+                "do",
+                "make",
+                "sing",
+                "invent"
+              ],
+              "correct_answer": "do",
+              "explanation": "We say 'do chores', never 'make chores'."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 4 (Chores & Cleaning)",
+            "CEFR English Wordlist A2: Section 'Housework'"
+          ]
+        },
+        {
+          "word": "furniture",
+          "cefr_level": "A2",
+          "part_of_speech": "noun (uncountable)",
+          "phonetic": "/\u02c8f\u025c\u02d0.n\u026a.t\u0283\u0259r/",
+          "kid_friendly_definition": "Things like chairs, tables, beds, and cupboards that make a room ready for living.",
+          "visual_cue_icon": "icon_sofa_table_lamp",
+          "collocations": [
+            "piece of furniture",
+            "wooden furniture",
+            "comfortable furniture",
+            "arrange furniture"
+          ],
+          "word_family": {
+            "noun": "furniture",
+            "verb": "furnish",
+            "adjective": "furnished"
+          },
+          "memory_anchor_technique": "Grammar Trap Alert: Furniture is uncountable! Never say 'furnitures'. Say 'pieces of furniture'.",
+          "story_context": "When we moved into our new apartment, the movers carefully placed the wooden furniture in the living room.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "Spot the grammatically correct sentence:",
+              "options": [
+                "We bought some new furniture.",
+                "We bought many furnitures.",
+                "We bought a furniture.",
+                "The furnitures are made of wood."
+              ],
+              "correct_answer": "We bought some new furniture.",
+              "explanation": "'Furniture' is an uncountable noun. It never takes an '-s'."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 6 (Living Room Furniture)",
+            "Wren & Martin: Book II, Chapter 18 (Uncountable Nouns)",
+            "CEFR English Wordlist A2: Section 'Home Objects'"
+          ]
+        },
+        {
+          "word": "blanket",
+          "cefr_level": "A1",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8bl\u00e6\u014b.k\u026at/",
+          "kid_friendly_definition": "A thick, warm cloth cover used on a bed to keep you cozy during sleep.",
+          "visual_cue_icon": "icon_cozy_folded_bed_blanket",
+          "collocations": [
+            "warm blanket",
+            "wool blanket",
+            "pull up the blanket"
+          ],
+          "word_family": {
+            "noun": "blanket",
+            "verb": "blanket (to cover completely)"
+          },
+          "memory_anchor_technique": "A blanket keeps you warm so your nose doesn't turn blue in winter!",
+          "story_context": "On rainy evenings, Rohan snuggles under a soft woollen blanket to read his science books.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "What do you pull over yourself when you feel cold in bed?",
+              "options": [
+                "blanket",
+                "curtain",
+                "carpet",
+                "towel"
+              ],
+              "correct_answer": "blanket",
+              "explanation": "A blanket keeps you warm in bed."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 7 (The Bedroom)",
+            "CEFR English Wordlist A1: Section 'Bedroom & Sleep'"
+          ]
+        },
+        {
+          "word": "balcony",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8b\u00e6l.k\u0259.ni/",
+          "kid_friendly_definition": "A platform with a railing that sticks out from the upper wall of a building.",
+          "visual_cue_icon": "icon_apartment_railing_balcony",
+          "collocations": [
+            "stand on the balcony",
+            "small balcony",
+            "balcony garden"
+          ],
+          "word_family": {
+            "noun": "balcony",
+            "plural": "balconies"
+          },
+          "memory_anchor_technique": "You step onto the balcony to wave at the birds in the sky!",
+          "story_context": "From our third-floor balcony, we can see the sun setting behind the green coconut trees.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "Father placed potted tomato plants outside on the sunny _______.",
+              "options": [
+                "balcony",
+                "closet",
+                "basement",
+                "ceiling"
+              ],
+              "correct_answer": "balcony",
+              "explanation": "A balcony gets outdoor sunlight suitable for plants."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 3 (Houses and Apartments)",
+            "CEFR English Wordlist A2: Section 'Buildings & Architecture'"
+          ]
+        },
+        {
+          "word": "prepare",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/pr\u026a\u02c8pe\u0259r/",
+          "kid_friendly_definition": "To make something ready or get ready for something that will happen.",
+          "visual_cue_icon": "icon_clipboard_checklist_pencil",
+          "collocations": [
+            "prepare a meal",
+            "prepare for an exam",
+            "prepare breakfast",
+            "well prepared"
+          ],
+          "word_family": {
+            "verb": "prepare",
+            "noun": "preparation",
+            "adjective": "prepared / preparatory"
+          },
+          "memory_anchor_technique": "Prefix 'Pre-' means BEFORE! You get ready *before* the event starts.",
+          "story_context": "Every evening, Ananya helps prepare dinner by washing fresh vegetables and setting the spoons.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Pair the verb with its object: 'prepare _______'",
+              "options": [
+                "a healthy meal",
+                "a loud noise",
+                "a bad mistake",
+                "a tall jump"
+              ],
+              "correct_answer": "a healthy meal",
+              "explanation": "We 'prepare a meal' or 'prepare for a test'."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 3",
+            "CEFR English Wordlist A2: Section 'Common Verbs'"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CL02_FOOD_NUTRITION",
+      "cluster_name": "Food, Nutrition & Healthy Habits",
+      "cefr_level": "A1-A2",
+      "description": "Culinary terms, meals, taste profiles, healthy eating habits, and dining etiquette.",
+      "words": [
+        {
+          "word": "delicious",
+          "cefr_level": "A1",
+          "part_of_speech": "adjective",
+          "phonetic": "/d\u026a\u02c8l\u026a\u0283.\u0259s/",
+          "kid_friendly_definition": "Having a very pleasant and wonderful taste or smell.",
+          "visual_cue_icon": "icon_tasty_soup_smiling_face",
+          "collocations": [
+            "delicious meal",
+            "delicious food",
+            "smell delicious",
+            "taste delicious"
+          ],
+          "word_family": {
+            "adjective": "delicious",
+            "adverb": "deliciously",
+            "noun": "deliciousness"
+          },
+          "memory_anchor_technique": "When food is delicious, your tongue says: 'De-light-ful!'",
+          "story_context": "Grandmother made a bowl of delicious hot vegetable soup on a chilly winter evening.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "What tastes and smells wonderful?",
+              "options": [
+                "delicious food",
+                "delicious engine",
+                "delicious screwdriver",
+                "delicious homework"
+              ],
+              "correct_answer": "delicious food",
+              "explanation": "'Delicious' describes food that tastes wonderful."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 11 (Food & Flavors)",
+            "CEFR English Wordlist A1: Section 'Food and Drink'"
+          ]
+        },
+        {
+          "word": "ingredient",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u026an\u02c8\u0261ri\u02d0.di.\u0259nt/",
+          "kid_friendly_definition": "One of the different foods or things you mix together to make a dish.",
+          "visual_cue_icon": "icon_flour_eggs_milk_bowl",
+          "collocations": [
+            "fresh ingredients",
+            "main ingredient",
+            "secret ingredient",
+            "list of ingredients"
+          ],
+          "word_family": {
+            "noun": "ingredient"
+          },
+          "memory_anchor_technique": "Ingredients are what GO IN (in-gredient) to your recipe pot!",
+          "story_context": "Flour, eggs, and ripe bananas are the main ingredients Maya uses to bake sweet muffins.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "What do we call the items listed in a recipe?",
+              "options": [
+                "ingredients",
+                "instructions",
+                "instruments",
+                "inventions"
+              ],
+              "correct_answer": "ingredients",
+              "explanation": "Ingredients are the food items needed to cook a recipe."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 12 (Cooking Methods & Recipes)",
+            "CEFR English Wordlist A2: Section 'Food & Cooking'"
+          ]
+        },
+        {
+          "word": "healthy",
+          "cefr_level": "A1",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8hel.\u03b8i/",
+          "kid_friendly_definition": "Strong and well, not sick; or good for your body.",
+          "visual_cue_icon": "icon_apple_heart_strong_shield",
+          "collocations": [
+            "healthy food",
+            "healthy habit",
+            "stay healthy",
+            "healthy lifestyle"
+          ],
+          "word_family": {
+            "noun": "health",
+            "adjective": "healthy",
+            "adverb": "healthily",
+            "opposite": "unhealthy"
+          },
+          "memory_anchor_technique": "An apple a day keeps the doctor away because it is healthy!",
+          "story_context": "Drinking plenty of clean water and running in the fresh air helps children stay strong and healthy.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Which pairing is correct?",
+              "options": [
+                "healthy diet",
+                "healthy plastic",
+                "healthy battery",
+                "healthy tire"
+              ],
+              "correct_answer": "healthy diet",
+              "explanation": "A healthy diet gives your body energy and protection."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 20 (Health & Wellness)",
+            "CEFR English Wordlist A1: Section 'Health'"
+          ]
+        },
+        {
+          "word": "recipe",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8res.\u0259.pi/",
+          "kid_friendly_definition": "A set of written steps that tells you how to prepare and cook a dish.",
+          "visual_cue_icon": "icon_open_cookbook_fork_spoon",
+          "collocations": [
+            "follow a recipe",
+            "recipe book",
+            "simple recipe",
+            "family recipe"
+          ],
+          "word_family": {
+            "noun": "recipe"
+          },
+          "memory_anchor_technique": "Pronunciation alert: Say 'REH-suh-pee', not 're-sipe'!",
+          "story_context": "Dev opened his grandmother's old handwritten notebook to follow her secret recipe for mango chutney.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "To bake this cake properly, we must carefully follow the _______.",
+              "options": [
+                "recipe",
+                "receipt",
+                "remote",
+                "rescue"
+              ],
+              "correct_answer": "recipe",
+              "explanation": "A recipe provides the step-by-step cooking instructions."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 12",
+            "English Vocabulary in Use Elementary: Unit 33 (Food and Drink)",
+            "CEFR English Wordlist A2: Section 'Cooking'"
+          ]
+        },
+        {
+          "word": "nutrition",
+          "cefr_level": "A2",
+          "part_of_speech": "noun (uncountable)",
+          "phonetic": "/nju\u02d0\u02c8tr\u026a\u0283.\u0259n/",
+          "kid_friendly_definition": "The vitamins and good substances in food that help our bodies grow, heal, and stay active.",
+          "visual_cue_icon": "icon_vegetables_vitamins_glow",
+          "collocations": [
+            "good nutrition",
+            "poor nutrition",
+            "source of nutrition"
+          ],
+          "word_family": {
+            "noun": "nutrition / nutrient",
+            "adjective": "nutritious / nutritional",
+            "adverb": "nutritiously"
+          },
+          "memory_anchor_technique": "Think of 'nourish'\u2014food gives nutrition to nourish every cell!",
+          "story_context": "Fresh spinach, carrots, and lentils provide essential nutrition for growing brains and muscles.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "Vegetables packed with vitamins are highly _______.",
+              "options": [
+                "nutritious",
+                "noisy",
+                "narrow",
+                "nervous"
+              ],
+              "correct_answer": "nutritious",
+              "explanation": "'Nutritious' is the adjective meaning full of healthy nutrition."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Health & Body'",
+            "English for Everyone English Vocabulary Builder: Unit 11"
+          ]
+        },
+        {
+          "word": "beverage",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8bev.\u0259r.\u026ad\u0292/",
+          "kid_friendly_definition": "A formal or polite word for any type of drink, like juice, water, milk, or tea.",
+          "visual_cue_icon": "icon_glass_with_straw_lemon",
+          "collocations": [
+            "hot beverage",
+            "cold beverage",
+            "refreshing beverage"
+          ],
+          "word_family": {
+            "noun": "beverage"
+          },
+          "memory_anchor_technique": "'B' for Beverage, 'B' for Bottle of drink!",
+          "story_context": "After soccer practice under the warm afternoon sun, cold lemonade was the most refreshing beverage.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "Which of these is a beverage?",
+              "options": [
+                "fresh fruit juice",
+                "toasted bread",
+                "boiled rice",
+                "grilled corn"
+              ],
+              "correct_answer": "fresh fruit juice",
+              "explanation": "Fruit juice is a liquid drink, which is a beverage."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Food and Drink'",
+            "English for Everyone English Vocabulary Builder: Unit 13 (Drinks & Cafes)"
+          ]
+        },
+        {
+          "word": "taste",
+          "cefr_level": "A1",
+          "part_of_speech": "verb / noun",
+          "phonetic": "/te\u026ast/",
+          "kid_friendly_definition": "The flavor of food in your mouth, or the action of trying a small bite.",
+          "visual_cue_icon": "icon_tongue_tasting_flavor",
+          "collocations": [
+            "taste sweet",
+            "taste salty",
+            "have good taste",
+            "a bitter taste"
+          ],
+          "word_family": {
+            "verb": "taste",
+            "noun": "taste",
+            "adjective": "tasty / tasteless"
+          },
+          "memory_anchor_technique": "Your tongue's taste buds send flavor messages straight to your brain!",
+          "story_context": "The ripe golden mango tasted so sweet that Rahul asked for a second slice.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Lemon juice has a sour _______.",
+              "options": [
+                "taste",
+                "sound",
+                "weight",
+                "height"
+              ],
+              "correct_answer": "taste",
+              "explanation": "Sourness is detected through our sense of taste."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A1: Section 'Senses and Food'",
+            "English for Everyone English Vocabulary Builder: Unit 11"
+          ]
+        },
+        {
+          "word": "spicy",
+          "cefr_level": "A1",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8spa\u026a.si/",
+          "kid_friendly_definition": "Having a strong, hot flavor from peppers or spices.",
+          "visual_cue_icon": "icon_red_chilli_pepper_sparkle",
+          "collocations": [
+            "spicy food",
+            "spicy curry",
+            "too spicy",
+            "mildly spicy"
+          ],
+          "word_family": {
+            "noun": "spice",
+            "adjective": "spicy",
+            "verb": "spice"
+          },
+          "memory_anchor_technique": "Think of a red chilli pepper that makes your mouth tingle with excitement!",
+          "story_context": "The vegetable curry was rich and spicy, so Diya drank a glass of cool sweet milk to balance the heat.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "If food contains lots of red chillies and black pepper, it is _______.",
+              "options": [
+                "spicy",
+                "sugary",
+                "sour",
+                "freezing"
+              ],
+              "correct_answer": "spicy",
+              "explanation": "Chillies and pepper create a spicy flavor."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 11",
+            "CEFR English Wordlist A1: Section 'Flavors'"
+          ]
+        },
+        {
+          "word": "appetite",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8\u00e6p.\u0259.ta\u026at/",
+          "kid_friendly_definition": "The physical feeling or desire to eat food when you are hungry.",
+          "visual_cue_icon": "icon_smiling_empty_plate_clock",
+          "collocations": [
+            "big appetite",
+            "lose your appetite",
+            "work up an appetite",
+            "spoil your appetite"
+          ],
+          "word_family": {
+            "noun": "appetite",
+            "adjective": "appetizing",
+            "noun_food": "appetizer"
+          },
+          "memory_anchor_technique": "Eating candies before lunch will spoil your appetite for healthy soup!",
+          "story_context": "Playing soccer for two hours in the park gave the children a huge appetite for dinner.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Running in the cool air will help you work up an _______ for food.",
+              "options": [
+                "appetite",
+                "attitude",
+                "accident",
+                "airplane"
+              ],
+              "correct_answer": "appetite",
+              "explanation": "'Work up an appetite' is a famous idiom meaning to become hungry after activity."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Eating & Dining'",
+            "English Vocabulary in Use Elementary: Unit 33"
+          ]
+        },
+        {
+          "word": "consume",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/k\u0259n\u02c8sju\u02d0m/",
+          "kid_friendly_definition": "To eat, drink, or use something up.",
+          "visual_cue_icon": "icon_drinking_water_glass_arrow",
+          "collocations": [
+            "consume energy",
+            "consume water",
+            "consume food"
+          ],
+          "word_family": {
+            "verb": "consume",
+            "noun": "consumer / consumption"
+          },
+          "memory_anchor_technique": "A car consumes fuel to drive, just like your body consumes food to run!",
+          "story_context": "Athletes consume plenty of fresh fruits and water to keep their stamina high during tournaments.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "What does a person do when they drink water?",
+              "options": [
+                "consume it",
+                "confuse it",
+                "construct it",
+                "command it"
+              ],
+              "correct_answer": "consume it",
+              "explanation": "To consume water means to drink or use it."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 6",
+            "CEFR English Wordlist A2: Section 'Action Verbs'"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CL03_SCHOOL_STEM",
+      "cluster_name": "School, STEM & Cognitive Skills",
+      "cefr_level": "A1-A2",
+      "description": "Vocabulary for classroom learning, STEM discovery, logic, spatial thinking, and attention.",
+      "words": [
+        {
+          "word": "experiment",
+          "cefr_level": "A2",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/\u026ak\u02c8sper.\u026a.m\u0259nt/",
+          "kid_friendly_definition": "A scientific test done in order to learn how something works or to see if an idea is true.",
+          "visual_cue_icon": "icon_science_beaker_bubbling",
+          "collocations": [
+            "science experiment",
+            "do an experiment",
+            "conduct an experiment",
+            "laboratory experiment"
+          ],
+          "word_family": {
+            "noun": "experiment",
+            "verb": "experiment",
+            "adjective": "experimental"
+          },
+          "memory_anchor_technique": "An EX-periment lets you EX-plore the mysteries of science!",
+          "story_context": "In the science lab, Priya mixed baking soda and vinegar to see carbon dioxide gas form in a foaming experiment.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Complete the phrase: 'Scientists _______ an experiment in the lab.'",
+              "options": [
+                "conduct",
+                "draw",
+                "dance",
+                "bake"
+              ],
+              "correct_answer": "conduct",
+              "explanation": "We say 'conduct an experiment' or 'do an experiment'."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 35 (Science & Labs)",
+            "CEFR English Wordlist A2: Section 'Science and Study'",
+            "Paul Nation: 4000 Essential English Words 1: Unit 1"
+          ]
+        },
+        {
+          "word": "laboratory",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/l\u0259\u02c8b\u0252r.\u0259.t\u0259r.i/",
+          "kid_friendly_definition": "A special room equipped with tools and chemicals where scientists and students test ideas.",
+          "visual_cue_icon": "icon_microscope_and_flasks",
+          "collocations": [
+            "science laboratory",
+            "research laboratory",
+            "computer laboratory"
+          ],
+          "word_family": {
+            "noun": "laboratory",
+            "abbreviation": "lab"
+          },
+          "memory_anchor_technique": "Think of 'labor' (work)\u2014a lab is where scientific work happens!",
+          "story_context": "Wearing white coats and safety goggles, the fifth-graders stepped excitedly into the chemistry laboratory.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "Where do students use microscopes and test tubes?",
+              "options": [
+                "laboratory",
+                "cafeteria",
+                "playground",
+                "auditorium"
+              ],
+              "correct_answer": "laboratory",
+              "explanation": "Microscopes and test tubes are found in a laboratory."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 1",
+            "English for Everyone English Vocabulary Builder: Unit 35"
+          ]
+        },
+        {
+          "word": "focus",
+          "cefr_level": "A2",
+          "part_of_speech": "verb / noun",
+          "phonetic": "/\u02c8f\u0259\u028a.k\u0259s/",
+          "kid_friendly_definition": "To give all your attention and mental energy to one specific thing without getting distracted.",
+          "visual_cue_icon": "icon_bullseye_target_laser",
+          "collocations": [
+            "focus on your work",
+            "lose focus",
+            "stay focused",
+            "sharp focus"
+          ],
+          "word_family": {
+            "verb": "focus",
+            "noun": "focus",
+            "adjective": "focused"
+          },
+          "memory_anchor_technique": "Think of a camera lens turning until the blurry picture becomes crystal clear!",
+          "story_context": "During the Dharana Arena challenge on Medh\u0101, Kabir practiced breathing slowly to keep his focus sharp.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Which preposition always pairs with focus? 'You must focus _______ the task.'",
+              "options": [
+                "on",
+                "into",
+                "under",
+                "with"
+              ],
+              "correct_answer": "on",
+              "explanation": "We always say 'focus on' something."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Mental Actions'",
+            "Medh\u0101 Cognitive Focus Framework (Dharana Arena & Focus Flash)"
+          ]
+        },
+        {
+          "word": "calculate",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/\u02c8k\u00e6l.kj\u0259.le\u026at/",
+          "kid_friendly_definition": "To find an answer using mathematics, numbers, or logic.",
+          "visual_cue_icon": "icon_calculator_plus_minus",
+          "collocations": [
+            "calculate the sum",
+            "calculate the distance",
+            "calculate quickly"
+          ],
+          "word_family": {
+            "verb": "calculate",
+            "noun": "calculation / calculator",
+            "adjective": "calculated"
+          },
+          "memory_anchor_technique": "You use a CALCULATOR to CALCULATE sums!",
+          "story_context": "The math teacher showed students how to calculate the perimeter of the playground by adding all four sides.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "If you multiply 12 by 5 to find 60, what did you just do?",
+              "options": [
+                "calculated it",
+                "celebrated it",
+                "climbed it",
+                "chased it"
+              ],
+              "correct_answer": "calculated it",
+              "explanation": "Finding an answer using numbers is calculating."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Mathematics & School'",
+            "English for Everyone English Vocabulary Builder: Unit 34 (Maths & Numbers)"
+          ]
+        },
+        {
+          "word": "measure",
+          "cefr_level": "A2",
+          "part_of_speech": "verb / noun",
+          "phonetic": "/\u02c8me\u0292.\u0259r/",
+          "kid_friendly_definition": "To find the exact size, length, amount, or weight of something using a ruler or scale.",
+          "visual_cue_icon": "icon_measuring_tape_ruler",
+          "collocations": [
+            "measure the length",
+            "measure carefully",
+            "tape measure"
+          ],
+          "word_family": {
+            "verb": "measure",
+            "noun": "measurement",
+            "adjective": "measurable"
+          },
+          "memory_anchor_technique": "Use a wooden ruler to measure the paper before cutting!",
+          "story_context": "In the Motorcycle One Workshop, Vikram had to measure the diameter of the wheel axle before tightening the bolt.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "What tool do you use to measure length?",
+              "options": [
+                "ruler",
+                "paintbrush",
+                "pillow",
+                "spoon"
+              ],
+              "correct_answer": "ruler",
+              "explanation": "A ruler measures length in centimetres and inches."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 34",
+            "CEFR English Wordlist A2: Section 'Measurement'"
+          ]
+        },
+        {
+          "word": "assemble",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/\u0259\u02c8sem.b\u0259l/",
+          "kid_friendly_definition": "To bring separate parts together and connect them to build a complete machine or object.",
+          "visual_cue_icon": "icon_gears_fitting_together",
+          "collocations": [
+            "assemble the parts",
+            "assemble a puzzle",
+            "assemble a bike"
+          ],
+          "word_family": {
+            "verb": "assemble",
+            "noun": "assembly / assembler"
+          },
+          "memory_anchor_technique": "In school morning 'assembly', all students come together in one place!",
+          "story_context": "Step by step, the young engineer assembled all 18 parts of the motorcycle frame until the vehicle was ready to roll.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "Follow the manual to _______ the robot from its plastic parts.",
+              "options": [
+                "assemble",
+                "accident",
+                "announce",
+                "admire"
+              ],
+              "correct_answer": "assemble",
+              "explanation": "To put parts together to build something is to assemble it."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Actions & Making'",
+            "Medh\u0101 STEM Framework: Motorcycle One Workshop"
+          ]
+        },
+        {
+          "word": "solve",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/s\u0252lv/",
+          "kid_friendly_definition": "To find the correct answer to a difficult problem, riddle, or mystery.",
+          "visual_cue_icon": "icon_puzzle_piece_clicking_lightbulb",
+          "collocations": [
+            "solve a problem",
+            "solve a puzzle",
+            "solve a mystery",
+            "solve an equation"
+          ],
+          "word_family": {
+            "verb": "solve",
+            "noun": "solution",
+            "adjective": "solvable"
+          },
+          "memory_anchor_technique": "When you SOLVE the problem, you find the SOLUTION!",
+          "story_context": "By working together as a team, Maya and Leo solved the 3D block puzzle in less than two minutes.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Connect: 'solve a _______'",
+              "options": [
+                "problem",
+                "sandwich",
+                "blanket",
+                "jacket"
+              ],
+              "correct_answer": "problem",
+              "explanation": "We say 'solve a problem' or 'solve a puzzle'."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 1",
+            "CEFR English Wordlist A2: Section 'Thinking & Logic'"
+          ]
+        },
+        {
+          "word": "memory",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8mem.\u0259r.i/",
+          "kid_friendly_definition": "Your brain's superpower to store, hold onto, and remember information, faces, and events.",
+          "visual_cue_icon": "icon_brain_glowing_nodes",
+          "collocations": [
+            "good memory",
+            "short-term memory",
+            "memory match",
+            "refresh your memory"
+          ],
+          "word_family": {
+            "noun": "memory",
+            "verb": "memorize",
+            "adjective": "memorable"
+          },
+          "memory_anchor_technique": "MEM-ory is your brain's golden filing cabinet!",
+          "story_context": "Playing the Neuroflash Memory game every morning helps children remember spelling words effortlessly.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "The ability to recall what you learned yesterday comes from your _______.",
+              "options": [
+                "memory",
+                "muscles",
+                "mirror",
+                "motorcycle"
+              ],
+              "correct_answer": "memory",
+              "explanation": "Memory is the cognitive ability to store and recall information."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'The Mind'",
+            "Medh\u0101 Cognitive Focus Framework (Neuroflash Memory & Medh\u0101 Sm\u1e5bti)"
+          ]
+        },
+        {
+          "word": "create",
+          "cefr_level": "A1",
+          "part_of_speech": "verb",
+          "phonetic": "/kri\u02c8e\u026at/",
+          "kid_friendly_definition": "To make something new that did not exist before using your imagination and hands.",
+          "visual_cue_icon": "icon_paintbrush_sparkles_origami",
+          "collocations": [
+            "create art",
+            "create a story",
+            "create something new"
+          ],
+          "word_family": {
+            "verb": "create",
+            "noun": "creation / creator / creativity",
+            "adjective": "creative"
+          },
+          "memory_anchor_technique": "C-R-E-A-T-E: You are the CREATOR of your own drawings and inventions!",
+          "story_context": "Using colorful clay and small gears, the children created an imaginary spacecraft for their science exhibition.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "An inventor uses imagination to _______ helpful new tools.",
+              "options": [
+                "create",
+                "crush",
+                "cry",
+                "crawl"
+              ],
+              "correct_answer": "create",
+              "explanation": "Inventors create new things."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 1",
+            "CEFR English Wordlist A1: Section 'Action Verbs'"
+          ]
+        },
+        {
+          "word": "rotate",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/r\u0259\u028a\u02c8te\u026at/",
+          "kid_friendly_definition": "To turn around in a circle around a central point.",
+          "visual_cue_icon": "icon_spinning_arrows_around_cube",
+          "collocations": [
+            "rotate 90 degrees",
+            "rotate clockwise",
+            "rotate smoothly"
+          ],
+          "word_family": {
+            "verb": "rotate",
+            "noun": "rotation",
+            "adjective": "rotational / rotary"
+          },
+          "memory_anchor_technique": "The planet Earth rotates every 24 hours to give us day and night!",
+          "story_context": "In the Mental Rotation Game, players must mentally rotate a 3D block to see if it matches the target shape.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "When a wheel turns around its axle, what does it do?",
+              "options": [
+                "rotates",
+                "reserves",
+                "removes",
+                "refuses"
+              ],
+              "correct_answer": "rotates",
+              "explanation": "To turn around a centre is to rotate."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Movement and Shapes'",
+            "Medh\u0101 Cognitive Focus Framework (Mental Rotation Game)"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CL04_TOWN_TRANSPORT",
+      "cluster_name": "Town, Community & Transport",
+      "cefr_level": "A1-A2",
+      "description": "Places in the neighbourhood, public travel, directions, and vehicle mechanics.",
+      "words": [
+        {
+          "word": "passenger",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8p\u00e6s.\u0259n.d\u0292\u0259r/",
+          "kid_friendly_definition": "A person who is riding in a car, bus, train, or plane, but is not driving it.",
+          "visual_cue_icon": "icon_person_sitting_bus_window",
+          "collocations": [
+            "train passenger",
+            "bus passenger",
+            "passenger seat"
+          ],
+          "word_family": {
+            "noun": "passenger"
+          },
+          "memory_anchor_technique": "A passenger PASSES by the scenery while relaxing in the seat!",
+          "story_context": "All passengers held onto the handrails tightly as the electric bus turned smoothly onto the main avenue.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "Someone who rides in a taxi without driving is a _______.",
+              "options": [
+                "passenger",
+                "pilot",
+                "police officer",
+                "pedestrian"
+              ],
+              "correct_answer": "passenger",
+              "explanation": "A rider in a vehicle who is not driving is a passenger."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 21 (Transportation & Travel)",
+            "CEFR English Wordlist A2: Section 'Travel'"
+          ]
+        },
+        {
+          "word": "platform",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8pl\u00e6t.f\u0254\u02d0m/",
+          "kid_friendly_definition": "The raised flat ground at a railway station where people wait to get on or off a train.",
+          "visual_cue_icon": "icon_train_station_platform_clock",
+          "collocations": [
+            "train platform",
+            "platform number",
+            "wait on the platform",
+            "arrive at platform 3"
+          ],
+          "word_family": {
+            "noun": "platform"
+          },
+          "memory_anchor_technique": "A flat 'form' (surface) where you wait for the train!",
+          "story_context": "The loud station speaker announced that the express train would arrive at platform number two.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Where do you stand to wait for your train?",
+              "options": [
+                "platform",
+                "runway",
+                "pavement",
+                "balcony"
+              ],
+              "correct_answer": "platform",
+              "explanation": "You wait on a railway platform."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 22 (Trains and Stations)",
+            "CEFR English Wordlist A2: Section 'Transport'"
+          ]
+        },
+        {
+          "word": "bicycle",
+          "cefr_level": "A1",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8ba\u026a.s\u026a.k\u0259l/",
+          "kid_friendly_definition": "A two-wheeled vehicle that you ride by pushing foot pedals with your feet.",
+          "visual_cue_icon": "icon_bicycle_pedals_wheels",
+          "collocations": [
+            "ride a bicycle",
+            "bicycle helmet",
+            "bicycle bell",
+            "bicycle lane"
+          ],
+          "word_family": {
+            "noun": "bicycle / cyclist",
+            "verb": "cycle"
+          },
+          "memory_anchor_technique": "'Bi-' means TWO! A bicycle has two cycle wheels.",
+          "story_context": "Arjun wore his shiny blue helmet and rang his bell as he pedaled his bicycle around the park.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "Which vehicle uses pedals and two wheels?",
+              "options": [
+                "bicycle",
+                "airplane",
+                "submarine",
+                "helicopter"
+              ],
+              "correct_answer": "bicycle",
+              "explanation": "A bicycle is powered by pedaling two wheels."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 21",
+            "CEFR English Wordlist A1: Section 'Vehicles'"
+          ]
+        },
+        {
+          "word": "direction",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/da\u026a\u02c8rek.\u0283\u0259n/",
+          "kid_friendly_definition": "The path along which someone or something moves, like North, South, left, or right.",
+          "visual_cue_icon": "icon_signpost_pointing_left_right",
+          "collocations": [
+            "ask for directions",
+            "follow directions",
+            "opposite direction",
+            "right direction"
+          ],
+          "word_family": {
+            "noun": "direction",
+            "verb": "direct",
+            "adjective": "direct",
+            "adverb": "directly"
+          },
+          "memory_anchor_technique": "When you are lost, a friendly police officer can direct your footsteps!",
+          "story_context": "The tourist asked for directions to the national museum, and the shopkeeper pointed straight ahead.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "If you don't know the way to the library, you should ask for _______.",
+              "options": [
+                "directions",
+                "desserts",
+                "dictionaries",
+                "decorations"
+              ],
+              "correct_answer": "directions",
+              "explanation": "We 'ask for directions' when we need travel guidance."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 24 (Asking for Directions)",
+            "CEFR English Wordlist A2: Section 'Places & Travel'"
+          ]
+        },
+        {
+          "word": "mechanic",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/m\u0259\u02c8k\u00e6n.\u026ak/",
+          "kid_friendly_definition": "A skilled person whose job is repairing and maintaining machines, engines, and vehicles.",
+          "visual_cue_icon": "icon_mechanic_holding_wrench",
+          "collocations": [
+            "car mechanic",
+            "skilled mechanic",
+            "take the bike to the mechanic"
+          ],
+          "word_family": {
+            "noun": "mechanic / mechanism",
+            "adjective": "mechanical",
+            "adverb": "mechanically"
+          },
+          "memory_anchor_technique": "A mechanic fixes mechanical parts with a wrench!",
+          "story_context": "In the Motorcycle One Workshop, the chief mechanic inspected the drive chain to make sure it was well lubricated.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "Who fixes an engine when a car breaks down?",
+              "options": [
+                "mechanic",
+                "musician",
+                "magician",
+                "manager"
+              ],
+              "correct_answer": "mechanic",
+              "explanation": "A mechanic inspects and repairs vehicle engines."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 30 (Jobs and Professions)",
+            "CEFR English Wordlist A2: Section 'Work and Jobs'",
+            "Medh\u0101 STEM Framework: Motorcycle One Workshop"
+          ]
+        },
+        {
+          "word": "traffic",
+          "cefr_level": "A1",
+          "part_of_speech": "noun (uncountable)",
+          "phonetic": "/\u02c8tr\u00e6f.\u026ak/",
+          "kid_friendly_definition": "All the cars, buses, and trucks moving along a road.",
+          "visual_cue_icon": "icon_traffic_lights_cars_in_line",
+          "collocations": [
+            "heavy traffic",
+            "traffic light",
+            "traffic jam",
+            "stuck in traffic"
+          ],
+          "word_family": {
+            "noun": "traffic"
+          },
+          "memory_anchor_technique": "Grammar Trap Alert: Traffic is uncountable! Never say 'many traffics'. Say 'heavy traffic'.",
+          "story_context": "The yellow school bus was slowed down because of heavy morning traffic on the city bridge.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "When there are too many cars stopped on a road, it is a traffic _______.",
+              "options": [
+                "jam",
+                "jelly",
+                "juice",
+                "jacket"
+              ],
+              "correct_answer": "jam",
+              "explanation": "A 'traffic jam' occurs when vehicles are stopped in a line."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 21",
+            "CEFR English Wordlist A1: Section 'City and Travel'"
+          ]
+        },
+        {
+          "word": "pedestrian",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/p\u0259\u02c8des.tri.\u0259n/",
+          "kid_friendly_definition": "A person who is walking along a street rather than travelling in a vehicle.",
+          "visual_cue_icon": "icon_person_walking_zebra_crossing",
+          "collocations": [
+            "pedestrian crossing",
+            "pedestrian zone",
+            "safe for pedestrians"
+          ],
+          "word_family": {
+            "noun": "pedestrian",
+            "adjective": "pedestrian"
+          },
+          "memory_anchor_technique": "Root 'Ped' means FOOT! A pedestrian travels on their own two feet.",
+          "story_context": "All drivers must stop and wait patiently when a pedestrian is walking across the zebra crossing.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "A person walking across the street on foot is called a _______.",
+              "options": [
+                "pedestrian",
+                "passenger",
+                "pilot",
+                "postman"
+              ],
+              "correct_answer": "pedestrian",
+              "explanation": "Pedestrians are walkers on the street."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 23 (Streets and Towns)",
+            "CEFR English Wordlist A2: Section 'Town and Travel'"
+          ]
+        },
+        {
+          "word": "library",
+          "cefr_level": "A1",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8la\u026a.br\u0259r.i/",
+          "kid_friendly_definition": "A quiet building or room where books, magazines, and computers are kept for people to read and borrow.",
+          "visual_cue_icon": "icon_bookshelves_quiet_owl",
+          "collocations": [
+            "school library",
+            "public library",
+            "borrow from the library",
+            "library card"
+          ],
+          "word_family": {
+            "noun": "library / librarian"
+          },
+          "memory_anchor_technique": "You open the door to a library and enter a universe of stories!",
+          "story_context": "Every Wednesday afternoon, Diya visits the school library to borrow books about solar systems and galaxies.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "Where do you keep quiet and borrow storybooks?",
+              "options": [
+                "library",
+                "stadium",
+                "supermarket",
+                "swimming pool"
+              ],
+              "correct_answer": "library",
+              "explanation": "A library is a quiet place where books are stored and borrowed."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 25 (Town Buildings)",
+            "CEFR English Wordlist A1: Section 'Places in Town'"
+          ]
+        },
+        {
+          "word": "hospital",
+          "cefr_level": "A1",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8h\u0252s.p\u026a.t\u0259l/",
+          "kid_friendly_definition": "A large medical building where sick or injured people are treated by doctors and caring nurses.",
+          "visual_cue_icon": "icon_hospital_red_cross_building",
+          "collocations": [
+            "go to the hospital",
+            "children's hospital",
+            "hospital doctor"
+          ],
+          "word_family": {
+            "noun": "hospital / hospitality",
+            "verb": "hospitalize"
+          },
+          "memory_anchor_technique": "Hospitals give 'hospitality' and medical care to help people heal!",
+          "story_context": "When grandfather twisted his ankle during a walk, father drove him to the clinic hospital for an X-ray.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "Nurses and doctors work together in the _______.",
+              "options": [
+                "hospital",
+                "hotel",
+                "harbor",
+                "hangar"
+              ],
+              "correct_answer": "hospital",
+              "explanation": "Hospitals are where doctors and nurses care for patients."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A1: Section 'Town and Buildings'",
+            "English for Everyone English Vocabulary Builder: Unit 25"
+          ]
+        },
+        {
+          "word": "journey",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8d\u0292\u025c\u02d0.ni/",
+          "kid_friendly_definition": "An act of travelling from one place to another, especially over a long distance.",
+          "visual_cue_icon": "icon_winding_road_mountains_sunrise",
+          "collocations": [
+            "long journey",
+            "safe journey",
+            "train journey",
+            "embark on a journey"
+          ],
+          "word_family": {
+            "noun": "journey",
+            "verb": "journey"
+          },
+          "memory_anchor_technique": "A 'journey' is like writing a chapter in your personal travel journal!",
+          "story_context": "The scenic train journey through the misty Nilgiri hills took four hours and crossed sixteen bridges.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "We waved goodbye and wished our cousins a '_______ journey'.",
+              "options": [
+                "safe",
+                "silly",
+                "spicy",
+                "sour"
+              ],
+              "correct_answer": "safe",
+              "explanation": "'Safe journey' is the traditional friendly wishing phrase."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 5",
+            "CEFR English Wordlist A2: Section 'Travel'"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CL05_FEELINGS_CHARACTER",
+      "cluster_name": "Feelings, Empathy & Character Traits",
+      "cefr_level": "A1-A2",
+      "description": "Vocabulary for identifying emotions, building empathy, self-awareness, and cooperative social life.",
+      "words": [
+        {
+          "word": "empathy",
+          "cefr_level": "A2",
+          "part_of_speech": "noun (uncountable)",
+          "phonetic": "/\u02c8em.p\u0259.\u03b8i/",
+          "kid_friendly_definition": "The kind ability to understand and feel what another person is experiencing from inside their shoes.",
+          "visual_cue_icon": "icon_two_hearts_connecting_glow",
+          "collocations": [
+            "show empathy",
+            "feel empathy",
+            "develop empathy",
+            "act with empathy"
+          ],
+          "word_family": {
+            "noun": "empathy",
+            "adjective": "empathetic / empathic",
+            "verb": "empathize"
+          },
+          "memory_anchor_technique": "Think of 'EM-pathy' as 'Entering My friend's Path' to understand how they feel!",
+          "story_context": "In the Empathy Quest game, when Meera saw her classmate dropped his lunchbox, she showed empathy by offering to share her sandwiches.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "Understanding someone else's feelings by imagining yourself in their position is called _______.",
+              "options": [
+                "empathy",
+                "energy",
+                "envelope",
+                "engine"
+              ],
+              "correct_answer": "empathy",
+              "explanation": "Empathy is the ability to share and understand another person's feelings."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Feelings & Social Skills'",
+            "Medh\u0101 Social-Emotional Framework: Empathy Quest & SocComm Enhanced"
+          ]
+        },
+        {
+          "word": "patient",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective / noun",
+          "phonetic": "/\u02c8pe\u026a.\u0283\u0259nt/",
+          "kid_friendly_definition": "Able to wait calmly without getting angry, upset, or in a rush.",
+          "visual_cue_icon": "icon_calm_smiling_hourglass",
+          "collocations": [
+            "be patient",
+            "patient teacher",
+            "wait patiently"
+          ],
+          "word_family": {
+            "adjective": "patient",
+            "noun": "patience",
+            "adverb": "patiently",
+            "opposite": "impatient"
+          },
+          "memory_anchor_technique": "A patient gardener waits for the seed to sprout into a flower!",
+          "story_context": "Grandmother was very patient as she showed young Dev how to thread the needle three times.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "When standing in a long line, it is important to be _______.",
+              "options": [
+                "patient",
+                "punctured",
+                "poisonous",
+                "panicky"
+              ],
+              "correct_answer": "patient",
+              "explanation": "Being patient means staying calm while waiting."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 19 (Personalities and Feelings)",
+            "CEFR English Wordlist A2: Section 'Character Traits'"
+          ]
+        },
+        {
+          "word": "confident",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8k\u0252n.f\u026a.d\u0259nt/",
+          "kid_friendly_definition": "Believing in yourself and your abilities, feeling sure that you can succeed.",
+          "visual_cue_icon": "icon_superhero_standing_tall_sun",
+          "collocations": [
+            "feel confident",
+            "confident smile",
+            "grow confident",
+            "self-confident"
+          ],
+          "word_family": {
+            "adjective": "confident",
+            "noun": "confidence",
+            "adverb": "confidently"
+          },
+          "memory_anchor_technique": "Stand tall, breathe deep, and feel CONFIDENT in your practice!",
+          "story_context": "After practicing his poem every evening, Rohit felt confident when he walked onto the stage to speak.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "She gave a _______ presentation because she prepared thoroughly.",
+              "options": [
+                "confident",
+                "clumsy",
+                "cowardly",
+                "careless"
+              ],
+              "correct_answer": "confident",
+              "explanation": "Preparing thoroughly makes a speaker feel confident."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 19",
+            "CEFR English Wordlist A2: Section 'Feelings'"
+          ]
+        },
+        {
+          "word": "nervous",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8n\u025c\u02d0.v\u0259s/",
+          "kid_friendly_definition": "Worried, slightly scared, or feeling butterflies in your tummy before something big happens.",
+          "visual_cue_icon": "icon_gentle_butterflies_flutter",
+          "collocations": [
+            "feel nervous",
+            "nervous energy",
+            "get nervous before an exam"
+          ],
+          "word_family": {
+            "adjective": "nervous",
+            "noun": "nerve / nervousness",
+            "adverb": "nervously"
+          },
+          "memory_anchor_technique": "Butterflies fluttering in your tummy mean you're feeling nervous, and that's okay!",
+          "story_context": "Ananya felt slightly nervous before her first swimming race, but as soon as she jumped into the water, her courage took over.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "It is completely normal to feel _______ before performing on stage.",
+              "options": [
+                "nervous",
+                "narrow",
+                "noisy",
+                "numb"
+              ],
+              "correct_answer": "nervous",
+              "explanation": "People often feel nervous before a big performance."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 18 (Emotions)",
+            "CEFR English Wordlist A2: Section 'Feelings'"
+          ]
+        },
+        {
+          "word": "generous",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8d\u0292en.\u0259r.\u0259s/",
+          "kid_friendly_definition": "Willing to happily give more help, time, or things to others than is expected.",
+          "visual_cue_icon": "icon_hands_sharing_gift_box",
+          "collocations": [
+            "generous gift",
+            "generous person",
+            "generous heart"
+          ],
+          "word_family": {
+            "adjective": "generous",
+            "noun": "generosity",
+            "adverb": "generously"
+          },
+          "memory_anchor_technique": "G-E-N-E-R-O-U-S: Giving Ever-New Energy Regularly Out to Us!",
+          "story_context": "The generous shopkeeper gave extra fresh apples to the children's picnic basket for free.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "A person who loves sharing and giving to those in need is described as _______.",
+              "options": [
+                "generous",
+                "greedy",
+                "grumpy",
+                "gloomy"
+              ],
+              "correct_answer": "generous",
+              "explanation": "Generous means willing to give and share freely."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 19",
+            "CEFR English Wordlist A2: Section 'Personality'"
+          ]
+        },
+        {
+          "word": "honest",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8\u0252n.\u026ast/",
+          "kid_friendly_definition": "Telling the truth and never stealing, cheating, or hiding facts from others.",
+          "visual_cue_icon": "icon_truthful_mirror_light",
+          "collocations": [
+            "honest answer",
+            "honest person",
+            "to be honest"
+          ],
+          "word_family": {
+            "adjective": "honest",
+            "noun": "honesty",
+            "adverb": "honestly",
+            "opposite": "dishonest"
+          },
+          "memory_anchor_technique": "Phonetic Alert: The 'H' is SILENT! Say 'ON-ist'. That's why we say 'AN honest person'!",
+          "story_context": "When Kavi accidentally knocked over the clay vase, he gave an honest explanation to his mother immediately.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Pick the correct article: 'He is _______ honest boy.'",
+              "options": [
+                "an",
+                "a",
+                "the only",
+                "some"
+              ],
+              "correct_answer": "an",
+              "explanation": "Because 'honest' begins with a vowel sound (/\u0252/), it takes the article 'an'."
+            }
+          ],
+          "source_references": [
+            "Wren & Martin: Book I, Chapter 14 (Silent H Rules)",
+            "CEFR English Wordlist A2: Section 'Character Traits'"
+          ]
+        },
+        {
+          "word": "curious",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8kj\u028a\u0259.ri.\u0259s/",
+          "kid_friendly_definition": "Eager to learn, explore, and find out about things around you.",
+          "visual_cue_icon": "icon_magnifying_glass_spark_star",
+          "collocations": [
+            "curious mind",
+            "curious about nature",
+            "stay curious"
+          ],
+          "word_family": {
+            "adjective": "curious",
+            "noun": "curiosity",
+            "adverb": "curiously"
+          },
+          "memory_anchor_technique": "Curiosity is the engine of all scientific inventions in the universe!",
+          "story_context": "The curious little girl asked her father how caterpillars transform inside their chrysalis into butterflies.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "Albert had a _______ mind and loved taking old clocks apart to see how they worked.",
+              "options": [
+                "curious",
+                "careless",
+                "cruel",
+                "cluttered"
+              ],
+              "correct_answer": "curious",
+              "explanation": "A curious mind always seeks to discover how things work."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 4",
+            "CEFR English Wordlist A2: Section 'Describing People'"
+          ]
+        },
+        {
+          "word": "calm",
+          "cefr_level": "A1",
+          "part_of_speech": "adjective / verb / noun",
+          "phonetic": "/k\u0251\u02d0m/",
+          "kid_friendly_definition": "Peaceful, quiet, and not worried, angry, or excited.",
+          "visual_cue_icon": "icon_still_blue_lake_lotus",
+          "collocations": [
+            "stay calm",
+            "calm waters",
+            "calm voice",
+            "remain calm"
+          ],
+          "word_family": {
+            "adjective": "calm",
+            "verb": "calm (calm down)",
+            "adverb": "calmly",
+            "noun": "calmness"
+          },
+          "memory_anchor_technique": "Phonetic Alert: The 'L' is silent! Say 'KAHM', like a quiet lake at dawn.",
+          "story_context": "Taking three slow, deep breaths helped the student stay calm during the timed arithmetic challenge.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "In an emergency, fire safety instructions say to: 'Stay _______.'",
+              "options": [
+                "calm",
+                "cold",
+                "clumsy",
+                "crusty"
+              ],
+              "correct_answer": "calm",
+              "explanation": "'Stay calm' means to keep your composure and avoid panicking."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 2",
+            "CEFR English Wordlist A1: Section 'Feelings'"
+          ]
+        },
+        {
+          "word": "cooperate",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/k\u0259\u028a\u02c8\u0252p.\u0259r.e\u026at/",
+          "kid_friendly_definition": "To work together with someone else to achieve a shared goal.",
+          "visual_cue_icon": "icon_two_hands_high_five_team",
+          "collocations": [
+            "cooperate with teammates",
+            "cooperate fully",
+            "learn to cooperate"
+          ],
+          "word_family": {
+            "verb": "cooperate",
+            "noun": "cooperation",
+            "adjective": "cooperative"
+          },
+          "memory_anchor_technique": "'Co-' means TOGETHER, 'Operate' means WORK. Working together = Cooperate!",
+          "story_context": "The four classmates cooperated to build a sturdy bridge made of wooden craft sticks.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "When two players pass the ball smoothly to score a goal, they _______.",
+              "options": [
+                "cooperate",
+                "compete",
+                "complain",
+                "collide"
+              ],
+              "correct_answer": "cooperate",
+              "explanation": "To cooperate means to work together as a team."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Social Actions'",
+            "Medh\u0101 Social-Emotional Framework: SocComm Enhanced"
+          ]
+        },
+        {
+          "word": "proud",
+          "cefr_level": "A1",
+          "part_of_speech": "adjective",
+          "phonetic": "/pra\u028ad/",
+          "kid_friendly_definition": "Feeling very pleased and satisfied about something good you or someone you care about has done.",
+          "visual_cue_icon": "icon_smiling_parent_hugging_child_trophy",
+          "collocations": [
+            "proud of you",
+            "proud moment",
+            "feel proud"
+          ],
+          "word_family": {
+            "adjective": "proud",
+            "noun": "pride",
+            "adverb": "proudly"
+          },
+          "memory_anchor_technique": "Remember the preposition: You are always proud OF someone, never proud to them!",
+          "story_context": "Her parents were so proud of Sita when she received the school sportsmanship medal.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Which preposition completes the phrase? 'I am very proud _______ my little brother.'",
+              "options": [
+                "of",
+                "with",
+                "from",
+                "at"
+              ],
+              "correct_answer": "of",
+              "explanation": "We say 'proud of' someone."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 18",
+            "CEFR English Wordlist A1: Section 'Feelings'"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CL06_ANIMALS_HABITAT",
+      "cluster_name": "Animals, Wildlife & Habitats",
+      "cefr_level": "A1-A2",
+      "description": "Creatures, wild environments, animal adaptations, and environmental protection.",
+      "words": [
+        {
+          "word": "habitat",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8h\u00e6b.\u026a.t\u00e6t/",
+          "kid_friendly_definition": "The natural home or environment where an animal, bird, or plant lives and thrives.",
+          "visual_cue_icon": "icon_lush_forest_river_home",
+          "collocations": [
+            "natural habitat",
+            "destroy habitats",
+            "wildlife habitat",
+            "protect habitats"
+          ],
+          "word_family": {
+            "noun": "habitat / inhabitant",
+            "verb": "inhabit",
+            "adjective": "habitable"
+          },
+          "memory_anchor_technique": "Think of HABITAT as where animals have the HABIT of living safely!",
+          "story_context": "The dense mangrove forest is the natural habitat of the majestic Royal Bengal tiger and many colorful kingfishers.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Connect: 'protect the wild animal's natural _______'",
+              "options": [
+                "habitat",
+                "helmet",
+                "highway",
+                "hallway"
+              ],
+              "correct_answer": "habitat",
+              "explanation": "'Natural habitat' is the area where wild creatures naturally live."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 27 (Animals and Habitats)",
+            "CEFR English Wordlist A2: Section 'Animals & Nature'"
+          ]
+        },
+        {
+          "word": "creature",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8kri\u02d0.t\u0283\u0259r/",
+          "kid_friendly_definition": "Any living animal, bird, fish, or insect (anything created that breathes).",
+          "visual_cue_icon": "icon_dolphin_and_sea_turtle",
+          "collocations": [
+            "wild creature",
+            "sea creature",
+            "tiny creature",
+            "living creature"
+          ],
+          "word_family": {
+            "noun": "creature",
+            "verb": "create",
+            "noun_creator": "creator"
+          },
+          "memory_anchor_technique": "Every living creature is CREATED by nature!",
+          "story_context": "Deep beneath the ocean waves, gentle creatures like sea turtles glide quietly through coral reefs.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "Whales, dolphins, and octopuses are wondrous sea _______.",
+              "options": [
+                "creatures",
+                "cabinets",
+                "crutches",
+                "carpets"
+              ],
+              "correct_answer": "creatures",
+              "explanation": "Animals that live in water are called sea creatures."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 7",
+            "CEFR English Wordlist A2: Section 'Animals'"
+          ]
+        },
+        {
+          "word": "predator",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8pred.\u0259.t\u0259r/",
+          "kid_friendly_definition": "An animal that hunts and eats other animals to survive.",
+          "visual_cue_icon": "icon_eagle_soaring_sharp_eyes",
+          "collocations": [
+            "apex predator",
+            "hunt like a predator",
+            "natural predator"
+          ],
+          "word_family": {
+            "noun": "predator / prey",
+            "adjective": "predatory"
+          },
+          "memory_anchor_technique": "Predator hunts the PREY! (P-redator chases P-rey).",
+          "story_context": "With its sharp eyesight and silent wings, the barn owl is a skilled nighttime predator.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "An animal that hunts other animals for food is called a _______.",
+              "options": [
+                "predator",
+                "passenger",
+                "pedestrian",
+                "pharmacist"
+              ],
+              "correct_answer": "predator",
+              "explanation": "A predator is a hunting animal."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 27",
+            "CEFR English Wordlist A2: Section 'Wildlife'"
+          ]
+        },
+        {
+          "word": "camouflage",
+          "cefr_level": "A2",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/\u02c8k\u00e6m.\u0259.fl\u0251\u02d0\u0292/",
+          "kid_friendly_definition": "Colors or patterns that help an animal blend into its surroundings to hide from danger.",
+          "visual_cue_icon": "icon_chameleon_blending_into_green_leaf",
+          "collocations": [
+            "natural camouflage",
+            "use camouflage",
+            "blend in with camouflage"
+          ],
+          "word_family": {
+            "noun": "camouflage",
+            "verb": "camouflage"
+          },
+          "memory_anchor_technique": "Think of a chameleon wearing an invisible cloak of green leaves!",
+          "story_context": "The walking stick insect uses incredible camouflage, looking exactly like a dry twig on a tree branch.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "What does a chameleon use to hide against a green tree?",
+              "options": [
+                "camouflage",
+                "calculator",
+                "compass",
+                "curtain"
+              ],
+              "correct_answer": "camouflage",
+              "explanation": "Camouflage allows animals to blend into their environment."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 27",
+            "CEFR English Wordlist A2: Section 'Animal Adaptations'"
+          ]
+        },
+        {
+          "word": "mammal",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8m\u00e6m.\u0259l/",
+          "kid_friendly_definition": "An animal that feeds its babies with mother's milk, has warm blood, and usually has fur or hair.",
+          "visual_cue_icon": "icon_mother_bear_with_cub",
+          "collocations": [
+            "marine mammal",
+            "warm-blooded mammal",
+            "land mammal"
+          ],
+          "word_family": {
+            "noun": "mammal",
+            "adjective": "mammalian"
+          },
+          "memory_anchor_technique": "M-A-M-M-A-L: Starts with 'M' just like Mother's Milk!",
+          "story_context": "Blue whales, elephants, dogs, and even human beings are all warm-blooded mammals.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "Which of these animals is a mammal?",
+              "options": [
+                "dolphin",
+                "lizard",
+                "goldfish",
+                "butterfly"
+              ],
+              "correct_answer": "dolphin",
+              "explanation": "Dolphins are warm-blooded mammals that breathe air and nurse their young."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 27",
+            "CEFR English Wordlist A2: Section 'Biology & Animals'"
+          ]
+        },
+        {
+          "word": "domestic",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective",
+          "phonetic": "/d\u0259\u02c8mes.t\u026ak/",
+          "kid_friendly_definition": "Tame and kept by humans as pets or on farms, not living wild.",
+          "visual_cue_icon": "icon_friendly_dog_wagging_tail",
+          "collocations": [
+            "domestic animals",
+            "domestic pet",
+            "domestic chores"
+          ],
+          "word_family": {
+            "adjective": "domestic",
+            "verb": "domesticate",
+            "noun": "domestication"
+          },
+          "memory_anchor_technique": "Root 'Domus' means HOUSE in Latin! Domestic animals live near houses.",
+          "story_context": "Cows, sheep, and dogs are domestic animals that have lived alongside families for thousands of years.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Animals kept safely on farms or in homes are called _______ animals.",
+              "options": [
+                "domestic",
+                "dangerous",
+                "dramatic",
+                "distant"
+              ],
+              "correct_answer": "domestic",
+              "explanation": "Domestic animals are tame and live with humans."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 26 (Pets & Farm Animals)",
+            "CEFR English Wordlist A2: Section 'Animals'"
+          ]
+        },
+        {
+          "word": "survive",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/s\u0259\u02c8va\u026av/",
+          "kid_friendly_definition": "To stay alive through difficult conditions, cold weather, or danger.",
+          "visual_cue_icon": "icon_plant_growing_through_rock_sun",
+          "collocations": [
+            "survive the winter",
+            "struggle to survive",
+            "survive in the wild"
+          ],
+          "word_family": {
+            "verb": "survive",
+            "noun": "survival / survivor",
+            "adjective": "survivable"
+          },
+          "memory_anchor_technique": "A survivor never gives up and finds a way to live through the storm!",
+          "story_context": "Polar bears have thick layers of warm fat and dense white fur to help them survive Arctic blizzards.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "Camels can _______ in dry deserts for weeks without drinking water.",
+              "options": [
+                "survive",
+                "surround",
+                "suspect",
+                "swallow"
+              ],
+              "correct_answer": "survive",
+              "explanation": "To survive means to continue living in harsh conditions."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 8",
+            "CEFR English Wordlist A2: Section 'Nature'"
+          ]
+        },
+        {
+          "word": "protect",
+          "cefr_level": "A1",
+          "part_of_speech": "verb",
+          "phonetic": "/pr\u0259\u02c8tekt/",
+          "kid_friendly_definition": "To keep someone or something safe from harm, damage, or illness.",
+          "visual_cue_icon": "icon_shield_umbrella_protecting_nest",
+          "collocations": [
+            "protect wildlife",
+            "protect your skin",
+            "protect the environment"
+          ],
+          "word_family": {
+            "verb": "protect",
+            "noun": "protection / protector",
+            "adjective": "protective"
+          },
+          "memory_anchor_technique": "Think of an umbrella that PROTECTS you from heavy rain drops!",
+          "story_context": "Forest rangers work day and night to protect endangered rhinos from illegal hunters.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "A sturdy bicycle helmet is designed to _______ your head.",
+              "options": [
+                "protect",
+                "punish",
+                "predict",
+                "pretend"
+              ],
+              "correct_answer": "protect",
+              "explanation": "Helmets protect the head from injury."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 2",
+            "CEFR English Wordlist A1: Section 'Action Verbs'"
+          ]
+        },
+        {
+          "word": "extinct",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u026ak\u02c8st\u026a\u014bkt/",
+          "kid_friendly_definition": "No longer existing anywhere on Earth; completely died out.",
+          "visual_cue_icon": "icon_dinosaur_fossil_in_stone",
+          "collocations": [
+            "become extinct",
+            "extinct species",
+            "go extinct",
+            "extinct volcano"
+          ],
+          "word_family": {
+            "adjective": "extinct",
+            "noun": "extinction"
+          },
+          "memory_anchor_technique": "Like a candle flame blown out (extinguished), an extinct species is gone forever.",
+          "story_context": "Dinosaurs and dodo birds are extinct creatures that we can only see in museum models and fossil rocks.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "If there are zero living members of an animal species left on Earth, that animal is _______.",
+              "options": [
+                "extinct",
+                "exhausted",
+                "excited",
+                "enormous"
+              ],
+              "correct_answer": "extinct",
+              "explanation": "Extinct means a species no longer exists."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 27",
+            "CEFR English Wordlist A2: Section 'Wildlife & Science'"
+          ]
+        },
+        {
+          "word": "insect",
+          "cefr_level": "A1",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8\u026an.sekt/",
+          "kid_friendly_definition": "A small creature with six legs, three body sections, and often two pairs of wings.",
+          "visual_cue_icon": "icon_ladybug_spotted_wings",
+          "collocations": [
+            "tiny insect",
+            "insect bite",
+            "flying insect",
+            "beneficial insect"
+          ],
+          "word_family": {
+            "noun": "insect / insecticide"
+          },
+          "memory_anchor_technique": "Count the legs: 1, 2, 3 on the left, 4, 5, 6 on the right = INSECT!",
+          "story_context": "Bees are hard-working insects that pollinate apple blossoms while collecting sweet nectar.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "Which creature has six legs and wings?",
+              "options": [
+                "honeybee",
+                "spider",
+                "earthworm",
+                "frog"
+              ],
+              "correct_answer": "honeybee",
+              "explanation": "A honeybee is a six-legged flying insect. (Spiders have 8 legs)."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 28 (Insects and Bugs)",
+            "CEFR English Wordlist A1: Section 'Nature'"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CL07_WEATHER_NATURE",
+      "cluster_name": "Weather, Seasons & Natural Wonders",
+      "cefr_level": "A1-A2",
+      "description": "Atmospheric conditions, climate patterns, seasonal cycles, and geography.",
+      "words": [
+        {
+          "word": "forecast",
+          "cefr_level": "A2",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/\u02c8f\u0254\u02d0.k\u0251\u02d0st/",
+          "kid_friendly_definition": "A scientific statement predicting what the weather will be like tomorrow or this week.",
+          "visual_cue_icon": "icon_weather_screen_sun_rain_cloud",
+          "collocations": [
+            "weather forecast",
+            "listen to the forecast",
+            "accurate forecast"
+          ],
+          "word_family": {
+            "noun": "forecast",
+            "verb": "forecast (forecasted / forecast)"
+          },
+          "memory_anchor_technique": "'Fore' means BEFORE, 'Cast' means THROW. Throwing knowledge before it arrives!",
+          "story_context": "Before packing for their mountain trek, father checked the regional weather forecast on his smartphone.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Connect: 'check the daily weather _______'",
+              "options": [
+                "forecast",
+                "furniture",
+                "fountain",
+                "factory"
+              ],
+              "correct_answer": "forecast",
+              "explanation": "We check the weather forecast to plan our outdoor activities."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 29 (Weather & Climate)",
+            "CEFR English Wordlist A2: Section 'Weather'"
+          ]
+        },
+        {
+          "word": "temperature",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8tem.pr\u0259.t\u0283\u0259r/",
+          "kid_friendly_definition": "How hot or cold something is, measured in degrees using a thermometer.",
+          "visual_cue_icon": "icon_thermometer_red_mercury",
+          "collocations": [
+            "high temperature",
+            "low temperature",
+            "take your temperature",
+            "room temperature"
+          ],
+          "word_family": {
+            "noun": "temperature",
+            "adjective": "temperate"
+          },
+          "memory_anchor_technique": "When you have a fever, the doctor checks your body temperature with a thermometer!",
+          "story_context": "During the hot summer afternoon in Hyderabad, the temperature climbed all the way to 42 degrees Celsius.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "A thermometer is used to measure _______.",
+              "options": [
+                "temperature",
+                "traffic",
+                "timber",
+                "tradition"
+              ],
+              "correct_answer": "temperature",
+              "explanation": "A thermometer measures temperature in degrees Celsius or Fahrenheit."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 29",
+            "CEFR English Wordlist A2: Section 'Weather and Science'"
+          ]
+        },
+        {
+          "word": "breeze",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/bri\u02d0z/",
+          "kid_friendly_definition": "A light, gentle, and pleasant wind that cools your skin.",
+          "visual_cue_icon": "icon_gentle_wind_blowing_green_leaves",
+          "collocations": [
+            "cool breeze",
+            "gentle breeze",
+            "sea breeze",
+            "morning breeze"
+          ],
+          "word_family": {
+            "noun": "breeze",
+            "adjective": "breezy"
+          },
+          "memory_anchor_technique": "Breeze is peaceful and gentle; a hurricane is fierce and roaring!",
+          "story_context": "Sitting near the ocean shore, they felt a refreshing cool sea breeze blowing across their faces.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "A soft, gentle wind is called a _______.",
+              "options": [
+                "breeze",
+                "blizzard",
+                "boulder",
+                "bridge"
+              ],
+              "correct_answer": "breeze",
+              "explanation": "A breeze is a light, pleasant wind."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 29",
+            "CEFR English Wordlist A2: Section 'Weather'"
+          ]
+        },
+        {
+          "word": "thunder",
+          "cefr_level": "A1",
+          "part_of_speech": "noun (uncountable) / verb",
+          "phonetic": "/\u02c8\u03b8\u028cn.d\u0259r/",
+          "kid_friendly_definition": "The loud booming or crashing noise heard in the sky during a rainstorm.",
+          "visual_cue_icon": "icon_lightning_bolt_dark_cloud_sound",
+          "collocations": [
+            "crash of thunder",
+            "thunder and lightning",
+            "peal of thunder"
+          ],
+          "word_family": {
+            "noun": "thunder",
+            "verb": "thunder",
+            "adjective": "thunderous / thundery"
+          },
+          "memory_anchor_technique": "Lightning flashes silently first; then THUNDER booms with a loud roar!",
+          "story_context": "A sudden flash lit up the bedroom window, followed seconds later by a deep rumble of thunder.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "The dog hid under the sofa when he heard the loud roll of _______.",
+              "options": [
+                "thunder",
+                "towel",
+                "ticket",
+                "tulip"
+              ],
+              "correct_answer": "thunder",
+              "explanation": "Thunder makes the loud booming noise in a rainstorm."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 29",
+            "CEFR English Wordlist A1: Section 'Weather'"
+          ]
+        },
+        {
+          "word": "drought",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/dra\u028at/",
+          "kid_friendly_definition": "A long period of time when there is little or no rain, causing crops to dry up.",
+          "visual_cue_icon": "icon_cracked_dry_earth_single_droplet",
+          "collocations": [
+            "severe drought",
+            "suffer from drought",
+            "drought conditions"
+          ],
+          "word_family": {
+            "noun": "drought",
+            "adjective": "drought-stricken"
+          },
+          "memory_anchor_technique": "D-R-O-U-G-H-T: Rhymes with OUT! Water has completely run OUT!",
+          "story_context": "During the long drought, farmers installed drip irrigation pipes to save every single drop of water for their tomatoes.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "What do we call months of dry weather with zero rainfall?",
+              "options": [
+                "drought",
+                "deluge",
+                "drift",
+                "drain"
+              ],
+              "correct_answer": "drought",
+              "explanation": "A drought is a prolonged lack of rain."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 29",
+            "CEFR English Wordlist A2: Section 'Natural Disasters & Weather'"
+          ]
+        },
+        {
+          "word": "humid",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8hju\u02d0.m\u026ad/",
+          "kid_friendly_definition": "Warm and wet in the air, feeling sticky with moisture.",
+          "visual_cue_icon": "icon_sun_behind_cloud_water_mist",
+          "collocations": [
+            "hot and humid",
+            "humid climate",
+            "humid day"
+          ],
+          "word_family": {
+            "adjective": "humid",
+            "noun": "humidity",
+            "adverb": "humidly"
+          },
+          "memory_anchor_technique": "When air is HUMID, you feel like your skin is bathed in invisible warm mist!",
+          "story_context": "In coastal cities like Mumbai and Chennai, the summer air is very hot and humid.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Tropical rainforests have air that is warm and _______.",
+              "options": [
+                "humid",
+                "hollow",
+                "harsh",
+                "hostile"
+              ],
+              "correct_answer": "humid",
+              "explanation": "Rainforest air contains high moisture, making it humid."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 29",
+            "CEFR English Wordlist A2: Section 'Weather & Climate'"
+          ]
+        },
+        {
+          "word": "shadow",
+          "cefr_level": "A1",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8\u0283\u00e6d.\u0259\u028a/",
+          "kid_friendly_definition": "A dark shape that appears on a surface when an object blocks the path of light.",
+          "visual_cue_icon": "icon_person_casting_long_sunset_shadow",
+          "collocations": [
+            "cast a shadow",
+            "long shadow",
+            "sit in the shadow"
+          ],
+          "word_family": {
+            "noun": "shadow",
+            "adjective": "shadowy",
+            "verb": "shadow"
+          },
+          "memory_anchor_technique": "Your shadow is your silent sunny companion that mimics every step you take!",
+          "story_context": "As the late afternoon sun sank in the west, the ancient banyan tree cast a long, cooling shadow across the grass.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "What dark shape forms on the ground when you block sunlight?",
+              "options": [
+                "shadow",
+                "steam",
+                "storm",
+                "smoke"
+              ],
+              "correct_answer": "shadow",
+              "explanation": "A shadow is created when an opaque object blocks light."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 9",
+            "CEFR English Wordlist A1: Section 'Light & Space'"
+          ]
+        },
+        {
+          "word": "environment",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u026an\u02c8va\u026a.r\u0259n.m\u0259nt/",
+          "kid_friendly_definition": "The natural world around us, including the land, air, water, plants, and animals.",
+          "visual_cue_icon": "icon_green_earth_leaves_clean_water",
+          "collocations": [
+            "protect the environment",
+            "natural environment",
+            "pollute the environment"
+          ],
+          "word_family": {
+            "noun": "environment / environmentalist",
+            "adjective": "environmental",
+            "adverb": "environmentally"
+          },
+          "memory_anchor_technique": "ENV-ironment: Everything that ENVELOPES (surrounds) us!",
+          "story_context": "Planting trees and recycling plastic bottles are two simple ways children can care for our precious environment.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Every citizen has a duty to protect our natural _______.",
+              "options": [
+                "environment",
+                "envelope",
+                "elevator",
+                "engine"
+              ],
+              "correct_answer": "environment",
+              "explanation": "We protect the natural environment (air, water, forests)."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 29",
+            "CEFR English Wordlist A2: Section 'Nature and Planet'"
+          ]
+        },
+        {
+          "word": "cycle",
+          "cefr_level": "A2",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/\u02c8sa\u026a.k\u0259l/",
+          "kid_friendly_definition": "A series of events that happen repeatedly in the exact same circular order.",
+          "visual_cue_icon": "icon_water_cycle_evaporation_rain",
+          "collocations": [
+            "water cycle",
+            "life cycle",
+            "continuous cycle"
+          ],
+          "word_family": {
+            "noun": "cycle",
+            "verb": "cycle",
+            "adjective": "cyclic / cyclical"
+          },
+          "memory_anchor_technique": "A wheel (cycle) goes round and round; so does the water cycle from rain to clouds!",
+          "story_context": "In fourth-grade science, Priya drew a diagram of the water cycle showing evaporation, condensation, and rain.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "The process of egg \u2794 caterpillar \u2794 chrysalis \u2794 butterfly is called a life _______.",
+              "options": [
+                "cycle",
+                "circle",
+                "circus",
+                "cricket"
+              ],
+              "correct_answer": "cycle",
+              "explanation": "A series of developmental stages is called a life cycle."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 35",
+            "CEFR English Wordlist A2: Section 'Science'"
+          ]
+        },
+        {
+          "word": "climate",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8kla\u026a.m\u0259t/",
+          "kid_friendly_definition": "The regular weather conditions of a region over a long period of many years.",
+          "visual_cue_icon": "icon_globe_with_sun_and_snowflake",
+          "collocations": [
+            "tropical climate",
+            "climate change",
+            "dry climate",
+            "mild climate"
+          ],
+          "word_family": {
+            "noun": "climate",
+            "adjective": "climatic"
+          },
+          "memory_anchor_technique": "Weather changes every hour; CLIMATE stays the same for years!",
+          "story_context": "Desert regions have a dry, arid climate with very little annual rainfall and scorching daytime sunshine.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Global warming causes shifts in Earth's _______.",
+              "options": [
+                "climate",
+                "curtain",
+                "chimney",
+                "corridor"
+              ],
+              "correct_answer": "climate",
+              "explanation": "Global warming affects the world's climate."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 29",
+            "CEFR English Wordlist A2: Section 'Weather & Environment'"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CL08_SPORTS_MOVEMENT",
+      "cluster_name": "Sports, Play & Physical Movement",
+      "cefr_level": "A1-A2",
+      "description": "Vocabulary for athletics, team sports, physical stamina, balance, and games.",
+      "words": [
+        {
+          "word": "athlete",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8\u00e6\u03b8.li\u02d0t/",
+          "kid_friendly_definition": "A person who is trained in and plays sports, exercises, or games of physical strength and agility.",
+          "visual_cue_icon": "icon_sprinter_running_track_finish_line",
+          "collocations": [
+            "Olympic athlete",
+            "talented athlete",
+            "train like an athlete"
+          ],
+          "word_family": {
+            "noun": "athlete / athletics",
+            "adjective": "athletic"
+          },
+          "memory_anchor_technique": "An athlete trains every day to be athletic and energetic!",
+          "story_context": "The track athlete tied her shoelaces securely and took a deep breath before the 100-meter sprint.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "A person who competes in running, jumping, and track events is an _______.",
+              "options": [
+                "athlete",
+                "author",
+                "architect",
+                "astronomer"
+              ],
+              "correct_answer": "athlete",
+              "explanation": "Athletes compete in sports and physical track events."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 32 (Sports & Athletics)",
+            "CEFR English Wordlist A2: Section 'Sports'"
+          ]
+        },
+        {
+          "word": "tournament",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8t\u028a\u0259.n\u0259.m\u0259nt/",
+          "kid_friendly_definition": "A big sports competition where many players or teams play a series of matches to find one champion.",
+          "visual_cue_icon": "icon_golden_trophy_surrounded_by_stars",
+          "collocations": [
+            "chess tournament",
+            "tennis tournament",
+            "win the tournament",
+            "enter a tournament"
+          ],
+          "word_family": {
+            "noun": "tournament / tourney"
+          },
+          "memory_anchor_technique": "Teams take 'turns' playing matches until the grand final of the TOURN-ament!",
+          "story_context": "Thirty-two local schools registered their soccer teams to compete in the annual summer tournament.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "The school badminton team practiced hard to win the district _______.",
+              "options": [
+                "tournament",
+                "thermometer",
+                "telegraph",
+                "tunnel"
+              ],
+              "correct_answer": "tournament",
+              "explanation": "A sports competition involving multiple matches is a tournament."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 32",
+            "CEFR English Wordlist A2: Section 'Competitions & Games'"
+          ]
+        },
+        {
+          "word": "teammate",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8ti\u02d0m.me\u026at/",
+          "kid_friendly_definition": "A friend or player who belongs to the exact same team as you.",
+          "visual_cue_icon": "icon_two_soccer_players_celebrating_goal",
+          "collocations": [
+            "support your teammates",
+            "pass to a teammate",
+            "reliable teammate"
+          ],
+          "word_family": {
+            "noun": "teammate / team / teamwork"
+          },
+          "memory_anchor_technique": "Team + Mate (friend) = Your sports buddy who plays by your side!",
+          "story_context": "When Rohit scored the winning basketball point, all his teammates cheered and lifted him on their shoulders.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "In basketball, you must pass the ball to an open _______.",
+              "options": [
+                "teammate",
+                "tailor",
+                "traffic",
+                "tenant"
+              ],
+              "correct_answer": "teammate",
+              "explanation": "You pass the ball to a teammate on your side."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 32",
+            "CEFR English Wordlist A2: Section 'Sports and Games'"
+          ]
+        },
+        {
+          "word": "balance",
+          "cefr_level": "A2",
+          "part_of_speech": "verb / noun",
+          "phonetic": "/\u02c8b\u00e6l.\u0259ns/",
+          "kid_friendly_definition": "The ability to stay upright and steady without falling over.",
+          "visual_cue_icon": "icon_gymnast_balancing_on_beam",
+          "collocations": [
+            "keep your balance",
+            "lose your balance",
+            "balance beam",
+            "good balance"
+          ],
+          "word_family": {
+            "noun": "balance",
+            "verb": "balance",
+            "adjective": "balanced",
+            "opposite": "unbalanced"
+          },
+          "memory_anchor_technique": "Hold your arms out wide like airplane wings to keep your balance!",
+          "story_context": "Learning to ride a two-wheeler bicycle requires finding your center of balance before pedaling quickly.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "If you trip over a small rock, you might lose your _______.",
+              "options": [
+                "balance",
+                "battery",
+                "beverage",
+                "blanket"
+              ],
+              "correct_answer": "balance",
+              "explanation": "We say 'lose your balance' when you stumble or fall."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 32",
+            "CEFR English Wordlist A2: Section 'Physical Actions'"
+          ]
+        },
+        {
+          "word": "stamina",
+          "cefr_level": "A2",
+          "part_of_speech": "noun (uncountable)",
+          "phonetic": "/\u02c8st\u00e6m.\u026a.n\u0259/",
+          "kid_friendly_definition": "Physical or mental energy that lets you keep doing something hard for a long period without tiring.",
+          "visual_cue_icon": "icon_heart_battery_running_endurance",
+          "collocations": [
+            "build stamina",
+            "physical stamina",
+            "mental stamina",
+            "lack of stamina"
+          ],
+          "word_family": {
+            "noun": "stamina"
+          },
+          "memory_anchor_technique": "STAM-ina helps you STAND tall and run the full marathon!",
+          "story_context": "Jogging three kilometers every morning helped the young football player build impressive stamina.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "What endurance quality helps a runner complete a long-distance race?",
+              "options": [
+                "stamina",
+                "statue",
+                "stationery",
+                "shadow"
+              ],
+              "correct_answer": "stamina",
+              "explanation": "Stamina is the physical ability to sustain effort over time."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Health and Exercise'",
+            "Medh\u0101 Cognitive Focus Framework (Stamina Building)"
+          ]
+        },
+        {
+          "word": "stretch",
+          "cefr_level": "A1",
+          "part_of_speech": "verb / noun",
+          "phonetic": "/stret\u0283/",
+          "kid_friendly_definition": "To straighten your arms, legs, or body to make your muscles long and flexible.",
+          "visual_cue_icon": "icon_yoga_child_pose_stretching_arms",
+          "collocations": [
+            "stretch your muscles",
+            "stretch before exercise",
+            "good stretch"
+          ],
+          "word_family": {
+            "verb": "stretch",
+            "noun": "stretch",
+            "adjective": "stretchy"
+          },
+          "memory_anchor_technique": "Like an elastic rubber band, gently stretch your limbs before jumping!",
+          "story_context": "Before jumping into the cool swimming pool, the coach reminded everyone to stretch their calf muscles.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "What should you do to warm up your muscles before running?",
+              "options": [
+                "stretch",
+                "sleep",
+                "shout",
+                "sink"
+              ],
+              "correct_answer": "stretch",
+              "explanation": "Stretching prepares muscles for physical activity."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 32",
+            "CEFR English Wordlist A1: Section 'Body Actions'"
+          ]
+        },
+        {
+          "word": "referee",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02ccref.\u0259\u02c8ri\u02d0/",
+          "kid_friendly_definition": "The official person who makes sure the rules of a game are followed fairly and blows the whistle.",
+          "visual_cue_icon": "icon_referee_blowing_whistle_yellow_card",
+          "collocations": [
+            "match referee",
+            "the referee blew the whistle",
+            "referee's decision"
+          ],
+          "word_family": {
+            "noun": "referee",
+            "verb": "referee"
+          },
+          "memory_anchor_technique": "The referee refers to the rulebook so every game is played fairly!",
+          "story_context": "When the ball touched the player's hand, the referee blew his silver whistle to award a penalty kick.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "The fair official who controls a soccer match is the _______.",
+              "options": [
+                "referee",
+                "reporter",
+                "receptionist",
+                "researcher"
+              ],
+              "correct_answer": "referee",
+              "explanation": "A referee enforces the rules of the match."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 32",
+            "CEFR English Wordlist A2: Section 'Sports Officials'"
+          ]
+        },
+        {
+          "word": "agile",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8\u00e6d\u0292.a\u026al/",
+          "kid_friendly_definition": "Able to move, dodge, and change directions quickly, smoothly, and easily.",
+          "visual_cue_icon": "icon_monkey_swinging_agile_branches",
+          "collocations": [
+            "agile athlete",
+            "quick and agile",
+            "agile mind"
+          ],
+          "word_family": {
+            "adjective": "agile",
+            "noun": "agility",
+            "adverb": "agilely"
+          },
+          "memory_anchor_technique": "Think of a quick gymnast or a squirrel leaping between tree branches!",
+          "story_context": "The agile goalkeeper leaped sideways through the air to catch the speeding soccer ball with one hand.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "An athlete who dodges opponents with quick, nimble footwork is _______.",
+              "options": [
+                "agile",
+                "awkward",
+                "angry",
+                "asleep"
+              ],
+              "correct_answer": "agile",
+              "explanation": "Agile means nimble and able to move fast and effortlessly."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 10",
+            "CEFR English Wordlist A2: Section 'Movement'"
+          ]
+        },
+        {
+          "word": "score",
+          "cefr_level": "A1",
+          "part_of_speech": "verb / noun",
+          "phonetic": "/sk\u0254\u02d0r/",
+          "kid_friendly_definition": "To win points, goals, or runs in a game or sport.",
+          "visual_cue_icon": "icon_soccer_ball_hitting_net_scoreboard",
+          "collocations": [
+            "score a goal",
+            "final score",
+            "keep score",
+            "high score"
+          ],
+          "word_family": {
+            "verb": "score",
+            "noun": "score / scoreboard / scorer"
+          },
+          "memory_anchor_technique": "Kick the ball into the net and SCORE a point on the board!",
+          "story_context": "With only ten seconds remaining on the clock, Ananya scored the decisive basket to win the game.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Connect the verb and noun: 'score a _______'",
+              "options": [
+                "goal",
+                "guitar",
+                "garden",
+                "garage"
+              ],
+              "correct_answer": "goal",
+              "explanation": "We 'score a goal' in sports like soccer and hockey."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 32",
+            "CEFR English Wordlist A1: Section 'Games & Scoring'"
+          ]
+        },
+        {
+          "word": "compete",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/k\u0259m\u02c8pi\u02d0t/",
+          "kid_friendly_definition": "To take part in a race, match, or contest and try your best to win against others.",
+          "visual_cue_icon": "icon_runners_starting_blocks_ready",
+          "collocations": [
+            "compete fairly",
+            "compete in a tournament",
+            "compete for a medal"
+          ],
+          "word_family": {
+            "verb": "compete",
+            "noun": "competition / competitor",
+            "adjective": "competitive"
+          },
+          "memory_anchor_technique": "You COMPETE with sportsmanship and friendship in a COMPETITION!",
+          "story_context": "Swimmers from ten different schools traveled across the city to compete in the regional relay championship.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "The fastest runners gathered at the track to _______ for the gold trophy.",
+              "options": [
+                "compete",
+                "complain",
+                "confuse",
+                "collapse"
+              ],
+              "correct_answer": "compete",
+              "explanation": "To participate in a contest to win is to compete."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 5",
+            "CEFR English Wordlist A2: Section 'Games & Sports'"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CL09_CLOTHES_SENSES",
+      "cluster_name": "Clothes, Appearance & Sensory Details",
+      "cefr_level": "A1-A2",
+      "description": "Apparel, materials, textures, descriptive sensory cues, and personal grooming.",
+      "words": [
+        {
+          "word": "comfortable",
+          "cefr_level": "A1",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8k\u028cm.f\u0259.t\u0259.b\u0259l/",
+          "kid_friendly_definition": "Giving a pleasant, cozy feeling to your body without causing any tightness or pain.",
+          "visual_cue_icon": "icon_soft_cushion_cotton_socks",
+          "collocations": [
+            "comfortable shoes",
+            "comfortable chair",
+            "feel comfortable"
+          ],
+          "word_family": {
+            "adjective": "comfortable",
+            "noun": "comfort",
+            "adverb": "comfortably",
+            "opposite": "uncomfortable"
+          },
+          "memory_anchor_technique": "Pronunciation trick: Don't say 'com-for-ta-ble'! Say 'COMF-ter-ble'!",
+          "story_context": "For the long walking tour through the archaeological park, Vikram wore comfortable cotton sneakers.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Soft cotton sneakers that don't pinch your toes are _______.",
+              "options": [
+                "comfortable",
+                "confusing",
+                "cracked",
+                "cluttered"
+              ],
+              "correct_answer": "comfortable",
+              "explanation": "Shoes that feel good on your feet are comfortable."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 8 (Clothes & Accessories)",
+            "CEFR English Wordlist A1: Section 'Clothes'"
+          ]
+        },
+        {
+          "word": "texture",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8teks.t\u0283\u0259r/",
+          "kid_friendly_definition": "The way a surface feels when you touch it, such as rough, smooth, silky, or bumpy.",
+          "visual_cue_icon": "icon_fingertip_touching_soft_velvet_fabric",
+          "collocations": [
+            "rough texture",
+            "smooth texture",
+            "soft texture"
+          ],
+          "word_family": {
+            "noun": "texture",
+            "adjective": "textured"
+          },
+          "memory_anchor_technique": "Touch with your fingers to test the TEXTURE!",
+          "story_context": "The tree bark had a rough, bumpy texture, while the freshly fallen rose petals felt silky smooth.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "Whether a piece of cloth feels soft, prickly, or silky refers to its _______.",
+              "options": [
+                "texture",
+                "temperature",
+                "timber",
+                "tradition"
+              ],
+              "correct_answer": "texture",
+              "explanation": "Texture is how a surface feels to the touch."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 10 (Materials & Textures)",
+            "CEFR English Wordlist A2: Section 'Senses'"
+          ]
+        },
+        {
+          "word": "costume",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8k\u0252s.tju\u02d0m/",
+          "kid_friendly_definition": "Special clothes worn by an actor, dancer, or child to look like a character from a story or history.",
+          "visual_cue_icon": "icon_superhero_cape_theatre_mask",
+          "collocations": [
+            "traditional costume",
+            "fancy dress costume",
+            "wear a costume",
+            "costume party"
+          ],
+          "word_family": {
+            "noun": "costume"
+          },
+          "memory_anchor_technique": "Put on a costume and transform into a brave space explorer!",
+          "story_context": "For the school annual play, Meera wore a royal golden costume with an embroidered silk cape.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "The actors put on their historical _______ before stepping onto the stage.",
+              "options": [
+                "costumes",
+                "curtains",
+                "customers",
+                "calculators"
+              ],
+              "correct_answer": "costumes",
+              "explanation": "Actors wear costumes during stage plays."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 8",
+            "CEFR English Wordlist A2: Section 'Clothes'"
+          ]
+        },
+        {
+          "word": "pattern",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8p\u00e6t.\u0259n/",
+          "kid_friendly_definition": "A repeated design, shape, or set of lines on fabric, wallpaper, or tiles.",
+          "visual_cue_icon": "icon_geometric_checkerboard_stripes",
+          "collocations": [
+            "striped pattern",
+            "floral pattern",
+            "geometric pattern",
+            "repeat the pattern"
+          ],
+          "word_family": {
+            "noun": "pattern",
+            "adjective": "patterned"
+          },
+          "memory_anchor_technique": "Circle, square, circle, square: That's a geometric PATTERN!",
+          "story_context": "The traditional Kashmiri carpet featured an intricate floral pattern woven from red and green silk threads.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "What do we call a shirt with repeating black and white squares?",
+              "options": [
+                "checkered pattern",
+                "spicy soup",
+                "silent breeze",
+                "fast bicycle"
+              ],
+              "correct_answer": "checkered pattern",
+              "explanation": "Repeating squares form a checkered pattern."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 9 (Patterns & Colors)",
+            "CEFR English Wordlist A2: Section 'Design'"
+          ]
+        },
+        {
+          "word": "wrinkled",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8r\u026a\u014b.k\u0259ld/",
+          "kid_friendly_definition": "Having lots of small folds, creases, or lines instead of being flat and smooth.",
+          "visual_cue_icon": "icon_creased_shirt_beside_warm_iron",
+          "collocations": [
+            "wrinkled shirt",
+            "wrinkled skin",
+            "badly wrinkled"
+          ],
+          "word_family": {
+            "adjective": "wrinkled",
+            "noun": "wrinkle",
+            "verb": "wrinkle"
+          },
+          "memory_anchor_technique": "Phonetic Alert: The 'W' is SILENT! Say 'RING-kuld'. Iron it flat to remove creases!",
+          "story_context": "Because the clean cotton shirt was folded in the suitcase for three days, it was completely wrinkled and needed ironing.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Use an iron to make a _______ shirt neat and smooth.",
+              "options": [
+                "wrinkled",
+                "wooden",
+                "wild",
+                "windy"
+              ],
+              "correct_answer": "wrinkled",
+              "explanation": "An iron removes creases from wrinkled clothes."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 8",
+            "CEFR English Wordlist A2: Section 'Descriptive Adjectives'"
+          ]
+        },
+        {
+          "word": "scent",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/sent/",
+          "kid_friendly_definition": "A pleasant or sweet smell in the air, especially from flowers, fruits, or perfumes.",
+          "visual_cue_icon": "icon_jasmine_flower_perfume_mist",
+          "collocations": [
+            "sweet scent",
+            "scent of flowers",
+            "fresh scent"
+          ],
+          "word_family": {
+            "noun": "scent",
+            "adjective": "scented"
+          },
+          "memory_anchor_technique": "Homophone Alert: 'Scent' (smell) sounds identical to 'Cent' (penny coin) and 'Sent' (past of send)!",
+          "story_context": "The sweet, calming scent of white jasmine flowers drifted through the open veranda window.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "Which word refers to a lovely pleasant fragrance?",
+              "options": [
+                "scent",
+                "shadow",
+                "scale",
+                "scissors"
+              ],
+              "correct_answer": "scent",
+              "explanation": "A scent is a pleasant smell."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 11",
+            "CEFR English Wordlist A2: Section 'Senses'"
+          ]
+        },
+        {
+          "word": "glimpse",
+          "cefr_level": "A2",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/\u0261l\u026amps/",
+          "kid_friendly_definition": "A very quick, brief look at someone or something before it disappears.",
+          "visual_cue_icon": "icon_eye_looking_through_parted_leaves",
+          "collocations": [
+            "catch a glimpse",
+            "brief glimpse",
+            "glimpse of the deer"
+          ],
+          "word_family": {
+            "noun": "glimpse",
+            "verb": "glimpse"
+          },
+          "memory_anchor_technique": "Don't blink! A glimpse happens in a split second!",
+          "story_context": "As the safari jeep drove slowly through the trees, the tourists caught a brief glimpse of a golden leopard leaping over a boulder.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Complete the idiom: 'catch a _______ of the shooting star'",
+              "options": [
+                "glimpse",
+                "garage",
+                "garden",
+                "grape"
+              ],
+              "correct_answer": "glimpse",
+              "explanation": "We say 'catch a glimpse' of something that appears briefly."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 12",
+            "CEFR English Wordlist A2: Section 'Sight and Seeing'"
+          ]
+        },
+        {
+          "word": "disguise",
+          "cefr_level": "A2",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/d\u026as\u02c8\u0261a\u026az/",
+          "kid_friendly_definition": "Things you wear, like false beards, wigs, or hats, to change your appearance so nobody recognizes you.",
+          "visual_cue_icon": "icon_detective_hat_glasses_mustache",
+          "collocations": [
+            "wear a disguise",
+            "in disguise",
+            "clever disguise"
+          ],
+          "word_family": {
+            "noun": "disguise",
+            "verb": "disguise"
+          },
+          "memory_anchor_technique": "A clever detective wears a disguise to hide in plain sight!",
+          "story_context": "In the fairy tale, the friendly king walked through the market in disguise wearing a simple baker's apron.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "The actor wore a dark wig and sunglasses as a clever _______.",
+              "options": [
+                "disguise",
+                "direction",
+                "disease",
+                "dessert"
+              ],
+              "correct_answer": "disguise",
+              "explanation": "A disguise changes your appearance so you are not recognized."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 6",
+            "CEFR English Wordlist A2: Section 'Clothing & Appearance'"
+          ]
+        },
+        {
+          "word": "appearance",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u0259\u02c8p\u026a\u0259.r\u0259ns/",
+          "kid_friendly_definition": "The way someone or something looks on the outside.",
+          "visual_cue_icon": "icon_mirror_reflection_smart_suit",
+          "collocations": [
+            "physical appearance",
+            "neat appearance",
+            "judge by appearance"
+          ],
+          "word_family": {
+            "noun": "appearance",
+            "verb": "appear",
+            "opposite": "disappearance"
+          },
+          "memory_anchor_technique": "Wisdom Tip: Never judge a book by its cover, or a friend merely by their appearance!",
+          "story_context": "Before going into the interview room, the candidate checked his neat appearance in the hallway mirror.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "A famous proverb advises: 'Do not judge others simply by their _______.'",
+              "options": [
+                "appearance",
+                "airplane",
+                "appetite",
+                "alphabet"
+              ],
+              "correct_answer": "appearance",
+              "explanation": "Appearance is how someone looks on the outside."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 8",
+            "CEFR English Wordlist A2: Section 'Describing People'"
+          ]
+        },
+        {
+          "word": "umbrella",
+          "cefr_level": "A1",
+          "part_of_speech": "noun",
+          "phonetic": "/\u028cm\u02c8brel.\u0259/",
+          "kid_friendly_definition": "A folding cloth canopy supported by metal ribs on a stick that protects you from rain or bright sun.",
+          "visual_cue_icon": "icon_colorful_open_umbrella_raindrops",
+          "collocations": [
+            "open an umbrella",
+            "fold the umbrella",
+            "under an umbrella"
+          ],
+          "word_family": {
+            "noun": "umbrella"
+          },
+          "memory_anchor_technique": "Sound Check: Starts with a short 'U' vowel sound (/\u028c/). That's why we say: 'AN umbrella'!",
+          "story_context": "When dark monsoon clouds opened up, Arjun popped open his bright yellow umbrella to stay dry on his walk home.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "What do you open to protect your clothes from falling raindrops?",
+              "options": [
+                "umbrella",
+                "utensil",
+                "uniform",
+                "universe"
+              ],
+              "correct_answer": "umbrella",
+              "explanation": "An umbrella protects you from rain."
+            }
+          ],
+          "source_references": [
+            "Wren & Martin: Book I, Chapter 14 (Articles with Vowel Sounds)",
+            "English for Everyone English Vocabulary Builder: Unit 8"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster_id": "CL10_COMMUNICATION_TIME",
+      "cluster_name": "Everyday Communication, Manners & Time",
+      "cefr_level": "A1-A2",
+      "description": "Conversational etiquette, polite phrasing, expressing time, and resolving misunderstandings.",
+      "words": [
+        {
+          "word": "apologize",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/\u0259\u02c8p\u0252l.\u0259.d\u0292a\u026az/",
+          "kid_friendly_definition": "To say you are sorry for making a mistake or hurting someone's feelings.",
+          "visual_cue_icon": "icon_apology_hand_on_heart_sorry_flower",
+          "collocations": [
+            "apologize sincerely",
+            "apologize for the mistake",
+            "make an apology"
+          ],
+          "word_family": {
+            "verb": "apologize",
+            "noun": "apology",
+            "adjective": "apologetic",
+            "adverb": "apologetically"
+          },
+          "memory_anchor_technique": "A brave heart knows when to say: 'I apologize, let's fix this together!'",
+          "story_context": "In SocComm Enhanced, after accidentally bumping into a classmate, Rohan apologized politely and helped pick up his fallen notebooks.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "If you accidentally spill juice on your friend's drawing, you should _______.",
+              "options": [
+                "apologize",
+                "applaud",
+                "argue",
+                "astonish"
+              ],
+              "correct_answer": "apologize",
+              "explanation": "Apologizing shows politeness and responsibility for an accident."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Social Language & Manners'",
+            "Medh\u0101 Social-Emotional Framework: SocComm Enhanced"
+          ]
+        },
+        {
+          "word": "polite",
+          "cefr_level": "A1",
+          "part_of_speech": "adjective",
+          "phonetic": "/p\u0259\u02c8la\u026at/",
+          "kid_friendly_definition": "Having good manners, saying 'please' and 'thank you', and showing respect for other people.",
+          "visual_cue_icon": "icon_smiling_boy_holding_door_open",
+          "collocations": [
+            "polite manners",
+            "polite request",
+            "speak politely"
+          ],
+          "word_family": {
+            "adjective": "polite",
+            "noun": "politeness",
+            "adverb": "politely",
+            "opposite": "impolite / rude"
+          },
+          "memory_anchor_technique": "Remember the magic words: 'Please', 'Thank You', and 'Excuse Me' make you POLITE!",
+          "story_context": "The children were praised by the museum guide because they were polite, listened quietly, and raised their hands to ask questions.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "A person who says 'please' and speaks with kindness is described as _______.",
+              "options": [
+                "polite",
+                "proud",
+                "punctured",
+                "panicky"
+              ],
+              "correct_answer": "polite",
+              "explanation": "Polite people show good manners and respect."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 19",
+            "CEFR English Wordlist A1: Section 'Manners'"
+          ]
+        },
+        {
+          "word": "whisper",
+          "cefr_level": "A2",
+          "part_of_speech": "verb / noun",
+          "phonetic": "/\u02c8w\u026as.p\u0259r/",
+          "kid_friendly_definition": "To speak very softly and quietly using your breath so only the person right next to you can hear.",
+          "visual_cue_icon": "icon_hand_cupped_near_ear_whispering",
+          "collocations": [
+            "whisper a secret",
+            "whisper softly",
+            "in a whisper"
+          ],
+          "word_family": {
+            "verb": "whisper",
+            "noun": "whisper",
+            "adjective": "whispering"
+          },
+          "memory_anchor_technique": "In a quiet library, use your WHISPER voice so you don't disturb readers!",
+          "story_context": "Maya leaned over and whispered the answer to the riddle into her partner's ear so the other team wouldn't hear.",
+          "interactive_game_challenges": [
+            {
+              "type": "visual_match",
+              "prompt": "What do you do when you speak very softly without using loud vocal cords?",
+              "options": [
+                "whisper",
+                "whistle",
+                "wrestle",
+                "wander"
+              ],
+              "correct_answer": "whisper",
+              "explanation": "To whisper is to speak in a quiet, soft breath."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 14",
+            "CEFR English Wordlist A2: Section 'Speaking & Voice'"
+          ]
+        },
+        {
+          "word": "announce",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/\u0259\u02c8na\u028ans/",
+          "kid_friendly_definition": "To tell people something publicly, officially, or loudly so everyone knows.",
+          "visual_cue_icon": "icon_microphone_loudspeaker_announcement",
+          "collocations": [
+            "announce the winner",
+            "announce the news",
+            "make an announcement"
+          ],
+          "word_family": {
+            "verb": "announce",
+            "noun": "announcement / announcer"
+          },
+          "memory_anchor_technique": "The announcer speaks into the microphone to ANNOUNCE the champion!",
+          "story_context": "At the morning assembly, the principal stepped to the podium to announce the winner of the science fair.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Complete: 'The judges stepped on stage to _______ the champion.'",
+              "options": [
+                "announce",
+                "arrange",
+                "applaud",
+                "absorb"
+              ],
+              "correct_answer": "announce",
+              "explanation": "Judges announce the results and winners."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 4",
+            "CEFR English Wordlist A2: Section 'Communication'"
+          ]
+        },
+        {
+          "word": "midnight",
+          "cefr_level": "A1",
+          "part_of_speech": "noun (uncountable)",
+          "phonetic": "/\u02c8m\u026ad.na\u026at/",
+          "kid_friendly_definition": "Twelve o'clock in the middle of the night (12:00 AM).",
+          "visual_cue_icon": "icon_clock_pointing_12_crescent_moon",
+          "collocations": [
+            "at midnight",
+            "past midnight",
+            "midnight feast"
+          ],
+          "word_family": {
+            "noun": "midnight",
+            "opposite": "midday / noon"
+          },
+          "memory_anchor_technique": "Mid-Night = The EXACT MIDDLE of the night!",
+          "story_context": "On New Year's Eve, colorful fireworks exploded across the sky as the town clock struck midnight.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Pick the correct preposition: 'The express train departs exactly _______ midnight.'",
+              "options": [
+                "at",
+                "on",
+                "in",
+                "by"
+              ],
+              "correct_answer": "at",
+              "explanation": "Specific clock points like noon and midnight take the preposition 'at'."
+            }
+          ],
+          "source_references": [
+            "Wren & Martin: Book I, Chapter 38 (Prepositions of Time: At Noon, At Midnight)",
+            "CEFR English Wordlist A1: Section 'Time'"
+          ]
+        },
+        {
+          "word": "century",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8sen.t\u0283\u0259r.i/",
+          "kid_friendly_definition": "A period of exactly one hundred years.",
+          "visual_cue_icon": "icon_hourglass_showing_100_years_scroll",
+          "collocations": [
+            "twenty-first century",
+            "last century",
+            "turn of the century"
+          ],
+          "word_family": {
+            "noun": "century",
+            "plural": "centuries"
+          },
+          "memory_anchor_technique": "Cent means 100! (Like 100 cents in a dollar, or a century in cricket!).",
+          "story_context": "This historic stone fort was constructed more than a century ago by a royal king.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "A time span of 100 years is called a _______.",
+              "options": [
+                "century",
+                "decade",
+                "calendar",
+                "circle"
+              ],
+              "correct_answer": "century",
+              "explanation": "A century is 100 years. (A decade is 10 years)."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 34",
+            "CEFR English Wordlist A2: Section 'Units of Time'"
+          ]
+        },
+        {
+          "word": "schedule",
+          "cefr_level": "A2",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/\u02c8\u0283ed\u0292.u\u02d0l/",
+          "kid_friendly_definition": "A written list of planned activities showing the exact times they are supposed to happen.",
+          "visual_cue_icon": "icon_calendar_timetable_clock_checkmarks",
+          "collocations": [
+            "daily schedule",
+            "train schedule",
+            "on schedule",
+            "ahead of schedule"
+          ],
+          "word_family": {
+            "noun": "schedule",
+            "verb": "schedule",
+            "adjective": "scheduled"
+          },
+          "memory_anchor_technique": "Stick to your schedule so you finish your homework and still have time to play games!",
+          "story_context": "According to the school bus schedule, the bus arrives at our corner stop at exactly 7:45 AM.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "When a train arrives exactly at the planned minute, it is _______ schedule.",
+              "options": [
+                "on",
+                "in",
+                "under",
+                "with"
+              ],
+              "correct_answer": "on",
+              "explanation": "We say 'on schedule' when an event happens at the planned time."
+            }
+          ],
+          "source_references": [
+            "English for Everyone English Vocabulary Builder: Unit 22",
+            "CEFR English Wordlist A2: Section 'Time & Organization'"
+          ]
+        },
+        {
+          "word": "conversation",
+          "cefr_level": "A2",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02cck\u0252n.v\u0259\u02c8se\u026a.\u0283\u0259n/",
+          "kid_friendly_definition": "A friendly talk between two or more people where ideas, stories, and feelings are shared.",
+          "visual_cue_icon": "icon_two_speech_bubbles_chatting_warmly",
+          "collocations": [
+            "have a conversation",
+            "start a conversation",
+            "interesting conversation"
+          ],
+          "word_family": {
+            "noun": "conversation",
+            "verb": "converse",
+            "adjective": "conversational"
+          },
+          "memory_anchor_technique": "A good conversation is like a game of catch: you speak, you listen, you pass the ball back!",
+          "story_context": "During lunch break, the students enjoyed a lively conversation about their favorite robotic inventions.",
+          "interactive_game_challenges": [
+            {
+              "type": "collocation_connector",
+              "prompt": "Which verb forms the natural pair? 'I had a long _______ with my teacher.'",
+              "options": [
+                "conversation",
+                "calculator",
+                "corridor",
+                "ceiling"
+              ],
+              "correct_answer": "conversation",
+              "explanation": "We 'have a conversation' with someone."
+            }
+          ],
+          "source_references": [
+            "English Vocabulary in Use Elementary: Unit 35 (Everyday Words)",
+            "CEFR English Wordlist A2: Section 'Communication'"
+          ]
+        },
+        {
+          "word": "communicate",
+          "cefr_level": "A2",
+          "part_of_speech": "verb",
+          "phonetic": "/k\u0259\u02c8mju\u02d0.n\u026a.ke\u026at/",
+          "kid_friendly_definition": "To share information, thoughts, or feelings with others by speaking, writing, or using signs.",
+          "visual_cue_icon": "icon_satellite_connecting_people_globally",
+          "collocations": [
+            "communicate clearly",
+            "communicate with gestures",
+            "effective communication"
+          ],
+          "word_family": {
+            "verb": "communicate",
+            "noun": "communication",
+            "adjective": "communicative"
+          },
+          "memory_anchor_technique": "Community comes from communicate! Talking helps humans build communities together.",
+          "story_context": "Dolphins communicate underwater by producing high-pitched clicks, chirps, and melodic whistles.",
+          "interactive_game_challenges": [
+            {
+              "type": "story_fill_in",
+              "prompt": "Smartphones allow friends to _______ instantly across oceans.",
+              "options": [
+                "communicate",
+                "calculate",
+                "complicate",
+                "camouflage"
+              ],
+              "correct_answer": "communicate",
+              "explanation": "To share messages and talk across distances is to communicate."
+            }
+          ],
+          "source_references": [
+            "Paul Nation: 4000 Essential English Words 1: Unit 13",
+            "CEFR English Wordlist A2: Section 'Social Skills'"
+          ]
+        },
+        {
+          "word": "punctual",
+          "cefr_level": "A2",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8p\u028c\u014bk.t\u0283u.\u0259l/",
+          "kid_friendly_definition": "Arriving, doing things, or happening at the exact promised time; not being late.",
+          "visual_cue_icon": "icon_student_stepping_into_class_at_8am_sharp",
+          "collocations": [
+            "be punctual",
+            "punctual person",
+            "always punctual"
+          ],
+          "word_family": {
+            "adjective": "punctual",
+            "noun": "punctuality",
+            "adverb": "punctually"
+          },
+          "memory_anchor_technique": "Think of punctuation: A full stop marks the exact point, and a PUNCTUAL person arrives at the exact point of time!",
+          "story_context": "The sports coach taught his players that being punctual for practice shows discipline and respect for the team.",
+          "interactive_game_challenges": [
+            {
+              "type": "word_detective",
+              "prompt": "A student who is always on time for class and never arrives late is _______.",
+              "options": [
+                "punctual",
+                "patient",
+                "puzzled",
+                "passive"
+              ],
+              "correct_answer": "punctual",
+              "explanation": "Punctual means doing things at the exact agreed time."
+            }
+          ],
+          "source_references": [
+            "CEFR English Wordlist A2: Section 'Character & Habits'",
+            "English for Everyone English Vocabulary Builder: Unit 19"
+          ]
+        }
+      ]
+    }
+  ],
+  "global_source_bibliography": [
+    {
+      "source_title": "DK English for Everyone: English Vocabulary Builder",
+      "pedagogical_contribution": "Visual dual coding, illustrated semantic grouping, and situational picture labeling."
+    },
+    {
+      "source_title": "Cambridge English Vocabulary in Use (Elementary & Pre-Intermediate)",
+      "pedagogical_contribution": "Natural word collocations, prepositional pairings, and functional word usage in daily context."
+    },
+    {
+      "source_title": "4000 Essential English Words 1 by Paul Nation",
+      "pedagogical_contribution": "High-frequency target vocabulary, narrative story integration, and multi-sentence contextual reinforcement."
+    },
+    {
+      "source_title": "Common European Framework of Reference for Languages (CEFR) Wordlists A1 & A2",
+      "pedagogical_contribution": "Standardized frequency tiering, phonetic transcriptions, and age-appropriate lexical staging."
+    },
+    {
+      "source_title": "Wren & Martin High School English Grammar and Composition",
+      "pedagogical_contribution": "Syntactic rules, uncountable noun warnings, article sound distinctions, and part-of-speech precision."
+    }
+  ],
+  "total_words_in_phase": 100
+}

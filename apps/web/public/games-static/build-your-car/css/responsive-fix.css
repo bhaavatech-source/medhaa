@@ -1,0 +1,103 @@
+/* responsive-fix.css — Car Designer (5 Dec 2026)
+   - Next step bar under the car picture: always says what to fit next.
+   - On phones and tablets the car picture stays at the top while building,
+     so the child sees each part appear.
+   - Needed parts first; extra parts in closed groups (much shorter page).
+   - Celebration after a good test drive. */
+
+/* ---------- Next step bar ---------- */
+#carNextStep { position: relative; z-index: 3; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  margin-top: 10px; padding: 10px 12px; border-radius: 14px; background: #13203d; border: 2px solid #5ad1ff; }
+#carNextStep.ready { border-color: #39ff8f; background: #11281f; }
+#carNextStep .ns-text { flex: 1 1 240px; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+#carNextStep .ns-step { font-size: .76rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #ffd23f; }
+#carNextStep .ns-main { font-size: 1.02rem; color: #fff; line-height: 1.3; }
+#carNextStep .ns-main strong { color: #5ad1ff; }
+#carNextStep.ready .ns-main { color: #d8ffe9; }
+#carNextStep .ns-hint { color: #b9c6e4; font-size: .88rem; }
+#carNextStep .ns-bar { display: block; height: 6px; border-radius: 4px; background: rgba(255,255,255,.1); overflow: hidden; margin-top: 4px; }
+#carNextStep .ns-bar span { display: block; height: 100%; background: linear-gradient(90deg, #5ad1ff, #39ff8f); transition: width .3s; }
+#carNextStep .ns-go { flex: 0 0 auto; min-height: 46px; padding: 10px 18px; border: 0; border-radius: 12px; cursor: pointer;
+  font: inherit; font-size: 1rem; font-weight: 800; color: #04121c; background: linear-gradient(135deg, #5ad1ff, #8b6cff); }
+#carNextStep.ready .ns-go { background: linear-gradient(135deg, #39ff8f, #2bd6a0); animation: carNsPulse 1.4s ease-in-out infinite; }
+@keyframes carNsPulse { 50% { box-shadow: 0 0 0 7px rgba(57, 255, 143, .2); } }
+
+/* ---------- Parts list ---------- */
+.needed-group { border: 2px solid rgba(90, 209, 255, .45); border-radius: 16px; padding: 10px; }
+.part-card.installed .part-requirement { background: rgba(57, 255, 143, .18); color: #7dffb5; }
+.extras-head { margin-top: 14px !important; }
+details.extra-group { border: 1px solid rgba(255,255,255,.1); border-radius: 14px; padding: 4px 10px; margin-top: 8px; }
+details.extra-group > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; min-height: 48px; }
+details.extra-group > summary::-webkit-details-marker { display: none; }
+details.extra-group > summary .extra-toggle { margin-left: auto; font-size: 1.2rem; transition: transform .2s; }
+details.extra-group[open] > summary .extra-toggle { transform: rotate(180deg); }
+details.extra-group[open] > .part-system-cards { padding-bottom: 10px; }
+
+/* ---------- Laptops in build mode: car + next step fit in the left box ---------- */
+@media (min-width: 961px) {
+  .build-mode .car-replica-stage { height: 220px; }
+  .build-mode .main-grid { grid-template-rows: 400px minmax(0, 1fr); }
+}
+
+/* ---------- Phones and tablets: car stays on top while building ---------- */
+@media (max-width: 960px) {
+  html, body, .app-shell { overflow-x: clip !important; }  /* "hidden" here stopped the car from staying on top */
+  .build-mode .app-shell { display: block; height: auto; min-height: 100svh; }
+  .build-mode .main-grid { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: none !important;
+    height: auto !important; max-height: none !important; overflow: visible !important; gap: .75rem; }
+  .build-mode .main-grid > * { grid-column: 1 !important; grid-row: auto !important; min-width: 0; }
+  .build-mode .car-replica-panel { order: 1; position: sticky; top: 0; z-index: 30; overflow: visible !important;
+    min-height: 0; padding: .6rem .75rem .75rem !important; box-shadow: 0 10px 24px rgba(0,0,0,.45); }
+  .build-mode .car-replica-panel .section-head { display: none; }
+  .build-mode .car-replica-stage { height: 128px; }
+  .build-mode .car-replica-panel .part-label { display: none; }
+  .build-mode .garage-panel { order: 2; overflow: visible !important; }
+  .build-mode .vehicle-panel { order: 3; }
+  .build-mode .track-panel { order: 4; }
+  .build-mode #carNextStep { margin-top: 4px; padding: 8px 10px; gap: 8px; }
+  .build-mode #carNextStep .ns-hint { display: none; }
+}
+@media (max-width: 600px) {
+  #carNextStep .ns-go { width: 100%; }
+  #carNextStep .ns-main { font-size: .95rem; }
+}
+/* Phones held sideways: too short for a fixed car, so it scrolls with the page */
+@media (max-height: 500px) and (orientation: landscape) {
+  .build-mode .car-replica-panel { position: relative; box-shadow: none; }
+  .build-mode .car-replica-stage { height: 120px; }
+  #carNextStep .ns-go { width: auto; }
+}
+
+/* ---------- Celebration after the test drive ---------- */
+#carCelebration { position: fixed; inset: 0; z-index: 2147482500; display: grid; place-items: center; padding: 12px;
+  background: rgba(3, 8, 16, .82); animation: ccFade .25s ease both; }
+@keyframes ccFade { from { opacity: 0; } to { opacity: 1; } }
+body:has(#carCelebration) #bhava-game-nav, body:has(#carCelebration) #bhava-fit-go { display: none !important; }
+#carCelebration .cc-card { width: min(560px, 96vw); max-height: calc(100dvh - 24px); overflow-y: auto; text-align: center;
+  padding: 18px 20px 20px; border-radius: 22px; background: linear-gradient(180deg, #132541, #0d1828); border: 2px solid #39ff8f;
+  box-shadow: 0 20px 60px rgba(0,0,0,.6); color: #eef6ff; }
+#carCelebration .cc-confetti { font-size: 1.4rem; letter-spacing: .3em; }
+#carCelebration .cc-car { position: relative; width: 100%; height: 170px; margin: 4px auto 0; animation: ccDrive 1.2s cubic-bezier(.2,.8,.3,1) both; }
+#carCelebration .cc-car svg { width: 100%; height: 100%; }
+#carCelebration .cc-car .car-part { transition: none; }
+@keyframes ccDrive { from { transform: translateX(-60%); opacity: 0; } to { transform: none; opacity: 1; } }
+#carCelebration .cc-kicker { margin: 6px 0 2px; font-size: .74rem; font-weight: 900; letter-spacing: .14em; color: #ffd23f; }
+#carCelebration h2 { margin: 0; font-size: 1.9rem; color: #fff; }
+#carCelebration .cc-sub { margin: 4px 0 10px; color: #b9c6e4; }
+#carCelebration .cc-score { display: inline-block; padding: 8px 14px; border-radius: 14px; font-weight: 900; color: #07111d;
+  background: linear-gradient(90deg, #ffd23f, #39ff8f); }
+#carCelebration .cc-parts-title { margin: 12px 0 6px; font-size: .85rem; font-weight: 800; color: #b9c6e4; }
+#carCelebration .cc-parts { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+#carCelebration .bp-chip { display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 999px; font-size: .78rem;
+  font-weight: 700; background: rgba(57,255,143,.1); border: 1px solid rgba(57,255,143,.35); }
+#carCelebration .cc-done { display: block; width: 100%; min-height: 50px; margin-top: 14px; border: 0; border-radius: 14px; cursor: pointer;
+  font: inherit; font-size: 1.05rem; font-weight: 800; color: #052e1f; background: linear-gradient(135deg, #39ff8f, #2bd6a0); }
+#carCelebration .cc-more { margin-top: 8px; min-height: 40px; padding: 6px 14px; border: 1px solid rgba(255,255,255,.2); border-radius: 12px;
+  background: transparent; color: #dce6ff; font: inherit; cursor: pointer; }
+@media (max-height: 500px) and (orientation: landscape) {
+  #carCelebration .cc-card { width: min(760px, 94vw); display: grid; grid-template-columns: 240px minmax(0, 1fr); column-gap: 16px; align-items: center; text-align: left; }
+  #carCelebration .cc-card > * { grid-column: 2; }
+  #carCelebration .cc-card > .cc-car { grid-column: 1; grid-row: 1 / span 8; height: 140px; }
+  #carCelebration .cc-confetti { display: none; }
+  #carCelebration .cc-parts { justify-content: flex-start; }
+}

@@ -1,0 +1,971 @@
+{
+  "engine_name": "Medhaa Daily English: Spelling, Phonetics & Pronunciation Engine",
+  "phase": "Phase 3: The 44 Phonemes, British (UK) vs. American (US) Pronunciation Splits, Syllable Division & The Schwa",
+  "cefr_level": "A1 to C1 (Universal Orthography & Phonetics Standard)",
+  "target_age_group": "Ages 7 to 16+ (Foundations, Accent Awareness & Exam Mastery)",
+  "total_modules": 8,
+  "total_challenges": 40,
+  "pronunciation_systems_covered": [
+    "British English (RP / Received Pronunciation)",
+    "American English (General American - GenAm)"
+  ],
+  "modules": [
+    {
+      "module_id": "SP_M17_THE_44_PHONEMES",
+      "module_name": "The 44 Phonemes: The 26 Alphabet Letters vs. 44 Spoken Sounds",
+      "concept_overview": "Why does English spelling feel so confusing? Because your mouth makes 44 distinct sounds (phonemes), but your alphabet has only 26 letters! That means letters must team up into digraphs (sh, th, ch, ee, oa) to represent all spoken sounds.",
+      "linguistic_mechanics": {
+        "vowel_sounds_count": "English has 20 distinct vowel sounds (12 pure monophthongs + 8 sliding diphthongs), yet only 5 vowel letters (A, E, I, O, U) plus semi-vowel Y.",
+        "consonant_sounds_count": "English has 24 consonant sounds, including voiced and unvoiced pairs.",
+        "the_ipa_key": "The International Phonetic Alphabet (IPA) provides one exact symbol for every single sound your vocal cords produce, eliminating spelling confusion."
+      },
+      "uk_vs_us_pronunciation_note": "In British RP, vowels before 'r' are long and pure (/kɑː/ for 'car'), while in American English, the 'r' is actively curled into the vowel (/kɑːr/), called rhoticity.",
+      "decision_algorithm": [
+        "Step 1: Don't trust letter spelling alone—listen to the airflow!",
+        "Step 2: Is the sound produced with vocal cord vibration? Place your fingers on your throat: if it buzzes, it's VOICED (b, d, g, v, z, th in 'this'). If quiet breath, it's UNVOICED (p, t, k, f, s, th in 'think').",
+        "Step 3: Check whether you speak or hear British (RP) or American (GenAm) pronunciation."
+      ],
+      "kid_memory_hack": "🎸 The Buzzing Throat Test: Put your fingers on your throat like checking guitar strings! Say /z-z-z/—it buzzes! Say /s-s-s/—it is quiet like a sleeping snake! That is the secret of voiced vs. unvoiced sounds!",
+      "word_bank": [
+        {
+          "word": "car",
+          "uk_phonetic": "/kɑː/",
+          "us_phonetic": "/kɑːr/",
+          "feature": "Vowel sound /ɑː/ (UK drops final 'r', US pronounces curled 'r')"
+        },
+        {
+          "word": "think",
+          "uk_phonetic": "/θɪŋk/",
+          "us_phonetic": "/θɪŋk/",
+          "feature": "Unvoiced /θ/ sound (whispery th)"
+        },
+        {
+          "word": "this",
+          "uk_phonetic": "/ðɪs/",
+          "us_phonetic": "/ðɪs/",
+          "feature": "Voiced /ð/ sound (buzzing th)"
+        },
+        {
+          "word": "chip",
+          "uk_phonetic": "/tʃɪp/",
+          "us_phonetic": "/tʃɪp/",
+          "feature": "Affricate consonant /tʃ/ digraph"
+        },
+        {
+          "word": "ship",
+          "uk_phonetic": "/ʃɪp/",
+          "us_phonetic": "/ʃɪp/",
+          "feature": "Fricative consonant /ʃ/ digraph"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_081",
+          "type": "phonetic_detective",
+          "question": "How many letters are in the English alphabet compared to how many spoken sounds (phonemes) exist in English?",
+          "options": [
+            "26 letters and 26 sounds",
+            "26 letters and 44 sounds",
+            "44 letters and 26 sounds",
+            "30 letters and 40 sounds"
+          ],
+          "correct_answer": "26 letters and 44 sounds",
+          "explanation": "English has only 26 written letters, but speakers produce 44 distinct phonetic sounds (20 vowels and 24 consonants)."
+        },
+        {
+          "id": "SP_CH_082",
+          "type": "sound_sorter",
+          "question": "Which word begins with a VOICED 'th' sound where your throat vocal cords vibrate?",
+          "options": [
+            "Think",
+            "Thumb",
+            "Thief",
+            "Then"
+          ],
+          "correct_answer": "Then",
+          "explanation": "'Then' uses the voiced /ð/ sound (vocal cords vibrate), whereas 'think', 'thumb', and 'thief' use the unvoiced whispery /θ/ sound."
+        },
+        {
+          "id": "SP_CH_083",
+          "type": "accent_spotter",
+          "question": "In the word 'WATER', how do standard British (RP) and American (GenAm) pronunciations differ?",
+          "options": [
+            "British pronounces a hard 'R', American drops the 'R'",
+            "British uses a crisp /t/ and drops final 'r' (/ˈwɔː.tə/), American flaps the 't' to a soft /d/ sound and curls the 'r' (/ˈwɑː.t̬ɚ/)",
+            "Both pronounce it exactly identically",
+            "American drops the 'W' sound"
+          ],
+          "correct_answer": "British uses a crisp /t/ and drops final 'r' (/ˈwɔː.tə/), American flaps the 't' to a soft /d/ sound and curls the 'r' (/ˈwɑː.t̬ɚ/)",
+          "explanation": "American English uses the 'flapped T' [ɾ] (sounding like a soft 'd') and rhotic 'r', while British English keeps a crisp /t/ and uses a soft schwa ending."
+        },
+        {
+          "id": "SP_CH_084",
+          "type": "phonetic_detective",
+          "question": "Which of these words contains an unvoiced consonant sound at the very beginning?",
+          "options": [
+            "Voice",
+            "Game",
+            "Pen",
+            "Boat"
+          ],
+          "correct_answer": "Pen",
+          "explanation": "The /p/ in 'pen' is unvoiced (air puff with no vocal cord buzz), whereas /v/, /g/, and /b/ are all voiced."
+        },
+        {
+          "id": "SP_CH_085",
+          "type": "error_hunter",
+          "question": "Why do letters like 'sh' and 'th' need two letters to write one sound?",
+          "options": [
+            "Because they are digraphs representing a single phoneme that has no single alphabet letter",
+            "Because of a printing error in ancient Britain",
+            "Because consonants must always travel in pairs",
+            "To make words look longer"
+          ],
+          "correct_answer": "Because they are digraphs representing a single phoneme that has no single alphabet letter",
+          "explanation": "Digraphs (two letters making one sound) are necessary because the 26-letter Latin alphabet lacked separate letters for sounds like /ʃ/ and /θ/."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M18_UK_VS_US_PRONUNCIATION_SPLITS",
+      "module_name": "British (UK) vs. American (US) Pronunciation: The 5 Major Phonetic Splits",
+      "concept_overview": "Why do people in London say 'cahn't' while people in New York say 'can't'? Why does an American say 'wah-der' for 'water'? Understanding the 5 systematic pronunciation splits between British English (UK - Received Pronunciation) and American English (US - General American) makes listening and speaking effortless.",
+      "linguistic_mechanics": {
+        "split_1_rhoticity": "RHOTICITY (The 'R' Factor): American English is 'rhotic'—the 'r' is always pronounced wherever it is written (car, bird, water, farm). British RP is 'non-rhotic'—the 'r' is silent unless immediately followed by a vowel sound (car = /kɑː/, bird = /bɜːd/, water = /ˈwɔː.tə/).",
+        "split_2_the_flap_t": "THE FLAP 'T' [ɾ]: In American English, when a /t/ sits between two vowels in an unstressed syllable, it transforms into an alveolar flap, sounding like a light, quick /d/ (water ➔ 'wah-der', butter ➔ 'bud-der', city ➔ 'sid-dy', metal ➔ 'med-dl'). In British English, the /t/ remains crisp and distinct (/ˈwɔː.tə/, /ˈbʌt.ə/).",
+        "split_3_broad_a_vs_flat_a": "THE 'BATH' VOWEL (Broad A vs. Flat A): In southern British English, words like 'bath', 'path', 'grass', 'ask', 'dance', 'can't', and 'fast' use the long, deep back vowel /ɑː/ ('ah'). In American English, these words keep the flat short vowel /æ/ ('aa' as in cat).",
+        "split_4_short_o_lot_cloth_split": "THE 'LOT' VOWEL (Short O): In British English, 'hot', 'dog', 'box', 'coffee', and 'stop' use the rounded short back vowel /ɒ/. In American English, this sound unrounds and lengthens into /ɑː/ (often identical to 'father'), so 'bother' and 'father' rhyme in US English!",
+        "split_5_yod_dropping": "YOD-DROPPING (The /j/ Glide): In British English, after /t/, /d/, and /n/, the /j/ glide ('y' sound) is preserved: tune = /tjuːn/, news = /njuːz/, duty = /ˈdjuː.ti/, student = /ˈstjuː.dənt/. In American English, this 'y' sound is dropped: tune = /tuːn/, news = /nuːz/, duty = /ˈduː.t̬i/, student = /ˈstuː.dənt/."
+      },
+      "uk_vs_us_pronunciation_note": "Neither pronunciation is 'wrong' or 'better'—they are simply the two major standardized global dialects of the English language!",
+      "decision_algorithm": [
+        "Step 1: Check the letter 'R'. Is there an 'R' after a vowel? If US ➔ curl your tongue (/r/). If UK ➔ lengthen the vowel and stay quiet (/ɑː/).",
+        "Step 2: Check the letter 'T' between vowels. If US ➔ make a light tap (/d/ flap). If UK ➔ tap a crisp, clean /t/.",
+        "Step 3: Check words with 'A' before -th, -st, -sk, -ss, -nce (bath, fast, ask, dance). If UK ➔ say deep 'AH' (/ɑː/). If US ➔ say flat 'AA' (/æ/).",
+        "Step 4: Check words with 'tu-', 'du-', 'nu-' (tune, duty, news). If UK ➔ add the 'y' sound (/tjuːn/). If US ➔ drop it (/tuːn/)."
+      ],
+      "kid_memory_hack": "👑 The Queen & The Cowboy: The British Queen loves crisp T's, deep 'Ah' tea parties (cahn't, bahth), and musical 'y' sounds (tyune, nyews). The American Cowboy loves rolling R's on the prairie (carrr, farrrm), soft bouncy T's (bud-der, wah-der), and quick straight sounds (toon, nooz)!",
+      "word_bank": [
+        {
+          "word": "dance",
+          "uk_phonetic": "/dɑːns/",
+          "us_phonetic": "/dæns/",
+          "difference": "Broad 'ah' /ɑː/ in UK vs. Flat 'a' /æ/ in US"
+        },
+        {
+          "word": "tomato",
+          "uk_phonetic": "/təˈmɑː.təʊ/",
+          "us_phonetic": "/təˈmeɪ.t̬oʊ/",
+          "difference": "UK says 'tuh-MAH-toe' (/ɑː/); US says 'tuh-MAY-toe' (/eɪ/ with flapped 't')"
+        },
+        {
+          "word": "butter",
+          "uk_phonetic": "/ˈbʌt.ə/",
+          "us_phonetic": "/ˈbʌt̬.ɚ/",
+          "difference": "Crisp /t/ and silent final 'r' in UK vs. Flapped /d/ and rhotic /ɚ/ in US"
+        },
+        {
+          "word": "news",
+          "uk_phonetic": "/njuːz/",
+          "us_phonetic": "/nuːz/",
+          "difference": "UK keeps the /j/ glide ('nyooz'); US drops the glide ('nooz')"
+        },
+        {
+          "word": "can't",
+          "uk_phonetic": "/kɑːnt/",
+          "us_phonetic": "/kænt/",
+          "difference": "UK says deep 'cahn't'; US says flat 'can't'"
+        },
+        {
+          "word": "fast",
+          "uk_phonetic": "/fɑːst/",
+          "us_phonetic": "/fæst/",
+          "difference": "UK says /ɑː/ before -st; US says /æ/"
+        },
+        {
+          "word": "schedule",
+          "uk_phonetic": "/ˈʃedʒ.uːl/",
+          "us_phonetic": "/ˈskedʒ.uːl/",
+          "difference": "UK traditionally starts with 'SH-' (/ʃ/); US starts with 'SK-' (/sk/)"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_086",
+          "type": "accent_spotter",
+          "question": "How is the word 'TOMATO' pronounced differently in British vs. American English?",
+          "options": [
+            "UK: 'tuh-MAH-toe' (/ɑː/) | US: 'tuh-MAY-toe' (/eɪ/)",
+            "UK: 'tuh-MEE-toe' | US: 'tuh-MOO-toe'",
+            "Both pronounce it with 'tuh-MAY-toe'",
+            "American English drops the initial 'T'"
+          ],
+          "correct_answer": "UK: 'tuh-MAH-toe' (/ɑː/) | US: 'tuh-MAY-toe' (/eɪ/)",
+          "explanation": "In British English, the second syllable uses the broad 'ah' (/təˈmɑː.təʊ/), while in American English, it uses the diphthong /eɪ/ (/təˈmeɪ.t̬oʊ/)."
+        },
+        {
+          "id": "SP_CH_087",
+          "type": "accent_spotter",
+          "question": "What is 'Yod-dropping' in American pronunciation?",
+          "options": [
+            "Dropping the letter 'Y' in writing",
+            "Dropping the /j/ sound ('y' glide) in words like 'tune' (saying 'toon') and 'news' (saying 'nooz')",
+            "Dropping silent 'E' at the end of words",
+            "Pronouncing every 'Y' like a double 'O'"
+          ],
+          "correct_answer": "Dropping the /j/ sound ('y' glide) in words like 'tune' (saying 'toon') and 'news' (saying 'nooz')",
+          "explanation": "Yod-dropping is the omission of the /j/ glide after alveolar consonants in American English (UK: /tjuːn/ vs. US: /tuːn/)."
+        },
+        {
+          "id": "SP_CH_088",
+          "type": "sound_sorter",
+          "question": "In American English, what happens to the 'T' sound in words like 'WATER', 'CITY', and 'BUTTER'?",
+          "options": [
+            "It turns into a silent letter",
+            "It becomes an alveolar flap, sounding like a light, quick /d/ sound",
+            "It turns into an /s/ sound",
+            "It is pronounced with extra heavy breath"
+          ],
+          "correct_answer": "It becomes an alveolar flap, sounding like a light, quick /d/ sound",
+          "explanation": "In General American English, /t/ between two vowels flaps against the roof of the mouth, sounding like a soft /d/ ('wah-der', 'bud-der')."
+        },
+        {
+          "id": "SP_CH_089",
+          "type": "accent_spotter",
+          "question": "Which of these words has the deep 'broad A' sound (/ɑː/) in British English, but the flat 'short a' sound (/æ/) in American English?",
+          "options": [
+            "Cat",
+            "Map",
+            "Bath",
+            "Hat"
+          ],
+          "correct_answer": "Bath",
+          "explanation": "Words like 'bath', 'grass', and 'dance' take the broad /ɑː/ ('bahth') in southern British English, but the flat /æ/ in American English."
+        },
+        {
+          "id": "SP_CH_090",
+          "type": "accent_spotter",
+          "question": "How is the word 'SCHEDULE' traditionally pronounced in British English compared to American English?",
+          "options": [
+            "UK starts with 'SH' (/ˈʃedʒ.uːl/), US starts with 'SK' (/ˈskedʒ.uːl/)",
+            "UK starts with 'SK', US starts with 'SH'",
+            "Both always start with 'SK'",
+            "British English drops the first syllable"
+          ],
+          "correct_answer": "UK starts with 'SH' (/ˈʃedʒ.uːl/), US starts with 'SK' (/ˈskedʒ.uːl/)",
+          "explanation": "British English traditionally pronounces 'schedule' starting with 'SH' (/ˈʃedʒ.uːl/), whereas American English pronounces it with 'SK' (/ˈskedʒ.uːl/)."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M19_SYLLABLE_DIVISION_FORMULAS",
+      "module_name": "Syllable Division & Chunking Formulas: The Secret of Reading & Spelling Long Words",
+      "concept_overview": "How do you spell a giant word like 'fantastic' or 'independent'? You don't try to swallow the whole word at once—you break it into rhythmic syllables! Every syllable in English must contain exactly ONE vowel sound.",
+      "linguistic_mechanics": {
+        "the_one_vowel_sound_rule": "Count the vowel SOUNDS, not letters! In 'cake', there are 2 vowel letters, but only 1 vowel sound (/eɪ/). Thus, 'cake' is 1 syllable.",
+        "formula_1_rabbit_rule_vccv": "VCCV (Two consonants between vowels): Divide right between the two consonants! (rab-bit, nap-kin, bas-ket, sud-den, doc-tor). Both vowels stay short!",
+        "formula_2_tiger_rule_vcv_open": "VCV (Open First Syllable): Divide BEFORE the consonant! (ti-ger, ro-bot, mu-sic, pa-per). The first syllable ends in a vowel, making it OPEN and LONG!",
+        "formula_3_camel_rule_vcv_closed": "VCV (Closed First Syllable Exception): Divide AFTER the consonant! (cam-el, rob-in, lim-it, hab-it). The consonant closes the first syllable, keeping the vowel SHORT!",
+        "formula_4_compound_words": "Divide right between the two base words! (sun-shine, back-pack, rain-bow).",
+        "formula_5_consonant_plus_le": "Count back three letters from the end (Consonant + L + E) and divide! (can-dle, bot-tle, ta-ble, pur-ple)."
+      },
+      "uk_vs_us_pronunciation_note": "Syllable division often clarifies pronunciation: an OPEN syllable (ends in vowel) gives a long sound (e.g., 'ba-con'), while a CLOSED syllable (ends in consonant) keeps the vowel short (e.g., 'rab-bit').",
+      "decision_algorithm": [
+        "Step 1: Spot and underline all the talking vowels in the word.",
+        "Step 2: Look at the consonants between the vowels.",
+        "Step 3: Two consonants between? Split between them (VCCV: bas-ket)!",
+        "Step 4: One consonant between? Try dividing before the consonant (V-CV: ti-ger). If it sounds wrong, divide after (VC-V: cam-el).",
+        "Step 5: Ends in -cle, -dle, -ble? Count back 3 letters and split (consonant-le: bot-tle)!"
+      ],
+      "kid_memory_hack": "🐯 The Tiger vs. The Rabbit: Two consonants like RABBIT make a wall between them (rab-bit). One consonant like TIGER lets the vowel roar its long alphabet name (ti-ger)!",
+      "word_bank": [
+        {
+          "word": "rabbit",
+          "uk_phonetic": "/ˈræb.ɪt/",
+          "us_phonetic": "/ˈræb.ɪt/",
+          "division": "rab-bit (VCCV rule: split between double consonants)"
+        },
+        {
+          "word": "tiger",
+          "uk_phonetic": "/ˈtaɪ.ɡə/",
+          "us_phonetic": "/ˈtaɪ.ɡɚ/",
+          "division": "ti-ger (V-CV rule: open long first syllable)"
+        },
+        {
+          "word": "candle",
+          "uk_phonetic": "/ˈkæn.dəl/",
+          "us_phonetic": "/ˈkæn.dəl/",
+          "division": "can-dle (Consonant-le rule: -dle forms final syllable)"
+        },
+        {
+          "word": "music",
+          "uk_phonetic": "/ˈmjuː.zɪk/",
+          "us_phonetic": "/ˈmjuː.zɪk/",
+          "division": "mu-sic (V-CV rule: open long /juː/ syllable)"
+        },
+        {
+          "word": "fantastic",
+          "uk_phonetic": "/fænˈtæs.tɪk/",
+          "us_phonetic": "/fænˈtæs.tɪk/",
+          "division": "fan-tas-tic (3 closed short-vowel syllables)"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_091",
+          "type": "syllable_splitter",
+          "question": "How should the word 'BASKET' be divided into syllables according to the VCCV rule?",
+          "options": [
+            "ba-sket",
+            "bas-ket",
+            "bask-et",
+            "baske-t"
+          ],
+          "correct_answer": "bas-ket",
+          "explanation": "With two consonants between vowels (s and k), we divide right between them: bas-ket."
+        },
+        {
+          "id": "SP_CH_092",
+          "type": "syllable_splitter",
+          "question": "How should words ending in 'consonant + le' like 'BOTTLE' be divided?",
+          "options": [
+            "bo-ttle",
+            "bot-tle",
+            "bott-le",
+            "bottle-e"
+          ],
+          "correct_answer": "bot-tle",
+          "explanation": "Count back 3 letters (-tle) and split: bot-tle."
+        },
+        {
+          "id": "SP_CH_093",
+          "type": "phonetic_detective",
+          "question": "Why is the first vowel long in 'ROBOT' (ro-bot) but short in 'ROBIN' (rob-in)?",
+          "options": [
+            "In 'ro-bot', the first syllable is open (ends in a vowel), while in 'rob-in', the 'b' closes the syllable",
+            "Because 'robin' is a bird",
+            "Because of silent 'e'",
+            "It is completely random"
+          ],
+          "correct_answer": "In 'ro-bot', the first syllable is open (ends in a vowel), while in 'rob-in', the 'b' closes the syllable",
+          "explanation": "An open syllable (ro-) allows the vowel to be long; a closed syllable (rob-) keeps the vowel short."
+        },
+        {
+          "id": "SP_CH_094",
+          "type": "syllable_splitter",
+          "question": "How many syllables are in the word 'CHOCOLATE' when spoken naturally?",
+          "options": [
+            "2 or 3 syllables",
+            "5 syllables",
+            "1 syllable",
+            "4 syllables"
+          ],
+          "correct_answer": "2 or 3 syllables",
+          "explanation": "Written with 3 syllables ('choc-o-late'), but in standard modern speech, the middle 'o' is syncopated, so it is often pronounced with 2 syllables ('choc-late' /ˈtʃɒk.lət/)."
+        },
+        {
+          "id": "SP_CH_095",
+          "type": "phonetic_detective",
+          "question": "What is the universal rule for every single syllable in English?",
+          "options": [
+            "Every syllable must contain at least two consonants",
+            "Every syllable must contain exactly ONE vowel sound",
+            "Every syllable must end in a vowel letter",
+            "Every syllable must begin with 'S'"
+          ],
+          "correct_answer": "Every syllable must contain exactly ONE vowel sound",
+          "explanation": "By definition, a syllable is a single unit of pronunciation formed around exactly one vowel sound."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M20_THE_SCHWA_SOUND_SECRET",
+      "module_name": "The Secret of the Schwa (/ə/) Sound & The Stressed Syllable Trick",
+      "concept_overview": "Meet the most common, lazy sound in the English language: THE SCHWA (upside-down 'e': /ə/)! In unstressed syllables, English speakers don't like working hard, so vowels (a, e, i, o, u) turn into a relaxed mumble: 'uh'. This causes 60% of all spelling errors!",
+      "linguistic_mechanics": {
+        "what_is_schwa": "The schwa /ə/ is a mid-central unrounded vowel sound. It only EVER appears in UNSTRESSED (weak) syllables. Say 'sofa'—the final 'a' is not 'ah', it is 'uh' (/ˈsəʊ.fə/).",
+        "the_chameleon_vowel": "Any vowel letter can spell a schwa: 'A' in about (/əˈbaʊt/), 'E' in the (/ðə/), 'I' in family (/ˈfæm.ə.li/), 'O' in doctor (/ˈdɒk.tə/), 'U' in supply (/səˈplaɪ/).",
+        "the_stressed_syllable_trick": "When you are unsure which vowel is hiding behind a schwa mumble, find a related word where that syllable is STRESSED! In 'comp-uh-tition' (competition), look at 'compete' (/kəmˈpiːt/)—the stress reveals the letter is 'E'! In 'def-uh-nite' (definite), look at 'finite' (/ˈfaɪ.naɪt/)—the stress reveals the letter is 'I'!"
+      },
+      "uk_vs_us_pronunciation_note": "In British RP, word endings like '-er', '-or', and '-ar' (water, doctor, calendar) end in a pure schwa sound (/ə/). In American English, it is an 'r-colored schwa' (/ɚ/).",
+      "decision_algorithm": [
+        "Step 1: Say the word out loud and clap on the loud beat (the stressed syllable).",
+        "Step 2: Find the lazy, weak syllable that sounds like 'uh'. That is a SCHWA!",
+        "Step 3: To find the true spelling letter, think of a sister word in the word family where that syllable is loud and clear (e.g., photo ➔ photography; legal ➔ legality; grammar ➔ grammatical).",
+        "Step 4: Use the loud vowel from the sister word to write the correct letter!"
+      ],
+      "kid_memory_hack": "😴 The Couch Potato Vowel: The Schwa is so lazy it won't even sit up straight! It slumps on the couch and just says 'uhhhh'. Wake it up with a related word to see its true face!",
+      "word_bank": [
+        {
+          "word": "banana",
+          "uk_phonetic": "/bəˈnɑː.nə/",
+          "us_phonetic": "/bəˈnæn.ə/",
+          "schwa_locations": "First 'a' is schwa (/bə/), last 'a' is schwa (/nə/); only the middle 'a' is stressed!"
+        },
+        {
+          "word": "photograph",
+          "uk_phonetic": "/ˈfəʊ.tə.ɡrɑːf/",
+          "us_phonetic": "/ˈfoʊ.t̬ə.ɡræf/",
+          "schwa_locations": "Stress on 1st syllable; 2nd 'o' is a schwa (/tə/)"
+        },
+        {
+          "word": "photography",
+          "uk_phonetic": "/fəˈtɒɡ.rə.fi/",
+          "us_phonetic": "/fəˈtɑː.ɡrə.fi/",
+          "schwa_locations": "Stress jumps to 2nd syllable! Now the 1st 'o' is a schwa (/fə/) and the 3rd 'a' is a schwa (/rə/)!"
+        },
+        {
+          "word": "doctor",
+          "uk_phonetic": "/ˈdɒk.tə/",
+          "us_phonetic": "/ˈdɑːk.tɚ/",
+          "schwa_locations": "Second syllable '-or' is pronounced as a schwa /ə/ (UK) or /ɚ/ (US)"
+        },
+        {
+          "word": "calendar",
+          "uk_phonetic": "/ˈkæl.ɪn.də/",
+          "us_phonetic": "/ˈkæl.ən.dɚ/",
+          "schwa_locations": "Final '-ar' is pronounced as a schwa; remember it ends in -ar like solar!"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_096",
+          "type": "schwa_hunter",
+          "question": "What is the 'Schwa' sound (/ə/) in the English language?",
+          "options": [
+            "A loud, accented screaming vowel",
+            "The most common sound in English—a relaxed, unstressed 'uh' sound",
+            "A silent consonant like 'k' in knife",
+            "A French nasal sound"
+          ],
+          "correct_answer": "The most common sound in English—a relaxed, unstressed 'uh' sound",
+          "explanation": "The schwa (/ə/) is the relaxed, neutral vowel heard in unstressed syllables across English."
+        },
+        {
+          "id": "SP_CH_097",
+          "type": "spelling_doctor",
+          "question": "How can the word 'FINITE' help you spell 'DEFINITE' correctly?",
+          "options": [
+            "It shows you that the middle unstressed sound is spelled with 'I', not 'A'",
+            "It shows that definite has a double 'F'",
+            "It tells you to add a silent 'T'",
+            "It proves the word ends in '-ly'"
+          ],
+          "correct_answer": "It shows you that the middle unstressed sound is spelled with 'I', not 'A'",
+          "explanation": "In 'definite', the second syllable sounds like a vague schwa. Looking at the stressed root 'finite' (/ˈfaɪ.naɪt/) proves it is spelled with 'I' (de-finite)."
+        },
+        {
+          "id": "SP_CH_098",
+          "type": "schwa_hunter",
+          "question": "In the word 'BANANA', which syllables contain the lazy schwa (/ə/) sound?",
+          "options": [
+            "Only the middle syllable",
+            "The first and the third syllables (/bəˈnɑː.nə/)",
+            "All three syllables are identical schwas",
+            "None of them"
+          ],
+          "correct_answer": "The first and the third syllables (/bəˈnɑː.nə/)",
+          "explanation": "Only the middle syllable is stressed (/-nɑː-/ or /-næ-/); the first and last 'a' are both unstressed schwas (/bə-/ and /-nə/)."
+        },
+        {
+          "id": "SP_CH_099",
+          "type": "spelling_doctor",
+          "question": "Which related word reveals the correct vowel spelling for the schwa in 'COMPETITION'?",
+          "options": [
+            "Compass",
+            "Compete",
+            "Computer",
+            "Compact"
+          ],
+          "correct_answer": "Compete",
+          "explanation": "In 'compete', the 'e' is stressed and clearly pronounced (/kəmˈpiːt/), proving that 'competition' is spelled with an 'e' in that syllable."
+        },
+        {
+          "id": "SP_CH_100",
+          "type": "error_hunter",
+          "question": "Why do so many students mistakenly spell 'calendar' as 'calender'?",
+          "options": [
+            "Because the final '-ar' is unstressed and sounds like a lazy schwa /ə/",
+            "Because of American slang",
+            "Because the letter 'd' is silent",
+            "It is an accepted alternative spelling"
+          ],
+          "correct_answer": "Because the final '-ar' is unstressed and sounds like a lazy schwa /ə/",
+          "explanation": "Because the final syllable is unstressed, the ear hears /də/, making students confuse '-ar' with '-er'."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M21_STRESS_SHIFTS_AND_WORD_CLASS",
+      "module_name": "Word Stress Shifts: Noun vs. Verb Pronunciation & UK vs. US Stress Differences",
+      "concept_overview": "Did you know that shifting your voice stress from the first syllable to the second can turn an object into an action? English uses dynamic stress shifts to differentiate nouns from verbs, as well as distinct British and American stress patterns in everyday words.",
+      "linguistic_mechanics": {
+        "the_noun_verb_stress_rule": "In two-syllable words that share the same spelling, NOUNS are stressed on the FIRST syllable, while VERBS are stressed on the SECOND syllable!",
+        "noun_examples": "RE-cord (noun: vinyl disc), CON-duct (noun: behavior), OB-ject (noun: item), PRE-sent (noun: gift), PRO-duce (noun: vegetables), PER-mit (noun: document), PRO-ject (noun: assignment).",
+        "verb_examples": "re-CORD (verb: to tape audio), con-DUCT (verb: to lead), ob-JECT (verb: to protest), pre-SENT (verb: to display), pro-DUCE (verb: to manufacture), per-MIT (verb: to allow), pro-JECT (verb: to cast forward).",
+        "uk_vs_us_stress_differences": "In French loanwords, British English stresses the FIRST syllable, while American English stresses the LAST syllable: GAR-age (UK: /ˈɡær.ɑːʒ/ or /ˈɡær.ɪdʒ/) vs. ga-RAGE (US: /ɡəˈrɑːʒ/); BAL-let (UK: /ˈbæl.eɪ/) vs. bal-LET (US: /bæˈleɪ/); AD-dress (UK) vs. ad-DRESS (US)."
+      },
+      "uk_vs_us_pronunciation_note": "Listen closely to 'garage': British English says 'GAR-idge' or 'GAR-ahzh', stressing the front; American English says 'guh-RAHZH', stressing the back!",
+      "decision_algorithm": [
+        "Step 1: Is the word a NOUN (a person, place, or thing)? Stress the FRONT (1st syllable): 'A gold RE-cord'.",
+        "Step 2: Is the word a VERB (an action)? Stress the BACK (2nd syllable): 'Please re-CORD this song'.",
+        "Step 3: In French-origin words like garage and ballet: UK stresses front, US stresses back."
+      ],
+      "kid_memory_hack": "📦 The Present Delivery: A PRE-sent (stress front) is a birthday gift in a box! But when you pre-SENT (stress back), you are standing up to show your work to the class!",
+      "word_bank": [
+        {
+          "word": "record",
+          "noun_pronunciation": "RE-cord (/ˈrek.ɔːd/ UK, /ˈrek.ɚd/ US)",
+          "verb_pronunciation": "re-CORD (/rɪˈkɔːd/ UK, /rɪˈkɔːrd/ US)",
+          "usage": "Noun: an audio disc | Verb: to store sound or data"
+        },
+        {
+          "word": "present",
+          "noun_pronunciation": "PRE-sent (/ˈprez.ənt/)",
+          "verb_pronunciation": "pre-SENT (/prɪˈzent/)",
+          "usage": "Noun: a gift or current time | Verb: to introduce or display"
+        },
+        {
+          "word": "garage",
+          "uk_phonetic": "/ˈɡær.ɑːʒ/ or /ˈɡær.ɪdʒ/ (stress on 1st)",
+          "us_phonetic": "/ɡəˈrɑːʒ/ (stress on 2nd)",
+          "usage": "Place to park a car or fix an engine"
+        },
+        {
+          "word": "ballet",
+          "uk_phonetic": "/ˈbæl.eɪ/ (stress on 1st)",
+          "us_phonetic": "/bæˈleɪ/ (stress on 2nd)",
+          "usage": "Classical theatrical dance form"
+        },
+        {
+          "word": "conduct",
+          "noun_pronunciation": "CON-duct (/ˈkɒn.dʌkt/ UK, /ˈkɑːn.dʌkt/ US)",
+          "verb_pronunciation": "con-DUCT (/kənˈdʌkt/)",
+          "usage": "Noun: behavioral manners | Verb: to direct an orchestra or experiment"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_101",
+          "type": "stress_master",
+          "question": "In the sentence 'The museum gave her a PERMIT to explore', where is the word stress placed on 'PERMIT'?",
+          "options": [
+            "On the first syllable: PER-mit (because it is a noun)",
+            "On the second syllable: per-MIT (because it is a verb)",
+            "Equally on both syllables",
+            "At the very end"
+          ],
+          "correct_answer": "On the first syllable: PER-mit (because it is a noun)",
+          "explanation": "When used as a noun meaning a document, the stress is on the first syllable (PER-mit). As a verb meaning to allow, stress is on the second (per-MIT)."
+        },
+        {
+          "id": "SP_CH_102",
+          "type": "accent_spotter",
+          "question": "How does the pronunciation of 'GARAGE' differ between British and American speakers?",
+          "options": [
+            "UK stresses the first syllable ('GAR-idge'), while US stresses the second ('guh-RAHZH')",
+            "US stresses the first syllable, while UK stresses the second",
+            "British English drops the letter 'G'",
+            "Both pronounce it with silent 'R'"
+          ],
+          "correct_answer": "UK stresses the first syllable ('GAR-idge'), while US stresses the second ('guh-RAHZH')",
+          "explanation": "British English places stress on the first syllable (/ˈɡær.ɑːʒ/ or /ˈɡær.ɪdʒ/), whereas American English stresses the second (/ɡəˈrɑːʒ/)."
+        },
+        {
+          "id": "SP_CH_103",
+          "type": "stress_master",
+          "question": "Which sentence uses the word 'PROJECT' with stress on the SECOND syllable (pro-JECT)?",
+          "options": [
+            "Our science project won first prize.",
+            "The hologram will project a three-dimensional image onto the screen.",
+            "She handed in the history project on Friday.",
+            "What a wonderful art project!"
+          ],
+          "correct_answer": "The hologram will project a three-dimensional image onto the screen.",
+          "explanation": "Here 'project' is an action verb meaning to cast an image forward, so stress falls on the second syllable (pro-JECT)."
+        },
+        {
+          "id": "SP_CH_104",
+          "type": "accent_spotter",
+          "question": "Where do American speakers place the syllable stress in the word 'BALLET'?",
+          "options": [
+            "On the second syllable: bal-LET (/bæˈleɪ/)",
+            "On the first syllable: BAL-let (/ˈbæl.eɪ/)",
+            "On the silent 'T'",
+            "Ballet has only one syllable in American English"
+          ],
+          "correct_answer": "On the second syllable: bal-LET (/bæˈleɪ/)",
+          "explanation": "In French loanwords ending in -et, American English stresses the final syllable (bal-LET), while British English stresses the first (BAL-let)."
+        },
+        {
+          "id": "SP_CH_105",
+          "type": "stress_master",
+          "question": "In 2-syllable homographs like 'OBJECT', 'REBEL', and 'DESERT', what is the general stress pattern?",
+          "options": [
+            "Nouns stress the 1st syllable; Verbs stress the 2nd syllable",
+            "Verbs stress the 1st syllable; Nouns stress the 2nd syllable",
+            "Always stress the last letter",
+            "Stress depends on the weather"
+          ],
+          "correct_answer": "Nouns stress the 1st syllable; Verbs stress the 2nd syllable",
+          "explanation": "Nouns and adjectives typically take initial stress (OB-ject, RE-bel, DE-sert), while verbs take final stress (ob-JECT, re-BEL, de-SERT)."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M22_UK_VS_US_SPELLING_SYSTEMS",
+      "module_name": "British vs. American Spelling Systems: The 6 Historical Systematic Rules",
+      "concept_overview": "Why does a British book say 'colour' and 'theatre', while an American book says 'color' and 'theater'? In 1806, American lexicographer Noah Webster deliberately simplified American spelling to match spoken sounds. These differences follow 6 completely predictable patterns!",
+      "linguistic_mechanics": {
+        "rule_1_our_vs_or": "-OUR vs. -OR: British keeps Anglo-French '-our' (colour, flavour, honour, labour, neighbour). American drops the silent 'u' to save printing ink (-or: color, flavor, honor, labor, neighbor).",
+        "rule_2_re_vs_er": "-RE vs. -ER: British keeps French '-re' (centre, theatre, metre, fibre, litre). American flips to phonetic '-er' (center, theater, meter, fiber, liter).",
+        "rule_3_ise_vs_ize": "-ISE vs. -IZE: British traditionally uses '-ise' (organise, recognise, realise, criticise). American standardizes to '-ize' (organize, recognize, realize, criticize). Note: Oxford British English also accepts '-ize'!",
+        "rule_4_double_l_inflection": "DOUBLE 'L' in Suffixes: British English doubles final 'L' before vowel suffixes even when unstressed (travel ➔ travelling, traveller; cancel ➔ cancelled; marvel ➔ marvellous). American keeps a single 'L' unless stressed (traveling, canceled, marvelous).",
+        "rule_5_ence_vs_ense": "-ENCE vs. -ENSE: British uses 'c' for noun forms (defence, licence, offence, pretend). American standardizes to 's' (defense, license, offense).",
+        "rule_6_ogue_vs_og": "-OGUE vs. -OG: British keeps French '-ogue' (dialogue, catalogue, analogue). American simplifies to '-og' (dialog, catalog, analog)."
+      },
+      "uk_vs_us_pronunciation_note": "Notice that despite spelling differences ('theatre' vs 'theater'), the spoken pronunciation in both dialects remains virtually identical—only the spelling conventions differ!",
+      "decision_algorithm": [
+        "Step 1: Are you writing for a British/Commonwealth school or an American test?",
+        "Step 2: If British: keep the 'u' (colour), keep the 're' (centre), double the 'l' (travelling), and use '-ise'/'ence' (organise, defence).",
+        "Step 3: If American: drop the 'u' (color), flip to 'er' (center), single 'l' (traveling), and use '-ize'/'ense' (organize, defense)."
+      ],
+      "kid_memory_hack": "🗺️ The Atlantic Ocean Rule: When British words sailed across the Atlantic Ocean to America, the extra 'U's in colour fell into the water, and the 'RE' in theatre flipped around to ER because it got dizzy on the boat!",
+      "word_bank": [
+        {
+          "concept": "-our vs -or",
+          "uk_spelling": "colour, honour, labour, neighbour",
+          "us_spelling": "color, honor, labor, neighbor"
+        },
+        {
+          "concept": "-re vs -er",
+          "uk_spelling": "centre, theatre, metre, litre",
+          "us_spelling": "center, theater, meter, liter"
+        },
+        {
+          "concept": "Double L inflection",
+          "uk_spelling": "travelling, cancelled, jewellery",
+          "us_spelling": "traveling, canceled, jewelry"
+        },
+        {
+          "concept": "-ise vs -ize",
+          "uk_spelling": "organise, realise, recognise",
+          "us_spelling": "organize, realize, recognize"
+        },
+        {
+          "concept": "-ence vs -ense",
+          "uk_spelling": "defence, offence, licence (noun)",
+          "us_spelling": "defense, offense, license (noun & verb)"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_106",
+          "type": "spelling_doctor",
+          "question": "Which of these is the correct BRITISH English spelling?",
+          "options": [
+            "Color",
+            "Flavor",
+            "Neighbour",
+            "Labor"
+          ],
+          "correct_answer": "Neighbour",
+          "explanation": "British English retains the '-our' ending (neighbour, colour, flavour, labour)."
+        },
+        {
+          "id": "SP_CH_107",
+          "type": "spelling_doctor",
+          "question": "How is the word for a place with actors and a stage spelled in BRITISH vs. AMERICAN English?",
+          "options": [
+            "UK: Theatre | US: Theater",
+            "UK: Theater | US: Theatre",
+            "Both spell it exclusively Theater",
+            "Both spell it exclusively Theatre"
+          ],
+          "correct_answer": "UK: Theatre | US: Theater",
+          "explanation": "British English keeps the French '-re' (theatre, centre), while American English uses '-er' (theater, center)."
+        },
+        {
+          "id": "SP_CH_108",
+          "type": "spelling_doctor",
+          "question": "When adding '-ing' to 'TRAVEL', how is it spelled in British English vs. American English?",
+          "options": [
+            "UK: Travelling (double L) | US: Traveling (single L)",
+            "UK: Traveling (single L) | US: Travelling (double L)",
+            "Both always use double 'L'",
+            "Both always drop the 'L'"
+          ],
+          "correct_answer": "UK: Travelling (double L) | US: Traveling (single L)",
+          "explanation": "British English doubles the final 'l' before suffixes (travelling, cancelled), whereas American English keeps a single 'l' (traveling, canceled)."
+        },
+        {
+          "id": "SP_CH_109",
+          "type": "spelling_doctor",
+          "question": "Which of the following is the standard AMERICAN spelling for protecting a country?",
+          "options": [
+            "Defence",
+            "Defense",
+            "Defents",
+            "Deffence"
+          ],
+          "correct_answer": "Defense",
+          "explanation": "American English uses 's' (-ense: defense, offense), whereas British English uses 'c' (-ence: defence, offence)."
+        },
+        {
+          "id": "SP_CH_110",
+          "type": "error_hunter",
+          "question": "Who was the American lexicographer responsible for standardizing spellings like 'color' and 'center'?",
+          "options": [
+            "Noah Webster",
+            "William Shakespeare",
+            "Alexander Graham Bell",
+            "Isaac Newton"
+          ],
+          "correct_answer": "Noah Webster",
+          "explanation": "Noah Webster published his American dictionary in 1828, intentionally reforming spellings to make them more phonetic and distinct from British forms."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M23_VOWEL_DIGRAPHS_AND_DIPHTHONGS",
+      "module_name": "Vowel Digraphs & Diphthong Traps: The Tricky Triad of 'EA', 'OI/OY', and 'OU/OW'",
+      "concept_overview": "When two vowels go walking, does the first one always do the talking? Not always! The vowel team 'EA' is famous for making THREE completely different sounds in everyday words, while diphthongs like 'OI/OY' change based on where they sit in a word.",
+      "linguistic_mechanics": {
+        "the_ea_triad": "The digraph 'EA' has 3 major pronunciations: 1. Long /iː/ (eat, meat, sea, dream, reach); 2. Short /e/ (bread, head, dead, heavy, feather, breath); 3. Long /eɪ/ (great, break, steak).",
+        "the_oi_vs_oy_rule": "OI belongs in the MIDDLE of words (coin, boil, join, point, voice). OY belongs at the END of words or syllables (boy, toy, joy, royal, loyal, destroy).",
+        "the_ou_vs_ow_rule": "OU is usually in the middle (cloud, loud, house, round). OW is used at the end of words (cow, now, how) or before final 'n' or 'l' (clown, brown, owl, down).",
+        "the_oo_dilemma": "Long /uː/ (moon, spoon, food, cool) vs. Short /ʊ/ (book, look, foot, good, wood)."
+      },
+      "uk_vs_us_pronunciation_note": "In words like 'been', British English uses long /iː/ ('I have been /biːn/ waiting'), while American English uses short /ɪ/ ('I have been /bɪn/ waiting').",
+      "decision_algorithm": [
+        "Step 1: Hearing the /ɔɪ/ ('oy') sound? If it's at the END of the word or base, spell with OY (toy, enjoy). If in the MIDDLE before a consonant, spell with OI (coin, voice).",
+        "Step 2: Meeting 'EA'? Test the 3 sounds: Meat (/iː/), Bread (/e/), or Steak (/eɪ/)!",
+        "Step 3: Hearing /aʊ/ ('ow')? At the end of a word, it is almost always OW (now, cow)."
+      ],
+      "kid_memory_hack": "🥩 The Hungry Chef Hack: Eat GREAT MEAT and BREAD with your STEAK! Notice: MEAT (/iː/), BREAD (/e/), and STEAK (/eɪ/) are all spelled with 'EA'!",
+      "word_bank": [
+        {
+          "word": "bread",
+          "uk_phonetic": "/bred/",
+          "us_phonetic": "/bred/",
+          "sound": "Short /e/ sound spelled with 'ea'"
+        },
+        {
+          "word": "steak",
+          "uk_phonetic": "/steɪk/",
+          "us_phonetic": "/steɪk/",
+          "sound": "Diphthong /eɪ/ sound spelled with 'ea'"
+        },
+        {
+          "word": "coin",
+          "uk_phonetic": "/kɔɪn/",
+          "us_phonetic": "/kɔɪn/",
+          "sound": "Diphthong /ɔɪ/ in the middle of a word (OI)"
+        },
+        {
+          "word": "destroy",
+          "uk_phonetic": "/dɪˈstrɔɪ/",
+          "us_phonetic": "/dɪˈstrɔɪ/",
+          "sound": "Diphthong /ɔɪ/ at the end of a word (OY)"
+        },
+        {
+          "word": "been",
+          "uk_phonetic": "/biːn/ (long vowel)",
+          "us_phonetic": "/bɪn/ (short vowel)",
+          "sound": "Pronunciation split between UK /iː/ and US /ɪ/"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_111",
+          "type": "sound_sorter",
+          "question": "Which of these 'EA' words is pronounced with the long /eɪ/ sound (rhyming with 'make')?",
+          "options": [
+            "Bread",
+            "Head",
+            "Steak",
+            "Bean"
+          ],
+          "correct_answer": "Steak",
+          "explanation": "'Steak', 'great', and 'break' are the famous exceptions where 'ea' makes the long /eɪ/ sound."
+        },
+        {
+          "id": "SP_CH_112",
+          "type": "spelling_doctor",
+          "question": "Where is the spelling 'OY' typically used for the /ɔɪ/ sound?",
+          "options": [
+            "At the end of a word or base syllable (boy, destroy, royal)",
+            "Only at the beginning of words",
+            "Never in English",
+            "Only before double consonants"
+          ],
+          "correct_answer": "At the end of a word or base syllable (boy, destroy, royal)",
+          "explanation": "The digraph 'oy' is standard at the ends of words/syllables, while 'oi' is used in the interior."
+        },
+        {
+          "id": "SP_CH_113",
+          "type": "sound_sorter",
+          "question": "In which pair do both words share the exact same short /e/ vowel sound, despite different spellings?",
+          "options": [
+            "Red and Bread",
+            "Meat and Bread",
+            "Steak and Stick",
+            "Coin and Cone"
+          ],
+          "correct_answer": "Red and Bread",
+          "explanation": "'Red' (/red/) and 'bread' (/bred/) both share the exact same short /e/ vowel sound."
+        },
+        {
+          "id": "SP_CH_114",
+          "type": "accent_spotter",
+          "question": "How is the past participle 'BEEN' pronounced differently by typical British vs. American speakers?",
+          "options": [
+            "British: /biːn/ (sounds like 'bean') | American: /bɪn/ (sounds like 'bin')",
+            "British: /bæn/ | American: /buːn/",
+            "Both pronounce it with silent 'B'",
+            "American English elongates the 'ee' sound to 3 seconds"
+          ],
+          "correct_answer": "British: /biːn/ (sounds like 'bean') | American: /bɪn/ (sounds like 'bin')",
+          "explanation": "In standard British RP, 'been' is pronounced /biːn/ ('bean'), whereas in General American, it is pronounced /bɪn/ ('bin')."
+        },
+        {
+          "id": "SP_CH_115",
+          "type": "spelling_doctor",
+          "question": "Choose the correct spelling for a metal money piece using the middle /ɔɪ/ rule:",
+          "options": [
+            "Coyn",
+            "Coin",
+            "Coyne",
+            "Coen"
+          ],
+          "correct_answer": "Coin",
+          "explanation": "Because the sound sits in the middle before a consonant, 'oi' is used: 'coin'."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M24_CONSONANT_DIGRAPHS_AND_CH_TRIAD",
+      "module_name": "Consonant Digraphs & The 'CH' Triad: Greek /k/, French /ʃ/, and Anglo-Saxon /tʃ/",
+      "concept_overview": "Why does 'chair' sound like /tʃ/, 'school' sound like /k/, and 'chef' sound like /ʃ/? The letters 'CH' carry the entire history of the English language! By recognizing the origin of a word, you can instantly predict its exact pronunciation.",
+      "linguistic_mechanics": {
+        "the_ch_triad": "1. Anglo-Saxon CH: Pronounced /tʃ/ (chair, church, child, rich, check, beach). 2. Greek CH: Pronounced /k/ (chemistry, school, echo, chorus, stomach, ache, monarch, character, architecture). 3. Modern French CH: Pronounced /ʃ/ (chef, machine, chute, brochure, parachute, champagne, chandelier).",
+        "the_ph_digraph": "Greek 'PH' is always pronounced /f/ (photo, phone, dolphin, phantom, alphabet, pharmacy). Never spell these with 'f'!",
+        "the_wh_digraph": "WH is pronounced /w/ in modern English (whale, wheel, white, when). In older Scottish and traditional speech, it retained a breathed /hw/. When followed by 'o', it sounds like /h/ (who, whole, whose).",
+        "the_gh_chameleon": "GH at the start is hard /g/ (ghost, ghetto); in the middle it is silent (night, daughter); at the end of some words it sounds like /f/ (laugh, rough, tough, cough, enough)."
+      },
+      "uk_vs_us_pronunciation_note": "In words of French origin with 'ch' like 'niche', British English traditionally says /niːʃ/ or /nɪtʃ/, while American English overwhelmingly says /niːʃ/ or /nɪtʃ/.",
+      "decision_algorithm": [
+        "Step 1: Is the word about science, medicine, theater, or ancient history? The 'CH' is Greek and sounds like /k/ (chemistry, echo, stomach)!",
+        "Step 2: Is the word about food, fashion, or modern luxury? The 'CH' is French and sounds like /ʃ/ ('sh': chef, machine, brochure)!",
+        "Step 3: Is it an everyday household word? The 'CH' is Anglo-Saxon and sounds like /tʃ/ ('ch': chair, church, watch)!"
+      ],
+      "kid_memory_hack": "👨‍🍳 The 3 Friends at the Restaurant: The English CHILD (/tʃ/) sat on a CHAIR, while the Greek SCHOLAR (/k/) studied CHEMISTRY at SCHOOL, and the French CHEF (/ʃ/) prepared food in the MACHINE!",
+      "word_bank": [
+        {
+          "word": "chemistry",
+          "uk_phonetic": "/ˈkem.ɪ.stri/",
+          "us_phonetic": "/ˈkem.ə.stri/",
+          "origin": "Greek root (ch = /k/)"
+        },
+        {
+          "word": "chef",
+          "uk_phonetic": "/ʃef/",
+          "us_phonetic": "/ʃef/",
+          "origin": "French loan (ch = /ʃ/)"
+        },
+        {
+          "word": "chair",
+          "uk_phonetic": "/tʃeər/",
+          "us_phonetic": "/tʃer/",
+          "origin": "Anglo-Saxon root (ch = /tʃ/)"
+        },
+        {
+          "word": "laugh",
+          "uk_phonetic": "/lɑːf/",
+          "us_phonetic": "/læf/",
+          "feature": "Final 'gh' pronounced as /f/"
+        },
+        {
+          "word": "ghost",
+          "uk_phonetic": "/ɡəʊst/",
+          "us_phonetic": "/ɡoʊst/",
+          "feature": "Initial 'gh' pronounced as hard /g/ with silent 'h'"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP_CH_116",
+          "type": "sound_sorter",
+          "question": "In which of these words does the digraph 'CH' make the hard /k/ sound due to its Greek origin?",
+          "options": [
+            "Cheese",
+            "Chorus",
+            "Chef",
+            "Church"
+          ],
+          "correct_answer": "Chorus",
+          "explanation": "'Chorus', 'echo', and 'chemistry' are of Greek origin, where 'ch' represents the hard /k/ sound."
+        },
+        {
+          "id": "SP_CH_117",
+          "type": "sound_sorter",
+          "question": "In which word does 'CH' make the soft /ʃ/ ('sh') sound due to its French origin?",
+          "options": [
+            "Machine",
+            "Match",
+            "Much",
+            "Monarch"
+          ],
+          "correct_answer": "Machine",
+          "explanation": "'Machine' and 'chef' are French loanwords where 'ch' is pronounced as /ʃ/ ('sh')."
+        },
+        {
+          "id": "SP_CH_118",
+          "type": "phonetic_detective",
+          "question": "What sound does the 'GH' make at the end of words like 'LAUGH', 'ROUGH', and 'ENOUGH'?",
+          "options": [
+            "Hard /g/",
+            "Silent",
+            "/f/ sound",
+            "/p/ sound"
+          ],
+          "correct_answer": "/f/ sound",
+          "explanation": "At the end of words like 'laugh', 'rough', and 'enough', 'gh' has mutated historically into the /f/ sound."
+        },
+        {
+          "id": "SP_CH_119",
+          "type": "spelling_doctor",
+          "question": "Choose the correct spelling for an optical sound vibration that bounces back, from Greek 'echo':",
+          "options": [
+            "Ekko",
+            "Echo",
+            "Ecko",
+            "Ehco"
+          ],
+          "correct_answer": "Echo",
+          "explanation": "'Echo' preserves the Greek spelling 'ch' pronounced as /k/."
+        },
+        {
+          "id": "SP_CH_120",
+          "type": "error_hunter",
+          "question": "Why is 'dolphin' spelled with 'ph' instead of 'f'?",
+          "options": [
+            "Because it derives from the Greek root 'delphis', where the /f/ sound was written with phi (φ / ph)",
+            "Because Latin required two consonants",
+            "Because 'f' was not invented yet",
+            "It is an arbitrary spelling convention"
+          ],
+          "correct_answer": "Because it derives from the Greek root 'delphis', where the /f/ sound was written with phi (φ / ph)",
+          "explanation": "Greek words adopted into English systematically represent the letter phi (φ) with 'ph', which sounds like /f/ (dolphin, phone, photo)."
+        }
+      ]
+    }
+  ],
+  "master_academic_references": {
+    "phonetics_standards": "International Phonetic Alphabet (IPA) Handbook: Standard Received Pronunciation (British English) and General American (American English) Phonemic Systems.",
+    "cefr_orthography": "Council of Europe CEFR English Phonological and Orthographic Control Guidelines (A1 to C1).",
+    "cambridge_pronunciation": "Cambridge English Pronouncing Dictionary (18th Edition by Daniel Jones, Peter Roach, Jane Setter, and John Esling): British RP and American GenAm dual transcriptions.",
+    "oxford_english_grammar": "The Oxford English Grammar by Sidney Greenbaum (Phonology and Spelling Chapter).",
+    "wren_and_martin": "Wren & Martin High School English Grammar & Composition: Book I Chapter 14 (Pronunciation, Silent Letters & Sound-to-Letter Concordance), Book II Chapter 28 (Spelling Rules, Doubling of Consonants, and Suffix Variations)."
+  }
+}

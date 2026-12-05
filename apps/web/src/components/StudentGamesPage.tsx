@@ -30,6 +30,8 @@ import '../styles/student-games-page.css';
 import { SimilarGames } from './SimilarGames';
 import { getLastPlayedSlug, markPlayed } from '../services/gameExposure';
 import { isGameVisible } from '../services/gameVisibility';
+import { OPEN_ACCESS } from '../utils/openAccess';
+import { GAME_ENTRY_PATHS } from '../data/gameEntryPaths';
 
 interface GameWithAccess {
   slug: string;
@@ -85,7 +87,7 @@ const LEARNING_AREAS: LearningArea[] = [
   { key: 'focus', label: 'Focus & Attention', emoji: '🎯', blurb: 'Stay on task, react to the right signal, ignore distractions.', domains: ['cognitive-focus'] },
   { key: 'logic', label: 'Logic & Reasoning', emoji: '🧩', blurb: 'Patterns, puzzles, spatial thinking and problem solving.', domains: ['cognitive-logic'] },
   { key: 'maths', label: 'Maths', emoji: '🔢', blurb: 'Number sense, operations, percentages and quick calculation.', domains: ['cognitive-math'] },
-  { key: 'language', label: 'Languages & Reading', emoji: '📖', blurb: 'English grammar, Hindi and Telugu scripts, reading and recall.', domains: ['language-english', 'language-hindi', 'language-telugu', 'reading'] },
+  { key: 'language', label: 'Languages & Reading', emoji: '📖', blurb: 'English grammar, Hindi, Telugu and Sanskrit; reading and recall.', domains: ['language-english', 'language-hindi', 'language-telugu', 'language-sanskrit', 'reading'] },
   { key: 'feelings', label: 'Feelings & Values', emoji: '💖', blurb: 'Empathy, kindness, self-control and emotional awareness.', domains: ['emotional-intel'] },
   { key: 'life', label: 'Life Skills', emoji: '🌱', blurb: 'Daily habits, money sense, citizenship and career choices.', domains: ['life-skills', 'finance', 'civics', 'career'] },
   { key: 'stem', label: 'Science & Engineering', emoji: '🔧', blurb: 'How machines, devices, the internet and nature work.', domains: ['stem-engineering', 'environment', 'digital-literacy'] },
@@ -142,6 +144,7 @@ const FALLBACK_PERMANENT_FREE_SLUGS = new Set([
   'bhava-build-device-engineer',
   'bhava-smriti',
   'brain-of-all-machines',
+  'build-anything',
   'build-your-car',
   'focus-flash',
   'life-strategist-starter',
@@ -154,6 +157,7 @@ const FALLBACK_PERMANENT_FREE_SLUGS = new Set([
   'good-habits',
   'bcs-lite-v3',
   'medha-read-anybook-in-3hrs',
+  'samskritam-play',
 ]);
 
 const FALLBACK_ROTATING_SLUGS = new Set([
@@ -192,6 +196,7 @@ function buildFallbackGames(): GameWithAccess[] {
       skills: game.skillsBuilt,
       kind: game.kind ?? 'game',
       tier,
+      entryPath: GAME_ENTRY_PATHS[game.slug],
       access: {
         allowed: tier === 'assessment' || tier === 'permanent-free',
         reason: tier === 'rotating-free' ? 'This rotating game is not available today.' : 'Premium game',
@@ -199,6 +204,22 @@ function buildFallbackGames(): GameWithAccess[] {
       },
     };
   });
+}
+
+/**
+ * Open-access catalogue (utils/openAccess.ts): every game unlocked for
+ * everyone, built from the local catalogue so no API call is needed.
+ * The public Cognitive Assessment is left out because it needs the server.
+ */
+const OPEN_ACCESS_HIDDEN_SLUGS = new Set(['medhaa-cognitive-assessment']);
+function buildOpenAccessGames(): GameWithAccess[] {
+  return buildFallbackGames()
+    .filter((game) => !OPEN_ACCESS_HIDDEN_SLUGS.has(game.slug))
+    .map((game) => ({
+      ...game,
+      tier: game.tier === 'assessment' ? 'assessment' : 'permanent-free',
+      access: { allowed: true, reason: '', daysSinceSignup: 0 },
+    }));
 }
 
 /**
@@ -1030,6 +1051,15 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
     }
 
     async function load() {
+      if (OPEN_ACCESS) {
+        setGames(buildOpenAccessGames());
+        setStudentName(null);
+        setSubscription(null);
+        setCatalogError('');
+        setLoading(false);
+        setAccessPending(false);
+        return;
+      }
       try {
         const token = localStorage.getItem('accessToken');
 
@@ -1148,7 +1178,7 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
 
   function handlePlay(slug: string) {
     const loggedInNow = !!localStorage.getItem('accessToken');
-    if (!loggedInNow && !tryPlay(slug)) return;
+    if (!OPEN_ACCESS && !loggedInNow && !tryPlay(slug)) return;
     markPlayed(slug);
     const entryPath = games.find((g) => g.slug === slug)?.entryPath;
     const path = slug === 'devanagari-game'
@@ -1309,7 +1339,7 @@ const disclaimerBanner = (
 );
 
 
-  const benefitsBanner = subscription ? (
+  const benefitsBanner = OPEN_ACCESS ? null : subscription ? (
     <div className="student-trial-banner student-trial-banner--active">
       <span>
         {subscription.status === 'TRIALING'
@@ -1368,7 +1398,7 @@ const disclaimerBanner = (
     <Palette size={18} aria-hidden="true" /> <span className="student-header__nav-label">Age &amp; Theme</span>
   </button>
 
-  {subscription?.status === 'ACTIVE' ? (
+  {OPEN_ACCESS ? null : subscription?.status === 'ACTIVE' ? (
   <span className="student-header__subscribed">
     ✓ <span className="student-header__nav-label">Subscribed</span>
   </span>
@@ -1392,7 +1422,7 @@ const disclaimerBanner = (
 </nav>
 
       <div className="student-header__account">
-        {isLoggedIn ? (
+        {OPEN_ACCESS ? null : isLoggedIn ? (
           <>
             <button type="button" className="student-header__ghost" onClick={() => { playClick(); navigate('/settings'); }}>⚙️ Settings</button>
             <button type="button" className="student-header__ghost" onClick={() => { playClick(); handleLogout(); }}>Logout</button>
@@ -1426,7 +1456,7 @@ const disclaimerBanner = (
           />
         </main>
         {disclaimerBanner}
-        {showGate && <LoginPricingModal onClose={() => setShowGate(false)} />}
+        {showGate && !OPEN_ACCESS && <LoginPricingModal onClose={() => setShowGate(false)} />}
       </div>
     );
   }
@@ -1756,7 +1786,7 @@ const disclaimerBanner = (
         </div>
       )}
 
-      {showGate && <LoginPricingModal onClose={() => setShowGate(false)} />}
+      {showGate && !OPEN_ACCESS && <LoginPricingModal onClose={() => setShowGate(false)} />}
 
       <button
         type="button"

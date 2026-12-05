@@ -1,0 +1,1116 @@
+{
+  "engine_name": "Medh\u0101 English Spelling, Phonetics & Confusing Words Engine",
+  "phase": "Phase 2",
+  "title": "The Hall of Confusing Words, Homophones & Double-Letter Traps",
+  "description": "Comprehensive pedagogical guide and interactive game database targeting the most frequently confused words, dangerous homophones, subtle noun/verb shifts, double-letter traps, and contraction pitfalls.",
+  "target_audience": "Children, Young Students & Lifelong Learners (Ages 8 to Adult)",
+  "pedagogical_features": [
+    "The RAVEN and PAL Homophone Mnemonic System",
+    "The C (Noun) vs. S (Verb) British/Commonwealth Orthographic Formula",
+    "The Double-Letter Diagnostic Toolkit (Shirt Hack, Blushing Rule, Hotel Rule)",
+    "The 'A RAT' Internal Vowel Separator",
+    "The Stand-Alone Base-Word Rule for -able vs. -ible",
+    "The Two-Word Balloon Contraction vs. Possessive Test"
+  ],
+  "total_modules": 8,
+  "total_challenges": 40,
+  "modules": [
+    {
+      "module_id": "SP_M09_HIGH_STAKES_HOMOPHONES_1",
+      "module_name": "High-Stakes Homophones: The Classic Four (Affect, Principal, Stationery, Compliment)",
+      "concept_overview": "Homophones are words that sound identical to the ear (/\u02c8ha\u028a.m\u0259.f\u0259\u028an/ = 'same sound') but have completely different spellings, origins, and meanings. These four pairs cause over 50% of adult writing mistakes.",
+      "linguistic_mechanics": {
+        "affect_vs_effect": "AFFECT is almost always an Action Verb meaning to influence or change something ('Cold weather affects mood'). EFFECT is almost always a Noun meaning the end result or consequence ('The greenhouse effect', 'The effect of the medicine').",
+        "principal_vs_principle": "PRINCIPAL ending in -AL means the head of a school or the main/primary thing ('The principal rule', 'School principal'). PRINCIPLE ending in -LE means a fundamental moral truth, rule, or scientific law ('A person of high principles', 'Archimedes' principle').",
+        "stationery_vs_stationary": "STATIONERY with an 'E' refers to paper, envelopes, and writing materials. STATIONARY with an 'A' means completely still, fixed, or unmoving ('A stationary bicycle').",
+        "compliment_vs_complement": "COMPLIMENT with an 'I' means praise, admiration, or polite flattery ('He paid her a nice compliment'). COMPLEMENT with an 'E' means completing something or pairing well to make a perfect whole ('The red scarf complements her coat')."
+      },
+      "decision_algorithm": [
+        "Step 1 (Affect/Effect): Ask 'Is this an Action being done (A = Action = Affect), or is it the End result (E = End = Effect)?'",
+        "Step 2 (Principal/Principle): Ask 'Is this a Person/Main thing (The Principal is your PAL)? Or a scientific/moral ruLE (PrincipLE ends like ruLE)?'",
+        "Step 3 (Stationery/Stationary): Ask 'Is it an Envelope (E = Envelope = Stationery)? Or is it standing in one plAce (A = plAce / stAnd = Stationary)?'",
+        "Step 4 (Compliment/Complement): Ask 'Am I saying 'I like you' (I = ComplIment)? Or am I complEting a set (E = complEte = ComplEment)?'"
+      ],
+      "kid_memory_hack": "\ud83d\udca1 The RAVEN and PAL Trick: Remember R-A-V-E-N: Remember, Affect = Verb, Effect = Noun! And your school PRINCIPAL is your PAL who wants to be your friend!",
+      "traps_and_exceptions": [
+        "Rare exception: 'Effect' as a verb means to bring about or execute ('to effect change'). 'Affect' as a psychology noun means displayed emotion ('flat affect'). For 99% of school and daily use, Affect = Verb and Effect = Noun!"
+      ],
+      "word_bank": [
+        {
+          "word": "affect",
+          "phonetic": "/\u0259\u02c8fekt/",
+          "part_of_speech": "verb",
+          "meaning": "to influence or alter",
+          "example": "Lack of sleep affects your reaction time in games."
+        },
+        {
+          "word": "effect",
+          "phonetic": "/\u026a\u02c8fekt/",
+          "part_of_speech": "noun",
+          "meaning": "the result or consequence",
+          "example": "The special lighting effect made the stage look magical."
+        },
+        {
+          "word": "principal",
+          "phonetic": "/\u02c8pr\u026an.s\u0259.p\u0259l/",
+          "part_of_speech": "noun / adj",
+          "meaning": "school head or primary",
+          "example": "Mrs. Sharma is the school principal."
+        },
+        {
+          "word": "principle",
+          "phonetic": "/\u02c8pr\u026an.s\u0259.p\u0259l/",
+          "part_of_speech": "noun",
+          "meaning": "moral rule or natural law",
+          "example": "He refused to lie because of his honest principles."
+        },
+        {
+          "word": "stationery",
+          "phonetic": "/\u02c8ste\u026a.\u0283\u0259n.\u0259r.i/",
+          "part_of_speech": "noun",
+          "meaning": "paper, notebooks, pens",
+          "example": "We bought notebooks and rulers at the stationery store."
+        },
+        {
+          "word": "stationary",
+          "phonetic": "/\u02c8ste\u026a.\u0283\u0259n.\u0259r.i/",
+          "part_of_speech": "adjective",
+          "meaning": "motionless, not moving",
+          "example": "The train remained stationary until the signal turned green."
+        },
+        {
+          "word": "compliment",
+          "phonetic": "/\u02c8k\u0252m.pl\u026a.m\u0259nt/",
+          "part_of_speech": "noun / verb",
+          "meaning": "praise or kind words",
+          "example": "She gave him a warm compliment on his science project."
+        },
+        {
+          "word": "complement",
+          "phonetic": "/\u02c8k\u0252m.pl\u026a.m\u0259nt/",
+          "part_of_speech": "noun / verb",
+          "meaning": "complete or balance each other",
+          "example": "Strawberries and cream complement each other perfectly."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP2_CH_001",
+          "type": "fork_in_the_road",
+          "question": "Choose the correct word: 'The heavy monsoon rains will _______ the crop harvest.'",
+          "options": [
+            "affect",
+            "effect",
+            "affects",
+            "effects"
+          ],
+          "correct_answer": "affect",
+          "explanation": "'Affect' is the verb meaning to influence or alter the harvest."
+        },
+        {
+          "id": "SP2_CH_002",
+          "type": "fork_in_the_road",
+          "question": "Choose the correct word: 'He rode a _______ exercise bike that didn't move across the floor.'",
+          "options": [
+            "stationery",
+            "stationary",
+            "stationarly",
+            "stationer"
+          ],
+          "correct_answer": "stationary",
+          "explanation": "'Stationary' with an 'A' means unmoving or fixed in one place."
+        },
+        {
+          "id": "SP2_CH_003",
+          "type": "spelling_doctor",
+          "question": "Which sentence uses the word 'principal' correctly?",
+          "options": [
+            "Honesty is his core principal.",
+            "The principal welcomed the students at the morning assembly.",
+            "The scientific principal was tested in the laboratory.",
+            "She refused to break her moral principals."
+          ],
+          "correct_answer": "The principal welcomed the students at the morning assembly.",
+          "explanation": "'Principal' with -al refers to the school head (your 'pal'). Moral rules are 'principles'."
+        },
+        {
+          "id": "SP2_CH_004",
+          "type": "error_hunter",
+          "question": "Spot the sentence with the spelling error:",
+          "options": [
+            "I bought new colored pencils from the stationery shop.",
+            "Her kind words were a lovely compliment.",
+            "The blue cushions complement the yellow sofa.",
+            "The medicine had a wonderful affect on his headache."
+          ],
+          "correct_answer": "The medicine had a wonderful affect on his headache.",
+          "explanation": "It should be 'had a wonderful effect' because it is a noun referring to the result."
+        },
+        {
+          "id": "SP2_CH_005",
+          "type": "context_matcher",
+          "question": "Fill in the blanks: 'The sauce is a great _______ to the dish, and the chef was pleased by every _______ from guests.'",
+          "options": [
+            "complement / compliment",
+            "compliment / complement",
+            "complement / complement",
+            "compliment / compliment"
+          ],
+          "correct_answer": "complement / compliment",
+          "explanation": "The sauce completes/balances (complement with E), while guests gave praise (compliment with I)."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M10_HIGH_STAKES_HOMOPHONES_2",
+      "module_name": "High-Stakes Homophones: Everyday Twins (Desert/Dessert, Brake/Break, Loose/Lose, Coarse/Course)",
+      "concept_overview": "A single swapped letter can completely transform a sentence from sensible to comical. Mixing up a sandy wasteland with a chocolate pudding, or smashing a car with slowing it down, happens daily.",
+      "linguistic_mechanics": {
+        "desert_vs_dessert": "DESERT (/\u02c8dez.\u0259t/ with 1 's') is a dry, barren, sandy land with little rain. DESSERT (/d\u026a\u02c8z\u025c\u02d0t/ with 2 's's) is the sweet treat eaten at the end of a meal. Notice the stress also shifts!",
+        "brake_vs_break": "BRAKE (/bre\u026ak/) is the mechanical device on a bike, car, or train used to stop motion. BREAK (/bre\u026ak/) means to fracture into pieces, destroy, or take a short recess.",
+        "loose_vs_lose": "LOOSE (/lu\u02d0s/ with an unvoiced 's') means not tight, baggy, or free. LOSE (/lu\u02d0z/ with a voiced 'z' sound) means to misplace something or suffer defeat in a game.",
+        "coarse_vs_course": "COARSE (/k\u0254\u02d0s/) means rough in texture, unrefined, or scratchy. COURSE (/k\u0254\u02d0s/) refers to a path of travel, an educational syllabus, or a golf course ('in due course').",
+        "sole_vs_soul": "SOLE (/s\u0259\u028al/) means the underside of a shoe/foot, a flatfish, or single/only. SOUL (/s\u0259\u028al/) refers to the spiritual, emotional, or immortal essence of a person."
+      },
+      "decision_algorithm": [
+        "Step 1 (Desert/Dessert): Look at the 'S's. Do you want Seconds of ice cream? Double 'S' = deSSert (sweet)! Single 'S' = deSert (dry sand).",
+        "Step 2 (Loose/Lose): Listen to the sound! Does it hiss like a snake (/s/)? It has double 'O's (Loose pants). Does it buzz like a bee (/z/)? It lost an 'O' (Lose a match)!",
+        "Step 3 (Brake/Break): Does it stop your car? That's BRAKE with an 'E' at the end. Does it shatter glass or give you a holiday? That's B-R-E-A-K!"
+      ],
+      "kid_memory_hack": "\ud83c\udf68 The Sweet Seconds Mnemonic: DESSERT has two 'S's because you always want Sweet Strawberry Seconds! Nobody wants seconds of a dry desert with hot sand!",
+      "traps_and_exceptions": [
+        "Heteronym alert: The verb 'desert' (to abandon someone: 'to desert a post') is spelled like the sandy desert (1 's') but pronounced /d\u026a\u02c8z\u025c\u02d0t/ like the sweet dessert! Context is king."
+      ],
+      "word_bank": [
+        {
+          "word": "desert",
+          "phonetic": "/\u02c8dez.\u0259t/",
+          "meaning": "barren sandy land",
+          "example": "Camels can travel for days across the desert."
+        },
+        {
+          "word": "dessert",
+          "phonetic": "/d\u026a\u02c8z\u025c\u02d0t/",
+          "meaning": "sweet dish after dinner",
+          "example": "We had mango ice cream for dessert."
+        },
+        {
+          "word": "loose",
+          "phonetic": "/lu\u02d0s/",
+          "meaning": "baggy, not firmly fixed",
+          "example": "He wore a loose cotton shirt in the summer."
+        },
+        {
+          "word": "lose",
+          "phonetic": "/lu\u02d0z/",
+          "meaning": "misplace or fail to win",
+          "example": "Be careful not to lose your house key."
+        },
+        {
+          "word": "brake",
+          "phonetic": "/bre\u026ak/",
+          "meaning": "device to stop motion",
+          "example": "Squeeze the bicycle brake gently to slow down."
+        },
+        {
+          "word": "break",
+          "phonetic": "/bre\u026ak/",
+          "meaning": "fracture or recess period",
+          "example": "Let's take a ten-minute break from studying."
+        },
+        {
+          "word": "coarse",
+          "phonetic": "/k\u0254\u02d0s/",
+          "meaning": "rough texture",
+          "example": "Sandpaper has a coarse surface for smoothing wood."
+        },
+        {
+          "word": "course",
+          "phonetic": "/k\u0254\u02d0s/",
+          "meaning": "path, curriculum, direction",
+          "example": "She enrolled in an interactive robotics course."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP2_CH_006",
+          "type": "fork_in_the_road",
+          "question": "Fill in the blank: 'If you don't tighten that bicycle bolt, the wheel will become _______.'",
+          "options": [
+            "loose",
+            "lose",
+            "loss",
+            "looseness"
+          ],
+          "correct_answer": "loose",
+          "explanation": "'Loose' means not firmly fastened or tight (pronounced with an /s/ sound)."
+        },
+        {
+          "id": "SP2_CH_007",
+          "type": "spelling_doctor",
+          "question": "Select the sentence with the correct spelling:",
+          "options": [
+            "For desert, we baked delicious chocolate brownies.",
+            "The river changed its coarse after the heavy floods.",
+            "Press the brake firmly before shifting into reverse.",
+            "Did you loose your notebook on the bus?"
+          ],
+          "correct_answer": "Press the brake firmly before shifting into reverse.",
+          "explanation": "'Brake' is the mechanism that stops a car or bicycle. 'Desert' should be dessert, 'coarse' should be course, and 'loose' should be lose."
+        },
+        {
+          "id": "SP2_CH_008",
+          "type": "error_hunter",
+          "question": "Identify the misspelled word in this sentence: 'The team was determined not to loose the championship match.'",
+          "options": [
+            "determined",
+            "loose",
+            "championship",
+            "match"
+          ],
+          "correct_answer": "loose",
+          "explanation": "It should be 'lose' (one 'o') meaning to suffer defeat."
+        },
+        {
+          "id": "SP2_CH_009",
+          "type": "context_matcher",
+          "question": "Choose the correct pair: 'The Sahara is the largest hot _______ on Earth, where sand particles feel _______ to the touch.'",
+          "options": [
+            "dessert / course",
+            "desert / coarse",
+            "desert / course",
+            "dessert / coarse"
+          ],
+          "correct_answer": "desert / coarse",
+          "explanation": "The Sahara is a sandy 'desert' (1 S), and the sand has a rough 'coarse' texture."
+        },
+        {
+          "id": "SP2_CH_010",
+          "type": "fork_in_the_road",
+          "question": "Which word fills the blank: 'Did you hear the fragile porcelain vase _______ into pieces?'",
+          "options": [
+            "break",
+            "brake",
+            "braked",
+            "broked"
+          ],
+          "correct_answer": "break",
+          "explanation": "'Break' means to smash or shatter into pieces."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M11_NOUN_VS_VERB_PAIRS",
+      "module_name": "Noun vs. Verb Twins: The C vs. S Spelling Pattern",
+      "concept_overview": "In British and Commonwealth English (the foundation of Wren & Martin), a brilliant spelling pattern exists: when a word can be both a thing (noun) and an action (verb), the NOUN is spelled with 'C' and the VERB is spelled with 'S'!",
+      "linguistic_mechanics": {
+        "advice_vs_advise": "ADVICE (/\u0259d\u02c8va\u026as/ with /s/ sound) is the NOUN = the suggestion given ('She gave good advice'). ADVISE (/\u0259d\u02c8va\u026az/ with /z/ sound) is the VERB = the action of recommending ('I advise you to rest').",
+        "device_vs_devise": "DEVICE (/d\u026a\u02c8va\u026as/ with /s/ sound) is the NOUN = the gadget, machine, or tool. DEVISE (/d\u026a\u02c8va\u026az/ with /z/ sound) is the VERB = to invent, design, or plan out.",
+        "practice_vs_practise": "PRACTICE (with 'C') is the NOUN = the training session or custom ('Piano practice'). PRACTISE (with 'S') is the VERB = the action of doing it ('You must practise every day'). In American English, 'practice' is used for both, but Wren & Martin insists on the C/S distinction!",
+        "licence_vs_license": "LICENCE (with 'C') is the NOUN = the official permit card ('A driving licence'). LICENSE (with 'S') is the VERB = to grant official permission.",
+        "prophecy_vs_prophesy": "PROPHECY (/\u02c8pr\u0252f.\u0259.si/ with /s/) is the NOUN = the prediction itself. PROPHESY (/\u02c8pr\u0252f.\u0259.sa\u026a/ with /z/) is the VERB = the act of foretelling."
+      },
+      "decision_algorithm": [
+        "Step 1: Check if the word is a THING you can hold or receive, or an ACTION you are actively doing.",
+        "Step 2: If it is a NOUN (Thing) \u2794 Choose C! (Advice, Device, Practice, Licence).",
+        "Step 3: If it is a VERB (Action) \u2794 Choose S! (Advise, Devise, Practise, License).",
+        "Step 4: Pronunciation Test: Say it out loud. If it ends in /s/ like 'ice', it's C! If it buzzes with /z/, it's S!"
+      ],
+      "kid_memory_hack": " alphabetical order rule: C comes before S in the alphabet, just like Noun (N) comes before Verb (V)! So C = Noun, S = Verb! (AdviCe = Noun; AdviSe = Verb).",
+      "traps_and_exceptions": [
+        "Notice that 'advice' is UNCOUNTABLE in English! You can never say 'an advice' or 'many advices'\u2014you must say 'a piece of advice' or 'some advice'!"
+      ],
+      "word_bank": [
+        {
+          "word": "advice",
+          "phonetic": "/\u0259d\u02c8va\u026as/",
+          "part_of_speech": "noun",
+          "meaning": "guidance or suggestion",
+          "example": "Take my advice and wear a raincoat."
+        },
+        {
+          "word": "advise",
+          "phonetic": "/\u0259d\u02c8va\u026az/",
+          "part_of_speech": "verb",
+          "meaning": "to recommend or give counsel",
+          "example": "The doctor advised him to drink more water."
+        },
+        {
+          "word": "device",
+          "phonetic": "/d\u026a\u02c8va\u026as/",
+          "part_of_speech": "noun",
+          "meaning": "an invention, tool, or gadget",
+          "example": "A smartphone is a compact digital device."
+        },
+        {
+          "word": "devise",
+          "phonetic": "/d\u026a\u02c8va\u026az/",
+          "part_of_speech": "verb",
+          "meaning": "to invent, create, or plan",
+          "example": "The students devised a clever plan to trap rainwater."
+        },
+        {
+          "word": "practice",
+          "phonetic": "/\u02c8pr\u00e6k.t\u026as/",
+          "part_of_speech": "noun",
+          "meaning": "rehearsal, exercise, or custom",
+          "example": "Football practice starts at 4 PM."
+        },
+        {
+          "word": "practise",
+          "phonetic": "/\u02c8pr\u00e6k.t\u026as/",
+          "part_of_speech": "verb",
+          "meaning": "to perform repeatedly to improve",
+          "example": "If you practise coding daily, you will master it."
+        },
+        {
+          "word": "licence",
+          "phonetic": "/\u02c8la\u026a.s\u0259ns/",
+          "part_of_speech": "noun",
+          "meaning": "official paper/permit",
+          "example": "He passed the test and received his pilot licence."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP2_CH_011",
+          "type": "fork_in_the_road",
+          "question": "Which word correctly completes the sentence? 'The engineer worked late to _______ a new robotic arm.'",
+          "options": [
+            "device",
+            "devise",
+            "devices",
+            "deviced"
+          ],
+          "correct_answer": "devise",
+          "explanation": "'Devise' with an 's' is the action verb meaning to invent or plan."
+        },
+        {
+          "id": "SP2_CH_012",
+          "type": "spelling_doctor",
+          "question": "Select the sentence with the correct usage under British/Commonwealth standards:",
+          "options": [
+            "I need your advise on which camera to buy.",
+            "She gave me a very helpful piece of advice.",
+            "He adviced me to stay home.",
+            "Please give me some advices."
+          ],
+          "correct_answer": "She gave me a very helpful piece of advice.",
+          "explanation": "'Advice' with a 'c' is the correct noun, and 'piece of advice' is the correct countable idiom."
+        },
+        {
+          "id": "SP2_CH_013",
+          "type": "context_matcher",
+          "question": "Fill in the blanks: 'Daily _______ makes perfect, so you must _______ your violin every evening.'",
+          "options": [
+            "practice / practise",
+            "practise / practice",
+            "practice / practice",
+            "practise / practise"
+          ],
+          "correct_answer": "practice / practise",
+          "explanation": "The first is the noun 'practice' (with C); the second is the verb 'to practise' (with S)."
+        },
+        {
+          "id": "SP2_CH_014",
+          "type": "error_hunter",
+          "question": "Spot the incorrect sentence:",
+          "options": [
+            "The teacher gave us wonderful advice.",
+            "The scientist will devise a new experiment.",
+            "He lost his driving license card yesterday.",
+            "My father advised me to be punctual."
+          ],
+          "correct_answer": "He lost his driving license card yesterday.",
+          "explanation": "In standard British/Wren & Martin spelling, the noun permit is 'licence' (with 'c')."
+        },
+        {
+          "id": "SP2_CH_015",
+          "type": "sound_sorter",
+          "question": "Which pair has a pronunciation shift from /s/ in the noun to /z/ in the verb?",
+          "options": [
+            "Advice (/s/) \u2794 Advise (/z/)",
+            "Cat (/k/) \u2794 Kitten (/k/)",
+            "Play (/e\u026a/) \u2794 Played (/d/)",
+            "Run (/n/) \u2794 Running (/\u014b/)"
+          ],
+          "correct_answer": "Advice (/s/) \u2794 Advise (/z/)",
+          "explanation": "The noun advice ends in the soft unvoiced /s/, while the verb advise vibrates with the voiced /z/."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M12_NEAR_HOMOPHONES_AND_CONFUSING_TWINS",
+      "module_name": "Near-Homophones & Tricky Meaning Twins (Accept/Except, Beside/Besides, Eligible/Illegible)",
+      "concept_overview": "Near-homophones sound almost identical when spoken quickly in conversation, but they stem from completely distinct Latin roots and represent opposite concepts.",
+      "linguistic_mechanics": {
+        "accept_vs_except": "ACCEPT (starts with 'Ac-' = to receive or agree to, 'I accept the gift'). EXCEPT (starts with 'Ex-' = to exclude, leave out, or 'apart from', 'Everyone went except Rahul').",
+        "access_vs_excess": "ACCESS means the right or ability to enter/reach ('access to the laboratory'). EXCESS means an extra, surplus amount beyond what is needed ('an excess of sugar').",
+        "beside_vs_besides": "BESIDE (without 's') means by the side of, adjacent to ('Sit beside me'). BESIDES (with 's') means in addition to, or moreover ('Besides English, she speaks French').",
+        "eligible_vs_illegible": "ELIGIBLE (/\u02c8el.\u026a.d\u0292\u0259.b\u0259l/) means qualified, entitled, or meeting requirements ('eligible for the scholarship'). ILLEGIBLE (/\u026a\u02c8led\u0292.\u0259.b\u0259l/) means unreadable due to messy handwriting ('illegible notes').",
+        "allusion_vs_illusion": "ALLUSION means an indirect reference or hint to a story or book. ILLUSION means a false visual appearance or magic trick ('an optical illusion')."
+      },
+      "decision_algorithm": [
+        "Step 1 (Accept/Except): Does it mean to Receive with open arms? (Ac-cept = Agree). Does it mean to EX-clude? (Ex-cept = Exclude)!",
+        "Step 2 (Beside/Besides): Is it next to your side? (Beside = By the side). Is there something EXTRA added on? The word itself has an EXTRA 'S'! (Beside-S = in addition to)!",
+        "Step 3 (Eligible/Illegible): Can you read the messy handwriting? If NOT, it's IL-legible (il- = not, legible = readable)!"
+      ],
+      "kid_memory_hack": "\ud83d\udd0d The Extra 'S' Trick: 'Besides' has an EXTRA 'S' on the end, which reminds you it means EXTRA items in addition to what you have!",
+      "traps_and_exceptions": [
+        "Do not confuse 'aloud' (audibly out loud: 'read aloud') with 'allowed' (permitted: 'dogs are not allowed')!"
+      ],
+      "word_bank": [
+        {
+          "word": "accept",
+          "phonetic": "/\u0259k\u02c8sept/",
+          "meaning": "to receive gladly",
+          "example": "She was thrilled to accept the gold medal."
+        },
+        {
+          "word": "except",
+          "phonetic": "/\u026ak\u02c8sept/",
+          "meaning": "apart from, excluding",
+          "example": "All students passed except two who were absent."
+        },
+        {
+          "word": "access",
+          "phonetic": "/\u02c8\u00e6k.ses/",
+          "meaning": "entry or admission",
+          "example": "Only authorized staff have access to the server room."
+        },
+        {
+          "word": "excess",
+          "phonetic": "/\u026ak\u02c8ses/",
+          "meaning": "surplus or overabundance",
+          "example": "Cut away the excess cloth with scissors."
+        },
+        {
+          "word": "beside",
+          "phonetic": "/b\u026a\u02c8sa\u026ad/",
+          "meaning": "at the side of",
+          "example": "The puppy sat quietly beside its owner."
+        },
+        {
+          "word": "besides",
+          "phonetic": "/b\u026a\u02c8sa\u026adz/",
+          "meaning": "in addition to",
+          "example": "Besides math, Maya loves playing the violin."
+        },
+        {
+          "word": "eligible",
+          "phonetic": "/\u02c8el.\u026a.d\u0292\u0259.b\u0259l/",
+          "meaning": "qualified to participate",
+          "example": "Children aged ten and above are eligible to join the robotics club."
+        },
+        {
+          "word": "illegible",
+          "phonetic": "/\u026a\u02c8led\u0292.\u0259.b\u0259l/",
+          "meaning": "impossible to read",
+          "example": "His doctor's prescription was completely illegible."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP2_CH_016",
+          "type": "fork_in_the_road",
+          "question": "Fill in the blank: 'Every student in the class submitted the science project _______ Kabir.'",
+          "options": [
+            "accept",
+            "except",
+            "access",
+            "excess"
+          ],
+          "correct_answer": "except",
+          "explanation": "'Except' means excluding or apart from."
+        },
+        {
+          "id": "SP2_CH_017",
+          "type": "context_matcher",
+          "question": "Choose the correct word: 'The little girl sat _______ her mother during the movie.'",
+          "options": [
+            "besides",
+            "beside",
+            "besided",
+            "besiding"
+          ],
+          "correct_answer": "beside",
+          "explanation": "'Beside' without 's' means next to or by the side of."
+        },
+        {
+          "id": "SP2_CH_018",
+          "type": "spelling_doctor",
+          "question": "Which word describes handwriting that is so messy no one can read it?",
+          "options": [
+            "Eligible",
+            "Illegible",
+            "Legible",
+            "Ineligible"
+          ],
+          "correct_answer": "Illegible",
+          "explanation": "'Illegible' comes from 'il-' (not) + 'legible' (readable)."
+        },
+        {
+          "id": "SP2_CH_019",
+          "type": "fork_in_the_road",
+          "question": "Select the correct option: 'Eating an _______ of processed sugar can lead to energy crashes.'",
+          "options": [
+            "access",
+            "excess",
+            "except",
+            "accept"
+          ],
+          "correct_answer": "excess",
+          "explanation": "'Excess' means an overabundance or surplus beyond what is healthy."
+        },
+        {
+          "id": "SP2_CH_020",
+          "type": "error_hunter",
+          "question": "Find the error: 'Besides the old oak tree stood a quiet wooden bench.'",
+          "options": [
+            "Besides",
+            "stood",
+            "quiet",
+            "bench"
+          ],
+          "correct_answer": "Besides",
+          "explanation": "It should be 'Beside' (by the side of the tree), not 'besides' (in addition to)."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M13_DOUBLE_LETTER_CHAMBER_OF_HORRORS",
+      "module_name": "The Double-Letter Chamber of Horrors (Necessary, Embarrass, Accommodate, Millennium)",
+      "concept_overview": "Why do millions of native English speakers misspell 'necessary' and 'embarrass'? Words with double letters are the #1 pitfall in competitive exams and essays. We decode the exact double-letter formulas.",
+      "linguistic_mechanics": {
+        "necessary": "Spelled with ONE 'C' and TWO 'S's: N-E-C-E-S-S-A-R-Y. Misspelling with 'cc' or single 's' is an epidemic error.",
+        "embarrass": "Spelled with TWO 'R's and TWO 'S's: E-M-B-A-R-R-A-S-S. Derived from French 'embarrasser', both the 'r' and 's' must be doubled.",
+        "accommodate": "Spelled with TWO 'C's and TWO 'M's: A-C-C-O-M-M-O-D-A-T-E. It has room for two Cs and two Ms!",
+        "millennium": "Spelled with TWO 'L's and TWO 'N's: M-I-L-L-E-N-N-I-U-M (from Latin 'mille' = thousand + 'annus' = year). Compare with 'annual' (double n)!",
+        "occurrence": "Spelled with TWO 'C's, TWO 'R's, and ends in '-ence': O-C-C-U-R-R-E-N-C-E. (Remember the 2-1-1 rule: occur \u2794 occurred \u2794 occurrence!).",
+        "harass": "Spelled with ONE 'R' and TWO 'S's: H-A-R-A-S-S. Often mistakenly doubled with two 'r's."
+      },
+      "decision_algorithm": [
+        "Step 1 (Necessary): Picture putting on a shirt. You need 1 Collar (1 C) and 2 Sleeves (2 S's)!",
+        "Step 2 (Embarrass): When you blush from embarrassment, your 2 Cheeks turn Red (2 R's) and you Say Sorry (2 S's)!",
+        "Step 3 (Accommodate): A good hotel accommodates guests with 2 Coffee cups (2 C's) and 2 Mattresses (2 M's)!"
+      ],
+      "kid_memory_hack": "\ud83d\udc54 The Shirt Hack for 'Necessary': A shirt has 1 Collar (one 'c') and 2 Sleeves (two 's's). Never wear a shirt with two collars!",
+      "traps_and_exceptions": [
+        "Compare HARASS with EMBARRASS: Embarrass has TWO 'R's and TWO 'S's, but Harass only has ONE 'R' and TWO 'S's!"
+      ],
+      "word_bank": [
+        {
+          "word": "necessary",
+          "phonetic": "/\u02c8nes.\u0259.ser.i/",
+          "spelling_trap": "1 C, 2 S",
+          "example": "Water and sunlight are necessary for plants to grow."
+        },
+        {
+          "word": "embarrass",
+          "phonetic": "/\u026am\u02c8b\u00e6r.\u0259s/",
+          "spelling_trap": "2 R, 2 S",
+          "example": "He didn't want to embarrass his friend in public."
+        },
+        {
+          "word": "accommodate",
+          "phonetic": "/\u0259\u02c8k\u0252m.\u0259.de\u026at/",
+          "spelling_trap": "2 C, 2 M",
+          "example": "The school auditorium can accommodate 500 visitors."
+        },
+        {
+          "word": "millennium",
+          "phonetic": "/m\u026a\u02c8len.i.\u0259m/",
+          "spelling_trap": "2 L, 2 N",
+          "example": "A period of one thousand years is called a millennium."
+        },
+        {
+          "word": "occurrence",
+          "phonetic": "/\u0259\u02c8k\u028cr.\u0259ns/",
+          "spelling_trap": "2 C, 2 R, -ence",
+          "example": "Solar eclipses are a fascinating natural occurrence."
+        },
+        {
+          "word": "harass",
+          "phonetic": "/\u02c8h\u00e6r.\u0259s/",
+          "spelling_trap": "1 R, 2 S",
+          "example": "It is unlawful to harass or bully other students."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP2_CH_021",
+          "type": "spelling_doctor",
+          "question": "Which is the CORRECT spelling of the word meaning essential or needed?",
+          "options": [
+            "Neccessary",
+            "Necesary",
+            "Necessary",
+            "Neccesary"
+          ],
+          "correct_answer": "Necessary",
+          "explanation": "Remember the shirt rule: 1 Collar (1 C) and 2 Sleeves (2 S's) = Necessary."
+        },
+        {
+          "id": "SP2_CH_022",
+          "type": "spelling_doctor",
+          "question": "Pick the correctly spelled word with two 'R's and two 'S's:",
+          "options": [
+            "Embarass",
+            "Embarras",
+            "Embarrass",
+            "Enbarrass"
+          ],
+          "correct_answer": "Embarrass",
+          "explanation": "'Embarrass' has two 'r's and two 's's."
+        },
+        {
+          "id": "SP2_CH_023",
+          "type": "error_hunter",
+          "question": "Identify the misspelled word in the sentence: 'The grand hotel had enough suites to acommodate the entire orchestra.'",
+          "options": [
+            "grand",
+            "suites",
+            "acommodate",
+            "orchestra"
+          ],
+          "correct_answer": "acommodate",
+          "explanation": "It must have two 'c's and two 'm's: 'accommodate'."
+        },
+        {
+          "id": "SP2_CH_024",
+          "type": "spelling_doctor",
+          "question": "Which word is spelled with TWO 'L's and TWO 'N's?",
+          "options": [
+            "Millenium",
+            "Millennium",
+            "Milenium",
+            "Milennium"
+          ],
+          "correct_answer": "Millennium",
+          "explanation": "'Millennium' comes from mille (two L's) + annus (two N's)."
+        },
+        {
+          "id": "SP2_CH_025",
+          "type": "fork_in_the_road",
+          "question": "Choose the correct spelling: 'Thunderstorms are a frequent _______ in this tropical rainforest.'",
+          "options": [
+            "occurance",
+            "ocurrence",
+            "occurrence",
+            "ocurence"
+          ],
+          "correct_answer": "occurrence",
+          "explanation": "'Occurrence' has two 'c's, two 'r's, and ends in '-ence'."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M14_INTERNAL_VOWEL_TRAPS",
+      "module_name": "The 'Sneaky Vowel' Trap (Separate, Definite, Calendar, Privilege, Rhythm)",
+      "concept_overview": "Because of the lazy 'Schwa' sound (/\u0259/), unstressed vowels in English all sound like a muffled 'uh'. As a result, people spell 'separate' with an 'e' or 'calendar' with an 'er'. Here are the mental hooks to lock them down.",
+      "linguistic_mechanics": {
+        "separate": "Spelled S-E-P-A-R-A-T-E. The middle vowel is 'A', not 'E'. Notice the phrase: 'There is A RAT in sep-A-RAT-e!'",
+        "definite": "Spelled D-E-F-I-N-I-T-E. There is no 'a' in definite! It comes from the root 'FINITE' (fin-it = ending, limits). Since 'finite' has an 'I', 'definite' must have an 'I'!",
+        "calendar": "Spelled C-A-L-E-N-D-A-R. It ends in '-AR', not '-ER'. Compare with 'solar' or 'lunar'.",
+        "privilege": "Spelled P-R-I-V-I-L-E-G-E. It has two 'i's and two 'e's (i-i-e-e). There is NO 'd' in privilege! Many people mistakenly write 'priviledge' by confusing it with 'bridge' or 'knowledge'.",
+        "cemetery": "Spelled C-E-M-E-T-E-R-Y. All THREE vowels are 'E's! (No 'a' anywhere: c-E-m-E-t-E-ry).",
+        "rhythm": "Spelled R-H-Y-T-H-M. It has NO traditional vowels (A, E, I, O, U)! The letter 'Y' acts as the sole vowel, flanked by Greek 'rh' and 'th'."
+      },
+      "decision_algorithm": [
+        "Step 1 (Separate): Look for the rodent! If you don't see 'A RAT' inside the word, it's misspelled!",
+        "Step 2 (Definite): Look for the word 'FINITE' inside. De-FINITE-ly! No 'A' allowed!",
+        "Step 3 (Privilege): Check for a 'D'. If there is a 'D' (like priviledge), strike it out immediately! It ends like 'college' or 'allegiance' without a 'D'!",
+        "Step 4 (Cemetery): Count the 'E's. It has 3 'E's: 'She screamed E-E-E in the cEmEtEry!'"
+      ],
+      "kid_memory_hack": "\ud83d\udc00 The Rat Trap: Always remember: There is A RAT in sep-A-RAT-e! The rat separates the two halves of the word!",
+      "traps_and_exceptions": [
+        "Heteronym alert: 'Separate' as an adjective is pronounced /\u02c8sep.\u0259r.\u0259t/ (soft ending), but as a verb it is pronounced /\u02c8sep.\u0259.re\u026at/ (long 'ate'). Both have the identical spelling!"
+      ],
+      "word_bank": [
+        {
+          "word": "separate",
+          "phonetic": "/\u02c8sep.\u0259r.\u0259t/",
+          "trap": "middle vowel is A",
+          "example": "Keep the recycling items in separate bins."
+        },
+        {
+          "word": "definite",
+          "phonetic": "/\u02c8def.\u026a.n\u0259t/",
+          "trap": "contains FINITE with I",
+          "example": "We have a definite plan for our weekend hike."
+        },
+        {
+          "word": "calendar",
+          "phonetic": "/\u02c8k\u00e6l.\u026an.d\u0259r/",
+          "trap": "ends in -ar",
+          "example": "Mark the date of the science exhibition on your calendar."
+        },
+        {
+          "word": "privilege",
+          "phonetic": "/\u02c8pr\u026av.\u0259l.\u026ad\u0292/",
+          "trap": "no letter D",
+          "example": "It was an honour and a privilege to meet the astronaut."
+        },
+        {
+          "word": "cemetery",
+          "phonetic": "/\u02c8sem.\u0259.tri/",
+          "trap": "all three vowels are E",
+          "example": "Ancient monuments were preserved near the historic cemetery."
+        },
+        {
+          "word": "rhythm",
+          "phonetic": "/\u02c8r\u026a\u00f0.\u0259m/",
+          "trap": "rh + y + th + m (no standard vowels)",
+          "example": "Clap your hands to the steady rhythm of the drums."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP2_CH_026",
+          "type": "spelling_doctor",
+          "question": "Which of the following is the CORRECT spelling?",
+          "options": [
+            "Seperate",
+            "Separate",
+            "Sepparate",
+            "Seprate"
+          ],
+          "correct_answer": "Separate",
+          "explanation": "Remember: There is 'A RAT' in sep-A-RAT-e!"
+        },
+        {
+          "id": "SP2_CH_027",
+          "type": "error_hunter",
+          "question": "Spot the incorrect word: 'She definitely marked the event on her calender.'",
+          "options": [
+            "definitely",
+            "marked",
+            "event",
+            "calender"
+          ],
+          "correct_answer": "calender",
+          "explanation": "It is spelled 'calendar' ending in '-ar', not '-er'."
+        },
+        {
+          "id": "SP2_CH_028",
+          "type": "spelling_doctor",
+          "question": "Choose the correct spelling of the word meaning a special right or advantage:",
+          "options": [
+            "Priviledge",
+            "Privilege",
+            "Privelege",
+            "Privilidge"
+          ],
+          "correct_answer": "Privilege",
+          "explanation": "There is NO letter 'D' in 'privilege' (it has two 'i's and two 'e's)."
+        },
+        {
+          "id": "SP2_CH_029",
+          "type": "fork_in_the_road",
+          "question": "Which word correctly fills the blank? 'The drummer kept a steady _______ during the band performance.'",
+          "options": [
+            "rythm",
+            "rhythm",
+            "rhythym",
+            "rhytm"
+          ],
+          "correct_answer": "rhythm",
+          "explanation": "'Rhythm' is spelled R-H-Y-T-H-M with Greek 'rh' and vowel 'y'."
+        },
+        {
+          "id": "SP2_CH_030",
+          "type": "spelling_doctor",
+          "question": "Identify the word where ALL THREE vowels are the letter 'E':",
+          "options": [
+            "Cemetary",
+            "Cemetery",
+            "Cemetory",
+            "Cematary"
+          ],
+          "correct_answer": "Cemetery",
+          "explanation": "'Cemetery' contains three 'e's: c-E-m-E-t-E-ry."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M15_SUFFIX_BATTLE_ABLE_VS_IBLE",
+      "module_name": "The Suffix Showdown: -able vs. -ible & -ance vs. -ence",
+      "concept_overview": "Both '-able' and '-ible' mean 'capable of being', and both sound like /\u0259.b\u0259l/. How do you know whether to write 'dependable' or 'credible', 'visible' or 'comfortable'? Here is the base-word decoding test.",
+      "linguistic_mechanics": {
+        "the_able_rule": "Use '-able' if the remaining part is a COMPLETE, STAND-ALONE English base word: comfort + able = comfortable; depend + able = dependable; break + able = breakable; read + able = readable; agree + able = agreeable. Also, if the base ends in silent 'e', drop 'e' and add -able (value \u2794 valuable; love \u2794 lovable).",
+        "the_ible_rule": "Use '-ible' if the root is NOT a complete English word by itself (usually a Latin root): vis + ible = visible ('vis' is not a standalone word); aud + ible = audible; cred + ible = credible; horr + ible = horrible; terr + ible = terrible; elig + ible = eligible.",
+        "ance_vs_ence": "Similarly, nouns formed from adjectives ending in '-ant' take '-ance' (distant \u2794 distance; brilliant \u2794 brilliance; important \u2794 importance). Nouns formed from adjectives in '-ent' take '-ence' (silent \u2794 silence; independent \u2794 independence; innocent \u2794 innocence)."
+      },
+      "decision_algorithm": [
+        "Step 1: Cover the suffix with your finger.",
+        "Step 2: Is what remains a real, complete English word you can use in a sentence? (e.g., 'depend', 'comfort', 'fashion').",
+        "Step 3: If YES \u2794 Slap on -ABLE! (Dependable, comfortable, fashionable).",
+        "Step 4: If NO (it looks like a Latin fragment like 'aud-', 'vis-', 'cred-', 'terr-') \u2794 Use -IBLE! (Audible, visible, credible, terrible)."
+      ],
+      "kid_memory_hack": "\ud83e\udde9 The Stand-Alone Puzzle: If the base word can STAND ABLE-BODIED all by itself (like 'enjoy'), give it -ABLE! If the base falls down and can't stand alone without help (like 'horr-'), give it -IBLE!",
+      "traps_and_exceptions": [
+        "Exceptions where root isn't standalone but takes -able: 'capable', 'probable'. Exceptions where root looks standalone but takes -ible: 'sensible' (from sense, drops e), 'flexible' (from flex), 'responsible'."
+      ],
+      "word_bank": [
+        {
+          "word": "comfortable",
+          "phonetic": "/\u02c8k\u028cm.f\u0259.t\u0259.b\u0259l/",
+          "root": "comfort (complete word)",
+          "suffix": "-able"
+        },
+        {
+          "word": "dependable",
+          "phonetic": "/d\u026a\u02c8pen.d\u0259.b\u0259l/",
+          "root": "depend (complete word)",
+          "suffix": "-able"
+        },
+        {
+          "word": "visible",
+          "phonetic": "/\u02c8v\u026az.\u0259.b\u0259l/",
+          "root": "vis- (Latin root for see)",
+          "suffix": "-ible"
+        },
+        {
+          "word": "audible",
+          "phonetic": "/\u02c8\u0254\u02d0.d\u0259.b\u0259l/",
+          "root": "aud- (Latin root for hear)",
+          "suffix": "-ible"
+        },
+        {
+          "word": "incredible",
+          "phonetic": "/\u026an\u02c8kred.\u0259.b\u0259l/",
+          "root": "cred- (Latin root for believe)",
+          "suffix": "-ible"
+        },
+        {
+          "word": "brilliance",
+          "phonetic": "/\u02c8br\u026al.j\u0259ns/",
+          "root": "from brilliant (-ant)",
+          "suffix": "-ance"
+        },
+        {
+          "word": "independence",
+          "phonetic": "/\u02cc\u026an.d\u026a\u02c8pen.d\u0259ns/",
+          "root": "from independent (-ent)",
+          "suffix": "-ence"
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP2_CH_031",
+          "type": "suffix_picker",
+          "question": "Which suffix attaches to the complete word 'REPAIR' to mean can be fixed?",
+          "options": [
+            "-able",
+            "-ible",
+            "-eble",
+            "-uble"
+          ],
+          "correct_answer": "-able",
+          "explanation": "Because 'repair' is a complete English base word, it takes '-able' (repairable)."
+        },
+        {
+          "id": "SP2_CH_032",
+          "type": "spelling_doctor",
+          "question": "Choose the correctly spelled word meaning loud enough to be heard:",
+          "options": [
+            "Audable",
+            "Audible",
+            "Auduble",
+            "Auddeble"
+          ],
+          "correct_answer": "Audible",
+          "explanation": "'Aud-' is a Latin root (audio), not a standalone word, so it takes '-ible'."
+        },
+        {
+          "id": "SP2_CH_033",
+          "type": "fork_in_the_road",
+          "question": "Select the correct spelling of the noun derived from 'independent':",
+          "options": [
+            "independance",
+            "independence",
+            "independense",
+            "independants"
+          ],
+          "correct_answer": "independence",
+          "explanation": "Words ending in '-ent' form nouns ending in '-ence' (independent \u2794 independence)."
+        },
+        {
+          "id": "SP2_CH_034",
+          "type": "error_hunter",
+          "question": "Spot the misspelled word: 'The distant lighthouse was barely visable through the thick ocean fog.'",
+          "options": [
+            "distant",
+            "lighthouse",
+            "visable",
+            "thick"
+          ],
+          "correct_answer": "visable",
+          "explanation": "It should be 'visible' (with -ible, because 'vis-' is a Latin root meaning to see)."
+        },
+        {
+          "id": "SP2_CH_035",
+          "type": "suffix_picker",
+          "question": "Which word is spelled with '-ible'?",
+          "options": [
+            "Reasonable",
+            "Incredible",
+            "Fashionable",
+            "Washable"
+          ],
+          "correct_answer": "Incredible",
+          "explanation": "'Incredible' comes from Latin 'cred-' (believe) and takes '-ible'. The others are complete words (reason, fashion, wash) taking '-able'."
+        }
+      ]
+    },
+    {
+      "module_id": "SP_M16_CONTRACTIONS_VS_POSSESSIVE_PRONOUNS",
+      "module_name": "Contractions vs. Possessive Pronouns: The Apostrophe Trap",
+      "concept_overview": "Why does 'the dog wagged its tail' have NO apostrophe, while 'it's raining' DOES? The apostrophe in English has two completely opposite jobs: it shows possession for nouns (John's ball), but it NEVER shows possession for pronouns! On pronouns, apostrophes are strictly contraction glue.",
+      "linguistic_mechanics": {
+        "its_vs_it_is": "ITS (no apostrophe) is a possessive pronoun like his or her ('The cat licked its paws'). IT'S (with apostrophe) is a contraction meaning 'it is' or 'it has' ('It's a sunny day', 'It's been a long time').",
+        "their_there_theyre": "THEIR (possessive pronoun = belonging to them, 'their jackets'). THERE (adverb of place = over there, or dummy pronoun 'there is'). THEY'RE (contraction = 'they are', 'They're coming to the party').",
+        "whose_vs_who_is": "WHOSE (possessive pronoun = belonging to whom, 'Whose backpack is this?'). WHO'S (contraction = 'who is' or 'who has', 'Who's knocking on the door?').",
+        "your_vs_you_are": "YOUR (possessive pronoun = belonging to you, 'your shoes'). YOU'RE (contraction = 'you are', 'You're very kind')."
+      },
+      "decision_algorithm": [
+        "The Expand-O-Matic Test: Whenever you see an apostrophe in it's, they're, who's, or you're, EXPAND it into two words ('it is', 'they are', 'who is', 'you are').",
+        "If the expanded two-word phrase makes perfect sense in your sentence \u2794 Keep the apostrophe!",
+        "If the expanded phrase sounds silly or broken (e.g., 'The cat licked IT IS paws') \u2794 REMOVE THE APOSTROPHE IMMEDIATELY!"
+      ],
+      "kid_memory_hack": "\ud83c\udf88 The Two-Word Balloon: An apostrophe is a tiny balloon floating between two words that collided together! If you pop the balloon, two words come out: It's = It Is! You're = You Are! They're = They Are! Who's = Who Is!",
+      "traps_and_exceptions": [
+        "Possessive Pronoun Rule: Notice that NONE of the personal possessive pronouns ever use an apostrophe: his, hers, its, ours, yours, theirs. If you put an apostrophe on any of these, it's an error!"
+      ],
+      "word_bank": [
+        {
+          "word": "its",
+          "phonetic": "/\u026ats/",
+          "type": "possessive pronoun",
+          "example": "The drone returned to its landing pad."
+        },
+        {
+          "word": "it's",
+          "phonetic": "/\u026ats/",
+          "type": "contraction (it is / it has)",
+          "example": "It's time to begin our coding lesson."
+        },
+        {
+          "word": "their",
+          "phonetic": "/\u00f0e\u0259r/",
+          "type": "possessive pronoun",
+          "example": "The children packed their science kits."
+        },
+        {
+          "word": "there",
+          "phonetic": "/\u00f0e\u0259r/",
+          "type": "location / pronoun",
+          "example": "Place the telescope over there by the window."
+        },
+        {
+          "word": "they're",
+          "phonetic": "/\u00f0e\u0259r/",
+          "type": "contraction (they are)",
+          "example": "They're eager to participate in the robotics championship."
+        },
+        {
+          "word": "whose",
+          "phonetic": "/hu\u02d0z/",
+          "type": "possessive pronoun",
+          "example": "Whose turn is it to solve the equation?"
+        },
+        {
+          "word": "who's",
+          "phonetic": "/hu\u02d0z/",
+          "type": "contraction (who is)",
+          "example": "Who's responsible for feeding the laboratory hamster?"
+        },
+        {
+          "word": "your",
+          "phonetic": "/j\u0254\u02d0r/",
+          "type": "possessive pronoun",
+          "example": "Is this your water bottle?"
+        },
+        {
+          "word": "you're",
+          "phonetic": "/j\u0254\u02d0r/",
+          "type": "contraction (you are)",
+          "example": "You're going to love this new space simulation."
+        }
+      ],
+      "challenges": [
+        {
+          "id": "SP2_CH_036",
+          "type": "fork_in_the_road",
+          "question": "Fill in the blank: 'The eagle spread _______ wings and soared high above the cliffs.'",
+          "options": [
+            "it's",
+            "its",
+            "its'",
+            "it is"
+          ],
+          "correct_answer": "its",
+          "explanation": "'Its' without an apostrophe shows possession (belonging to the eagle). 'It's' means 'it is'."
+        },
+        {
+          "id": "SP2_CH_037",
+          "type": "context_matcher",
+          "question": "Choose the correct sequence: 'Look over _______! _______ getting into _______ car right now.'",
+          "options": [
+            "there / They're / their",
+            "their / There / they're",
+            "they're / Their / there",
+            "there / Their / they're"
+          ],
+          "correct_answer": "there / They're / their",
+          "explanation": "Over 'there' (place), 'They're' (they are), and 'their' (possessive belonging to them)."
+        },
+        {
+          "id": "SP2_CH_038",
+          "type": "spelling_doctor",
+          "question": "Which sentence is grammatically and orthographically correct?",
+          "options": [
+            "Whose coming to the library with me?",
+            "Who's bicycle is parked outside the main gate?",
+            "Who's responsible for organizing the workshop?",
+            "Whose that girl standing on the podium?"
+          ],
+          "correct_answer": "Who's responsible for organizing the workshop?",
+          "explanation": "'Who's' expands to 'Who is responsible', which is completely correct. The others mix up whose and who's."
+        },
+        {
+          "id": "SP2_CH_039",
+          "type": "error_hunter",
+          "question": "Identify the incorrect part: 'Make sure your ready (A) / when the school bus (B) / arrives at the stop (C) / No error (D)'",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)"
+          ],
+          "correct_answer": "(A)",
+          "explanation": "Part (A) should be 'you're ready' (contraction for 'you are ready'), not the possessive 'your'."
+        },
+        {
+          "id": "SP2_CH_040",
+          "type": "spelling_doctor",
+          "question": "Select the sentence with the apostrophe error:",
+          "options": [
+            "The dog chased its own tail in circles.",
+            "It's been raining continuously since morning.",
+            "The parrot tucked it's head under its wing.",
+            "You're welcome to join our study group anytime."
+          ],
+          "correct_answer": "The parrot tucked it's head under its wing.",
+          "explanation": "'it's head' is an error; it should be 'its head' because it is a possessive pronoun."
+        }
+      ]
+    }
+  ],
+  "master_academic_references": {
+    "wren_and_martin": "Wren & Martin High School English Grammar and Composition: Book I Chapter 4 (Words Used as Different Parts of Speech), Book I Chapter 15 (Personal & Possessive Pronouns vs Contractions), Book II Chapter 18 (Uncountable Mass Nouns like Advice), Book II Chapter 28 (Words Often Confused, Homophones, and Paronyms), Book II Chapter on Spelling Rules.",
+    "dk_english_for_everyone": "DK English for Everyone Vocabulary Builder: Unit 1 (Pronouns & Introductions), Unit 36 (Spelling, Homophones, and Commonly Misspelled Words).",
+    "cambridge_vocabulary_in_use": "McCarthy & O'Dell: English Vocabulary in Use: Section on 'Word Formation and Spelling', Units on 'Words Often Confused' and 'Spelling Pitfalls'.",
+    "oxford_guide_to_spelling": "Oxford A-Z of Better Spelling: Etymological origins of silent letters, Latin prefixes (ad-, com-, in-), and double-letter assimilation rules."
+  }
+}

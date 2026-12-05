@@ -7,7 +7,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 20px;
+  padding: max(20px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
   font-family: 'Nunito', 'Segoe UI', Inter, system-ui, sans-serif;
 }
 
@@ -29,8 +29,8 @@
   background: #f1f5f9;
   border: none;
   border-radius: 50%;
-  width: 32px;
-  height: 32px;
+  width: 44px;
+  height: 44px;
   font-size: 14px;
   cursor: pointer;
   z-index: 2;
@@ -110,9 +110,14 @@
 
 @media (max-width: 640px) {
   .lpm-overlay {
-    padding: 16px;
+    align-items: flex-end;
+    padding: 12px 12px max(12px, env(safe-area-inset-bottom));
+  }
+  .lpm-card {
+    max-height: calc(100dvh - 24px - env(safe-area-inset-top));
+    border-radius: 18px;
   }
   .lpm-content {
-    padding: 32px 22px 22px;
+    padding: 38px 22px 22px;
   }
 }

@@ -661,7 +661,7 @@ document.getElementById('music-toggle-btn').textContent = Music.isEnabled()? 'ðŸ
 function toggleMusic(){ Music.toggle(); }
 (function(){
   function firstGesture(){
-    if(Music.isEnabled()) Music.start();
+    if(Music.isEnabled() && typeof Music.start === 'function') Music.start(); /* 5 Dec 2026: Music has no start(); music begins with a meditation session */
     ['click','touchstart','keydown'].forEach(e=>document.removeEventListener(e, firstGesture));
   }
   ['click','touchstart','keydown'].forEach(e=>document.addEventListener(e, firstGesture, {once:true}));

@@ -10,6 +10,13 @@ describe('getGameTier', () => {
     expect(getGameTier(PERMANENT_FREE_GAMES[0])).toBe('permanent-free');
   });
 
+  it.each(['build-anything', 'samskritam-play'])(
+    'classifies %s as a permanent free game',
+    (slug) => {
+      expect(getGameTier(slug)).toBe('permanent-free');
+    },
+  );
+
   it('classifies a premium-only game', () => {
     expect(getGameTier(PREMIUM_ONLY_GAMES[0])).toBe('premium-only');
   });

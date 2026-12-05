@@ -1,0 +1,3448 @@
+{
+  "vocabulary_engine": "Medh\u0101 Daily English Core Vocabulary Engine",
+  "phase": "Phase 4",
+  "tier": "Tier 5: C1 Advanced Mastery",
+  "cefr_level": "C1",
+  "target_age_group": "Ages 13-16+ / Advanced Learners & Competitive English",
+  "pedagogical_framework": "CEFR C1 Advanced Standard, Cambridge English Vocabulary in Use (Advanced), Paul Nation 4000 Essential English Words 5 & 6, DK English for Everyone, Wren & Martin High School English Grammar and Composition.",
+  "total_clusters": 10,
+  "total_words": 100,
+  "total_challenges": 100,
+  "thematic_clusters": [
+    {
+      "cluster_id": "C1_C01_SCHOLARLY_EPISTEMOLOGY",
+      "cluster_name": "Scholarly Research, Epistemology & Scientific Method",
+      "cefr_level": "C1",
+      "theme_overview": "Academic research terminology, empirical verification, theoretical paradigms, and scientific rigor.",
+      "words": [
+        {
+          "word": "empirical",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u026am\u02c8p\u026ar.\u026a.k\u0259l/",
+          "kid_definition": "Based on real experiments, observation, and measurable evidence rather than mere theory or guessing.",
+          "visual_cue": "icon_microscope_and_clipboard_recording_real_physical_test_data",
+          "common_collocations": [
+            "empirical evidence",
+            "empirical study",
+            "empirical data"
+          ],
+          "word_family": {
+            "noun": "empiricism",
+            "adjective": "empirical",
+            "adverb": "empirically"
+          },
+          "memory_anchor": "EMPIRE of evidence! True scientists build their knowledge empire on real facts, not rumors.",
+          "story_context": "Rather than relying on hearsay, the student researchers gathered empirical evidence by tracking solar panel voltage across twenty cloudy afternoons.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The hypothesis was accepted because it was backed by strong ________ evidence.",
+              "options": [
+                "empirical",
+                "emotional",
+                "empty",
+                "evaporated"
+              ],
+              "correct": "empirical",
+              "explanation": "'Empirical evidence' means data gathered through genuine observation and testing."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist (Research); Cambridge Vocabulary in Use (Advanced) Unit 45; 4000 Essential Words 6"
+        },
+        {
+          "word": "paradigm",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8p\u00e6r.\u0259.da\u026am/",
+          "kid_definition": "A standard model, pattern, or overarching way of looking at and understanding how something works.",
+          "visual_cue": "icon_puzzle_framework_shifting_into_a_revolutionary_new_structure",
+          "common_collocations": [
+            "paradigm shift",
+            "dominant paradigm",
+            "new paradigm"
+          ],
+          "word_family": {
+            "noun": "paradigm",
+            "adjective": "paradigmatic"
+          },
+          "memory_anchor": "PARALLEL DIME: A pattern so clear it flips reality like two sides of a coin!",
+          "story_context": "The discovery of gravity created a major paradigm shift in astronomy, forever altering how scientists mapped planetary orbits.",
+          "challenges": [
+            {
+              "type": "fill_in_the_blank",
+              "prompt": "Switching from burning coal to renewable solar energy represents a fundamental ________ shift.",
+              "options": [
+                "paradigm",
+                "parasite",
+                "particle",
+                "pavement"
+              ],
+              "correct": "paradigm",
+              "explanation": "A 'paradigm shift' is a profound fundamental change in approach or underlying assumptions."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 45"
+        },
+        {
+          "word": "synthesize",
+          "part_of_speech": "verb",
+          "phonetic": "/\u02c8s\u026an.\u03b8\u0259.sa\u026az/",
+          "kid_definition": "To combine different ideas, facts, or substances into a single, cohesive, unified whole.",
+          "visual_cue": "icon_chemical_flasks_and_connecting_data_nodes_merging_into_a_sparkling_crystal",
+          "common_collocations": [
+            "synthesize information",
+            "synthesize findings",
+            "synthesize materials"
+          ],
+          "word_family": {
+            "verb": "synthesize",
+            "noun": "synthesis",
+            "adjective": "synthetic"
+          },
+          "memory_anchor": "SYNCHRONIZE + PIECES: Bringing scattered parts together into one symphony of understanding.",
+          "story_context": "In her robotics essay, Ananya synthesized insights from mechanical engineering, code algorithms, and nature's insect locomotion.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "An expert essay does not simply copy facts; it must ________ multiple perspectives.",
+              "options": [
+                "synthesize",
+                "separate",
+                "suffocate",
+                "scramble"
+              ],
+              "correct": "synthesize",
+              "explanation": "'Synthesize' means to combine diverse components into a coherent whole."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 34"
+        },
+        {
+          "word": "ubiquitous",
+          "part_of_speech": "adjective",
+          "phonetic": "/ju\u02d0\u02c8b\u026ak.w\u0259.t\u0259s/",
+          "kid_definition": "Existing, present, or found everywhere at the same time.",
+          "visual_cue": "icon_smartphone_signals_radiating_across_every_continent_and_city",
+          "common_collocations": [
+            "ubiquitous presence",
+            "become ubiquitous",
+            "ubiquitous computing"
+          ],
+          "word_family": {
+            "noun": "ubiquity",
+            "adjective": "ubiquitous",
+            "adverb": "ubiquitously"
+          },
+          "memory_anchor": "YOU-BIG-WITH-US: A trend so massive that it is with us wherever we turn!",
+          "story_context": "While mobile phones were once a rare luxury, they have now become ubiquitous tools in everyday urban and rural life.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Which word means 'found everywhere at once'?",
+              "options": [
+                "ubiquitous",
+                "unique",
+                "unstable",
+                "unfamiliar"
+              ],
+              "correct": "ubiquitous",
+              "explanation": "'Ubiquitous' describes something omnipresent, encountered everywhere."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 6"
+        },
+        {
+          "word": "caveat",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8k\u00e6v.i.\u00e6t/",
+          "kid_definition": "A warning, caution, or specific condition that must be considered before taking an action.",
+          "visual_cue": "icon_contract_scroll_with_a_magnifying_glass_over_an_asterisk_warning_note",
+          "common_collocations": [
+            "important caveat",
+            "with one caveat",
+            "add a caveat"
+          ],
+          "word_family": {
+            "noun": "caveat"
+          },
+          "memory_anchor": "CAVE WATCH: Before stepping into the dark cave, heed the warning sign!",
+          "story_context": "The software update promised double the rendering speed, but with the caveat that it required at least 16 gigabytes of RAM.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The mentor approved the experiment with one crucial ________ regarding electrical safety.",
+              "options": [
+                "caveat",
+                "cavalry",
+                "cathedral",
+                "capsule"
+              ],
+              "correct": "caveat",
+              "explanation": "A 'caveat' is an express warning or qualifying stipulation."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Latin Legalisms)"
+        },
+        {
+          "word": "corroborate",
+          "part_of_speech": "verb",
+          "phonetic": "/k\u0259\u02c8r\u0252b.\u0259.re\u026at/",
+          "kid_definition": "To confirm, verify, or support a theory or statement with additional evidence.",
+          "visual_cue": "icon_two_separate_detective_reports_aligning_perfect_fingerprint_matches",
+          "common_collocations": [
+            "corroborate evidence",
+            "corroborate a story",
+            "corroborate findings"
+          ],
+          "word_family": {
+            "verb": "corroborate",
+            "noun": "corroboration",
+            "adjective": "corroborative"
+          },
+          "memory_anchor": "CO-ROBUST: Adding robust proof alongside an existing claim to make it rock-solid.",
+          "story_context": "Satellite radar imagery was able to corroborate the ground geologist's report that the fault line had slipped three centimeters.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Independent lab tests helped ________ the initial breakthrough announced by the inventors.",
+              "options": [
+                "corroborate",
+                "contradict",
+                "complicate",
+                "confuse"
+              ],
+              "correct": "corroborate",
+              "explanation": "'Corroborate' means to strengthen or substantiate with independent evidence."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 43"
+        },
+        {
+          "word": "discrepancy",
+          "part_of_speech": "noun",
+          "phonetic": "/d\u026a\u02c8skrep.\u0259n.si/",
+          "kid_definition": "An unexpected difference, inconsistency, or mismatch between two sets of facts or calculations that should match.",
+          "visual_cue": "icon_balance_scale_with_unequal_weights_showing_a_red_warning_gap",
+          "common_collocations": [
+            "major discrepancy",
+            "glaring discrepancy",
+            "reconcile a discrepancy"
+          ],
+          "word_family": {
+            "noun": "discrepancy",
+            "adjective": "discrepant"
+          },
+          "memory_anchor": "SCRAP THE FANCY: When numbers don't match, scrap the guess and recount carefully!",
+          "story_context": "The auditor noticed a puzzling discrepancy between the warehouse inventory sheet and the actual boxes on the loading dock.",
+          "challenges": [
+            {
+              "type": "fill_in_the_blank",
+              "prompt": "A sharp ________ between the lab temperature sensor and thermometer alerted the team to a glitch.",
+              "options": [
+                "discrepancy",
+                "discipline",
+                "discovery",
+                "discussion"
+              ],
+              "correct": "discrepancy",
+              "explanation": "A 'discrepancy' is an illogical variance or inconsistency between records."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 23"
+        },
+        {
+          "word": "extrapolate",
+          "part_of_speech": "verb",
+          "phonetic": "/\u026ak\u02c8str\u00e6p.\u0259.le\u026at/",
+          "kid_definition": "To estimate, project, or predict future trends by extending known data points outward.",
+          "visual_cue": "icon_graph_line_solid_through_present_year_then_projecting_dotted_path_into_future",
+          "common_collocations": [
+            "extrapolate data",
+            "extrapolate from trends",
+            "extrapolate future growth"
+          ],
+          "word_family": {
+            "verb": "extrapolate",
+            "noun": "extrapolation"
+          },
+          "memory_anchor": "EXTRA POLAR TRACK: Taking today's compass heading and tracking it into unexplored territory.",
+          "story_context": "By examining ten years of rainfall records, the meteorologists extrapolated how dry the upcoming decade might become.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Economists often ________ past consumer spending patterns to anticipate holiday market demand.",
+              "options": [
+                "extrapolate",
+                "exterminate",
+                "exaggerate",
+                "evaporate"
+              ],
+              "correct": "extrapolate",
+              "explanation": "'Extrapolate' means to project unknown values by projecting existing data."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 45"
+        },
+        {
+          "word": "meticulous",
+          "part_of_speech": "adjective",
+          "phonetic": "/m\u0259\u02c8t\u026ak.j\u0259.l\u0259s/",
+          "kid_definition": "Showing extreme, painstaking care and attention to the smallest details.",
+          "visual_cue": "icon_watchmaker_using_magnifying_monocle_and_micro_tweezers_on_tiny_gear",
+          "common_collocations": [
+            "meticulous attention",
+            "meticulous research",
+            "meticulous planning"
+          ],
+          "word_family": {
+            "noun": "meticulousness",
+            "adjective": "meticulous",
+            "adverb": "meticulously"
+          },
+          "memory_anchor": "METICULOUS MEASURES: Measuring every millimeter twice so nothing ever fails.",
+          "story_context": "Through meticulous calibration of the telescope mirrors, the astronomers captured crystal-clear photographs of Saturn's rings.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Which adjective describes someone who pays obsessive attention to every small detail?",
+              "options": [
+                "meticulous",
+                "careless",
+                "hasty",
+                "clumsy"
+              ],
+              "correct": "meticulous",
+              "explanation": "'Meticulous' denotes precise, scrupulous attention to minute details."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 19"
+        },
+        {
+          "word": "refute",
+          "part_of_speech": "verb",
+          "phonetic": "/r\u026a\u02c8fju\u02d0t/",
+          "kid_definition": "To prove a statement, claim, or accusation to be completely false or incorrect using evidence.",
+          "visual_cue": "icon_courtroom_gavel_smiting_down_a_stamp_reading_DISPROVEN",
+          "common_collocations": [
+            "refute an argument",
+            "refute allegations",
+            "conclusively refute"
+          ],
+          "word_family": {
+            "verb": "refute",
+            "noun": "refutation",
+            "adjective": "refutable / irrefutable"
+          },
+          "memory_anchor": "RE-FUSE: Refusing to let false gossip stand by proving it wrong with undeniable facts.",
+          "story_context": "The young biologist conducted fifty controlled tests to firmly refute the myth that plants grow faster in the dark.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The defense lawyer presented video evidence to decisively ________ the false accusation.",
+              "options": [
+                "refute",
+                "reward",
+                "relate",
+                "repeat"
+              ],
+              "correct": "refute",
+              "explanation": "'Refute' means to prove conclusively that an argument or assertion is false."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Debate & Persuasion)"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C1_C02_PSYCHOLOGICAL_NUANCE",
+      "cluster_name": "Nuanced Human Emotion & Psychological Complexity",
+      "cefr_level": "C1",
+      "theme_overview": "Subtle emotional states, existential feelings, and psychological self-awareness.",
+      "words": [
+        {
+          "word": "ambivalent",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u00e6m\u02c8b\u026av.\u0259.l\u0259nt/",
+          "kid_definition": "Having simultaneously conflicting, mixed feelings or contradictory attitudes about something.",
+          "visual_cue": "icon_person_standing_between_a_sunny_path_and_a_snowy_path_weighing_both",
+          "common_collocations": [
+            "feel ambivalent",
+            "ambivalent attitude",
+            "ambivalent feelings"
+          ],
+          "word_family": {
+            "noun": "ambivalence",
+            "adjective": "ambivalent",
+            "adverb": "ambivalently"
+          },
+          "memory_anchor": "AMBI-VALENT: 'Ambi' means both (like ambidextrous)\u2014pulled in both directions at once!",
+          "story_context": "Kiran felt deeply ambivalent about moving to the new city; she was thrilled about the coding academy, but heartbroken to leave her childhood garden.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "If you hold opposing, mixed emotions about a choice, you are ________.",
+              "options": [
+                "ambivalent",
+                "aggressive",
+                "arrogant",
+                "ambitious"
+              ],
+              "correct": "ambivalent",
+              "explanation": "'Ambivalent' means possessing mixed or contradictory feelings toward something."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 39"
+        },
+        {
+          "word": "visceral",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8v\u026as.\u0259r.\u0259l/",
+          "kid_definition": "Arising from deep, gut-level instinct and physical emotion rather than calm intellect.",
+          "visual_cue": "icon_glowing_heart_and_gut_instinct_reacting_before_brain_analysis",
+          "common_collocations": [
+            "visceral reaction",
+            "visceral fear",
+            "visceral response"
+          ],
+          "word_family": {
+            "adjective": "visceral",
+            "adverb": "viscerally"
+          },
+          "memory_anchor": "VISCERA = INTERNAL ORGANS. A reaction so raw you feel it in your very stomach!",
+          "story_context": "When the thunderbolt cracked right over the observation deck, everyone felt a visceral urge to duck for cover.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The shocking scene in the documentary provoked a ________, emotional outcry from the audience.",
+              "options": [
+                "visceral",
+                "visual",
+                "virtual",
+                "vacant"
+              ],
+              "correct": "visceral",
+              "explanation": "A 'visceral reaction' is an instinctive, deeply felt physical/emotional response."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 6"
+        },
+        {
+          "word": "epiphany",
+          "part_of_speech": "noun",
+          "phonetic": "/\u026a\u02c8p\u026af.\u0259n.i/",
+          "kid_definition": "A sudden, striking moment of deep understanding, revelation, or creative clarity.",
+          "visual_cue": "icon_radiant_lightbulb_shattering_darkness_into_crystal_clear_understanding",
+          "common_collocations": [
+            "have an epiphany",
+            "sudden epiphany",
+            "moment of epiphany"
+          ],
+          "word_family": {
+            "noun": "epiphany",
+            "adjective": "epiphanic"
+          },
+          "memory_anchor": "EPI-FANS: Like fireworks going off inside your mind, lighting up the puzzle in a flash!",
+          "story_context": "While watching honeybees build hexagonal honeycombs, the architect had an epiphany on how to construct earthquake-resistant geodesic domes.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "After days of staring at the math paradox, Vikram experienced a sudden ________ that solved the equation.",
+              "options": [
+                "epiphany",
+                "epidemic",
+                "episode",
+                "epitaph"
+              ],
+              "correct": "epiphany",
+              "explanation": "An 'epiphany' is a moment of profound revelation or intuitive realization."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 39"
+        },
+        {
+          "word": "poignant",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8p\u0254\u026a.nj\u0259nt/",
+          "kid_definition": "Evoking a keen, sharp sense of sadness, touching sorrow, or tender regret.",
+          "visual_cue": "icon_old_photograph_of_friends_framed_with_a_pressed_autumn_leaf",
+          "common_collocations": [
+            "poignant moment",
+            "poignant reminder",
+            "poignant memory"
+          ],
+          "word_family": {
+            "noun": "poignancy",
+            "adjective": "poignant",
+            "adverb": "poignantly"
+          },
+          "memory_anchor": "POINT-PENETRATE: A moment so touching that it gently pricks your heart.",
+          "story_context": "The museum featured a poignant letter written by a young astronomer wishing peace to future explorers of Mars.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The silence in the auditorium was a ________ reminder of the pioneer's great sacrifice.",
+              "options": [
+                "poignant",
+                "popular",
+                "poisonous",
+                "portable"
+              ],
+              "correct": "poignant",
+              "explanation": "'Poignant' describes something deeply moving, evocative of sharp, bittersweet sadness."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 20"
+        },
+        {
+          "word": "catharsis",
+          "part_of_speech": "noun",
+          "phonetic": "/k\u0259\u02c8\u03b8\u0251\u02d0.s\u026as/",
+          "kid_definition": "The psychological release of pent-up emotional tension through art, crying, or dramatic expression.",
+          "visual_cue": "icon_storm_clouds_bursting_into_gentle_cleansing_rain_revealing_a_rainbow",
+          "common_collocations": [
+            "emotional catharsis",
+            "sense of catharsis",
+            "experience catharsis"
+          ],
+          "word_family": {
+            "noun": "catharsis",
+            "adjective": "cathartic"
+          },
+          "memory_anchor": "CLEANSE WITH ART: Letting the heavy emotional thunderstorm drain away until the mind feels peaceful.",
+          "story_context": "Writing a poem about overcoming her fears provided Leela with a welcome sense of emotional catharsis.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Which term describes a healthy, cleansing release of strong emotional stress through creative expression?",
+              "options": [
+                "catharsis",
+                "catastrophe",
+                "catalogue",
+                "category"
+              ],
+              "correct": "catharsis",
+              "explanation": "'Catharsis' is the purification or purgation of deep emotions through art or reflection."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Dramatic Principles)"
+        },
+        {
+          "word": "melancholy",
+          "part_of_speech": "noun / adjective",
+          "phonetic": "/\u02c8mel.\u0259\u014b.k\u0252l.i/",
+          "kid_definition": "A gentle, quiet, lingering sadness or reflective gloom, often without an obvious single cause.",
+          "visual_cue": "icon_person_reading_by_a_rainy_windowpane_under_soft_candlelight",
+          "common_collocations": [
+            "melancholy mood",
+            "deep melancholy",
+            "touch of melancholy"
+          ],
+          "word_family": {
+            "noun": "melancholy",
+            "adjective": "melancholic"
+          },
+          "memory_anchor": "MELLOW-LONELY: A mellow, thoughtful sort of sadness that makes one look at the stars.",
+          "story_context": "As the final violin note echoed across the foggy lake, an atmosphere of sweet melancholy settled over the travelers.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The autumn mist gave the deserted mountain village a haunting, ________ beauty.",
+              "options": [
+                "melancholy",
+                "militant",
+                "malicious",
+                "monotonous"
+              ],
+              "correct": "melancholy",
+              "explanation": "'Melancholy' expresses a quiet, pensive, poetic sadness."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 39"
+        },
+        {
+          "word": "apprehension",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02cc\u00e6p.r\u026a\u02c8hen.\u0283\u0259n/",
+          "kid_definition": "Anxiety, uneasiness, or nervous fear that something bad or unpleasant is about to happen.",
+          "visual_cue": "icon_curtain_about_to_open_on_stage_with_trembling_hands_holding_notes",
+          "common_collocations": [
+            "feel apprehension",
+            "growing apprehension",
+            "deep apprehension"
+          ],
+          "word_family": {
+            "noun": "apprehension",
+            "verb": "apprehend",
+            "adjective": "apprehensive"
+          },
+          "memory_anchor": "PRE-TENSION: Tension that grips you *before* an unknown event unfolds.",
+          "story_context": "Despite hours of preparation, the young diver felt a twinge of apprehension as she stepped onto the ten-meter springboard.",
+          "challenges": [
+            {
+              "type": "fill_in_the_blank",
+              "prompt": "She waited with acute ________ for the results of the national science fellowship.",
+              "options": [
+                "apprehension",
+                "appetite",
+                "approval",
+                "application"
+              ],
+              "correct": "apprehension",
+              "explanation": "'Apprehension' is fearful anticipation or anxious foreboding."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 5"
+        },
+        {
+          "word": "disdain",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/d\u026as\u02c8de\u026an/",
+          "kid_definition": "A feeling of contempt or arrogant scorn toward something considered completely unworthy of respect.",
+          "visual_cue": "icon_snobbish_figure_turning_their_nose_up_away_from_a_mediocre_sketch",
+          "common_collocations": [
+            "treat with disdain",
+            "look with disdain",
+            "open disdain"
+          ],
+          "word_family": {
+            "noun": "disdain",
+            "verb": "disdain",
+            "adjective": "disdainful",
+            "adverb": "disdainfully"
+          },
+          "memory_anchor": "DIS-DEIGN: Refusing to dignify foolishness with even a polite glance.",
+          "story_context": "The master engineer looked with disdain upon shoddy plastic gears, insisting that only tempered brass would endure.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "A true leader treats every teammate with dignity, never regarding newcomers with ________.",
+              "options": [
+                "disdain",
+                "display",
+                "distance",
+                "dispute"
+              ],
+              "correct": "disdain",
+              "explanation": "'Disdain' signifies contempt, arrogance, or looking down on others."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 19"
+        },
+        {
+          "word": "introspective",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02cc\u026an.tr\u0259\u02c8spek.t\u026av/",
+          "kid_definition": "Quietly examining, analyzing, and reflecting on one's own inner thoughts, motives, and feelings.",
+          "visual_cue": "icon_silhouette_of_head_with_inner_mirror_reflecting_peaceful_thought_gears",
+          "common_collocations": [
+            "introspective nature",
+            "introspective mood",
+            "quietly introspective"
+          ],
+          "word_family": {
+            "noun": "introspection",
+            "adjective": "introspective",
+            "adverb": "introspectively"
+          },
+          "memory_anchor": "INTRO (inside) + SPECT (look): Inspecting the inner theater of your own mind.",
+          "story_context": "Keeping a nightly reflection journal helped Arjun become a more introspective, self-aware thinker.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Someone who regularly reflects inward to understand their thoughts and motives is ________.",
+              "options": [
+                "introspective",
+                "introductory",
+                "intermittent",
+                "intolerant"
+              ],
+              "correct": "introspective",
+              "explanation": "'Introspective' means characterized by the examination of one's own conscious thoughts."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 38"
+        },
+        {
+          "word": "euphoria",
+          "part_of_speech": "noun",
+          "phonetic": "/ju\u02d0\u02c8f\u0254\u02d0.ri.\u0259/",
+          "kid_definition": "A state of intense, overwhelming happiness, excitement, and radiant elation.",
+          "visual_cue": "icon_athlete_crossing_finish_line_arms_raised_to_confetti_and_cheering_crowd",
+          "common_collocations": [
+            "sense of euphoria",
+            "pure euphoria",
+            "wave of euphoria"
+          ],
+          "word_family": {
+            "noun": "euphoria",
+            "adjective": "euphoric",
+            "adverb": "euphorically"
+          },
+          "memory_anchor": "YOU-FOR-IT-ALL! Over the moon with joy when your greatest goal is finally realized.",
+          "story_context": "A wave of pure euphoria swept through Mission Control when the rover successfully touched down on Martian red soil.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Winning the state debate championship brought a feeling of supreme ________ to the school team.",
+              "options": [
+                "euphoria",
+                "eulogy",
+                "euphemism",
+                "evacuation"
+              ],
+              "correct": "euphoria",
+              "explanation": "'Euphoria' is an elevated state of intense, triumphant joy."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 20"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C1_C03_MORAL_PHILOSOPHY",
+      "cluster_name": "Advanced Character, Morality & Philosophical Conduct",
+      "cefr_level": "C1",
+      "theme_overview": "Ethical integrity, stoic resilience, pragmatic choices, and virtuous character.",
+      "words": [
+        {
+          "word": "altruistic",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02cc\u00e6l.tru\u02c8\u026as.t\u026ak/",
+          "kid_definition": "Showing unselfish concern, devotion, and helpfulness for the wellbeing of others without expecting personal gain.",
+          "visual_cue": "icon_hands_gently_sheltering_a_sprouting_tree_to_give_shade_to_future_generations",
+          "common_collocations": [
+            "altruistic motives",
+            "altruistic behavior",
+            "purely altruistic"
+          ],
+          "word_family": {
+            "noun": "altruism",
+            "adjective": "altruistic",
+            "adverb": "altruistically"
+          },
+          "memory_anchor": "ALL-TRUE-GIVING: Giving true support to all people without asking for anything in return.",
+          "story_context": "The doctor retired from her lucrative city clinic to offer altruistic medical care in remote Himalayan villages.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "An action done entirely for the good of others with zero selfish motive is ________.",
+              "options": [
+                "altruistic",
+                "arrogant",
+                "artificial",
+                "artistic"
+              ],
+              "correct": "altruistic",
+              "explanation": "'Altruistic' means completely selfless, devoted to helping others."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 38"
+        },
+        {
+          "word": "magnanimous",
+          "part_of_speech": "adjective",
+          "phonetic": "/m\u00e6\u0261\u02c8n\u00e6n.\u026a.m\u0259s/",
+          "kid_definition": "Very generous, noble, and forgiving, especially toward a defeated rival or enemy.",
+          "visual_cue": "icon_victorious_chess_player_warmly_shaking_hands_and_praising_the_opponent",
+          "common_collocations": [
+            "magnanimous gesture",
+            "magnanimous victor",
+            "magnanimous spirit"
+          ],
+          "word_family": {
+            "noun": "magnanimity",
+            "adjective": "magnanimous",
+            "adverb": "magnanimously"
+          },
+          "memory_anchor": "MAGNA (great) + ANIMUS (soul): Possessing a soul so great that it holds no petty grudges.",
+          "story_context": "After winning the national robotics title, Rohan was magnanimous in victory, publicly praising his competitor's brilliant sensor design.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Offering to help the runner who had tripped earlier was a truly ________ gesture.",
+              "options": [
+                "magnanimous",
+                "monotonous",
+                "malicious",
+                "miniature"
+              ],
+              "correct": "magnanimous",
+              "explanation": "'Magnanimous' signifies noble generosity of spirit and willingness to forgive."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 6"
+        },
+        {
+          "word": "pragmatic",
+          "part_of_speech": "adjective",
+          "phonetic": "/pr\u00e6\u0261\u02c8m\u00e6t.\u026ak/",
+          "kid_definition": "Dealing with things in a realistic, practical, sensible way based on actual conditions rather than rigid theories.",
+          "visual_cue": "icon_toolbox_with_practical_sturdy_pliers_chosen_over_a_fancy_impractical_gadget",
+          "common_collocations": [
+            "pragmatic approach",
+            "pragmatic solution",
+            "pragmatic decision"
+          ],
+          "word_family": {
+            "noun": "pragmatism",
+            "adjective": "pragmatic",
+            "adverb": "pragmatically"
+          },
+          "memory_anchor": "PRACTICAL MAGIC: Finding what genuinely *works* in real life, not just in dreams.",
+          "story_context": "Instead of waiting for an expensive computer, the teacher adopted a pragmatic approach by using cardboard models to explain gear ratios.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "When our drone battery died in the field, we needed a ________ solution rather than a textbook debate.",
+              "options": [
+                "pragmatic",
+                "poetic",
+                "passive",
+                "pessimistic"
+              ],
+              "correct": "pragmatic",
+              "explanation": "'Pragmatic' means practical, hands-on, and focused on real-world feasibility."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 22"
+        },
+        {
+          "word": "tenacious",
+          "part_of_speech": "adjective",
+          "phonetic": "/t\u0259\u02c8ne\u026a.\u0283\u0259s/",
+          "kid_definition": "Holding fast, refusing to give up, stubborn in the pursuit of a difficult goal.",
+          "visual_cue": "icon_small_mountain_climber_grip_locked_tight_onto_granite_ledge_in_blizzard",
+          "common_collocations": [
+            "tenacious grip",
+            "tenacious defense",
+            "tenacious spirit"
+          ],
+          "word_family": {
+            "noun": "tenacity",
+            "adjective": "tenacious",
+            "adverb": "tenaciously"
+          },
+          "memory_anchor": "HOLD TIGHT LIKE TEN LIONS: Grip so strong and persistent that nothing can shake you loose.",
+          "story_context": "Through tenacious research and twenty failed prototypes, the high-school inventors finally mastered their solar water pump.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "A person who stubbornly perseveres and never surrenders in the face of obstacles is ________.",
+              "options": [
+                "tenacious",
+                "timid",
+                "turbulent",
+                "tedious"
+              ],
+              "correct": "tenacious",
+              "explanation": "'Tenacious' describes stubborn persistence and unyielding determination."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 38"
+        },
+        {
+          "word": "dogmatic",
+          "part_of_speech": "adjective",
+          "phonetic": "/d\u0252\u0261\u02c8m\u00e6t.\u026ak/",
+          "kid_definition": "Asserting opinions as if they were unquestionable gospel truth, refusing to listen to other evidence.",
+          "visual_cue": "icon_person_plugging_ears_with_fingers_shouting_at_open_library_books",
+          "common_collocations": [
+            "dogmatic approach",
+            "dogmatic insistence",
+            "rigidly dogmatic"
+          ],
+          "word_family": {
+            "noun": "dogma",
+            "adjective": "dogmatic",
+            "adverb": "dogmatically"
+          },
+          "memory_anchor": "DOGGEDLY OPINIONATED: Barking your view so loudly that you never pause to listen.",
+          "story_context": "The debate coach warned us never to be dogmatic, reminding us that strong debaters examine counterarguments respectfully.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Scientists must stay curious; becoming too ________ blinds researchers to unexpected discoveries.",
+              "options": [
+                "dogmatic",
+                "dynamic",
+                "diplomatic",
+                "diligent"
+              ],
+              "correct": "dogmatic",
+              "explanation": "'Dogmatic' means rigidly insisting on personal principles without entertaining doubt."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Debate)"
+        },
+        {
+          "word": "scruple",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/\u02c8skru\u02d0.p\u0259l/",
+          "kid_definition": "A moral feeling of doubt or hesitation regarding whether an action is ethical and right.",
+          "visual_cue": "icon_conscience_scale_pausing_a_hand_from_taking_an_unfair_advantage",
+          "common_collocations": [
+            "have no scruples",
+            "moral scruple",
+            "without scruple"
+          ],
+          "word_family": {
+            "noun": "scruple",
+            "adjective": "scrupulous",
+            "adverb": "scrupulously"
+          },
+          "memory_anchor": "PEBBLE IN SHOE: A tiny sharp pebble in your conscience that makes it uncomfortable to do wrong.",
+          "story_context": "The honest tournament referee had no scruple about penalizing his own school team when they committed an offside foul.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "A person of high honor will have serious moral ________ about copying another student's work.",
+              "options": [
+                "scruples",
+                "scrolls",
+                "sculptures",
+                "scratches"
+              ],
+              "correct": "scruples",
+              "explanation": "'Scruples' are ethical misgivings or qualms of conscience."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 6"
+        },
+        {
+          "word": "integrity",
+          "part_of_speech": "noun",
+          "phonetic": "/\u026an\u02c8te\u0261.r\u0259.ti/",
+          "kid_definition": "The quality of being strictly honest, having strong moral principles, and whole, undivided soundness.",
+          "visual_cue": "icon_solid_diamond_pillar_unbent_and_unshaken_by_external_pressure",
+          "common_collocations": [
+            "moral integrity",
+            "uncompromising integrity",
+            "structural integrity"
+          ],
+          "word_family": {
+            "noun": "integrity"
+          },
+          "memory_anchor": "INTEGER (whole number): Complete, unbreakable, not divided or corrupted by shortcuts.",
+          "story_context": "Even when nobody was watching, Dev demonstrated complete integrity by turning in the lost wallet full of cash to the principal.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "What noun represents steadfast moral honesty and unwavering adherence to ethical truth?",
+              "options": [
+                "integrity",
+                "insecurity",
+                "intolerance",
+                "inflation"
+              ],
+              "correct": "integrity",
+              "explanation": "'Integrity' denotes moral soundness, unshakeable honesty, and completeness."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 26"
+        },
+        {
+          "word": "capricious",
+          "part_of_speech": "adjective",
+          "phonetic": "/k\u0259\u02c8pr\u026a\u0283.\u0259s/",
+          "kid_definition": "Given to sudden, unpredictable changes of mood, opinion, or behavior; fickle and flighty.",
+          "visual_cue": "icon_weather_vane_spinning_frantically_in_erratic_shifting_winds",
+          "common_collocations": [
+            "capricious weather",
+            "capricious nature",
+            "capricious behavior"
+          ],
+          "word_family": {
+            "noun": "caprice",
+            "adjective": "capricious",
+            "adverb": "capriciously"
+          },
+          "memory_anchor": "CAP-RICKETY: Shifting your mind on a whim, like a rickety cap spinning in a gale.",
+          "story_context": "Sailing through the mountain pass was treacherous due to the capricious winds that reversed direction every five minutes.",
+          "challenges": [
+            {
+              "type": "fill_in_the_blank",
+              "prompt": "Sailors must beware of ________ coastal storms that strike suddenly without warning.",
+              "options": [
+                "capricious",
+                "courageous",
+                "consistent",
+                "calculated"
+              ],
+              "correct": "capricious",
+              "explanation": "'Capricious' means governed by sudden, unaccountable whims or fickle shifts."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 38"
+        },
+        {
+          "word": "sagacious",
+          "part_of_speech": "adjective",
+          "phonetic": "/s\u0259\u02c8\u0261e\u026a.\u0283\u0259s/",
+          "kid_definition": "Having or showing keen mental discernment, profound wisdom, and excellent judgment.",
+          "visual_cue": "icon_wise_old_owl_perched_upon_ancient_encyclopedias_gazing_calmly_into_the_future",
+          "common_collocations": [
+            "sagacious leader",
+            "sagacious advice",
+            "sagacious judgment"
+          ],
+          "word_family": {
+            "noun": "sagacity",
+            "adjective": "sagacious",
+            "adverb": "sagaciously"
+          },
+          "memory_anchor": "SAGE (wise herb/elder): An elder sage with clear, farsighted vision.",
+          "story_context": "By following the sagacious counsel of their village elder, the farmers stored grain before the monsoon arrived.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Which word is a formal synonym for 'exceptionally wise, discerning, and insightful'?",
+              "options": [
+                "sagacious",
+                "sarcastic",
+                "suspicious",
+                "shallow"
+              ],
+              "correct": "sagacious",
+              "explanation": "'Sagacious' means having penetrating practical wisdom and deep foresight."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Vocabulary)"
+        },
+        {
+          "word": "resilient",
+          "part_of_speech": "adjective",
+          "phonetic": "/r\u026a\u02c8z\u026al.i.\u0259nt/",
+          "kid_definition": "Able to quickly recover, bounce back, and spring forward from shock, hardship, or injury.",
+          "visual_cue": "icon_green_bamboo_reed_bending_deeply_in_a_cyclone_then_springing_straight_up",
+          "common_collocations": [
+            "resilient spirit",
+            "resilient ecosystem",
+            "highly resilient"
+          ],
+          "word_family": {
+            "noun": "resilience",
+            "adjective": "resilient",
+            "adverb": "resiliently"
+          },
+          "memory_anchor": "RE-SPRING: Like a steel spring that bends under pressure but snaps back stronger than ever.",
+          "story_context": "Though their preliminary flight was grounded by thunder, the resilient students spent the night rebuilding their wings.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Children who cultivate a ________ mindset view temporary mistakes as stepping stones to mastery.",
+              "options": [
+                "resilient",
+                "reluctant",
+                "reckless",
+                "rigid"
+              ],
+              "correct": "resilient",
+              "explanation": "'Resilient' means capable of withstanding shock and recovering poise swiftly."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 19"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C1_C04_RHETORIC_ELOQUENCE",
+      "cluster_name": "Rhetoric, Eloquence & Persuasive Discourse",
+      "cefr_level": "C1",
+      "theme_overview": "Oratorical art, linguistic precision, argumentative concision, and persuasive debate.",
+      "words": [
+        {
+          "word": "articulate",
+          "part_of_speech": "adjective / verb",
+          "phonetic": "/\u0251\u02d0\u02c8t\u026ak.j\u0259.l\u0259t/ (adj), /\u0251\u02d0\u02c8t\u026ak.j\u0259.le\u026at/ (v)",
+          "kid_definition": "Able to express thoughts, feelings, and complex arguments clearly, fluently, and persuasively.",
+          "visual_cue": "icon_microphone_with_words_flowing_like_smooth_golden_interlocking_puzzle_pieces",
+          "common_collocations": [
+            "articulate speaker",
+            "clearly articulate",
+            "highly articulate"
+          ],
+          "word_family": {
+            "noun": "articulation",
+            "verb": "articulate",
+            "adjective": "articulate",
+            "adverb": "articulately"
+          },
+          "memory_anchor": "ARTICLE-EXPERT: Speaking with the clarity of a well-edited headline article.",
+          "story_context": "Even when faced with tough questions from the university panel, Priya remained calm, articulate, and compelling.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Someone who expresses ideas with exceptional clarity, grace, and fluency is ________.",
+              "options": [
+                "articulate",
+                "artificial",
+                "arrogant",
+                "ambiguous"
+              ],
+              "correct": "articulate",
+              "explanation": "'Articulate' describes the ability to express complex thoughts smoothly and precisely."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 31; Cambridge Vocabulary in Use (Advanced) Unit 43"
+        },
+        {
+          "word": "eloquence",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8el.\u0259.kw\u0259ns/",
+          "kid_definition": "Fluent, graceful, and powerful speech or writing that deeply moves the listener's heart.",
+          "visual_cue": "icon_silver_tongue_and_quill_flowing_into_poetic_golden_scroll_ribbons",
+          "common_collocations": [
+            "speak with eloquence",
+            "great eloquence",
+            "natural eloquence"
+          ],
+          "word_family": {
+            "noun": "eloquence",
+            "adjective": "eloquent",
+            "adverb": "eloquently"
+          },
+          "memory_anchor": "ELEGANT + FLOW: Speech that flows with effortless elegance and emotional resonance.",
+          "story_context": "The young activist spoke with such heartfelt eloquence that the entire auditorium stood up in unanimous applause.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Lincoln's Gettysburg Address is renowned across history for its concise, stirring ________.",
+              "options": [
+                "eloquence",
+                "evidence",
+                "emergency",
+                "element"
+              ],
+              "correct": "eloquence",
+              "explanation": "'Eloquence' is persuasive, fluent, and aesthetically powerful communication."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Public Speaking)"
+        },
+        {
+          "word": "rhetoric",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8ret.\u0259r.\u026ak/",
+          "kid_definition": "The formal art of effective, persuasive speaking or writing, especially using figures of speech.",
+          "visual_cue": "icon_ancient_Greek_agora_podium_with_scales_of_logic_and_torch_of_passion",
+          "common_collocations": [
+            "empty rhetoric",
+            "political rhetoric",
+            "art of rhetoric"
+          ],
+          "word_family": {
+            "noun": "rhetoric",
+            "adjective": "rhetorical",
+            "adverb": "rhetorically"
+          },
+          "memory_anchor": "RHETOR (ancient Greek speaker): The classical craft of swaying human minds with language.",
+          "story_context": "In classical literature, Aristotle identified ethos, pathos, and logos as the three foundational pillars of rhetoric.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The editorial criticized the campaign for relying on grand emotional ________ instead of hard data.",
+              "options": [
+                "rhetoric",
+                "rotation",
+                "routine",
+                "remedy"
+              ],
+              "correct": "rhetoric",
+              "explanation": "'Rhetoric' refers to the art of persuasion, often contrasted with substance when termed 'empty rhetoric'."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Rhetoric & Figures of Speech)"
+        },
+        {
+          "word": "succinct",
+          "part_of_speech": "adjective",
+          "phonetic": "/s\u0259k\u02c8s\u026a\u014bkt/",
+          "kid_definition": "Expressed briefly, clearly, and directly without any unnecessary, rambling words.",
+          "visual_cue": "icon_thick_textbook_compressed_cleanly_into_a_sparkling_one_page_summary",
+          "common_collocations": [
+            "succinct summary",
+            "succinct explanation",
+            "short and succinct"
+          ],
+          "word_family": {
+            "noun": "succinctness",
+            "adjective": "succinct",
+            "adverb": "succinctly"
+          },
+          "memory_anchor": "SUCKED IN TIGHT: No loose or flabby words; tightly belted like a Roman soldier's tunic.",
+          "story_context": "The lab mentor requested a succinct two-sentence conclusion explaining why the chemical precipitate formed.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Which adjective describes writing that is brief, sharply focused, and to the point?",
+              "options": [
+                "succinct",
+                "superfluous",
+                "suspicious",
+                "scattered"
+              ],
+              "correct": "succinct",
+              "explanation": "'Succinct' means concisely and clearly expressed, without wasted words."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 6"
+        },
+        {
+          "word": "superfluous",
+          "part_of_speech": "adjective",
+          "phonetic": "/su\u02d0\u02c8p\u025c\u02d0.flu.\u0259s/",
+          "kid_definition": "Exceeding what is sufficient, necessary, or useful; extra and wasteful.",
+          "visual_cue": "icon_cup_overflowing_with_water_spilling_excess_drops_over_the_rim",
+          "common_collocations": [
+            "superfluous details",
+            "rendered superfluous",
+            "eliminate superfluous words"
+          ],
+          "word_family": {
+            "noun": "superfluity",
+            "adjective": "superfluous",
+            "adverb": "superfluously"
+          },
+          "memory_anchor": "SUPER + FLOWING: Overflowing past the rim so that the extra liquid is completely unnecessary.",
+          "story_context": "In proofreading her essay, Sunita pruned twenty superfluous adjectives to make her argument punchier.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Wren & Martin instructs writers to cross out ________ adjectives that add no fresh meaning.",
+              "options": [
+                "superfluous",
+                "supreme",
+                "sublime",
+                "spiritual"
+              ],
+              "correct": "superfluous",
+              "explanation": "'Superfluous' means excessive, nonessential, and redundant."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II Ch. 28 (Tautology & Redundancy)"
+        },
+        {
+          "word": "verbose",
+          "part_of_speech": "adjective",
+          "phonetic": "/v\u025c\u02d0\u02c8b\u0259\u028as/",
+          "kid_definition": "Using far too many words; rambling, wordy, and tedious to read or hear.",
+          "visual_cue": "icon_speech_bubble_stuffed_so_full_of_letters_that_it_is_stretching_and_groaning",
+          "common_collocations": [
+            "verbose style",
+            "overly verbose",
+            "verbose explanation"
+          ],
+          "word_family": {
+            "noun": "verbosity",
+            "adjective": "verbose",
+            "adverb": "verbosely"
+          },
+          "memory_anchor": "VERB-OVERDOSE: Taking a massive overdose of words when five would have sufficed!",
+          "story_context": "The judge warned the advocate that his verbose presentation was obscuring the core constitutional question.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "A good editor transforms a rambling, ________ draft into a crisp and compelling essay.",
+              "options": [
+                "verbose",
+                "vibrant",
+                "vigorous",
+                "valuable"
+              ],
+              "correct": "verbose",
+              "explanation": "'Verbose' describes expression that uses an excess of words to state a simple thought."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 43"
+        },
+        {
+          "word": "euphemism",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8ju\u02d0.f\u0259.m\u026a.z\u0259m/",
+          "kid_definition": "A mild, gentle, or indirect word used in place of an unpleasant, blunt, or harsh one.",
+          "visual_cue": "icon_velvet_cloth_draped_gently_over_a_sharp_prickly_cactus",
+          "common_collocations": [
+            "common euphemism",
+            "use a euphemism",
+            "polite euphemism"
+          ],
+          "word_family": {
+            "noun": "euphemism",
+            "adjective": "euphemistic",
+            "adverb": "euphemistically"
+          },
+          "memory_anchor": "EUPHONY (sweet sound): Wrapping hard news in sweeter, softer language.",
+          "story_context": "Saying that an elder has 'passed away' rather than 'died' is a traditional, respectful euphemism.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Using 'let go' instead of 'fired' is an example of a ________.",
+              "options": [
+                "euphemism",
+                "eulogy",
+                "euphoria",
+                "epidemic"
+              ],
+              "correct": "euphemism",
+              "explanation": "A 'euphemism' is an inoffensive expression substituted for one that may offend or upset."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Figures of Speech)"
+        },
+        {
+          "word": "nuanced",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8nju\u02d0.\u0251\u02d0nst/",
+          "kid_definition": "Characterized by subtle shades of meaning, delicate distinctions, and balanced complexity.",
+          "visual_cue": "icon_artist_palette_with_fifty_delicate_shades_between_deep_indigo_and_soft_cyan",
+          "common_collocations": [
+            "nuanced approach",
+            "nuanced understanding",
+            "nuanced argument"
+          ],
+          "word_family": {
+            "noun": "nuance",
+            "adjective": "nuanced"
+          },
+          "memory_anchor": "NEW SHADES: Not seeing the world in crude black-and-white, but in hundreds of fine shades.",
+          "story_context": "The documentary offered a nuanced portrait of the environmental debate, highlighting both ecological necessity and local jobs.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Complex social issues cannot be solved with crude slogans; they demand a ________ policy.",
+              "options": [
+                "nuanced",
+                "narrow",
+                "noisy",
+                "numb"
+              ],
+              "correct": "nuanced",
+              "explanation": "'Nuanced' implies subtle distinction, refined complexity, and thoughtful depth."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 43"
+        },
+        {
+          "word": "compelling",
+          "part_of_speech": "adjective",
+          "phonetic": "/k\u0259m\u02c8pel.\u026a\u014b/",
+          "kid_definition": "Evoking immense interest, powerful admiration, or irresistible mental conviction.",
+          "visual_cue": "icon_open_magnetic_book_holding_readers_spellbound_with_invisible_beams",
+          "common_collocations": [
+            "compelling evidence",
+            "compelling story",
+            "compelling reason"
+          ],
+          "word_family": {
+            "verb": "compel",
+            "adjective": "compelling",
+            "adverb": "compellingly"
+          },
+          "memory_anchor": "COMPEL (force): An argument so strong that your mind is willingly forced to agree!",
+          "story_context": "The planetary scientist provided compelling photographic evidence proving that subterranean ice sheets exist beneath Mars' craters.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The team presented such ________ data that the school board voted unanimously to fund the observatory.",
+              "options": [
+                "compelling",
+                "complacent",
+                "complicated",
+                "combative"
+              ],
+              "correct": "compelling",
+              "explanation": "'Compelling' describes reasoning or evidence so persuasive that it demands assent."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 31"
+        },
+        {
+          "word": "discourse",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/\u02c8d\u026as.k\u0254\u02d0s/ (n), /d\u026as\u02c8k\u0254\u02d0s/ (v)",
+          "kid_definition": "Serious, structured, reasoned verbal or written communication and intellectual debate on a subject.",
+          "visual_cue": "icon_scholars_in_a_rotunda_sharing_illuminated_manuscripts_in_dignified_conference",
+          "common_collocations": [
+            "public discourse",
+            "civil discourse",
+            "scholarly discourse"
+          ],
+          "word_family": {
+            "noun": "discourse",
+            "verb": "discourse"
+          },
+          "memory_anchor": "DISCUSS WITH DIGNITY: Elevated, civilized conversation that advances knowledge.",
+          "story_context": "The university symposium fostered civil discourse between renewable energy advocates and traditional utility directors.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "What noun denotes formal, reasoned intellectual discussion or written exchange on a topic?",
+              "options": [
+                "discourse",
+                "discord",
+                "discount",
+                "disorder"
+              ],
+              "correct": "discourse",
+              "explanation": "'Discourse' refers to formal, comprehensive speech or writing on an intellectual subject."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 43"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C1_C05_POLITICAL_JURISPRUDENCE",
+      "cluster_name": "Political Philosophy, Civics & Jurisprudence",
+      "cefr_level": "C1",
+      "theme_overview": "Sovereignty, institutional law, judicial precedents, and democratic rights.",
+      "words": [
+        {
+          "word": "autonomy",
+          "part_of_speech": "noun",
+          "phonetic": "/\u0254\u02d0\u02c8t\u0252n.\u0259.mi/",
+          "kid_definition": "The right or condition of self-government, freedom, and independence in making one's own decisions.",
+          "visual_cue": "icon_falcon_unleashed_from_jesses_flying_freely_over_mountain_crests",
+          "common_collocations": [
+            "regional autonomy",
+            "greater autonomy",
+            "bodily autonomy"
+          ],
+          "word_family": {
+            "noun": "autonomy",
+            "adjective": "autonomous",
+            "adverb": "autonomously"
+          },
+          "memory_anchor": "AUTO (self) + NOMOS (law): Setting your own laws; true self-determination.",
+          "story_context": "The robotics lab gave senior students full autonomy to choose their own clean-energy design challenges.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Granting researchers academic ________ encourages bold innovation and creative discovery.",
+              "options": [
+                "autonomy",
+                "anatomy",
+                "astronomy",
+                "anonymity"
+              ],
+              "correct": "autonomy",
+              "explanation": "'Autonomy' is self-determination and independent authority."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 26"
+        },
+        {
+          "word": "sovereign",
+          "part_of_speech": "adjective / noun",
+          "phonetic": "/\u02c8s\u0252v.r\u026an/",
+          "kid_definition": "Possessing supreme, independent political power and ultimate authority, free from outside control.",
+          "visual_cue": "icon_golden_crown_resting_upon_a_constitutional_scroll_radiating_legal_power",
+          "common_collocations": [
+            "sovereign state",
+            "sovereign nation",
+            "sovereign power"
+          ],
+          "word_family": {
+            "noun": "sovereignty",
+            "adjective": "sovereign"
+          },
+          "memory_anchor": "REIGN SUPREME: A country or ruler whose authority stands above all external masters.",
+          "story_context": "The Constitution declares India to be a sovereign, democratic republic governed by the will of its people.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "An independent nation that governs itself without foreign control is a ________ state.",
+              "options": [
+                "sovereign",
+                "subservient",
+                "scattered",
+                "solitary"
+              ],
+              "correct": "sovereign",
+              "explanation": "'Sovereign' denotes supreme, autonomous power and political independence."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Civics)"
+        },
+        {
+          "word": "hegemony",
+          "part_of_speech": "noun",
+          "phonetic": "/h\u026a\u02c8\u0261em.\u0259.ni/ or /\u02c8hed\u0292.\u026a.m\u0259.ni/",
+          "kid_definition": "Leadership, dominance, or controlling influence of one nation or social group over others.",
+          "visual_cue": "icon_giant_chess_king_casting_a_long_shadow_over_surrounding_smaller_pieces",
+          "common_collocations": [
+            "cultural hegemony",
+            "economic hegemony",
+            "challenge hegemony"
+          ],
+          "word_family": {
+            "noun": "hegemony",
+            "adjective": "hegemonic"
+          },
+          "memory_anchor": "HUGE MONOPOLY OF POWER: When one power holds sway over the entire board.",
+          "story_context": "Historians study how the naval hegemony of the ancient Chola dynasty secured vibrant maritime trade routes across the Indian Ocean.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The emergence of regional trade alliances helped balance the economic ________ of superpowers.",
+              "options": [
+                "hegemony",
+                "harmony",
+                "humidity",
+                "heredity"
+              ],
+              "correct": "hegemony",
+              "explanation": "'Hegemony' is political, military, or economic dominance of one power over others."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 43"
+        },
+        {
+          "word": "precedent",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8pres.\u026a.d\u0259nt/",
+          "kid_definition": "An earlier event, decision, or legal case that serves as an authoritative guide or rule for future situations.",
+          "visual_cue": "icon_law_book_opened_to_landmark_1973_ruling_with_gavel_pointing_forward",
+          "common_collocations": [
+            "set a precedent",
+            "legal precedent",
+            "without precedent"
+          ],
+          "word_family": {
+            "noun": "precedent",
+            "adjective": "precedented / unprecedented"
+          },
+          "memory_anchor": "PRECEDE (go before): An earlier ruling that walks ahead to guide later verdicts.",
+          "story_context": "The judge's ruling on digital privacy set a vital precedent that protected citizens' personal data from unwarranted surveillance.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Allowing a student to retake the Olympiad exam would set a dangerous ________ for the entire school.",
+              "options": [
+                "precedent",
+                "president",
+                "percedent",
+                "proportion"
+              ],
+              "correct": "precedent",
+              "explanation": "To 'set a precedent' means to establish an example that future decisions must follow."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 26"
+        },
+        {
+          "word": "jurisdiction",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02ccd\u0292\u028a\u0259.r\u026as\u02c8d\u026ak.\u0283\u0259n/",
+          "kid_definition": "The official power, territory, or legal authority to make legal decisions and enforce laws.",
+          "visual_cue": "icon_courtroom_boundary_line_marked_with_pillars_of_law_and_official_seal",
+          "common_collocations": [
+            "under the jurisdiction",
+            "fall within jurisdiction",
+            "territorial jurisdiction"
+          ],
+          "word_family": {
+            "noun": "jurisdiction",
+            "adjective": "jurisdictional"
+          },
+          "memory_anchor": "JURIS (law) + DICTION (speak): The boundary where the judge has the legal voice to speak.",
+          "story_context": "Because the cyber-crime occurred across international servers, it challenged the traditional jurisdiction of local courts.",
+          "challenges": [
+            {
+              "type": "fill_in_the_blank",
+              "prompt": "The maritime police patrols waters that fall directly under the federal government's ________.",
+              "options": [
+                "jurisdiction",
+                "justification",
+                "journalism",
+                "junction"
+              ],
+              "correct": "jurisdiction",
+              "explanation": "'Jurisdiction' is the legal scope or geographic territory over which legal authority extends."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Legal Expressions)"
+        },
+        {
+          "word": "jurisprudence",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02ccd\u0292\u028a\u0259.r\u026as\u02c8pru\u02d0.d\u0259ns/",
+          "kid_definition": "The philosophy, scientific theory, and deep intellectual study of the nature of law.",
+          "visual_cue": "icon_statue_of_Lady_Justice_holding_scales_and_sword_seated_before_grand_legal_codex",
+          "common_collocations": [
+            "constitutional jurisprudence",
+            "principles of jurisprudence",
+            "modern jurisprudence"
+          ],
+          "word_family": {
+            "noun": "jurisprudence",
+            "adjective": "jurisprudential"
+          },
+          "memory_anchor": "JURIS (law) + PRUDENCE (wisdom): The deep philosophical wisdom behind the laws of civilization.",
+          "story_context": "In her moot court thesis, Meera examined how environmental jurisprudence has evolved to recognize rivers as living legal entities.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Which term describes the philosophical study and foundational science of law?",
+              "options": [
+                "jurisprudence",
+                "jurisdiction",
+                "judgment",
+                "jury"
+              ],
+              "correct": "jurisprudence",
+              "explanation": "'Jurisprudence' is the philosophy, science, and scholarly interpretation of legal systems."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II"
+        },
+        {
+          "word": "disenfranchise",
+          "part_of_speech": "verb",
+          "phonetic": "/\u02ccd\u026as.\u026an\u02c8fr\u00e6n.t\u0283a\u026az/",
+          "kid_definition": "To deprive a person or group of the right to vote, or to strip them of legal rights and civic power.",
+          "visual_cue": "icon_ballot_box_with_a_padlock_blocking_a_citizen's_hand_from_voting",
+          "common_collocations": [
+            "disenfranchise voters",
+            "disenfranchised youth",
+            "feel disenfranchised"
+          ],
+          "word_family": {
+            "verb": "disenfranchise",
+            "noun": "disenfranchisement"
+          },
+          "memory_anchor": "DIS-FRANCHISE: Taking away the franchise (the sacred constitutional right to vote).",
+          "story_context": "Rigid voter identification rules must be carefully designed so that they never unintentionally disenfranchise rural workers.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Democracies flourish only when they empower citizens and refuse to ________ any community.",
+              "options": [
+                "disenfranchise",
+                "differentiate",
+                "disseminate",
+                "disintegrate"
+              ],
+              "correct": "disenfranchise",
+              "explanation": "'Disenfranchise' means to strip of voting rights or civic power."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 43"
+        },
+        {
+          "word": "polarization",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02ccp\u0259\u028a.l\u0259.ra\u026a\u02c8ze\u026a.\u0283\u0259n/",
+          "kid_definition": "The sharp division of a group or society into two completely opposing, hostile factions.",
+          "visual_cue": "icon_magnetic_bar_with_North_and_South_poles_pulling_opposing_factions_apart",
+          "common_collocations": [
+            "political polarization",
+            "growing polarization",
+            "social polarization"
+          ],
+          "word_family": {
+            "verb": "polarize",
+            "noun": "polarization",
+            "adjective": "polarized"
+          },
+          "memory_anchor": "POLES APART: Pulled toward two extreme frozen poles with zero middle ground.",
+          "story_context": "The debate moderator urged speakers to seek consensus rather than feeding the destructive polarization on social media.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Civic education helps heal ideological ________ by teaching students to engage in constructive dialogue.",
+              "options": [
+                "polarization",
+                "population",
+                "pollution",
+                "popularity"
+              ],
+              "correct": "polarization",
+              "explanation": "'Polarization' is the splitting of public opinion into extreme, antagonistic camps."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 26"
+        },
+        {
+          "word": "unilateral",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02ccju\u02d0.n\u026a\u02c8l\u00e6t.\u0259r.\u0259l/",
+          "kid_definition": "An action taken by only one person, group, or country without the agreement or consent of others.",
+          "visual_cue": "icon_one_boat_speeding_ahead_leaving_the_rest_of_the_allied_fleet_behind",
+          "common_collocations": [
+            "unilateral decision",
+            "unilateral action",
+            "unilateral declaration"
+          ],
+          "word_family": {
+            "adjective": "unilateral",
+            "adverb": "unilaterally"
+          },
+          "memory_anchor": "UNI (one) + LATERAL (side): One side acting entirely on its own without asking partners.",
+          "story_context": "The international treaty forbade countries from taking unilateral military action without United Nations oversight.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "A decision made independently by one party without consulting partners is ________.",
+              "options": [
+                "unilateral",
+                "universal",
+                "unanimous",
+                "uniform"
+              ],
+              "correct": "unilateral",
+              "explanation": "'Unilateral' means done by or affecting only one side or party."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 43"
+        },
+        {
+          "word": "parity",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8p\u00e6r.\u0259.ti/",
+          "kid_definition": "The state or condition of being completely equal, especially regarding status, pay, or rights.",
+          "visual_cue": "icon_twin_pillars_of_equal_height_supporting_an_even_balance_scale",
+          "common_collocations": [
+            "reach parity",
+            "gender parity",
+            "purchasing power parity"
+          ],
+          "word_family": {
+            "noun": "parity"
+          },
+          "memory_anchor": "PAIR-EQUITY: Two sides paired together in perfect, fair balance.",
+          "story_context": "The sports league celebrated reaching complete prize money parity between male and female tennis champions.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Global organizations strive for gender ________ in corporate boardrooms and research labs.",
+              "options": [
+                "parity",
+                "parody",
+                "purity",
+                "party"
+              ],
+              "correct": "parity",
+              "explanation": "'Parity' means functional or formal equality in status, compensation, or rank."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 22"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C1_C06_AESTHETICS_ART",
+      "cluster_name": "Aesthetic Appreciation, Art & Architectural Philosophy",
+      "cefr_level": "C1",
+      "theme_overview": "Philosophy of beauty, artistic composition, architectural form, and sublime expression.",
+      "words": [
+        {
+          "word": "aesthetic",
+          "part_of_speech": "adjective / noun",
+          "phonetic": "/es\u02c8\u03b8et.\u026ak/",
+          "kid_definition": "Relating to the appreciation of beauty, artistic taste, and visually pleasing harmony.",
+          "visual_cue": "icon_sleek_modern_chair_balancing_sculptural_beauty_with_practical_function",
+          "common_collocations": [
+            "aesthetic appeal",
+            "aesthetic value",
+            "minimalist aesthetic"
+          ],
+          "word_family": {
+            "noun": "aesthetic / aesthetics",
+            "adjective": "aesthetic",
+            "adverb": "aesthetically"
+          },
+          "memory_anchor": "EYE-SENSE: What delights the sensitive, trained artistic eye.",
+          "story_context": "The designer achieved a stunning aesthetic balance, combining brushed aluminum with natural warm teak wood.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Beyond speed, sports car designers focus intensely on the vehicle's aerodynamic and ________ appeal.",
+              "options": [
+                "aesthetic",
+                "athletic",
+                "authentic",
+                "apathetic"
+              ],
+              "correct": "aesthetic",
+              "explanation": "'Aesthetic' refers to visual beauty, style, and artistic harmony."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 31"
+        },
+        {
+          "word": "avant-garde",
+          "part_of_speech": "adjective / noun",
+          "phonetic": "/\u02cc\u00e6v.\u0251\u0303\u02d0\u02c8\u0261\u0251\u02d0d/",
+          "kid_definition": "Experimental, innovative, and boldly ahead of its time, breaking traditional artistic rules.",
+          "visual_cue": "icon_sculptor_chiseling_a_holographic_geometric_form_that_shatters_classical_statues",
+          "common_collocations": [
+            "avant-garde art",
+            "avant-garde cinema",
+            "avant-garde architecture"
+          ],
+          "word_family": {
+            "adjective": "avant-garde",
+            "noun": "avant-garde"
+          },
+          "memory_anchor": "ADVANCE GUARD: The vanguard soldiers marching miles ahead of the main army to scout new territory.",
+          "story_context": "Her avant-garde digital paintings initially shocked traditional critics, but soon became hailed as the future of art.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Art or music that is daringly modern, experimental, and revolutionary is called ________.",
+              "options": [
+                "avant-garde",
+                "antiquated",
+                "archaic",
+                "artificial"
+              ],
+              "correct": "avant-garde",
+              "explanation": "'Avant-garde' denotes radically innovative and pioneering creative works."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 50"
+        },
+        {
+          "word": "pristine",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8pr\u026as.ti\u02d0n/",
+          "kid_definition": "In its original, pure, untouched condition; spotless and completely unspoiled.",
+          "visual_cue": "icon_crystal_clear_glacial_stream_flowing_over_white_pebbles_in_untouched_pine_forest",
+          "common_collocations": [
+            "pristine condition",
+            "pristine wilderness",
+            "pristine waters"
+          ],
+          "word_family": {
+            "adjective": "pristine",
+            "adverb": "pristinely"
+          },
+          "memory_anchor": "PURE AS FIRST SCENE: Untouched by pollution, exactly as nature first made it.",
+          "story_context": "The scuba divers explored a pristine coral reef that had never been touched by plastic debris or anchor lines.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The antique pocket watch was kept in a velvet vault and remained in ________ condition for a century.",
+              "options": [
+                "pristine",
+                "primitive",
+                "passive",
+                "pragmatic"
+              ],
+              "correct": "pristine",
+              "explanation": "'Pristine' describes something spotless, fresh, and uncorrupted."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 6"
+        },
+        {
+          "word": "sublime",
+          "part_of_speech": "adjective",
+          "phonetic": "/s\u0259\u02c8bla\u026am/",
+          "kid_definition": "Of such supreme excellence, grandeur, or breathtaking beauty that it inspires awe and wonder.",
+          "visual_cue": "icon_snowcapped_Himalayan_peak_piercing_golden_sunrise_clouds_above_the_world",
+          "common_collocations": [
+            "sublime beauty",
+            "sublime experience",
+            "sublime music"
+          ],
+          "word_family": {
+            "noun": "sublimity",
+            "adjective": "sublime",
+            "adverb": "sublimely"
+          },
+          "memory_anchor": "SUB-LIMELIGHT (beyond limit): Beauty so vast that it lifts the soul above ordinary mortal things.",
+          "story_context": "Standing beneath the towering granite arches of the ancient temple, the travelers fell silent before its sublime majesty.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Which adjective describes grandeur so elevated and awe-inspiring that it transcends ordinary beauty?",
+              "options": [
+                "sublime",
+                "subtle",
+                "subordinate",
+                "submissive"
+              ],
+              "correct": "sublime",
+              "explanation": "'Sublime' conveys breathtaking, transcendent majesty that inspires reverence."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Appreciation of Poetry)"
+        },
+        {
+          "word": "evocative",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u026a\u02c8v\u0252k.\u0259.t\u026av/",
+          "kid_definition": "Bringing strong images, memories, or warm emotions vividly to mind.",
+          "visual_cue": "icon_bamboo_flute_melody_causing_vivid_childhood_memories_of_monsoon_rain_to_appear",
+          "common_collocations": [
+            "evocative imagery",
+            "evocative scent",
+            "deeply evocative"
+          ],
+          "word_family": {
+            "verb": "evoke",
+            "noun": "evocation",
+            "adjective": "evocative",
+            "adverb": "evocatively"
+          },
+          "memory_anchor": "EVOKE = CALL FORTH: Calling buried memories and scents back into the living room of your mind.",
+          "story_context": "The scent of roasted cardamom was instantly evocative of grandmother's festive kitchen in Kerala.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The novelist's descriptions of rural monsoon rains were richly ________ of village childhood.",
+              "options": [
+                "evocative",
+                "evasive",
+                "explosive",
+                "exclusive"
+              ],
+              "correct": "evocative",
+              "explanation": "'Evocative' means powerfully calling forth feelings, atmospheres, or memories."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 50"
+        },
+        {
+          "word": "ornate",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u0254\u02d0\u02c8ne\u026at/",
+          "kid_definition": "Elaborately, heavily, or intricately decorated with complex flourishes, patterns, and carvings.",
+          "visual_cue": "icon_gilded_palace_gate_carved_with_intricate_filigree_peacocks_and_lotus_vines",
+          "common_collocations": [
+            "ornate ceiling",
+            "ornate carvings",
+            "richly ornate"
+          ],
+          "word_family": {
+            "noun": "ornateness",
+            "adjective": "ornate",
+            "adverb": "ornately"
+          },
+          "memory_anchor": "ORNAMENTED: Covered from corner to corner with exquisite, delicate ornaments.",
+          "story_context": "The royal library entrance was framed by an ornate archway chiseled out of white Makrana marble.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Unlike modern minimalist buildings, baroque cathedrals feature highly ________ gold-leaf ceilings.",
+              "options": [
+                "ornate",
+                "ordinary",
+                "organic",
+                "opaque"
+              ],
+              "correct": "ornate",
+              "explanation": "'Ornate' means highly decorated with complex embellishments."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 28"
+        },
+        {
+          "word": "facade",
+          "part_of_speech": "noun",
+          "phonetic": "/f\u0259\u02c8s\u0251\u02d0d/",
+          "kid_definition": "The principal front exterior of a building; or a deceptive outward appearance that conceals reality.",
+          "visual_cue": "icon_grand_classical_stone_facade_masking_a_modern_glass_and_steel_interior",
+          "common_collocations": [
+            "building facade",
+            "maintain a facade",
+            "cracked facade"
+          ],
+          "word_family": {
+            "noun": "facade"
+          },
+          "memory_anchor": "FACE-ADE: The public face a building or person puts on for the street.",
+          "story_context": "Behind his calm facade of smiling confidence, the junior pilot was carefully reviewing emergency checklist procedures.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "What noun can mean either the front architectural wall of a building or a false public mask?",
+              "options": [
+                "facade",
+                "foundry",
+                "foyer",
+                "frontier"
+              ],
+              "correct": "facade",
+              "explanation": "'Facade' denotes the building's exterior front, or a deceptive outward appearance."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 5"
+        },
+        {
+          "word": "ephemeral",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u026a\u02c8fem.\u0259r.\u0259l/",
+          "kid_definition": "Lasting for only a very brief, fleeting moment; temporary and quickly vanishing.",
+          "visual_cue": "icon_iridescent_soap_bubble_floating_through_sunbeams_for_three_seconds_before_popping",
+          "common_collocations": [
+            "ephemeral beauty",
+            "ephemeral nature",
+            "ephemeral moments"
+          ],
+          "word_family": {
+            "adjective": "ephemeral",
+            "adverb": "ephemerally"
+          },
+          "memory_anchor": "E-FLEETING: Here for a breath, like morning dew before the noon sun.",
+          "story_context": "The cherry blossom festival celebrates the ephemeral beauty of pink petals that bloom for only seven days.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Social media fame is often ________, while true scientific discovery endures for generations.",
+              "options": [
+                "ephemeral",
+                "eternal",
+                "empirical",
+                "energetic"
+              ],
+              "correct": "ephemeral",
+              "explanation": "'Ephemeral' means short-lived, transient, and fleeting."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 39"
+        },
+        {
+          "word": "juxtapose",
+          "part_of_speech": "verb",
+          "phonetic": "/\u02ccd\u0292\u028ck.st\u0259\u02c8p\u0259\u028az/",
+          "kid_definition": "To place two contrasting things, images, or ideas side by side to emphasize their differences.",
+          "visual_cue": "icon_photograph_splitting_an_ancient_stone_temple_against_a_gleaming_glass_skyscraper",
+          "common_collocations": [
+            "juxtapose ideas",
+            "sharply juxtaposed",
+            "juxtapose images"
+          ],
+          "word_family": {
+            "verb": "juxtapose",
+            "noun": "juxtaposition"
+          },
+          "memory_anchor": "JUST POSE TOGETHER: Posing contrasting items next to each other to highlight the dramatic contrast.",
+          "story_context": "The photojournalist juxtaposed the ancient bullock cart with the sleek bullet train in the very same frame.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Artists often ________ bright primary colors with deep shadows to create dramatic visual tension.",
+              "options": [
+                "juxtapose",
+                "jeopardize",
+                "justify",
+                "juggle"
+              ],
+              "correct": "juxtapose",
+              "explanation": "'Juxtapose' means placing disparate elements side by side to draw out contrast."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Composition & Style)"
+        },
+        {
+          "word": "symmetry",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8s\u026am.\u0259.tri/",
+          "kid_definition": "Balanced, proportionate beauty where two halves match each other perfectly across a central axis.",
+          "visual_cue": "icon_monarch_butterfly_wings_mirroring_perfect_geometric_veins_on_both_sides",
+          "common_collocations": [
+            "perfect symmetry",
+            "bilateral symmetry",
+            "sense of symmetry"
+          ],
+          "word_family": {
+            "noun": "symmetry",
+            "adjective": "symmetrical",
+            "adverb": "symmetrically"
+          },
+          "memory_anchor": "SAME-METRIC: Exactly the same measurement on the left and right.",
+          "story_context": "The Taj Mahal's architectural fame rests upon its breathtaking bilateral symmetry along the Yamuna riverfront.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "The aesthetic principle where one side mirrors the other in balanced proportion is ________.",
+              "options": [
+                "symmetry",
+                "summary",
+                "sympathy",
+                "symptom"
+              ],
+              "correct": "symmetry",
+              "explanation": "'Symmetry' is harmonious, mirrored proportion across a dividing line."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 34"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C1_C07_MACRO_ECONOMICS",
+      "cluster_name": "Economic Theory, Macro-Finance & Global Trade",
+      "cefr_level": "C1",
+      "theme_overview": "Fiscal policy, market dynamics, international trade, monetary mechanisms, and corporate finance.",
+      "words": [
+        {
+          "word": "fiscal",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8f\u026as.k\u0259l/",
+          "kid_definition": "Relating to government revenue, national budgets, public spending, and taxation.",
+          "visual_cue": "icon_parliament_building_with_balanced_scales_of_national_taxes_and_infrastructure_spending",
+          "common_collocations": [
+            "fiscal policy",
+            "fiscal year",
+            "fiscal deficit"
+          ],
+          "word_family": {
+            "adjective": "fiscal",
+            "adverb": "fiscally"
+          },
+          "memory_anchor": "FISC = BASKET/TREASURY: Managing the nation's public money basket.",
+          "story_context": "The finance minister announced a prudent fiscal policy aimed at building rural solar microgrids without increasing public debt.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Taxation rates and public hospital budgets are core components of government ________ policy.",
+              "options": [
+                "fiscal",
+                "physical",
+                "fictional",
+                "fragile"
+              ],
+              "correct": "fiscal",
+              "explanation": "'Fiscal policy' refers to government measures regarding taxation and national expenditure."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 47"
+        },
+        {
+          "word": "lucrative",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8lu\u02d0.kr\u0259.t\u026av/",
+          "kid_definition": "Producing a great deal of profit; highly moneymaking and commercially rewarding.",
+          "visual_cue": "icon_treasure_chest_overflowing_with_gold_coins_and_rising_green_profit_charts",
+          "common_collocations": [
+            "lucrative contract",
+            "lucrative business",
+            "highly lucrative"
+          ],
+          "word_family": {
+            "noun": "lucrativeness",
+            "adjective": "lucrative"
+          },
+          "memory_anchor": "LUCRE (money/wealth): A venture that fills the vault with abundant return.",
+          "story_context": "Developing educational mobile apps for early literacy proved to be both socially impactful and highly lucrative.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Which adjective describes a business venture that yields immense financial profit?",
+              "options": [
+                "lucrative",
+                "ludicrous",
+                "luminous",
+                "lethargic"
+              ],
+              "correct": "lucrative",
+              "explanation": "'Lucrative' means producing wealth or substantial financial gain."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 27"
+        },
+        {
+          "word": "insolvency",
+          "part_of_speech": "noun",
+          "phonetic": "/\u026an\u02c8s\u0252l.v\u0259n.si/",
+          "kid_definition": "The financial state of being unable to pay one's debts and bills as they fall due.",
+          "visual_cue": "icon_empty_cash_register_with_unpaid_invoices_marked_with_a_red_distress_stamp",
+          "common_collocations": [
+            "face insolvency",
+            "declare insolvency",
+            "corporate insolvency"
+          ],
+          "word_family": {
+            "noun": "insolvency",
+            "adjective": "insolvent"
+          },
+          "memory_anchor": "CANNOT SOLVE DEBTS: No cash left to dissolve or solve the mounting loans.",
+          "story_context": "When fuel prices quadrupled unexpectedly, the regional airline faced insolvency and required debt restructuring.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Poor cash flow management pushed the manufacturing startup dangerously close to ________.",
+              "options": [
+                "insolvency",
+                "insomnia",
+                "inspiration",
+                "insulation"
+              ],
+              "correct": "insolvency",
+              "explanation": "'Insolvency' is the condition of being unable to meet financial obligations."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 47"
+        },
+        {
+          "word": "commodity",
+          "part_of_speech": "noun",
+          "phonetic": "/k\u0259\u02c8m\u0252d.\u0259.ti/",
+          "kid_definition": "A raw material or primary agricultural product that can be bought and sold in bulk, like wheat, oil, or copper.",
+          "visual_cue": "icon_grain_silo_and_stacked_copper_ingots_waiting_at_a_cargo_ship_dock",
+          "common_collocations": [
+            "valuable commodity",
+            "commodity prices",
+            "basic commodity"
+          ],
+          "word_family": {
+            "noun": "commodity"
+          },
+          "memory_anchor": "COMMON BULK GOODS: Raw foundational resources traded on world exchanges.",
+          "story_context": "In the arid desert states, clean drinking water is regarded as an even more precious commodity than crude oil.",
+          "challenges": [
+            {
+              "type": "fill_in_the_blank",
+              "prompt": "Global trade exchanges track daily fluctuations in raw ________ prices like cotton and silver.",
+              "options": [
+                "commodity",
+                "community",
+                "commotion",
+                "committee"
+              ],
+              "correct": "commodity",
+              "explanation": "A 'commodity' is a raw material or primary product bought and sold in commerce."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 27"
+        },
+        {
+          "word": "speculation",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02ccspek.j\u0259\u02c8le\u026a.\u0283\u0259n/",
+          "kid_definition": "Investment in stocks or property with high financial risk in the hope of making quick, large profits.",
+          "visual_cue": "icon_stock_trader_analyzing_wildly_swinging_candlestick_charts_with_a_magnifying_glass",
+          "common_collocations": [
+            "financial speculation",
+            "wild speculation",
+            "fuel speculation"
+          ],
+          "word_family": {
+            "verb": "speculate",
+            "noun": "speculation",
+            "adjective": "speculative"
+          },
+          "memory_anchor": "SPECTACLES ON THE FUTURE: Guessing what might shoot up tomorrow and betting your coins on it.",
+          "story_context": "Excessive real estate speculation drove apartment prices so high that ordinary working families could not afford rent.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The sudden rise in tech stock valuations was fueled by unbridled market ________.",
+              "options": [
+                "speculation",
+                "spectacle",
+                "specialty",
+                "spectrum"
+              ],
+              "correct": "speculation",
+              "explanation": "'Financial speculation' involves high-risk trading aimed at capturing rapid price fluctuations."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 47"
+        },
+        {
+          "word": "monopoly",
+          "part_of_speech": "noun",
+          "phonetic": "/m\u0259\u02c8n\u0252p.\u0259l.i/",
+          "kid_definition": "The exclusive possession or control of the supply, market, or trade in a particular commodity or service.",
+          "visual_cue": "icon_single_massive_railway_operator_controlling_all_tracks_locking_out_competitors",
+          "common_collocations": [
+            "state monopoly",
+            "break a monopoly",
+            "virtual monopoly"
+          ],
+          "word_family": {
+            "noun": "monopoly",
+            "verb": "monopolize",
+            "adjective": "monopolistic"
+          },
+          "memory_anchor": "MONO (one) + POLY (sell): Exactly one single seller ruling the entire marketplace.",
+          "story_context": "Antitrust regulations prevented the mega-corporation from buying its last remaining competitor to form a monopoly.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "When a single company controls 100% of the market without any competition, it holds a ________.",
+              "options": [
+                "monopoly",
+                "monastery",
+                "monologue",
+                "monument"
+              ],
+              "correct": "monopoly",
+              "explanation": "A 'monopoly' is total control of a market sector by an individual corporation."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 27"
+        },
+        {
+          "word": "inflation",
+          "part_of_speech": "noun",
+          "phonetic": "/\u026an\u02c8fle\u026a.\u0283\u0259n/",
+          "kid_definition": "A general, continuing increase in prices across an economy, which reduces the purchasing power of money.",
+          "visual_cue": "icon_price_tag_balloon_floating_upward_while_a_single_rupee_coin_buys_fewer_apples",
+          "common_collocations": [
+            "rate of inflation",
+            "curb inflation",
+            "soaring inflation"
+          ],
+          "word_family": {
+            "verb": "inflate",
+            "noun": "inflation",
+            "adjective": "inflationary"
+          },
+          "memory_anchor": "BALLOON BLOW-UP: Prices swelling like a balloon, so your coins buy less bread.",
+          "story_context": "The central bank raised benchmark interest rates to prevent soaring food inflation from pinching family savings.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "When ________ rises sharply, families notice that their weekly grocery bill buys far fewer vegetables.",
+              "options": [
+                "inflation",
+                "infection",
+                "inclusion",
+                "infraction"
+              ],
+              "correct": "inflation",
+              "explanation": "'Inflation' is the progressive rise in general price levels and erosion of currency purchasing power."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 47"
+        },
+        {
+          "word": "tariff",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/\u02c8t\u00e6r.\u026af/",
+          "kid_definition": "A tax or custom duty imposed by a government on imported goods coming from foreign countries.",
+          "visual_cue": "icon_cargo_ship_container_clearing_customs_with_a_tax_stamp_affixed_at_harbor_gates",
+          "common_collocations": [
+            "impose tariffs",
+            "trade tariffs",
+            "protective tariff"
+          ],
+          "word_family": {
+            "noun": "tariff",
+            "verb": "tariff"
+          },
+          "memory_anchor": "BORDER TOLL: A tax collected at the national border gate before goods enter the country.",
+          "story_context": "To protect local ceramic artisans from being undercut by cheap foreign imports, the government placed a tariff on imported tiles.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "International trade disputes often lead countries to impose retaliatory ________ on imported steel.",
+              "options": [
+                "tariffs",
+                "targets",
+                "tactics",
+                "terrains"
+              ],
+              "correct": "tariffs",
+              "explanation": "A 'tariff' is an official tax levied on imported or exported goods."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 27"
+        },
+        {
+          "word": "liability",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02ccla\u026a.\u0259\u02c8b\u026al.\u0259.ti/",
+          "kid_definition": "A legal, financial debt or obligation; or a disadvantage that puts someone at risk.",
+          "visual_cue": "icon_balance_sheet_splitting_assets_in_green_against_debt_liabilities_in_red",
+          "common_collocations": [
+            "legal liability",
+            "financial liability",
+            "turn into a liability"
+          ],
+          "word_family": {
+            "noun": "liability",
+            "adjective": "liable"
+          },
+          "memory_anchor": "TIED DOWN BY DEBT: A legal weight tied to your ankle that you must pay back.",
+          "story_context": "The drone manufacturer purchased comprehensive insurance to protect itself against any third-party property liability.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "In accounting, what term denotes monetary debts and legal claims owed to others?",
+              "options": [
+                "liabilities",
+                "liquidity",
+                "logistics",
+                "licenses"
+              ],
+              "correct": "liabilities",
+              "explanation": "'Liabilities' are debts or legal responsibilities owed by an entity."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 47"
+        },
+        {
+          "word": "prosperity",
+          "part_of_speech": "noun",
+          "phonetic": "/pr\u0252s\u02c8per.\u0259.ti/",
+          "kid_definition": "The state of flourishing, thriving, being successful, and enjoying good fortune and wealth.",
+          "visual_cue": "icon_lush_green_terrace_farms_radiating_golden_sunlight_with_happy_flourishing_villagers",
+          "common_collocations": [
+            "economic prosperity",
+            "era of prosperity",
+            "peace and prosperity"
+          ],
+          "word_family": {
+            "verb": "prosper",
+            "noun": "prosperity",
+            "adjective": "prosperous"
+          },
+          "memory_anchor": "PROSPER-PLENTY: Flourishing in health, wealth, peace, and abundance.",
+          "story_context": "Investments in girls' primary education and rural digital broadband ushered in a new era of regional prosperity.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Sustainable development ensures that economic ________ does not destroy natural drinking water reserves.",
+              "options": [
+                "prosperity",
+                "poverty",
+                "priority",
+                "property"
+              ],
+              "correct": "prosperity",
+              "explanation": "'Prosperity' is the state of flourishing, thriving, and economic wellbeing."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 26"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C1_C08_ECOLOGICAL_EQUILIBRIUM",
+      "cluster_name": "Ecological Equilibrium & Earth Systems",
+      "cefr_level": "C1",
+      "theme_overview": "Biosphere harmony, climate mitigation, habitat degradation, and planetary conservation.",
+      "words": [
+        {
+          "word": "equilibrium",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02ccek.w\u026a\u02c8l\u026ab.ri.\u0259m/",
+          "kid_definition": "A state in which opposing forces, influences, or ecological factors are perfectly balanced.",
+          "visual_cue": "icon_tightrope_walker_balancing_nature_plants_and_clean_technology_in_perfect_level_poise",
+          "common_collocations": [
+            "ecological equilibrium",
+            "restore equilibrium",
+            "maintain equilibrium"
+          ],
+          "word_family": {
+            "noun": "equilibrium",
+            "verb": "equilibrate"
+          },
+          "memory_anchor": "EQUAL-BALANCE: Opposing forces balancing out so nothing tips over.",
+          "story_context": "Reintroducing native wolves to Yellowstone National Park restored the ecological equilibrium of river valleys and willow groves.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Overfishing disrupts the delicate marine ________ that keeps coral reefs healthy.",
+              "options": [
+                "equilibrium",
+                "equator",
+                "equation",
+                "equipment"
+              ],
+              "correct": "equilibrium",
+              "explanation": "'Equilibrium' denotes a balanced state between competing factors or species."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 41"
+        },
+        {
+          "word": "mitigation",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02ccm\u026at.\u026a\u02c8\u0261e\u026a.\u0283\u0259n/",
+          "kid_definition": "The action of reducing the severity, seriousness, painfulness, or damage of something bad.",
+          "visual_cue": "icon_mangrove_forest_cushioning_and_absorbing_violent_cyclone_waves_to_shield_coastal_village",
+          "common_collocations": [
+            "climate mitigation",
+            "risk mitigation",
+            "disaster mitigation"
+          ],
+          "word_family": {
+            "verb": "mitigate",
+            "noun": "mitigation",
+            "adjective": "mitigating"
+          },
+          "memory_anchor": "MAKE IT LESS: Softening the blow so a catastrophe doesn't hit at full force.",
+          "story_context": "Planting five million mangrove saplings along the delta served as a natural flood mitigation barrier against ocean storms.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Which noun represents efforts aimed at reducing the severity or harm of a looming disaster?",
+              "options": [
+                "mitigation",
+                "migration",
+                "mutation",
+                "meditation"
+              ],
+              "correct": "mitigation",
+              "explanation": "'Mitigation' means alleviation, moderation, or lessening of severity."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 32"
+        },
+        {
+          "word": "degradation",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02ccde\u0261.r\u0259\u02c8de\u026a.\u0283\u0259n/",
+          "kid_definition": "The process of decaying, deteriorating, or declining to a lower, worn-down, or polluted state.",
+          "visual_cue": "icon_once_rich_topsoil_cracking_into_dry_eroded_dust_due_to_chemical_runoffs",
+          "common_collocations": [
+            "environmental degradation",
+            "soil degradation",
+            "land degradation"
+          ],
+          "word_family": {
+            "verb": "degrade",
+            "noun": "degradation",
+            "adjective": "degrading"
+          },
+          "memory_anchor": "DE-GRADE (drop down a grade): Falling down from first-class health to ruined condition.",
+          "story_context": "Excessive chemical fertilizers caused severe soil degradation, prompting farmers to switch back to organic compost.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Deforestation along mountain ridges leads to immediate soil erosion and land ________.",
+              "options": [
+                "degradation",
+                "delegation",
+                "declaration",
+                "decoration"
+              ],
+              "correct": "degradation",
+              "explanation": "'Degradation' is the wear, erosion, and decline of quality or environmental vitality."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 41"
+        },
+        {
+          "word": "catastrophic",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02cck\u00e6t.\u0259\u02c8str\u0252f.\u026ak/",
+          "kid_definition": "Involving or causing sudden, immense, terrible damage, suffering, and total ruin.",
+          "visual_cue": "icon_meteor_crater_shattering_landscape_with_shockwaves_and_rising_ash_clouds",
+          "common_collocations": [
+            "catastrophic failure",
+            "catastrophic loss",
+            "catastrophic impact"
+          ],
+          "word_family": {
+            "noun": "catastrophe",
+            "adjective": "catastrophic",
+            "adverb": "catastrophically"
+          },
+          "memory_anchor": "CATASTROPHE CRASH: Complete, disastrous collapse on an overwhelming scale.",
+          "story_context": "The earthquake caused catastrophic damage to older masonry buildings, whereas modern flexible towers withstood the tremor.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Failure of the hydroelectric dam reservoir would unleash ________ flooding upon the downstream valley.",
+              "options": [
+                "catastrophic",
+                "curious",
+                "cautious",
+                "creative"
+              ],
+              "correct": "catastrophic",
+              "explanation": "'Catastrophic' denotes sudden, immense, and devastating ruin."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 5"
+        },
+        {
+          "word": "biosphere",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8ba\u026a.\u0259\u028a.sf\u026a\u0259r/",
+          "kid_definition": "The thin living crust and envelope of Earth (land, oceans, and atmosphere) where all life exists.",
+          "visual_cue": "icon_planet_Earth_glowing_with_a_thin_protective_green_halo_of_living_organisms",
+          "common_collocations": [
+            "Earth's biosphere",
+            "biosphere reserve",
+            "protect the biosphere"
+          ],
+          "word_family": {
+            "noun": "biosphere"
+          },
+          "memory_anchor": "BIO (life) + SPHERE (globe): The living sphere wrapping our planet.",
+          "story_context": "The Nilgiri Biosphere Reserve protects thousands of endangered plant and wildlife species across three southern states.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "What scientific term describes the global zone of Earth that supports all living organisms?",
+              "options": [
+                "biosphere",
+                "barometer",
+                "biography",
+                "blueprint"
+              ],
+              "correct": "biosphere",
+              "explanation": "The 'biosphere' is the worldwide sum of all ecosystems supporting life on Earth."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 33"
+        },
+        {
+          "word": "conservation",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02cck\u0252n.s\u0259\u02c8ve\u026a.\u0283\u0259n/",
+          "kid_definition": "The careful protection, preservation, and wise management of natural resources and cultural heritage.",
+          "visual_cue": "icon_wildlife_ranger_tagging_a_baby_snow_leopard_to_monitor_mountain_reserve_populations",
+          "common_collocations": [
+            "wildlife conservation",
+            "water conservation",
+            "energy conservation"
+          ],
+          "word_family": {
+            "verb": "conserve",
+            "noun": "conservation / conservationist",
+            "adjective": "conservative"
+          },
+          "memory_anchor": "CON-SERVE: Serving nature by keeping it safe and unruined for tomorrow.",
+          "story_context": "Thanks to determined tiger conservation programs, the sanctuary recorded forty new cubs in its annual census.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Rainwater harvesting is one of the most effective methods of municipal water ________.",
+              "options": [
+                "conservation",
+                "conversation",
+                "conversion",
+                "contemplation"
+              ],
+              "correct": "conservation",
+              "explanation": "'Conservation' is the careful preservation and protection of valuable resources."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 41"
+        },
+        {
+          "word": "replenish",
+          "part_of_speech": "verb",
+          "phonetic": "/r\u026a\u02c8plen.\u026a\u0283/",
+          "kid_definition": "To fill something up again; to restore a depleted supply to its original fullness.",
+          "visual_cue": "icon_water_jug_refilling_a_depleted_well_underground_restoring_deep_aquifer_levels",
+          "common_collocations": [
+            "replenish supplies",
+            "replenish groundwater",
+            "replenish energy"
+          ],
+          "word_family": {
+            "verb": "replenish",
+            "noun": "replenishment"
+          },
+          "memory_anchor": "RE-PLENTY: Making the basket plenty full all over again.",
+          "story_context": "Monsoon rains soak deep into the forest soil, helping to replenish underground aquifers that dried up during summer.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "After a grueling fifteen-kilometer marathon trek, hikers must rest and ________ their body fluids.",
+              "options": [
+                "replenish",
+                "relinquish",
+                "reproach",
+                "resemble"
+              ],
+              "correct": "replenish",
+              "explanation": "'Replenish' means to refill or resupply something that has been emptied or exhausted."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 6"
+        },
+        {
+          "word": "vulnerable",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8v\u028cl.n\u0259r.\u0259.b\u0259l/",
+          "kid_definition": "Exposed to the possibility of being attacked or harmed, either physically, emotionally, or environmentally.",
+          "visual_cue": "icon_tender_green_sapling_shielded_from_harsh_winds_by_a_sturdy_wire_frame",
+          "common_collocations": [
+            "vulnerable species",
+            "highly vulnerable",
+            "vulnerable position"
+          ],
+          "word_family": {
+            "noun": "vulnerability",
+            "adjective": "vulnerable",
+            "adverb": "vulnerably"
+          },
+          "memory_anchor": "WOUND-ABLE (from Latin vulnus = wound): Open and easily wounded if not protected.",
+          "story_context": "Low-lying Pacific atolls are exceptionally vulnerable to rising sea levels caused by global temperature spikes.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "An animal species with a fragile habitat and dwindling population is classified as ________.",
+              "options": [
+                "vulnerable",
+                "victorious",
+                "vigorous",
+                "versatile"
+              ],
+              "correct": "vulnerable",
+              "explanation": "'Vulnerable' means open to attack, harm, or environmental extinction."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 33"
+        },
+        {
+          "word": "biodiversity",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02ccba\u026a.\u0259\u028a.da\u026a\u02c8v\u025c\u02d0.s\u0259.ti/",
+          "kid_definition": "The rich variety of all plant, animal, insect, and fungal life living together in an ecosystem.",
+          "visual_cue": "icon_lush_rainforest_canopy_bustling_with_toucans_tree_frogs_orchids_and_beetles",
+          "common_collocations": [
+            "loss of biodiversity",
+            "rich biodiversity",
+            "protect biodiversity"
+          ],
+          "word_family": {
+            "noun": "biodiversity",
+            "adjective": "biodiverse"
+          },
+          "memory_anchor": "BIO (life) + DIVERSE (variety): The wonderful library of millions of different species on Earth.",
+          "story_context": "Tropical coral reefs host incredible biodiversity, providing shelter to one-quarter of all known ocean fish species.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The Western Ghats of India are celebrated globally as a prime hotspot of ________.",
+              "options": [
+                "biodiversity",
+                "biography",
+                "biopsy",
+                "biorhythm"
+              ],
+              "correct": "biodiversity",
+              "explanation": "'Biodiversity' is the variety of plant and animal life in a particular habitat."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 41"
+        },
+        {
+          "word": "sustainable",
+          "part_of_speech": "adjective",
+          "phonetic": "/s\u0259\u02c8ste\u026a.n\u0259.b\u0259l/",
+          "kid_definition": "Able to be maintained and continued at a steady rate without depleting natural resources or harming the future.",
+          "visual_cue": "icon_infinity_loop_made_of_green_leaves_and_solar_rays_powering_a_clean_city",
+          "common_collocations": [
+            "sustainable development",
+            "sustainable agriculture",
+            "sustainable future"
+          ],
+          "word_family": {
+            "verb": "sustain",
+            "noun": "sustainability",
+            "adjective": "sustainable",
+            "adverb": "sustainably"
+          },
+          "memory_anchor": "SUSTAIN-ABLE: Able to hold up forever without collapsing or exhausting supplies.",
+          "story_context": "The village constructed a sustainable irrigation grid powered by solar pumps that never drained the deep groundwater table.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Modern civil engineering prioritizes ________ materials that generate zero toxic industrial waste.",
+              "options": [
+                "sustainable",
+                "susceptible",
+                "submissive",
+                "superficial"
+              ],
+              "correct": "sustainable",
+              "explanation": "'Sustainable' means conserving ecological balance by avoiding resource depletion."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 32"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C1_C09_LOGIC_FALLACIES",
+      "cluster_name": "Cognitive Mastery, Logic & Fallacies",
+      "cefr_level": "C1",
+      "theme_overview": "Deductive reasoning, cognitive biases, paradoxes, critical scrutiny, and logical fallacies.",
+      "words": [
+        {
+          "word": "fallacious",
+          "part_of_speech": "adjective",
+          "phonetic": "/f\u0259\u02c8le\u026a.\u0283\u0259s/",
+          "kid_definition": "Based on a mistaken belief or false, flawed logical reasoning that misleads the mind.",
+          "visual_cue": "icon_house_of_cards_built_upon_crooked_foundations_wobbling_and_collapsing",
+          "common_collocations": [
+            "fallacious reasoning",
+            "fallacious argument",
+            "fallacious assumption"
+          ],
+          "word_family": {
+            "noun": "fallacy",
+            "adjective": "fallacious",
+            "adverb": "fallaciously"
+          },
+          "memory_anchor": "FALSE LATCH: A fake latch that looks like it locks the door of logic, but instantly slips open.",
+          "story_context": "The debate judge demonstrated that claiming 'everyone wears green, so green must be lucky' was completely fallacious reasoning.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Assuming that two events happening together means one caused the other is a classic ________ deduction.",
+              "options": [
+                "fallacious",
+                "fabulous",
+                "famous",
+                "favorable"
+              ],
+              "correct": "fallacious",
+              "explanation": "'Fallacious' describes reasoning based on erroneous logic or deception."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Debate & Logic)"
+        },
+        {
+          "word": "cognition",
+          "part_of_speech": "noun",
+          "phonetic": "/k\u0252\u0261\u02c8n\u026a\u0283.\u0259n/",
+          "kid_definition": "The mental action or process of acquiring knowledge and understanding through thought, experience, and the senses.",
+          "visual_cue": "icon_glowing_human_brain_with_interconnected_fiber_optic_synapses_processing_information",
+          "common_collocations": [
+            "human cognition",
+            "cognitive processes",
+            "cognitive development"
+          ],
+          "word_family": {
+            "noun": "cognition",
+            "adjective": "cognitive",
+            "adverb": "cognitively"
+          },
+          "memory_anchor": "RECOGNIZE: The mental gears that let you know, recognize, and understand reality.",
+          "story_context": "Medh\u0101's cognitive training puzzles enhance spatial memory and executive attention in young learners.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "What scientific term encompasses all mental processes related to perception, reasoning, and memory?",
+              "options": [
+                "cognition",
+                "collision",
+                "combustion",
+                "commotion"
+              ],
+              "correct": "cognition",
+              "explanation": "'Cognition' is the broad psychological term for the intellectual faculties and operations of the mind."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 39"
+        },
+        {
+          "word": "anomaly",
+          "part_of_speech": "noun",
+          "phonetic": "/\u0259\u02c8n\u0252m.\u0259.li/",
+          "kid_definition": "Something that deviates from what is standard, normal, expected, or predicted.",
+          "visual_cue": "icon_flight_of_blue_robotic_swallows_with_one_glowing_gold_bird_banking_in_reverse",
+          "common_collocations": [
+            "detect an anomaly",
+            "statistical anomaly",
+            "genetic anomaly"
+          ],
+          "word_family": {
+            "noun": "anomaly",
+            "adjective": "anomalous"
+          },
+          "memory_anchor": "A-NORMAL-Y: Not normal! A strange blip on the radar screen that demands investigation.",
+          "story_context": "The astronomers discovered an unusual thermal anomaly on Jupiter's moon Europa, hinting at warm oceans beneath the ice.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "When our telescope sensor detected a strange spike in infrared rays, scientists knew they had spotted an ________.",
+              "options": [
+                "anomaly",
+                "anonymity",
+                "ancestor",
+                "antibiotic"
+              ],
+              "correct": "anomaly",
+              "explanation": "An 'anomaly' is an irregularity or deviation from the common rule or expected pattern."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 6"
+        },
+        {
+          "word": "deduction",
+          "part_of_speech": "noun",
+          "phonetic": "/d\u026a\u02c8d\u028ck.\u0283\u0259n/",
+          "kid_definition": "The process of reaching a logical, certain conclusion by applying general principles to specific clues.",
+          "visual_cue": "icon_Sherlock_Holmes_magnifying_glass_connecting_footprints_mud_and_clock_time_to_solve_mystery",
+          "common_collocations": [
+            "powers of deduction",
+            "logical deduction",
+            "deductive reasoning"
+          ],
+          "word_family": {
+            "verb": "deduce",
+            "noun": "deduction",
+            "adjective": "deductive",
+            "adverb": "deductively"
+          },
+          "memory_anchor": "DE-DUCE (lead down from): Walking down the stairs of evidence until you reach the undeniable truth.",
+          "story_context": "Through brilliant deduction from tire tracks and rain mud, Sherlock Holmes identified the runaway carriage.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "By examining the empty nest and broken eggshells, the ranger made a swift ________ about the predator.",
+              "options": [
+                "deduction",
+                "destruction",
+                "distraction",
+                "decoration"
+              ],
+              "correct": "deduction",
+              "explanation": "'Deduction' is the inference of particular instances by applying logical premises."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Logic in Composition)"
+        },
+        {
+          "word": "bias",
+          "part_of_speech": "noun / verb",
+          "phonetic": "/\u02c8ba\u026a.\u0259s/",
+          "kid_definition": "An unfair inclination, leaning, or prejudice in favor of or against one thing or person compared with another.",
+          "visual_cue": "icon_tipped_balance_scale_weighted_down_by_an_invisible_magnet_under_one_tray",
+          "common_collocations": [
+            "cognitive bias",
+            "unconscious bias",
+            "media bias"
+          ],
+          "word_family": {
+            "noun": "bias",
+            "verb": "bias",
+            "adjective": "biased / unbiased"
+          },
+          "memory_anchor": "SLANTED VIEW: Tilting the camera angle so you only see what you already wanted to see.",
+          "story_context": "Confirmation bias leads people to remember evidence that supports their pet theory while ignoring contrary facts.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "A mental tendency to favor one outcome or perspective unfairly over others is known as a ________.",
+              "options": [
+                "bias",
+                "basis",
+                "bonus",
+                "branch"
+              ],
+              "correct": "bias",
+              "explanation": "A 'bias' is a prejudice or leaning that prevents objective impartiality."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 39"
+        },
+        {
+          "word": "paradox",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02c8p\u00e6r.\u0259.d\u0252ks/",
+          "kid_definition": "A statement or situation that seems completely self-contradictory or absurd on the surface, but reveals a deeper truth.",
+          "visual_cue": "icon_Penrose_impossible_infinite_staircase_climbing_upward_yet_returning_to_its_base",
+          "common_collocations": [
+            "apparent paradox",
+            "seeming paradox",
+            "solve a paradox"
+          ],
+          "word_family": {
+            "noun": "paradox",
+            "adjective": "paradoxical",
+            "adverb": "paradoxically"
+          },
+          "memory_anchor": "PAIR-OF-OPPOSITES: Two opposing facts holding hands to teach a deeper lesson.",
+          "story_context": "The ancient philosopher observed the paradox of thrift: if every single citizen hoards cash, total economic demand collapses.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "'The more you know, the more you realize you do not know' is a famous philosophical ________.",
+              "options": [
+                "paradox",
+                "parable",
+                "parasite",
+                "particle"
+              ],
+              "correct": "paradox",
+              "explanation": "A 'paradox' is a seemingly contradictory proposition that expresses an underlying truth."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Figures of Speech)"
+        },
+        {
+          "word": "rational",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02c8r\u00e6\u0283.\u0259n.\u0259l/",
+          "kid_definition": "Based on or in accordance with calm reason, clear logic, and sound evidence rather than wild emotion.",
+          "visual_cue": "icon_calm_chess_master_choosing_winning_move_despite_ticking_clock_pressure",
+          "common_collocations": [
+            "rational decision",
+            "rational choice",
+            "perfectly rational"
+          ],
+          "word_family": {
+            "noun": "rationality",
+            "adjective": "rational",
+            "verb": "rationalize",
+            "adverb": "rationally"
+          },
+          "memory_anchor": "RATIO = MEASURED REASON: Measuring every step calmly against reality.",
+          "story_context": "In an emergency, taking three deep breaths helps restore rational judgment before acting.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Which adjective describes thinking that is cool, sensible, and guided strictly by logic and facts?",
+              "options": [
+                "rational",
+                "radical",
+                "random",
+                "reckless"
+              ],
+              "correct": "rational",
+              "explanation": "'Rational' means consistent with or based on reason, clear logic, and facts."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 20"
+        },
+        {
+          "word": "intuition",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02cc\u026an.t\u0283u\u02d0\u02c8\u026a\u0283.\u0259n/",
+          "kid_definition": "The ability to understand or sense something immediately, without the need for conscious, step-by-step reasoning.",
+          "visual_cue": "icon_sixth_sense_radar_ping_lighting_up_a_hidden_path_in_a_maze",
+          "common_collocations": [
+            "trust your intuition",
+            "gut intuition",
+            "keen intuition"
+          ],
+          "word_family": {
+            "noun": "intuition",
+            "adjective": "intuitive",
+            "adverb": "intuitively"
+          },
+          "memory_anchor": "IN-TUITION (inner teacher): Your brain's deep pattern-recognition speaking without using words.",
+          "story_context": "Experienced grandmasters rely on sharp intuition to spot tactical chess combinations in less than a second.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The wildlife guide followed her instincts and ________, avoiding the marsh where crocodiles nested.",
+              "options": [
+                "intuition",
+                "initiation",
+                "institution",
+                "instruction"
+              ],
+              "correct": "intuition",
+              "explanation": "'Intuition' is direct perception of truth or fact independent of formal reasoning."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 39"
+        },
+        {
+          "word": "perception",
+          "part_of_speech": "noun",
+          "phonetic": "/p\u0259\u02c8sep.\u0283\u0259n/",
+          "kid_definition": "The way in which something is regarded, understood, or interpreted through the senses and mind.",
+          "visual_cue": "icon_optical_illusion_cylinder_casting_a_square_shadow_on_one_wall_and_circle_shadow_on_another",
+          "common_collocations": [
+            "sensory perception",
+            "public perception",
+            "alter perception"
+          ],
+          "word_family": {
+            "verb": "perceive",
+            "noun": "perception",
+            "adjective": "perceptive",
+            "adverb": "perceptively"
+          },
+          "memory_anchor": "PERCEIVE (grasp through senses): How your eyes, ears, and brain frame reality.",
+          "story_context": "Wearing virtual reality headsets alters the brain's perception of gravity and physical depth.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Visual illusions demonstrate how our eyes can sometimes trick our sensory ________.",
+              "options": [
+                "perception",
+                "perfection",
+                "persecution",
+                "persuasion"
+              ],
+              "correct": "perception",
+              "explanation": "'Perception' is the sensory and cognitive interpretation of the external environment."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 5"
+        },
+        {
+          "word": "scrutinize",
+          "part_of_speech": "verb",
+          "phonetic": "/\u02c8skru\u02d0.t\u026a.na\u026az/",
+          "kid_definition": "To examine, inspect, or look at something very closely, critically, and thoroughly.",
+          "visual_cue": "icon_code_auditor_scanning_every_line_of_cryptographic_algorithm_with_microscopic_precision",
+          "common_collocations": [
+            "scrutinize closely",
+            "scrutinize details",
+            "closely scrutinized"
+          ],
+          "word_family": {
+            "verb": "scrutinize",
+            "noun": "scrutiny"
+          },
+          "memory_anchor": "SCRUTINY = SCAN CAREFULLY: Turning over every rock with a magnifying glass to find hidden bugs.",
+          "story_context": "Before launching the rocket, safety engineers scrutinized every bolt, seal, and sensor wire.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "To inspect documents with rigorous, searching, and meticulous care is to ________ them.",
+              "options": [
+                "scrutinize",
+                "scramble",
+                "scatter",
+                "scold"
+              ],
+              "correct": "scrutinize",
+              "explanation": "'Scrutinize' means to examine minutely with critical attention."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 45"
+        }
+      ]
+    },
+    {
+      "cluster_id": "C1_C10_LITERARY_IDIOMS",
+      "cluster_name": "Literary Tropes, Classical Metaphors & Idiomatic Wisdom",
+      "cefr_level": "C1",
+      "theme_overview": "Classical idioms, rhetorical tropes, metaphorical analogies, and high-register idiomatic expressions.",
+      "words": [
+        {
+          "word": "panacea",
+          "part_of_speech": "noun",
+          "phonetic": "/\u02ccp\u00e6n.\u0259\u02c8si\u02d0.\u0259/",
+          "kid_definition": "A universal remedy, cure-all, or supposed magic solution for all problems or diseases.",
+          "visual_cue": "icon_golden_flask_labeled_cure_all_with_a_wise_doctor_shaking_head_in_caution",
+          "common_collocations": [
+            "no panacea",
+            "universal panacea",
+            "panacea for ills"
+          ],
+          "word_family": {
+            "noun": "panacea"
+          },
+          "memory_anchor": "PAN (all) + AKEA (cure): Thinking one pill will cure all the aches in the universe.",
+          "story_context": "Educators cautioned that tablets and screens are helpful tools, not a magical panacea for poor study habits.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Technology can enhance learning, but it is certainly no ________ for hard personal practice.",
+              "options": [
+                "panacea",
+                "panorama",
+                "pancake",
+                "pantheon"
+              ],
+              "correct": "panacea",
+              "explanation": "A 'panacea' is a hypothetical cure or solution for all troubles."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Vocabulary)"
+        },
+        {
+          "word": "quintessential",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02cckw\u026an.t\u026a\u02c8sen.\u0283\u0259l/",
+          "kid_definition": "Representing the most perfect, typical, or purest example of a quality, style, or class.",
+          "visual_cue": "icon_classic_red_double_decker_bus_crossing_London_Bridge_in_the_fog",
+          "common_collocations": [
+            "quintessential example",
+            "quintessential experience",
+            "quintessential hero"
+          ],
+          "word_family": {
+            "noun": "quintessence",
+            "adjective": "quintessential",
+            "adverb": "quintessentially"
+          },
+          "memory_anchor": "FIFTH ESSENCE: In ancient alchemy, the purest fifth element beyond earth, air, fire, and water.",
+          "story_context": "Cricket on a sunny village green with tea and biscuits is often cited as the quintessential English pastime.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "Which adjective designates the ultimate, purest, and most definitive embodiment of a concept?",
+              "options": [
+                "quintessential",
+                "questionable",
+                "quaint",
+                "quenched"
+              ],
+              "correct": "quintessential",
+              "explanation": "'Quintessential' means embodying the purest essence or archetypal model of something."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 50"
+        },
+        {
+          "word": "epitome",
+          "part_of_speech": "noun",
+          "phonetic": "/\u026a\u02c8p\u026at.\u0259.mi/",
+          "kid_definition": "A person or thing that is a perfect, shining embodiment of a particular quality or type.",
+          "visual_cue": "icon_dignified_athlete_helping_injured_competitor_to_finish_line_radiating_sportsmanship",
+          "common_collocations": [
+            "epitome of grace",
+            "epitome of courage",
+            "the very epitome"
+          ],
+          "word_family": {
+            "noun": "epitome",
+            "verb": "epitomize"
+          },
+          "memory_anchor": "EPIC-TO-ME: A living embodiment so great that it defines the standard.",
+          "story_context": "With her quiet humility, relentless focus, and brilliant inventions, Dr. Kalam was the epitome of scholarly grace.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Mother Teresa is remembered across the world as the living ________ of selfless compassion.",
+              "options": [
+                "epitome",
+                "epilogue",
+                "episode",
+                "epoch"
+              ],
+              "correct": "epitome",
+              "explanation": "An 'epitome' is a person or object that stands as the ideal embodiment of a virtue."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; 4000 Essential Words 6"
+        },
+        {
+          "word": "Achilles heel",
+          "part_of_speech": "idiomatic noun",
+          "phonetic": "/\u0259\u02c8k\u026al.i\u02d0z hi\u02d0l/",
+          "kid_definition": "A single fatal weakness or vulnerable flaw in an otherwise powerful, invincible person or system.",
+          "visual_cue": "icon_golden_warrior_shield_covering_entire_body_except_for_a_small_exposed_heel",
+          "common_collocations": [
+            "Achilles heel",
+            "fatal Achilles heel",
+            "exploit an Achilles heel"
+          ],
+          "word_family": {
+            "noun": "Achilles heel"
+          },
+          "memory_anchor": "ACHILLES' WATER DIP: Dipped in magical invulnerability water by his mother, except for the heel she held him by!",
+          "story_context": "Despite its lightning-fast processor, poor battery life proved to be the smartphone's Achilles heel.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "What idiom describes a small but fatal weak point in an otherwise strong entity?",
+              "options": [
+                "Achilles heel",
+                "Bakers dozen",
+                "Pandora box",
+                "Trojan horse"
+              ],
+              "correct": "Achilles heel",
+              "explanation": "An 'Achilles heel' refers to a vulnerable point in an otherwise invulnerable person or structure."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Wren & Martin Book II (Idiomatic Expressions)"
+        },
+        {
+          "word": "ivory tower",
+          "part_of_speech": "idiomatic noun",
+          "phonetic": "/\u02cca\u026a.v\u0259r.i \u02c8ta\u028a.\u0259r/",
+          "kid_definition": "A state of secluded, academic detachment from the practical realities and gritty problems of everyday life.",
+          "visual_cue": "icon_lofty_white_marble_tower_above_the_clouds_isolated_from_busy_village_market_below",
+          "common_collocations": [
+            "live in an ivory tower",
+            "ivory tower academics",
+            "leave the ivory tower"
+          ],
+          "word_family": {
+            "noun": "ivory tower"
+          },
+          "memory_anchor": "HIGH TOWER ABOVE THE MUD: Sitting high up admiring pure ideas while forgetting how the real world struggles.",
+          "story_context": "The software researchers stepped out of their ivory tower to spend six months interviewing real farmers in rural districts.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Policy makers must not govern from an ________; they must visit ground reality frequently.",
+              "options": [
+                "ivory tower",
+                "iron curtain",
+                "open book",
+                "olive branch"
+              ],
+              "correct": "ivory tower",
+              "explanation": "'Ivory tower' refers to an unrealistic or secluded lifestyle isolated from practical concerns."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 50"
+        },
+        {
+          "word": "litmus test",
+          "part_of_speech": "idiomatic noun",
+          "phonetic": "/\u02c8l\u026at.m\u0259s test/",
+          "kid_definition": "A decisive, definitive test that immediately and unmistakably reveals the true quality, belief, or character of something.",
+          "visual_cue": "icon_chemist_dropper_touching_litmus_paper_instantaneously_turning_it_deep_royal_blue",
+          "common_collocations": [
+            "true litmus test",
+            "litmus test for leadership",
+            "serve as a litmus test"
+          ],
+          "word_family": {
+            "noun": "litmus test"
+          },
+          "memory_anchor": "RED OR BLUE: In chemistry, litmus paper instantly reveals if an unknown liquid is acid or base\u2014no hiding!",
+          "story_context": "Handling a sudden crisis with composure and honesty is the ultimate litmus test for any aspiring captain.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "How a person treats hotel waiters and bus drivers is a telling ________ of genuine character.",
+              "options": [
+                "litmus test",
+                "crash test",
+                "pilot test",
+                "stress test"
+              ],
+              "correct": "litmus test",
+              "explanation": "A 'litmus test' is a decisive, revealing standard of judgment."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 35"
+        },
+        {
+          "word": "silver lining",
+          "part_of_speech": "idiomatic noun",
+          "phonetic": "/\u02ccs\u026al.v\u0259 \u02c8la\u026a.n\u026a\u014b/",
+          "kid_definition": "A comforting, hopeful, or positive aspect tucked inside an otherwise dark, gloomy, or unfortunate situation.",
+          "visual_cue": "icon_dark_thunderstorm_cloud_with_radiant_bright_silver_edges_gleaming_in_sunlight",
+          "common_collocations": [
+            "find the silver lining",
+            "every cloud has a silver lining",
+            "silver lining in the crisis"
+          ],
+          "word_family": {
+            "noun": "silver lining"
+          },
+          "memory_anchor": "SILVER EDGE ON THE STORM CLOUD: Behind the darkest rain cloud, the hidden sun trims the edges with bright silver.",
+          "story_context": "Missing the morning train had a silver lining; it allowed the students to rescue a lost puppy near the railway station.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "What idiom refers to the unexpected, positive element in a difficult situation?",
+              "options": [
+                "silver lining",
+                "golden rule",
+                "red herring",
+                "blue moon"
+              ],
+              "correct": "silver lining",
+              "explanation": "A 'silver lining' is an advantage or consoling feature that comes from a bad situation."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 50"
+        },
+        {
+          "word": "bittersweet",
+          "part_of_speech": "adjective",
+          "phonetic": "/\u02ccb\u026at.\u0259\u02c8swi\u02d0t/",
+          "kid_definition": "Arousing pleasure tinged with feelings of sadness or regret at the very same time.",
+          "visual_cue": "icon_graduate_smiling_with_diploma_while_wiping_a_tear_hugging_old_schoolmates_goodbye",
+          "common_collocations": [
+            "bittersweet moment",
+            "bittersweet memory",
+            "bittersweet victory"
+          ],
+          "word_family": {
+            "noun": "bittersweetness",
+            "adjective": "bittersweet"
+          },
+          "memory_anchor": "DARK CHOCOLATE WITH SUGAR: Sweet happiness mixed with the quiet, lingering bite of sadness.",
+          "story_context": "Graduation day was a bittersweet moment for Meera\u2014thrilled to enter university, but tearful to leave childhood friends.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Packing up the ancestral family home was a ________ experience filled with fond memories and farewell tears.",
+              "options": [
+                "bittersweet",
+                "backhanded",
+                "blunt",
+                "barren"
+              ],
+              "correct": "bittersweet",
+              "explanation": "'Bittersweet' evokes a blend of joy accompanied by sadness or nostalgia."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; DK English for Everyone Unit 20"
+        },
+        {
+          "word": "double-edged sword",
+          "part_of_speech": "idiomatic noun",
+          "phonetic": "/\u02ccd\u028cb.\u0259l.ed\u0292d \u02c8s\u0254\u02d0d/",
+          "kid_definition": "Something that has the potential to produce both great advantages and severe disadvantages at the same time.",
+          "visual_cue": "icon_shining_medieval_blade_with_two_razor_edges_that_cuts_both_the_enemy_and_the_wielder_if_careless",
+          "common_collocations": [
+            "a double-edged sword",
+            "prove to be a double-edged sword"
+          ],
+          "word_family": {
+            "noun": "double-edged sword"
+          },
+          "memory_anchor": "CUTS BOTH WAYS: A blade sharp on both sides can slice your target, but also nick your own hand if you swing wildly.",
+          "story_context": "Artificial intelligence is a double-edged sword; it accelerates scientific discovery, but can automate online misinformation.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "High fame can be a ________; it brings public adulation, but strips away all personal privacy.",
+              "options": [
+                "double-edged sword",
+                "golden handshake",
+                "safe haven",
+                "blind alley"
+              ],
+              "correct": "double-edged sword",
+              "explanation": "A 'double-edged sword' is an option or tool that has both favorable and perilous consequences."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 50"
+        },
+        {
+          "word": "paradigm shift",
+          "part_of_speech": "idiomatic noun",
+          "phonetic": "/\u02c8p\u00e6r.\u0259.da\u026am \u0283\u026aft/",
+          "kid_definition": "A fundamental, revolutionary transformation in the basic concepts, models, and practices of a scientific discipline or society.",
+          "visual_cue": "icon_geocentric_earth_model_shattering_to_reveal_sun_centered_solar_system",
+          "common_collocations": [
+            "cause a paradigm shift",
+            "represent a paradigm shift",
+            "technological paradigm shift"
+          ],
+          "word_family": {
+            "noun": "paradigm shift"
+          },
+          "memory_anchor": "NEW UNIVERSE RULES: The moment when old rules are rewritten from top to bottom.",
+          "story_context": "The transition from mechanical typewriters to digital word processors marked a colossal paradigm shift in global offices.",
+          "challenges": [
+            {
+              "type": "definition_match",
+              "prompt": "What phrase describes a revolutionary, fundamental change in the dominant model of thinking?",
+              "options": [
+                "paradigm shift",
+                "slip of the tongue",
+                "leap of faith",
+                "change of heart"
+              ],
+              "correct": "paradigm shift",
+              "explanation": "A 'paradigm shift' denotes a profound change in the fundamental model or paradigm."
+            }
+          ],
+          "sources": "CEFR C1 Wordlist; Cambridge Vocabulary in Use (Advanced) Unit 45"
+        }
+      ]
+    }
+  ],
+  "master_academic_references": {
+    "cefr_reference": "Council of Europe CEFR English Wordlist C1 (Advanced 2020 Standard): Research, Emotion, Morality, Rhetoric, Civics, Aesthetics, Economics, Earth Systems, Logic & Classical Tropes.",
+    "dk_english_for_everyone": "DK English for Everyone: English Vocabulary Builder (Units 19, 20, 22, 23, 26, 27, 28, 31, 32, 33, 34, 35).",
+    "cambridge_vocabulary_in_use": "McCarthy & O'Dell: English Vocabulary in Use (Advanced - 4th Edition): Units 38 (Character), 39 (Emotion & Mind), 41 (Ecology), 43 (Discourse & Law), 45 (Science & Logic), 47 (Economics), 50 (Idioms & Metaphors).",
+    "paul_nation_4000": "Paul Nation: 4000 Essential English Words Books 5 & 6: High-frequency tier-5 lexical items, narrative contextual readings, and semantic mastery tasks.",
+    "wren_and_martin": "Wren & Martin High School English Grammar & Composition: Book II (Civics & Legalisms, Rhetoric & Oratory, Logic in Composition, Figures of Speech, Etymology of Greek/Latin roots, Literary Appreciation)."
+  }
+}

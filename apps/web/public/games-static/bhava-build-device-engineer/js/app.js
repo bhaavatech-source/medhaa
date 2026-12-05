@@ -1,6 +1,6 @@
 
 import { EventBus, DataStore, GameState, DeviceFactory } from "./engine.js";
-import { UIManager } from "./ui.js";
+import { UIManager, slotInfo } from "./ui.js";
 import { DragDropController } from "./dragdrop.js";
 import { CompatibilityEngine, SimulationEngine } from "./simulation.js";
 import { DiagnosticsPanel } from "./diagnostics.js";
@@ -8,6 +8,40 @@ import { ScoringEngine } from "./scoring.js";
 import { AnimationEngine, BackgroundMotherboard, SoundEngine, CelebrationEngine } from "./animation.js";
 import { DeviceMatchEngine } from "./devicematch.js";
 import { AnatomyExplorer } from "./anatomy.js";
+
+// One sentence on how to choose, per part type (shown in the part chooser).
+const PICK_TIPS = {
+  CPU: "More cores and more GHz = apps open faster. Faster chips use more battery and get hotter.",
+  RAM: "More GB = more apps can stay open at once. 4–6 GB is plenty for a first phone.",
+  Storage: "More GB = room for more photos, videos and games.",
+  Battery: "More mAh = the phone lasts longer before charging.",
+  Display: "More Hz = smoother scrolling. Brighter, sharper screens use more battery.",
+  Camera: "More MP = sharper photos. An AI chip helps with night photos.",
+  FrontCamera: "More MP = clearer selfies and video calls.",
+  ChargingIC: "More W = the battery charges faster.",
+  Cooling: "A bigger cooling number keeps the device from overheating.",
+  Motherboard: "The motherboard decides which other parts can fit. Start simple.",
+  OS: "Check how much memory (RAM) the system needs.",
+  GPU: "More graphics memory = smoother games and videos.",
+};
+
+// The one fact a child can compare at a glance, in big text.
+function headlineFor(c) {
+  switch (c.type) {
+    case "CPU": return `${c.cores} cores · ${c.clock} GHz`;
+    case "RAM": return `${c.size} GB`;
+    case "Storage": return `${c.size} GB`;
+    case "Battery": return `${c.capacity} mAh`;
+    case "Display": return `${c.refresh} Hz · ${c.resolution}`;
+    case "Camera": case "FrontCamera": return `${c.mp} MP${c.aiChip ? " · AI" : ""}`;
+    case "ChargingIC": return `${c.wattage} W charging`;
+    case "Cooling": return `Cools ${c.capacity}`;
+    case "GPU": return c.vram ? `${c.vram} GB graphics` : "Built-in";
+    case "OS": return `Needs ${c.minRam} GB RAM`;
+    case "Keyboard": return c.backlit ? "Backlit keys" : "Standard keys";
+    default: return "";
+  }
+}
 
 class App {
   constructor() {
@@ -46,7 +80,11 @@ class App {
     this.diagnosticsPanel = new DiagnosticsPanel(document.getElementById("diagnostics-content"));
     this.diagnosticsPanel.clear();
 
-    this.dnd = new DragDropController({ onDrop: (slotKey, payload) => this.#handleDrop(slotKey, payload) });
+    this.dnd = new DragDropController({
+      onDrop: (slotKey, payload) => this.#handleDrop(slotKey, payload),
+      // Picking a part from the list lights up the slot it belongs in.
+      onDragStart: (payload) => this.#pointToSlot(payload)
+    });
     this.svgLayer = document.getElementById("wire-layer");
     this.animEngine = new AnimationEngine(this.svgLayer);
     this.celebration = new CelebrationEngine(document.getElementById("celebration-overlay"));
@@ -54,6 +92,7 @@ class App {
     this.#buildPalette();
     this.#buildSlots();
     this.#bindBuildLevels();
+    this.#placeLevelChooser();
     this.#updateLevelProgress();
     this.#renderLearn(lessons.lessons);
     this.#renderLab();
@@ -112,6 +151,7 @@ class App {
     document.getElementById("device-title").textContent = `${icon} New ${typeName} Build`;
     document.getElementById("board-area").classList.toggle("laptop-mode", typeName === "Laptop");
     this.#syncAnatomyFrame();
+    this.#buildPalette();
     this.#buildSlots();
     this.#updateLevelProgress();
     this.diagnosticsPanel.clear();
@@ -144,6 +184,23 @@ class App {
     });
   }
 
+  // On phones and tablets the level chooser sits at the top of the build area;
+  // on wide screens it stays in the parts panel.
+  #placeLevelChooser() {
+    const levels = document.getElementById("build-levels");
+    const palette = document.getElementById("palette-panel");
+    const workspace = document.querySelector("#screen-build .workspace-panel");
+    if (!levels || !palette || !workspace) return;
+    const narrow = window.matchMedia("(max-width: 1199px), (max-height: 559px)");
+    const place = () => {
+      if (narrow.matches) workspace.insertBefore(levels, workspace.firstChild);
+      else palette.insertBefore(levels, document.getElementById("palette-tabs"));
+      levels.classList.toggle("glass", narrow.matches);
+    };
+    place();
+    narrow.addEventListener("change", place);
+  }
+
   #getLevelStatus() {
     const slots = this.device.slotSchema;
     const installed = this.device.installed;
@@ -158,6 +215,7 @@ class App {
   }
 
   #updateLevelProgress() {
+    this.#refreshGuide();
     const progress = document.getElementById("level-progress");
     if (!progress) return;
     const status = this.#getLevelStatus();
@@ -191,7 +249,7 @@ class App {
         this.#showLevelCelebration(1, deviceName, `+25 XP · ${status.required.length} core parts`);
       } else {
         this.sound.error();
-        this.ui.toast(`L1 needs ${status.missingRequired.length} more core part(s): ${status.missingRequired.join(", ")}.`, "error", 6000);
+        this.ui.toast(`L1 needs ${status.missingRequired.length} more core part(s): ${status.missingRequired.map((m) => slotInfo(m).label).join(", ")}.`, "error", 6000);
       }
       return;
     }
@@ -201,13 +259,13 @@ class App {
         this.#showLevelCelebration(2, deviceName, `+45 XP · ${status.slots.length} features`);
       } else {
         this.sound.click();
-        this.ui.toast(`L2 progress: ${status.installedAll.length}/${status.slots.length}. Add: ${status.missingAll.join(", ")}.`, "info", 6500);
+        this.ui.toast(`L2 progress: ${status.installedAll.length}/${status.slots.length}. Add: ${status.missingAll.map((m) => slotInfo(m).label).join(", ")}.`, "info", 6500);
       }
       return;
     }
     if (status.missingRequired.length > 0) {
       this.sound.error();
-      this.ui.toast(`L3 first needs core parts: ${status.missingRequired.join(", ")}.`, "error", 6000);
+      this.ui.toast(`L3 first needs core parts: ${status.missingRequired.map((m) => slotInfo(m).label).join(", ")}.`, "error", 6000);
     } else if (status.issues.length > 0) {
       this.sound.error();
       this.ui.toast(`L3 not compatible yet: ${status.issues[0].message} ${status.issues[0].hint || ""}`, "error", 6500);
@@ -217,47 +275,222 @@ class App {
     }
   }
 
+  // Left panel = a parts checklist. Every item opens the same part chooser as the slots,
+  // so there is only one way to build (no separate versions list to scroll to).
   #buildPalette() {
-    const types = [...new Set(this.components.map((c) => c.type))];
     const tabs = document.getElementById("palette-tabs");
     const list = document.getElementById("palette-list");
-    const renderList = (type) => {
-      list.innerHTML = "";
-      this.components.filter((c) => c.type === type).forEach((comp) => {
-        const el = this.ui.renderPaletteItem(comp);
-        this.dnd.makeDraggable(el, comp);
-        list.appendChild(el);
-      });
+    const heading = document.querySelector("#palette-panel > h2");
+    if (heading) heading.textContent = "Parts checklist";
+    if (list) { list.innerHTML = ""; list.hidden = true; }
+    tabs.className = "palette-tabs parts-checklist";
+    const row = (slotDef) => {
+      const info = slotInfo(slotDef.slot);
+      return `<button type="button" class="check-item" data-slot="${slotDef.slot}">
+        <span class="ci-icon" aria-hidden="true">${info.icon}</span>
+        <span class="ci-label">${info.label}</span>
+        <span class="ci-state"></span></button>`;
     };
-    const selectType = (type) => {
-      this.activePaletteType = type;
-      this.ui.renderPaletteTabs(tabs, types, type, selectType);
-      renderList(type);
-    };
-    this.ui.renderPaletteTabs(tabs, types, this.activePaletteType, selectType);
-    renderList(this.activePaletteType);
+    const needed = this.device.slotSchema.filter((s) => s.required);
+    const extras = this.device.slotSchema.filter((s) => !s.required);
+    tabs.innerHTML = `<p class="ci-group">Needed to switch on</p>${needed.map(row).join("")}
+      ${extras.length ? `<p class="ci-group">Extra features</p>${extras.map(row).join("")}` : ""}`;
+    tabs.querySelectorAll(".check-item").forEach((btn) => btn.addEventListener("click", () => this.#openPartPicker(btn.dataset.slot)));
+    this.#refreshGuide();
+  }
+
+  // Keeps the checklist ticks and the "Next step" bar in sync with the build.
+  #refreshGuide() {
+    if (!this.device) return;
+    const installed = this.device.installed;
+    document.querySelectorAll("#palette-tabs .check-item").forEach((btn) => {
+      const slotDef = this.device.slotSchema.find((s) => s.slot === btn.dataset.slot);
+      const done = !!installed[btn.dataset.slot];
+      btn.classList.toggle("done", done);
+      btn.querySelector(".ci-state").textContent = done ? "✓" : (slotDef && slotDef.required ? "needed" : "");
+    });
+
+    let bar = document.getElementById("next-step");
+    const board = document.getElementById("board-area");
+    if (!bar && board) {
+      bar = document.createElement("div");
+      bar.id = "next-step";
+      bar.setAttribute("aria-live", "polite");
+      board.insertBefore(bar, document.getElementById("slot-container"));
+    }
+    if (!bar) return;
+    const required = this.device.slotSchema.filter((s) => s.required);
+    const extras = this.device.slotSchema.filter((s) => !s.required);
+    const missingReq = required.filter((s) => !installed[s.slot]);
+    const missingExtra = extras.filter((s) => !installed[s.slot]);
+    const doneReq = required.length - missingReq.length;
+    let step, text, action, label, cls = "";
+    if (missingReq.length) {
+      const next = slotInfo(missingReq[0].slot);
+      step = `Step ${doneReq + 1} of ${required.length}`;
+      text = `Next: ${next.icon} <strong>${next.label}</strong> <span class="ns-hint">— ${next.hint.toLowerCase()}</span>`;
+      label = `Choose ${next.label} →`;
+      action = () => this.#openPartPicker(missingReq[0].slot);
+    } else if (this.buildLevel === 2 && missingExtra.length) {
+      const next = slotInfo(missingExtra[0].slot);
+      step = `Level 2 · ${extras.length - missingExtra.length} of ${extras.length} extras`;
+      text = `Your device can switch on! Add extras next: ${next.icon} <strong>${next.label}</strong>`;
+      label = `Choose ${next.label} →`;
+      action = () => this.#openPartPicker(missingExtra[0].slot);
+    } else if (this.buildLevel === 3) {
+      step = "All needed parts fitted";
+      text = "Now test if every part works together.";
+      label = "✓ Check Level";
+      action = () => document.getElementById("btn-check-level").click();
+      cls = "ready";
+    } else {
+      step = this.buildLevel === 2 ? "Every feature fitted!" : "All needed parts fitted!";
+      text = "Your device is ready. Switch it on and see if it boots.";
+      label = "⚡ Power On";
+      action = () => document.getElementById("btn-power").click();
+      cls = "ready";
+    }
+    const pct = Math.round((doneReq / Math.max(1, required.length)) * 100);
+    bar.className = cls;
+    bar.innerHTML = `<div class="ns-text"><span class="ns-step">${step}</span><span class="ns-main">${text}</span>
+      <span class="ns-bar" aria-hidden="true"><span style="width:${pct}%"></span></span></div>
+      <button type="button" class="btn ns-go">${label}</button>`;
+    bar.querySelector(".ns-go").addEventListener("click", action);
   }
 
   #buildSlots() {
     const container = document.getElementById("slot-container");
     container.innerHTML = "";
-    this.device.slotSchema.forEach((slotDef) => {
-      const slotEl = this.ui.renderSlot(slotDef);
-      this.dnd.makeDropTarget(slotEl, slotDef.slot);
-      container.appendChild(slotEl);
+    const needed = this.device.slotSchema.filter((s) => s.required);
+    const extras = this.device.slotSchema.filter((s) => !s.required);
+    const section = (title, note, defs) => {
+      const head = document.createElement("div");
+      head.className = "slot-section-title";
+      head.innerHTML = `<strong>${title}</strong><span>${note}</span>`;
+      container.appendChild(head);
+      defs.forEach((slotDef) => {
+        const slotEl = this.ui.renderSlot(slotDef);
+        // Registered before the drop target, so it can still see whether a part was picked from the list.
+        slotEl.addEventListener("click", (event) => {
+          if (event.target.closest(".slot-remove")) {
+            event.stopImmediatePropagation();
+            this.#removePart(slotDef.slot);
+            return;
+          }
+          if (!this.dnd.draggedPayload) this.#openPartPicker(slotDef.slot);
+        });
+        slotEl.addEventListener("keydown", (event) => {
+          if ((event.key === "Enter" || event.key === " ") && event.target === slotEl) { event.preventDefault(); slotEl.click(); }
+        });
+        this.dnd.makeDropTarget(slotEl, slotDef.slot);
+        container.appendChild(slotEl);
+      });
+    };
+    section(`Needed to switch on (${needed.length})`, "Fill all of these, then press Power On", needed);
+    if (extras.length) section(`Extra features (${extras.length})`, "Optional — add them for Level 2", extras);
+  }
+
+  // Tap an empty or filled slot → choose from the parts that fit it.
+  // Options are sorted cheapest → most powerful, each with one big headline fact,
+  // simple 5-dot meters (price, battery use, heat) and a "Good first choice" tag.
+  #openPartPicker(slotKey) {
+    const info = slotInfo(slotKey);
+    const options = this.components.filter((c) => c.type === slotKey).slice().sort((a, b) => (a.cost - b.cost) || (a.power - b.power));
+    const current = this.device.installed[slotKey];
+    const n = options.length;
+    const range = (key) => { const v = options.map((o) => o[key] || 0); return [Math.min(...v), Math.max(...v)]; };
+    const [cMin, cMax] = range("cost"), [pMin, pMax] = range("power"), [hMin, hMax] = range("heat");
+    const [sMin, sMax] = range("chargeSpeed");
+    const showPower = slotKey !== "Battery" && pMax > 0;   // a battery stores energy; "battery use" means nothing there
+    const dots = (v, min, max) => (max === min ? 2 : 1 + Math.round((4 * (v - min)) / (max - min)));
+    const meter = (cls, label, value, filled) => `
+      <span class="pm-row ${cls}"><span class="pm-label">${label}</span>
+        <span class="pm-dots" aria-hidden="true">${"<i class=on></i>".repeat(filled)}${"<i></i>".repeat(5 - filled)}</span>
+        <span class="pm-val">${value}</span></span>`;
+    const tier = (i) => (n < 3 ? (i === 0 ? "starter" : "pro") : i < n / 3 ? "starter" : i < (2 * n) / 3 ? "balanced" : "pro");
+    const tierText = { starter: "🟢 Starter", balanced: "🟡 Balanced", pro: "🔴 Powerful" };
+    const pick = n >= 3 ? Math.floor((n - 1) / 2) : 0;   // middle option is a sensible first choice
+    this.ui.openModal(`
+      <button class="btn modal-close-btn" id="picker-close" aria-label="Close">✕</button>
+      <div class="picker-head">
+        <span class="picker-icon" aria-hidden="true">${info.icon}</span>
+        <div><h3 class="picker-title">Choose ${info.label}</h3>
+        <p class="picker-hint">${info.hint}.</p></div>
+      </div>
+      <p class="picker-tip">💡 ${PICK_TIPS[slotKey] || "Powerful parts do more, but cost more, use more battery and get hotter."}</p>
+      <div class="picker-list">
+        ${options.map((c, i) => {
+          const fitted = current && current.id === c.id;
+          const t = tier(i);
+          const headline = headlineFor(c);
+          const heatRow = hMax === 0 && hMin === 0 ? "" : c.heat < 0
+            ? `<span class="pm-row pm-cool"><span class="pm-label">Cooling</span><span class="pm-val">❄️ cools by ${-c.heat}</span></span>`
+            : meter("pm-heat", "Heat", c.heat, dots(c.heat, hMin, hMax));
+          return `
+          <button class="picker-option tier-${t} ${fitted ? "current" : ""}" data-id="${c.id}">
+            <span class="po-top">
+              ${n > 1 ? `<span class="po-tier">${tierText[t]}</span>` : ""}
+              ${i === pick && n > 1 && !fitted ? `<span class="po-reco">⭐ Good first choice</span>` : ""}
+              ${fitted ? `<span class="po-fitted">✓ Fitted now</span>` : ""}
+            </span>
+            ${headline ? `<span class="po-headline">${headline}</span>` : ""}
+            <span class="po-name">${c.name}</span>
+            ${c.description ? `<span class="po-desc">${c.description}</span>` : ""}
+            <span class="po-meters">
+              ${meter("pm-price", "Price", `₹${c.cost}`, dots(c.cost, cMin, cMax))}
+              ${slotKey === "Battery" ? meter("pm-power", "Charge speed", `${c.chargeSpeed} W`, dots(c.chargeSpeed, sMin, sMax)) : ""}
+              ${showPower ? meter("pm-power", "Battery use", `${c.power} W`, dots(c.power, pMin, pMax)) : ""}
+              ${heatRow}
+            </span>
+          </button>`;
+        }).join("")}
+      </div>`);
+    this.ui.modalBox.classList.add("picker-modal");
+    this.ui.modalBox.scrollTop = 0;
+    document.getElementById("picker-close").addEventListener("click", () => this.ui.closeModal());
+    this.ui.modalBox.querySelectorAll(".picker-option").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const comp = options.find((c) => c.id === btn.dataset.id);
+        this.ui.closeModal();
+        if (comp) this.#handleDrop(slotKey, comp);
+      });
     });
   }
+
+  #removePart(slotKey) {
+    if (!this.device.installed[slotKey]) return;
+    this.device.remove(slotKey);
+    const slotEl = document.querySelector(`.slot[data-slot="${slotKey}"]`);
+    if (slotEl) this.ui.emptySlot(slotEl);
+    this.ui.toast(`${slotInfo(slotKey).label} removed.`, "info", 2200);
+    this.sound.click();
+    this.#drawAllWires();
+    this.#updateLevelProgress();
+  }
+
+  // After picking a part from the list, light up (and scroll to) the slot it belongs in.
+  #pointToSlot(payload) {
+    document.querySelectorAll(".slot.target").forEach((el) => el.classList.remove("target"));
+    const slotEl = document.querySelector(`.slot[data-slot="${payload.type}"]`);
+    if (!slotEl) return;
+    slotEl.classList.add("target");
+    if (window.matchMedia("(max-width: 1199px)").matches) slotEl.scrollIntoView({ behavior: "smooth", block: "center" });
+    this.ui.toast(`Now tap the ${slotInfo(payload.type).label} slot to fit ${payload.name}.`, "info", 2600);
+  }
+
 
   #handleDrop(slotKey, component) {
     if (component.type !== slotKey) {
       this.sound.error();
-      this.ui.toast(`${component.name} does not belong in the ${slotKey} slot.`, "error");
+      this.ui.toast(`${component.name} is a ${slotInfo(component.type).label} part — it goes in the ${slotInfo(component.type).label} slot, not ${slotInfo(slotKey).label}.`, "error", 4200);
       return;
     }
     this.device.install(slotKey, component);
     const slotEl = document.querySelector(`.slot[data-slot="${slotKey}"]`);
     this.ui.fillSlot(slotEl, component);
-    this.ui.toast(`${component.name} installed.`, "success");
+    document.querySelectorAll(".slot.target").forEach((el) => el.classList.remove("target"));
+    const left = this.device.slotSchema.filter((s) => s.required && !this.device.installed[s.slot]).length;
+    this.ui.toast(left ? `${component.name} fitted ✓ — ${left} more needed part${left === 1 ? "" : "s"} to switch on.` : `${component.name} fitted ✓ — all needed parts are in. Press Power On!`, "success", 2600);
     this.sound.place();
     this.animEngine.spawnParticles(slotEl, 12, "--accent-5");
     this.#drawAllWires();
@@ -344,13 +577,20 @@ class App {
     document.getElementById("btn-reset").addEventListener("click", () => {
       this.device.reset();
       this.#buildSlots();
+      this.#updateLevelProgress();
       this.diagnosticsPanel.clear();
       this.animEngine.clearWires();
     });
     document.getElementById("btn-power").addEventListener("click", async () => {
       await this.sound.unlock();
       if (!this.device.isComplete()) {
-        this.ui.toast("Some required slots are still empty.", "error");
+        const missing = this.device.slotSchema.filter((s) => s.required && !this.device.installed[s.slot]).map((s) => s.slot);
+        this.sound.error();
+        this.ui.toast(`Can't switch on yet. Still needed: ${missing.map((m) => slotInfo(m).label).join(", ")}.`, "error", 5000);
+        document.querySelectorAll(".slot.missing").forEach((el) => el.classList.remove("missing"));
+        missing.forEach((m) => document.querySelector(`.slot[data-slot="${m}"]`)?.classList.add("missing"));
+        document.querySelector(".slot.missing")?.scrollIntoView({ behavior: "smooth", block: "center" });
+        setTimeout(() => document.querySelectorAll(".slot.missing").forEach((el) => el.classList.remove("missing")), 4000);
         return;
       }
       this.ui.toast("Booting device...", "info");
@@ -375,26 +615,37 @@ class App {
         if (issues.length === 0) this.state.unlockAchievement("heat_manager");
         this.#renderProgress();
         this.sound.celebrate();
-        this.celebration.show(this.device.typeName, scoreResult.total, this.buildLevel, () => {
+        // 1) Celebration with the finished device  2) the report  3) the "Well done" card.
+        let ended = false;
+        const endSession = () => {
+          if (ended) return; ended = true;
           try {
-            if (window.BhavaSession && typeof window.BhavaSession.end === "function") {
-              window.BhavaSession.end(scoreResult.total);
-            }
-          } catch (error) {
-            console.warn("BhavaSession.end:", error.message);
-          }
-        });
-
-        const matchHTML = this.deviceMatch.buildReportHTML(this.device.installed, totalCost);
-        this.ui.openModal(`
+            if (window.BhavaSession && typeof window.BhavaSession.end === "function") window.BhavaSession.end(scoreResult.total);
+          } catch (error) { console.warn("BhavaSession.end:", error.message); }
+        };
+        const showReport = () => {
+          const matchHTML = this.deviceMatch.buildReportHTML(this.device.installed, totalCost);
+          this.ui.openModal(`
           <button class="btn modal-close-btn" id="modal-close-x">✕</button>
           <div class="score-summary">
             <span class="badge">Engineering Score: ${scoreResult.total} (${scoreResult.grade})</span>
             <span class="badge">Total Cost: ₹${totalCost}</span>
           </div>
           ${matchHTML}
+          <button class="btn btn-primary report-done" id="report-done">Done ✓</button>
         `);
-        document.getElementById("modal-close-x").addEventListener("click", () => this.ui.closeModal());
+          document.getElementById("modal-close-x").addEventListener("click", () => { this.ui.closeModal(); endSession(); });
+          document.getElementById("report-done").addEventListener("click", () => { this.ui.closeModal(); endSession(); });
+          const overlay = document.getElementById("modal-overlay");
+          const onOverlay = (e) => { if (e.target === overlay) { overlay.removeEventListener("click", onOverlay); endSession(); } };
+          overlay.addEventListener("click", onOverlay);
+        };
+        const chips = this.device.slotSchema.filter((d) => this.device.installed[d.slot]).map((d) => {
+          const info = slotInfo(d.slot);
+          return `<span class="bp-chip" title="${this.device.installed[d.slot].name}"><span aria-hidden="true">${info.icon}</span> ${info.label}</span>`;
+        }).join("");
+        this.celebration.show(this.device.typeName, scoreResult.total, this.buildLevel, showReport,
+          `<div class="built-parts"><p class="bp-title">Your ${this.device.typeName === "Laptop" ? "laptop" : "phone"} is built from</p><div class="bp-list">${chips}</div></div>`);
       } else {
         this.sound.error();
         this.ui.toast(`Failure detected: ${result.issue.message}`, "error", 5500);
@@ -462,7 +713,7 @@ class App {
     const listEl = document.getElementById("lab-list");
     const contentEl = document.getElementById("lab-content");
     const types = [...new Set(this.components.map((c) => c.type))];
-    listEl.innerHTML = types.map((t) => `<button data-type="${t}">${t} Lab</button>`).join("");
+    listEl.innerHTML = types.map((t) => `<button data-type="${t}">${slotInfo(t).icon} ${slotInfo(t).label}</button>`).join("");
 
     const showLab = (type) => {
       const examples = this.components.filter((c) => c.type === type);

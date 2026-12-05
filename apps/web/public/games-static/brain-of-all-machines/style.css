@@ -914,3 +914,10 @@ button{
     width:100%;
   }
 }
+/* 5 Dec 2026: topic buttons were squeezed on top of each other on phones.
+   They no longer shrink; on phones they wrap into rows so every topic is visible. */
+.nav-btn{ flex:0 0 auto; }
+@media (max-width: 700px){
+  #section-nav{ flex-wrap:wrap; justify-content:center; overflow-x:visible; gap:6px; padding:8px 10px; }
+  .nav-btn{ padding:8px 11px; font-size:.84rem; min-height:40px; }
+}

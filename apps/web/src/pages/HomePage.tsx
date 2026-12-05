@@ -31,6 +31,7 @@ import medhaIcon from '../assets/logo/medhaa-icon.svg';
 import { useState } from 'react'; 
 import { useEffect } from 'react';
 import { useAuth } from '../contexts/AuthContext';
+import { OPEN_ACCESS } from '../utils/openAccess';
 
 declare global {
   namespace JSX {
@@ -1907,6 +1908,7 @@ export default function HomePage() {
   useEffect(() => {
     const ASSESSMENT_PROMO_INTERVAL_MS = 15 * 60 * 1000;
     function maybeShow() {
+      if (OPEN_ACCESS) return; // assessment needs the server (utils/openAccess.ts)
       if (localStorage.getItem('medhaa_assessment_taken') === '1') return;
       setShowAssessmentPromo(true);
     }
@@ -1920,6 +1922,7 @@ export default function HomePage() {
 
   // Nudge visitors to install the Android app after they've been browsing a while.
   useEffect(() => {
+    if (OPEN_ACCESS) return; // the Android app needs the server (utils/openAccess.ts)
     const timer = window.setTimeout(() => setShowAppDownloadPromo(true), 10 * 60 * 1000);
     return () => window.clearTimeout(timer);
   }, []);
@@ -1932,7 +1935,7 @@ export default function HomePage() {
       <FloatingOrb className="orb-b" />
       <FloatingOrb className="orb-c" />
 
-      {localStorage.getItem('medhaa_assessment_taken') !== '1' && (
+      {!OPEN_ACCESS && localStorage.getItem('medhaa_assessment_taken') !== '1' && (
         <div className="home-scroll-banner" role="button" tabIndex={0}
           onClick={() => { window.location.href = '/games-static/medhaa-cognitive-assessment.html'; }}
           onKeyDown={(e) => { if (e.key === 'Enter') window.location.href = '/games-static/medhaa-cognitive-assessment.html'; }}
@@ -2005,12 +2008,12 @@ export default function HomePage() {
       <a className="medha-explore-cta" href="/student/preview">
         <Gamepad2 size={17} aria-hidden="true" /> Explore games
       </a>
-      <div className="medha-assessment-action">
+      {!OPEN_ACCESS && <div className="medha-assessment-action">
         <a className="medha-assessment-cta" href="/games-static/medhaa-cognitive-assessment.html">
           <Sparkles size={15} aria-hidden="true" /> Take the free assessment
         </a>
         <small>Optional personalized report: ₹299</small>
-      </div>
+      </div>}
     </div>
   </div>
 
@@ -2338,7 +2341,7 @@ export default function HomePage() {
       <a href="/FAQs.html">FAQs</a>
       <a href="/medhaa-feedback.html">Feedback</a>
       <a href="#contact">Contact</a>
-      <a href="https://play.google.com/store/apps/details?id=com.bhaavajaalam.medhaa" onClick={openPlayStore} className="footer-download-link">Android app</a>
+      {!OPEN_ACCESS && <a href="https://play.google.com/store/apps/details?id=com.bhaavajaalam.medhaa" onClick={openPlayStore} className="footer-download-link">Android app</a>}
     </nav>
   </div>
 

@@ -94,7 +94,7 @@ window.BHAVA_GAME_HELP = {
     goal: 'Look inside real phones and laptops, then build your own and test it.',
     steps: [
       ['🔍', 'Start with "Real Device Anatomy" to see every part and what it does.'],
-      ['📱', 'Then tap "Build Mobile". Drag parts into the right slots.'],
+      ['📱', 'Then tap "Build Mobile". Tap a slot and choose a part for it.'],
       ['⚡', 'Test your device. If something fails, read the hint and fix it.'],
     ],
     tip: 'Do Anatomy first. Building is much easier when you know the parts.',
@@ -779,7 +779,7 @@ window.BHAVA_GAME_HELP = {
    "goal": "असली फ़ोन और लैपटॉप के अंदर देखो, फिर अपना बनाकर जाँचो।",
    "steps": [
     "\"Real Device Anatomy\" से शुरू करो: हर पुर्ज़ा और उसका काम देखो।",
-    "फिर \"Build Mobile\" दबाओ। पुर्ज़ों को सही जगह खींचकर रखो।",
+    "फिर \"Build Mobile\" दबाओ। किसी खाने पर टैप करो और उसके लिए पुर्ज़ा चुनो।",
     "अपना उपकरण जाँचो। कुछ गलत हो तो संकेत पढ़कर ठीक करो।"
    ],
    "tip": "पहले Anatomy करो। पुर्ज़े पता हों तो बनाना बहुत आसान है।"
@@ -788,7 +788,7 @@ window.BHAVA_GAME_HELP = {
    "goal": "నిజమైన ఫోన్లు, ల్యాప్‌టాప్‌ల లోపల చూసి, తర్వాత నీదే ఒకటి తయారుచేసి పరీక్షించు.",
    "steps": [
     "\"Real Device Anatomy\" తో మొదలుపెట్టు: ప్రతి భాగం, దాని పని చూడు.",
-    "తర్వాత \"Build Mobile\" నొక్కు. భాగాలను సరైన చోటికి లాగు.",
+    "తర్వాత \"Build Mobile\" నొక్కు. ఒక ఖాళీ చోటుని నొక్కి, దానికి సరిపోయే భాగం ఎంచుకో.",
     "నీ పరికరాన్ని పరీక్షించు. ఏదైనా తప్పితే సూచన చదివి సరిచేయి."
    ],
    "tip": "ముందు Anatomy చేయి. భాగాలు తెలిస్తే తయారుచేయడం చాలా సులభం."

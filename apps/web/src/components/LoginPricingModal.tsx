@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import '../styles/login-pricing-modal.css';
 
@@ -9,6 +10,21 @@ interface LoginPricingModalProps {
 
 export default function LoginPricingModal({ onClose }: LoginPricingModalProps) {
  const navigate = useNavigate();
+ const closeButtonRef = useRef<HTMLButtonElement>(null);
+
+ useEffect(() => {
+   closeButtonRef.current?.focus();
+
+   const handleKeyDown = (event: KeyboardEvent) => {
+     if (event.key === 'Escape') {
+       onClose();
+     }
+   };
+
+   document.addEventListener('keydown', handleKeyDown);
+   return () => document.removeEventListener('keydown', handleKeyDown);
+ }, [onClose]);
+
  const goLogin = () => {
    onClose();
    navigate('/login/student');
@@ -18,9 +34,14 @@ export default function LoginPricingModal({ onClose }: LoginPricingModalProps) {
    navigate('/subscribe');
  };
   return (
-    <div className="lpm-overlay">
+    <div
+      className="lpm-overlay"
+      onMouseDown={(event) => {
+        if (event.target === event.currentTarget) onClose();
+      }}
+    >
       <section className="lpm-card" role="dialog" aria-modal="true" aria-labelledby="lpm-title">
-        <button className="lpm-close" onClick={onClose} aria-label="Close">✕</button>
+        <button ref={closeButtonRef} className="lpm-close" onClick={onClose} aria-label="Close">✕</button>
         <div className="lpm-content">
           <p className="lpm-eyebrow">Medhā</p>
           <h2 id="lpm-title">Keep playing</h2>

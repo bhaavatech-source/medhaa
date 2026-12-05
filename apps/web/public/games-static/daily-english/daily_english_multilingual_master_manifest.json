@@ -1,0 +1,331 @@
+{
+  "engine_name": "Daily English & Medhā Cognitive Learning System: Master Integration Manifest",
+  "version": "4.0.0-PROD",
+  "release_date": "2026-12-05",
+  "architecture_tier": "Full Production Suite (Grammar, Vocabulary, Spelling, Phonetics & Multilingual Scaffolding)",
+  "target_platform": "Medhā Interactive STEM & Cognitive Focus Games",
+  "supported_languages": {
+    "en": "English (UK / US Standards)",
+    "hi": "हिन्दी (Hindi - Devanagari Script & L1 Scaffolding)",
+    "te": "తెలుగు (Telugu - Telugu Script & L1 Scaffolding)"
+  },
+  "pedagogical_foundations": {
+    "grammar_standard": "Wren & Martin: High School English Grammar and Composition (Book I: Grammar & Book II: Composition)",
+    "vocabulary_standards": [
+      "Paul Nation: 4000 Essential English Words (Books 1 to 6)",
+      "DK English for Everyone: English Vocabulary Builder",
+      "Cambridge English Vocabulary in Use (Elementary to Advanced)",
+      "Council of Europe CEFR English Wordlists (A1, A2, B1, B2, C1)"
+    ],
+    "phonetics_and_orthography": [
+      "Daniel Jones / Peter Roach: Cambridge English Pronouncing Dictionary (18th Edition)",
+      "International Phonetic Alphabet (IPA) Standards",
+      "Merriam-Webster Guide to American Orthography & Systematic Webster Rules"
+    ]
+  },
+  "executive_statistics": {
+    "total_grammar_modules": 40,
+    "total_grammar_exercises": 500,
+    "total_spelling_phonetics_modules": 24,
+    "total_spelling_challenges": 120,
+    "total_vocabulary_words": 400,
+    "total_vocabulary_clusters": 40,
+    "total_immersion_sentences": 4092,
+    "total_multilingual_sentences_with_toggles": 569,
+    "total_languages_supported": 3
+  },
+  "core_deliverables_catalog": [
+    {
+      "category": "Master Engines (Unified Hubs)",
+      "files": [
+        {
+          "file_name": "daily_english_full_curriculum_and_exercises_master.json",
+          "description": "Unified 40-module grammar & syntax master containing 5-layer explanatory lessons (Mental Models, Linguistic Mechanics, 3-Step Decision Flowcharts, Misconception Labs, Progressive Citations) and 500 structured exercises.",
+          "size_approx": "548 KB",
+          "target_ui_tab": "Learn / Grammar Curriculum Hub",
+          "roles": [
+            "Theory Lesson Delivery",
+            "Diagnostic Testing",
+            "Exam Preparation"
+          ]
+        },
+        {
+          "file_name": "daily_english_vocab_complete_master.json",
+          "description": "Unified 400-word vocabulary engine spanning 5 CEFR Tiers (A1–C1) across 40 thematic clusters, featuring dual-coding visual icons, collocations, word families, mnemonics, micro-stories, and an O(1) quick lookup index.",
+          "size_approx": "1.24 MB",
+          "target_ui_tab": "Word Explorer / Vocabulary Gym",
+          "roles": [
+            "Vocabulary Flashcards",
+            "Quick In-Game Tooltip Dictionary",
+            "Word Family Multiplier"
+          ]
+        },
+        {
+          "file_name": "daily_english_spelling_phonetics_master.json",
+          "description": "Unified 24-module spelling, phonetics, and pronunciation engine featuring UK vs. US phonetic transcriptions, the 44 phonemes, syllable division formulas, the Schwa recovery trick, ghost letter maps, and 120 challenges.",
+          "size_approx": "226 KB",
+          "target_ui_tab": "Phonics & Spelling Clinic",
+          "roles": [
+            "Spelling Rule Verification",
+            "UK/US Accent Training",
+            "Ghost Letter Mini-Games"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Multilingual Engines (Hindi & Telugu L1 Scaffolding)",
+      "files": [
+        {
+          "file_name": "daily_english_vocab_multilingual_hi_te.json",
+          "description": "Complete 400-word multilingual vocabulary database with Devanagari and Telugu phonetic transliterations, native meanings, kid-friendly definitions, localized memory hooks, and translated narrative sentences.",
+          "size_approx": "1.37 MB",
+          "target_ui_tab": "Multilingual Word Hub & Tooltips",
+          "roles": [
+            "Bilingual Word Cards",
+            "Instant Tooltip Lookups in Regional Scripts",
+            "Mother-Tongue Scaffolding"
+          ]
+        },
+        {
+          "file_name": "daily_english_grammar_spelling_multilingual_hi_te.json",
+          "description": "Comprehensive multilingual curriculum covering all 40 Grammar and 24 Spelling modules with 5-layer mental models, Sanskrit/Hindi and Telugu grammatical terminology bridges (कर्ता/विधेय, కర్త/విధేయం), decision flowcharts, and misconception labs.",
+          "size_approx": "371 KB",
+          "target_ui_tab": "Multilingual Lesson Hub",
+          "roles": [
+            "Concept Explanation in Mother Tongue",
+            "Bilingual Grammar Teaching",
+            "Parent Guidance Mode"
+          ]
+        },
+        {
+          "file_name": "daily_english_immersion_multilingual_hi_te.json",
+          "description": "Curated sentence engine containing 569 contextual sentences across 48 modules with side-by-side English, Hindi, and Telugu translations, target chunk brackets, and localized pedagogical notes for interactive language toggles.",
+          "size_approx": "722 KB",
+          "target_ui_tab": "Bilingual Practice Arena",
+          "roles": [
+            "3-Way Language Toggle [EN | HI | TE]",
+            "Click-to-Translate Sentence Hints",
+            "Bilingual Reading Practice"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "100x Massive Immersion Sentence Banks (4,092 Total Sentences)",
+      "files": [
+        {
+          "file_name": "daily_english_immersion_bank_phase_a.json",
+          "description": "Phase A Immersion Bank: 881 curated sentences covering Levels 1 & 2 (Modules 1 to 16: Sentence Types, Inversions, 8 Parts of Speech, Plurals, Cases, Articles, 231 Pronoun Order, Prepositions).",
+          "size_approx": "397 KB",
+          "sentence_count": 881,
+          "target_ui_tab": "Foundations Game Arcade",
+          "roles": [
+            "Endless Sentence Generation",
+            "Flashcard Drills",
+            "Error Hunter"
+          ]
+        },
+        {
+          "file_name": "daily_english_immersion_bank_phase_b.json",
+          "description": "Phase B Immersion Bank: 880 curated sentences covering Levels 3 & 4 (Modules 17 to 32: Stative Verbs, Perfect Timestamps, Voice, Concord I & II, Non-Finites, Clauses, Reported Speech, Conditionals).",
+          "size_approx": "425 KB",
+          "sentence_count": 880,
+          "target_ui_tab": "Advanced Syntax & Logic Arcade",
+          "roles": [
+            "Grammar Boss Battles",
+            "Conditionals Simulator",
+            "Reported Speech Puzzles"
+          ]
+        },
+        {
+          "file_name": "daily_english_immersion_bank_phase_c.json",
+          "description": "Phase C Immersion Bank: 731 curated sentences covering Level 5 Master Rules (Modules 33–40: Mass Uncountables, Plural Shifts, Tag Questions) plus 8 Specialized Spelling/Homophone immersion clusters.",
+          "size_approx": "244 KB",
+          "sentence_count": 731,
+          "target_ui_tab": "Exam Traps & Orthography Clinic",
+          "roles": [
+            "Trap Diagnostician",
+            "Homophone Crossroads",
+            "Punctuation Mechanic"
+          ]
+        },
+        {
+          "file_name": "daily_english_immersion_bank_phase_d.json",
+          "description": "Phase D Immersion Bank: 1,600 multi-context domain sentences providing 4 real-world application sentences (Story, Exam, STEM/Robotics, Daily Life/Civics) for each of the 400 vocabulary words.",
+          "size_approx": "545 KB",
+          "sentence_count": 1600,
+          "target_ui_tab": "Vocabulary In-Context Simulator",
+          "roles": [
+            "Contextual Sentence Builders",
+            "Domain-Specific Reading Quests",
+            "Vocabulary Multi-Context Engine"
+          ]
+        }
+      ]
+    }
+  ],
+  "client_ui_architecture_and_routes": [
+    {
+      "route": "/learn/grammar/{module_id}",
+      "component": "GrammarLessonView",
+      "primary_source_file": "daily_english_grammar_spelling_multilingual_hi_te.json",
+      "fallback_source_file": "daily_english_full_curriculum_and_exercises_master.json",
+      "ui_layout": {
+        "header": "Module Title with CEFR/Level Badge + Wren & Martin Reference",
+        "language_selector": "Interactive Segmented Control [English | हिन्दी | తెలుగు]",
+        "sections": [
+          {
+            "id": "mental_model",
+            "title": "Mental Model & Real-World Analogy (Layer 1)"
+          },
+          {
+            "id": "linguistic_mechanics",
+            "title": "Structural Rules & Phonetics (Layer 2)"
+          },
+          {
+            "id": "decision_algorithm",
+            "title": "3-Step Decision Flowchart (Layer 3)"
+          },
+          {
+            "id": "misconception_lab",
+            "title": "Trap Diagnosis & Common Errors (Layer 4)"
+          },
+          {
+            "id": "progressive_examples",
+            "title": "Progressive Examples & Citations (Layer 5)"
+          }
+        ],
+        "action_bar": "Launch 'Practice Exercises' (10 questions) or 'Launch Endless Immersion Arcade'"
+      }
+    },
+    {
+      "route": "/vocab/{cefr_tier}/{cluster_id}",
+      "component": "VocabularyClusterView",
+      "primary_source_file": "daily_english_vocab_multilingual_hi_te.json",
+      "fallback_source_file": "daily_english_vocab_complete_master.json",
+      "ui_layout": {
+        "header": "Cluster Title with Icon, Theme Description & CEFR Tier",
+        "view_modes": [
+          "Card Flip Mode (Flashcards)",
+          "Grid Matrix",
+          "Interactive Story Mode"
+        ],
+        "card_elements": [
+          "Target English Word + Part of Speech + IPA Phonetics",
+          "Audio Playback Buttons: [UK Voice (RP)] and [US Voice (GenAm)]",
+          "Regional Transliteration & Meaning: [हिन्दी: लिपि & अर्थ] and [తెలుగు: లిపి & అర్థం]",
+          "Dual-Coding Visual Icon / Illustration",
+          "Kid-Friendly Conceptual Definition",
+          "Memory Anchor / Mnemonic Technique",
+          "Collocation Chips & Word Family Tree (Noun / Verb / Adj / Adv)",
+          "Micro-Story Context Sentence with Translation Toggle"
+        ]
+      }
+    },
+    {
+      "route": "/spelling/{module_id}",
+      "component": "SpellingPhoneticsLabView",
+      "primary_source_file": "daily_english_spelling_phonetics_master.json",
+      "multilingual_companion_file": "daily_english_grammar_spelling_multilingual_hi_te.json",
+      "ui_layout": {
+        "header": "Spelling Rule / Phonetic Focus Title",
+        "sub_modules": [
+          "Rule Mechanics & Decision Algorithm",
+          "The Ghost Letter Mystery Map (Germanic, Latin, French, Greek)",
+          "UK vs. US Phonetic Splits (Flap T, Rhotic R, Broad A, Yod-Dropping)",
+          "The Schwa (/ə/) Unstressed Vowel Hunter"
+        ],
+        "interactive_games": [
+          {
+            "name": "Ghost Letter Hunter",
+            "mechanic": "Tap the missing silent letter before time expires."
+          },
+          {
+            "name": "Homophone Crossroads",
+            "mechanic": "Select the correct twin (affect vs effect) for the vehicle to proceed."
+          },
+          {
+            "name": "Syllable Slicer",
+            "mechanic": "Slice long words according to VCCV / V-CV rules."
+          }
+        ]
+      }
+    },
+    {
+      "route": "/practice/{module_id}",
+      "component": "ImmersionArcadeView",
+      "primary_source_file": "daily_english_immersion_multilingual_hi_te.json",
+      "high_volume_pool_files": [
+        "daily_english_immersion_bank_phase_a.json",
+        "daily_english_immersion_bank_phase_b.json",
+        "daily_english_immersion_bank_phase_c.json",
+        "daily_english_immersion_bank_phase_d.json"
+      ],
+      "ui_layout": {
+        "header": "Practice Mode: Filter by Tier (Beginner, Intermediate, Advanced, Contrast Trap)",
+        "game_types": [
+          {
+            "type": "Sentence Scrambler",
+            "description": "Drag and drop shuffled phrases into canonical English word order."
+          },
+          {
+            "type": "Error Hunter / Spot the Bug",
+            "description": "Identify and tap the ungrammatical chunk in the sentence."
+          },
+          {
+            "type": "Bilingual Context Matcher",
+            "description": "Match the English sentence with its Hindi or Telugu equivalent."
+          },
+          {
+            "type": "Endless Focus Flash",
+            "description": "Rapid-fire identification of bracketed grammatical tokens under time pressure."
+          }
+        ],
+        "hud_elements": [
+          "Streak Counter",
+          "Accuracy Meter",
+          "XP Progress Bar",
+          "Pedagogical Hint Modal"
+        ]
+      }
+    }
+  ],
+  "client_telemetry_and_state_management": {
+    "user_profile_state": {
+      "cefr_active_level": "A1 | A2 | B1 | B2 | C1",
+      "grammar_mastery_pct": "Percentage of 40 modules completed with >= 80% accuracy",
+      "spelling_accuracy_index": "Tracks retention of silent letters, double letters, and homophones",
+      "vocabulary_bank_size": "Number of active words acquired out of 400",
+      "streak_days": "Consecutive days completed",
+      "daily_focus_minutes": "Time spent in cognitive engagement"
+    },
+    "audio_tts_configuration": {
+      "uk_voice_spec": {
+        "lang": "en-GB",
+        "rate": 0.9,
+        "pitch": 1.0,
+        "recommended_tts": "Google UK English Male / Female"
+      },
+      "us_voice_spec": {
+        "lang": "en-US",
+        "rate": 0.9,
+        "pitch": 1.0,
+        "recommended_tts": "Google US English Natural"
+      },
+      "hi_voice_spec": {
+        "lang": "hi-IN",
+        "rate": 0.95,
+        "pitch": 1.0,
+        "recommended_tts": "Google हिन्दी"
+      },
+      "te_voice_spec": {
+        "lang": "te-IN",
+        "rate": 0.95,
+        "pitch": 1.0,
+        "recommended_tts": "Google తెలుగు"
+      }
+    },
+    "instant_tooltip_integration_rule": "When user clicks or long-presses any word tagged with data-vocab-key='word', fetch quick_lookup_index[word] from daily_english_vocab_multilingual_hi_te.json to display instant bilingual popup modal in < 5ms."
+  }
+}

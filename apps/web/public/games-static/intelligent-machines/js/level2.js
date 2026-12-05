@@ -164,10 +164,10 @@ function buildAbilityModule(a){
       <tbody>
         ${a.compare.map(c => `
           <tr>
-            <td>${c.aspect}</td>
-            <td>${c.human}</td>
-            <td>${c.machine}</td>
-            <td>
+            <td data-label="Aspect">${c.aspect}</td>
+            <td data-label="Human">${c.human}</td>
+            <td data-label="Machine">${c.machine}</td>
+            <td data-label="Who does it better?">
               <span class="${badgeClass(c.winner)}">
                 ${
                   c.winner === 'both'

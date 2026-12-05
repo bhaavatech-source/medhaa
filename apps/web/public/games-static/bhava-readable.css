@@ -1,0 +1,40 @@
+/* bhava-readable.css — set a minimum readable text size on phones (5 Dec 2026).
+   Loaded from bhava-game-nav.js so every game gets it. A game can opt out with
+   <html data-bhava-readable="off">. */
+@media (max-width: 900px) {
+  /* Lift every sub-12 px label up to 12 px. Lift under-14 px body text to 14 px. */
+  html:not([data-bhava-readable="off"]) body {
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+  }
+  html:not([data-bhava-readable="off"]) body * {
+    min-height: 0;   /* keep layouts intact */
+  }
+}
+@media (max-width: 700px) {
+  html:not([data-bhava-readable="off"]) p,
+  html:not([data-bhava-readable="off"]) li,
+  html:not([data-bhava-readable="off"]) span,
+  html:not([data-bhava-readable="off"]) small,
+  html:not([data-bhava-readable="off"]) label,
+  html:not([data-bhava-readable="off"]) td,
+  html:not([data-bhava-readable="off"]) div,
+  html:not([data-bhava-readable="off"]) button,
+  html:not([data-bhava-readable="off"]) a {
+    font-size: max(12px, 0.8rem) !important;
+  }
+  /* Common small-label classes used across the games */
+  html:not([data-bhava-readable="off"]) .small,
+  html:not([data-bhava-readable="off"]) .muted,
+  html:not([data-bhava-readable="off"]) .pill,
+  html:not([data-bhava-readable="off"]) .chip,
+  html:not([data-bhava-readable="off"]) .hint,
+  html:not([data-bhava-readable="off"]) .note,
+  html:not([data-bhava-readable="off"]) .tag,
+  html:not([data-bhava-readable="off"]) .meta,
+  html:not([data-bhava-readable="off"]) .caption {
+    font-size: max(12px, 0.78rem) !important;
+  }
+  /* Scale the main body up a notch so prose is easy to read */
+  html:not([data-bhava-readable="off"]) body { font-size: 15px; }
+}

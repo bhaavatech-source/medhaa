@@ -2,6 +2,7 @@
 import { audioBus } from "./audio.js";
 import { spawnParticles } from "./animation.js";
 import { DragDropManager } from "./dragdrop.js";
+import { drawBike, describeBike } from "./bikeArt.js";
 
 const PART_ICONS = {
   frame:"\ud83e\udea8", fork:"\ud83d\udd29", headset:"\u2699\ufe0f", stem:"\ud83d\udd27", handlebar:"\ud83c\udfae",
@@ -21,6 +22,7 @@ const PART_ICONS = {
 };
 
 function iconFor(slot) { return PART_ICONS[slot] || "\ud83d\udd27"; }
+function prettySlot(slot) { return slot.replace(/_/g, " "); }
 
 const MENTOR_QUESTIONS = {
   chain: "Why do you think the chain needs to connect the crankset to the rear wheel?",
@@ -69,7 +71,7 @@ export class UIManager {
 
   renderHome() {
     const tpl = document.getElementById("tpl-home-screen").content.cloneNode(true);
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(tpl);
     this.root.querySelectorAll("[data-action]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -97,6 +99,16 @@ export class UIManager {
     (handlers[action] || (() => {}))();
   }
 
+  // Every new screen starts at the top (the page scrolls as a whole now).
+  _toTop() {
+    // On phones the shared layout kit makes <body> the scrolling box, so reset both.
+    const go = () => {
+      window.scrollTo(0, 0);
+      [document.scrollingElement, document.documentElement, document.body].forEach(el => { if (el) el.scrollTop = 0; });
+    };
+    go(); requestAnimationFrame(go); setTimeout(go, 80);
+  }
+
   _backButton(label = "\u2190 Back to Workshop", action = () => this.renderHome()) {
     const btn = document.createElement("button");
     btn.textContent = label;
@@ -107,7 +119,7 @@ export class UIManager {
 
   // ---------------- BIKE ANATOMY ----------------
   renderAnatomy() {
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(this._backButton());
     const anatomy = this.engine.data.bike_anatomy || {};
     const wrap = document.createElement("section");
@@ -176,7 +188,7 @@ export class UIManager {
   renderLevelSelect(bikeTypeId) {
     const type = this.engine.getBikeType(bikeTypeId);
     if (!type) { this.renderHome(); return; }
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(this._backButton());
     const wrap = document.createElement("section");
     wrap.className = "glass-panel fade-in";
@@ -209,21 +221,25 @@ export class UIManager {
     const build = this.engine.startBuild(bikeTypeId, levelId);
     if (!build) { this.renderHome(); return; }
     const tpl = document.getElementById("tpl-build-screen").content.cloneNode(true);
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(this._backButton("\u2190 Back to Levels", () => this.renderLevelSelect(bikeTypeId)));
     this.root.appendChild(tpl);
 
     const tray = document.getElementById("parts-tray");
     tray.innerHTML = `<h3>${build.type.name}</h3><span class="badge level-badge-${levelId}" style="display:inline-block;margin-bottom:.6rem">${build.levelDef.label}</span>
-      <p style="font-size:.82rem;color:var(--text-1)">Drag a part onto the matching slot on the right \u2192</p>`;
+      <p class="build-hint">Tap a part to fit it, or drag it onto its slot.</p>`;
+    const partsGrid = document.createElement("div");
+    partsGrid.className = "parts-grid";
+    tray.appendChild(partsGrid);
 
     build.levelDef.requiredSlots.forEach(slot => {
       const card = document.createElement("div");
       card.className = "part-card fade-in";
       const part = { id: `${slot}_generic`, name: slot.replace(/_/g," "), cost: 20, weightKg: 1, isLearningPart: true };
+      card.dataset.partSlot = slot;
       card.innerHTML = `<span class="part-icon">${iconFor(slot)}</span><span class="part-name">${slot.replace(/_/g," ")}</span>`;
       this.dragDrop.makeDraggable(card, part.id, part, slot);
-      tray.appendChild(card);
+      partsGrid.appendChild(card);
     });
 
     if (build.levelDef.optionalSlots?.length) {
@@ -231,14 +247,18 @@ export class UIManager {
       optHeader.textContent = "Optional Features";
       optHeader.style.marginTop = "1rem";
       tray.appendChild(optHeader);
+      const optGrid = document.createElement("div");
+      optGrid.className = "parts-grid";
+      tray.appendChild(optGrid);
       build.levelDef.optionalSlots.forEach(slot => {
         const card = document.createElement("div");
         card.className = "part-card fade-in";
         card.style.borderColor = "var(--accent-2)";
         const part = { id: `${slot}_generic`, name: slot.replace(/_/g," "), cost: 15, weightKg: 0.4, isLearningPart: true };
+        card.dataset.partSlot = slot;
         card.innerHTML = `<span class="part-icon">${iconFor(slot)}</span><span class="part-name">${slot.replace(/_/g," ")} \u2728</span>`;
         this.dragDrop.makeDraggable(card, part.id, part, slot);
-        tray.appendChild(card);
+        optGrid.appendChild(card);
       });
     }
 
@@ -249,13 +269,17 @@ export class UIManager {
     dropArea.style.padding = "1rem";
     dropArea.style.height = "100%";
     dropArea.style.overflowY = "auto";
-    dropArea.innerHTML = `<h4 style="color:var(--text-1)">Assembly Slots (${build.levelDef.requiredSlots.length} required)</h4>`;
+    dropArea.innerHTML = `<h4 style="color:var(--text-1)">Assembly slots \u2014 ${build.levelDef.requiredSlots.length} needed${build.levelDef.optionalSlots?.length ? `, ${build.levelDef.optionalSlots.length} extra` : ""}</h4>`;
+    const slotGrid = document.createElement("div");
+    slotGrid.className = "slot-grid";
+    dropArea.appendChild(slotGrid);
+    const optionalSet = new Set(build.levelDef.optionalSlots || []);
     build.levelDef.requiredSlots.concat(build.levelDef.optionalSlots || []).forEach(slot => {
       const zone = document.createElement("div");
-      zone.className = "dropzone";
+      zone.className = optionalSet.has(slot) ? "dropzone slot-optional" : "dropzone";
       zone.innerHTML = `<span class="slot-label">${iconFor(slot)} ${slot.replace(/_/g," ")}</span><span class="slot-status">\u2014</span>`;
       this.dragDrop.makeDropZone(zone, slot);
-      dropArea.appendChild(zone);
+      slotGrid.appendChild(zone);
     });
     canvasWrap.appendChild(dropArea);
 
@@ -265,8 +289,14 @@ export class UIManager {
     canvasWrap.insertBefore(progressWrap, dropArea);
 
     const inspector = document.getElementById("inspector-panel");
-    inspector.innerHTML = `<button id="complete-build-btn">🚲 Ride Now!</button>`;
-    inspector.querySelector("#complete-build-btn").addEventListener("click", () => this._finishBuild(bikeTypeId));
+    inspector.innerHTML = `<button id="complete-build-btn" disabled>\ud83d\udeb2 Ride Now!</button>
+      <p class="ride-hint" id="ride-hint" aria-live="polite"></p>
+      <div id="mentor-feed" aria-live="polite"></div>`;
+    inspector.querySelector("#complete-build-btn").addEventListener("click", () => {
+      // A cycle can only ride when every required part is fitted.
+      if (this.engine.buildProgress().filled < this.engine.buildProgress().total) { this._updateProgress(); return; }
+      this._finishBuild(bikeTypeId);
+    });
 
     this._updateProgress();
   }
@@ -275,9 +305,20 @@ export class UIManager {
     const prog = this.engine.buildProgress();
     const wrap = document.getElementById("build-progress");
     if (!wrap) return;
-    wrap.innerHTML = `<div style="display:flex;justify-content:space-between;font-size:.82rem;color:var(--text-1)">
-      <span>Progress: ${prog.filled}/${prog.total} parts</span><span>${prog.percent}%</span></div>
+    wrap.innerHTML = `<div class="prog-line">
+      <span>Parts fitted: ${prog.filled} of ${prog.total}</span><span>${prog.percent}%</span></div>
       <div class="score-bar"><span style="width:${prog.percent}%"></span></div>`;
+    const ready = prog.total > 0 && prog.filled >= prog.total;
+    const btn = document.getElementById("complete-build-btn");
+    const hint = document.getElementById("ride-hint");
+    if (btn) btn.disabled = !ready;
+    if (hint) {
+      const left = prog.total - prog.filled;
+      const missing = this.engine.getRequiredSlots().filter(s => !this.engine.currentBuild.installed[s]);
+      hint.textContent = ready
+        ? "All parts are fitted. Tap Ride Now!"
+        : `Fit ${left} more part${left === 1 ? "" : "s"} to ride: ${missing.slice(0, 3).map(prettySlot).join(", ")}${missing.length > 3 ? "\u2026" : ""}`;
+    }
   }
 
   _handleDrop({ part, fromSlot, targetSlot, dropZoneEl }) {
@@ -287,7 +328,7 @@ export class UIManager {
       dropZoneEl?.classList.add("slot-error");
       setTimeout(() => dropZoneEl?.classList.remove("slot-error"), 400);
       audioBus.fail();
-      this._mentorSay(`You picked up “${slot.replace(/_/g," ")}” but released it in the “${targetSlot.replace(/_/g," ")}” slot. Drag it to the slot with the same name.`);
+      this._mentorSay(`You picked up “${slot.replace(/_/g," ")}” but released it in the “${targetSlot.replace(/_/g," ")}” slot. Try the slot with the same name.`);
       return;
     }
     const res = this.engine.installPart(slot, part);
@@ -297,7 +338,11 @@ export class UIManager {
     if (res.ok || part.isLearningPart) {
       dropZoneEl.classList.remove("slot-error");
       dropZoneEl.classList.add("slot-filled");
-      statusEl.textContent = "\u2705 Installed";
+      statusEl.textContent = "\u2705 Fitted";
+      document.querySelectorAll(`#parts-tray .part-card[data-part-slot="${slot}"]`).forEach(c => {
+        c.classList.add("is-placed");
+        c.setAttribute("aria-label", `${prettySlot(slot)} fitted`);
+      });
       audioBus.success();
       const rect = dropZoneEl.getBoundingClientRect();
       spawnParticles(document.getElementById("bike-canvas-wrap"), "spark", rect.width / 2, rect.height / 2, 6);
@@ -325,55 +370,86 @@ export class UIManager {
   _finishBuild(bikeTypeId) {
     const result = this.engine.completeBuild();
     if (!result) return;
-    try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end((result && typeof result.score === 'number') ? result.score : undefined);}catch(e){}
+    // Medhā expects a score from 0 to 100. The "Well done" card comes only when the child
+    // presses Finish (or leaves the result), so it never covers the finished cycle (5 Dec 2026).
+    const medhaScore = Math.max(0, Math.min(100, Math.round((result.scoreResult?.engineeringScore || 0) * 10)));
+    let ended = false;
+    const endSession = () => {
+      if (ended) return; ended = true;
+      try { if (window.BhavaSession && typeof BhavaSession.end === "function") BhavaSession.end(medhaScore); } catch (e) {}
+    };
     const build = this.engine.currentBuild;
     const usedParts = Object.keys(build.installed);
+    const levelLabel = (build.levelDef && build.levelDef.label) || `Level ${build.levelId}`;
+    const features = describeBike(new Set(usedParts));
     const canvasWrap = document.getElementById("bike-canvas-wrap");
     const inspector = document.getElementById("inspector-panel");
     const tray = document.getElementById("parts-tray");
 
-    // The parts tray is no longer needed once the build is done — give the reveal the full stage.
+    // The parts tray is no longer needed once the build is done — the result layout
+    // (responsive-fix.css: .build-screen.is-complete) gives the cycle the main stage.
     if (tray) tray.style.display = "none";
-    canvasWrap.style.gridColumn = "1 / -1";
+    canvasWrap.closest(".build-screen")?.classList.add("is-complete");
+    // Show the finished cycle first (after the new layout has been applied).
+    this._toTop();
 
     // Replace the assembly board with a confident, celebratory completed-bike reveal.
     canvasWrap.innerHTML = `
       <section class="bike-reveal" aria-label="Completed cycle">
         <div class="reveal-title">\ud83c\udf89 You built a cycle!</div>
         <p>Your ${build.type.name} is ready to ride.</p>
+        <p class="level-chip">${levelLabel}</p>
         <div class="bike-stage">
           <span class="sparkle s1">\u2728</span><span class="sparkle s2">\u2726</span><span class="sparkle s3">\u2728</span>
-          <svg class="completed-bike-svg" viewBox="0 0 760 390" role="img" aria-label="Cycle assembled from selected components">
-            <defs><linearGradient id="bikePaint" x1="0" x2="1"><stop stop-color="#4fd1c5"/><stop offset="1" stop-color="#5b8def"/></linearGradient></defs>
-            <path class="ground-line" d="M70 325 H700"/>
-            <g class="wheel wheel-rear"><circle cx="210" cy="260" r="92"/><circle class="hub" cx="210" cy="260" r="7"/><g class="spokes">${Array.from({length:12},(_,i)=>`<line x1="210" y1="260" x2="${210+88*Math.cos(i*Math.PI/6)}" y2="${260+88*Math.sin(i*Math.PI/6)}"/>`).join('')}</g></g>
-            <g class="wheel wheel-front"><circle cx="570" cy="260" r="92"/><circle class="hub" cx="570" cy="260" r="7"/><g class="spokes">${Array.from({length:12},(_,i)=>`<line x1="570" y1="260" x2="${570+88*Math.cos(i*Math.PI/6)}" y2="${260+88*Math.sin(i*Math.PI/6)}"/>`).join('')}</g></g>
-            <g class="frame-animated"><path d="M210 260 L330 112 L430 260 Z M330 112 L510 115 L430 260 M430 260 L570 260"/><path d="M510 115 L550 260 M505 115 L475 77 M465 75 L540 75"/></g>
-            <path class="seat-post" d="M330 112 L312 65"/><path class="seat" d="M275 60 Q312 43 350 61 Q315 75 275 60"/>
-            <path class="chain-animated" d="M430 260 H210"/>
-            <g class="crankset-spin"><g class="chainring"><circle cx="430" cy="260" r="27"/><circle cx="430" cy="260" r="5"/></g><path class="crank" d="M430 260 L455 292 M430 260 L405 228"/><path class="pedal" d="M447 296 H470 M395 224 H416"/></g>
-            <path class="handlebar" d="M475 77 L465 35 M430 35 H500"/>
+          <svg class="completed-bike-svg bike-${bikeTypeId}" viewBox="0 0 760 400" role="img" aria-label="${build.type.name}, ${levelLabel}: ${features.join(", ") || "basic parts"}">
+            ${drawBike(bikeTypeId, new Set(usedParts))}
           </svg>
         </div>
+        ${features.length ? `<p class="bike-features"><strong>Special parts on your cycle:</strong> ${features.join(" \u00b7 ")}</p>` : `<p class="bike-features">A bare, just-movable cycle. Try Level 2 to add handlebars, brakes and more!</p>`}
         <h4>Components you used (${usedParts.length})</h4>
-        <div class="used-parts">${usedParts.map(slot => `<span>${iconFor(slot)} ${slot.replace(/_/g," ")}</span>`).join("")}</div>
+        <p class="chip-hint">Tap a part to find it on your cycle \ud83d\udc46</p>
+        <div class="used-parts">${usedParts.map(slot => `<button type="button" class="part-chip" data-slot="${slot}" aria-pressed="false">${iconFor(slot)} ${slot.replace(/_/g," ")}</button>`).join("")}</div>
         <p class="confidence-message">Every part has a job. Together, they make your cycle move. Great engineering! \ud83d\udc4f</p>
       </section>`;
 
     inspector.innerHTML = `<h3>\ud83c\udfc6 Engineering Score: ${result.scoreResult.engineeringScore}/10</h3>
       <div class="score-bar"><span style="width:${result.scoreResult.engineeringScore * 10}%"></span></div>
       <div class="mentor-bubble">You completed the build. Look at your cycle, then try another level to discover more features!</div>
-      <button id="rebuild-btn" style="margin-top:1rem">Build Another Cycle</button>
+      <button id="finish-btn" class="finish-btn">✅ Finish</button>
+      <button id="rebuild-btn">Build Another Cycle</button>
       <button id="back-home2">Back to Workshop</button>`;
-    inspector.querySelector("#back-home2").addEventListener("click", () => this.renderHome());
-    inspector.querySelector("#rebuild-btn").addEventListener("click", () => this.renderLevelSelect(bikeTypeId));
+    inspector.querySelector("#finish-btn").addEventListener("click", endSession);
+    inspector.querySelector("#back-home2").addEventListener("click", () => { endSession(); this.renderHome(); });
+    inspector.querySelector("#rebuild-btn").addEventListener("click", () => { endSession(); this.renderLevelSelect(bikeTypeId); });
+    this._wirePartHighlight(canvasWrap);
     this._confetti(canvasWrap);
     audioBus.success();
   }
 
+  // Tapping (or hovering) a part name lights that part up on the cycle picture.
+  _wirePartHighlight(scope) {
+    const svg = scope.querySelector(".completed-bike-svg");
+    if (!svg) return;
+    let pinned = null;
+    const show = (slot) => {
+      svg.querySelectorAll("[data-parts]").forEach(g => g.classList.toggle("hl", !!slot && g.dataset.parts.split(" ").includes(slot)));
+      svg.classList.toggle("focus", !!slot);
+    };
+    scope.querySelectorAll(".part-chip").forEach(chip => {
+      chip.addEventListener("pointerenter", () => { if (!pinned) show(chip.dataset.slot); });
+      chip.addEventListener("pointerleave", () => { if (!pinned) show(null); });
+      chip.addEventListener("click", () => {
+        pinned = pinned === chip.dataset.slot ? null : chip.dataset.slot;
+        scope.querySelectorAll(".part-chip").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.slot === pinned)));
+        show(pinned);
+        if (pinned) svg.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    });
+  }
+
   // ---------------- LESSONS ----------------
   renderLessons() {
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(this._backButton());
     const wrap = document.createElement("section");
     wrap.className = "glass-panel fade-in";
@@ -397,7 +473,7 @@ export class UIManager {
 
   // ---------------- COMPONENT LAB ----------------
   renderLab() {
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(this._backButton());
     const wrap = document.createElement("section");
     wrap.className = "glass-panel fade-in";
@@ -436,7 +512,7 @@ export class UIManager {
 
   // ---------------- REPAIR ----------------
   renderRepair() {
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(this._backButton());
     const wrap = document.createElement("section");
     wrap.className = "glass-panel fade-in";
@@ -468,7 +544,7 @@ export class UIManager {
 
   // ---------------- MISSIONS ----------------
   renderMissionsScreen(mode) {
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(this._backButton());
     const wrap = document.createElement("section");
     wrap.className = "glass-panel fade-in";
@@ -508,7 +584,7 @@ export class UIManager {
 
   // ---------------- INVENT ----------------
   renderInvent() {
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(this._backButton());
     const ideas = ["Flying Cycle","Solar Cycle","Moon Cycle","Mars Cycle","Underwater Cycle","Snow Cycle","Foldable Cycle","Smart AI Cycle","Medical Emergency Cycle","Disaster Relief Cycle"];
     const wrap = document.createElement("section");
@@ -534,7 +610,7 @@ export class UIManager {
 
   // ---------------- ACHIEVEMENTS ----------------
   renderAchievements() {
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(this._backButton());
     const wrap = document.createElement("section");
     wrap.className = "glass-panel fade-in";
@@ -555,7 +631,7 @@ export class UIManager {
 
   // ---------------- GLOSSARY ----------------
   renderGlossary() {
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(this._backButton());
     const wrap = document.createElement("section");
     wrap.className = "glass-panel fade-in";
@@ -573,7 +649,7 @@ export class UIManager {
 
   // ---------------- GARAGE ----------------
   renderGarage() {
-    this.root.innerHTML = "";
+    this.root.innerHTML = ""; this._toTop();
     this.root.appendChild(this._backButton());
     const wrap = document.createElement("section");
     wrap.className = "glass-panel fade-in";

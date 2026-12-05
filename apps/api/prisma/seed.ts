@@ -76,6 +76,7 @@ if (!school) {
     // Permanent Free
     { slug: 'bhava-build-device-engineer', title: 'Bhava Build Device Engineer', domain: 'stem-engineering', isFreeTier: true, entryPath: 'bhava-build-device-engineer/index.html' },
     { slug: 'bhava-smriti', title: 'Bhava Smriti', domain: 'cognitive-memory', isFreeTier: true, entryPath: 'bhava-smriti/index.html' },
+    { slug: 'build-anything', title: 'Build Anything', domain: 'stem-engineering', isFreeTier: true, entryPath: 'build-anything/index.html' },
     { slug: 'build-your-car', title: 'Build Your Car', domain: 'stem-engineering', isFreeTier: true, entryPath: 'build-your-car/index.html' },
     { slug: 'brain-of-all-machines', title: 'Brain of All Machines', domain: 'cognitive-math', isFreeTier: true, entryPath: 'brain-of-all-machines/index.html' },
     { slug: 'focus-flash', title: 'Focus Flash', domain: 'cognitive-focus', isFreeTier: true, entryPath: 'focus-flash/index.html' },
@@ -86,6 +87,7 @@ if (!school) {
     { slug: 'soccomm-enhanced', title: 'SocComm Enhanced', domain: 'civics', isFreeTier: true, entryPath: 'soccomm-enhanced.html' },
     { slug: 'neuroflash-memory', title: 'Neuroflash Memory', domain: 'cognitive-memory', isFreeTier: true, entryPath: 'neuroflash-memory.html' },
     { slug: 'calm-zone', title: 'Calm Zone', domain: 'emotional-intel', isFreeTier: true, entryPath: 'calm-zone.html' },
+    { slug: 'samskritam-play', title: 'Saṃskṛtamedhā', domain: 'language-sanskrit', isFreeTier: true, entryPath: 'samskritam-play/index.html' },
 
     // Rotating Free
     { slug: 'bhava-tech-likhwell', title: 'Bhava Tech Likhwell', domain: 'language-english', isFreeTier: false, entryPath: 'bhava_Tech_Likhwell.html' },

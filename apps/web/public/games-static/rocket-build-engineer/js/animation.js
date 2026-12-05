@@ -146,8 +146,10 @@ export class CelebrationEngine {
     this.overlay.querySelector(".celebration-close").addEventListener("click", close);
     this.overlay.querySelector(".celebration-done").addEventListener("click", close);
   }
-  showLaunch(rocketType, score) {
-    if (!this.overlay) return;
+  // 5 Dec 2026: the celebration comes first and shows what the child built;
+  // its button opens the report (onClose). Before, the report opened at once and hid it.
+  showLaunch(rocketType, score, onClose, partsHTML = "", doneLabel = "See my rocket report →") {
+    if (!this.overlay) { if (onClose) onClose(); return; }
     const pieces = ["✨","🎉","🔥","🌟","💫","🟡","🎊","⭐","🚀","✨","🎉","🔥"];
     this.overlay.innerHTML = `
       <div class="celebration-card launch-card">
@@ -172,10 +174,12 @@ export class CelebrationEngine {
         <h2>${rocketType === "Orbital" ? "Orbit Reached!" : "We Have Liftoff!"}</h2>
         <p>Your rocket flew perfectly and completed its mission.</p>
         <div class="celebration-score">⚡ ${score} Engineering Score</div>
-        <button class="btn btn-primary celebration-done">Build Again</button>
+        ${partsHTML}
+        <button class="btn btn-primary celebration-done">${doneLabel}</button>
       </div>`;
     this.overlay.classList.add("active");
-    const close = () => { this.overlay.classList.remove("active"); this.overlay.innerHTML = ""; };
+    let closed = false;
+    const close = () => { if (closed) return; closed = true; this.overlay.classList.remove("active"); this.overlay.innerHTML = ""; if (onClose) onClose(); };
     this.overlay.querySelector(".celebration-close").addEventListener("click", close);
     this.overlay.querySelector(".celebration-done").addEventListener("click", close);
   }

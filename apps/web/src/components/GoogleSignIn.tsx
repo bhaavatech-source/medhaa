@@ -14,7 +14,6 @@ interface GoogleIdentity {
     };
   };
 }
-
 type GoogleWindow = Window & { google?: GoogleIdentity };
 
 type GoogleSessionUser = { id: string; email: string; role: string };
@@ -38,7 +37,6 @@ async function completeGoogleSignIn(
   login({ id: payload.id, email: payload.email, role: payload.role }, data.accessToken);
   navigate(redirectTo);
 }
-
 export function GoogleSignIn({ role, redirectTo }: { role: 'student' | 'parent'; redirectTo: string }) {
   const clientId = import.meta.env.VITE_GOOGLE_CLIENT_ID as string | undefined;
   const isNativeAndroid = Capacitor.isNativePlatform() && Capacitor.getPlatform() === 'android';

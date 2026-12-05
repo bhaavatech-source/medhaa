@@ -20,3 +20,15 @@
   .hero-panel{padding:24px;}
   .hero-panel h2{font-size:22px;}
 }
+
+/* Phones (5 Dec 2026): the 4-column comparison table was wider than the screen and cut off.
+   Each row becomes a small card with labels. */
+@media (max-width: 640px){
+  .compare-table thead{display:none;}
+  .compare-table, .compare-table tbody, .compare-table tr, .compare-table td{display:block; width:100%;}
+  .compare-table tr{margin:0 0 10px; padding:10px 12px; border:1px solid rgba(255,255,255,0.1); border-radius:12px; background:rgba(255,255,255,0.03);}
+  .compare-table td{padding:4px 0; border:0; font-size:14px;}
+  .compare-table td::before{content:attr(data-label); display:block; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.4px; color:var(--text-2);}
+  .compare-table td:first-child{font-weight:700; font-size:15px;}
+  .compare-table td:first-child::before{display:none;}
+}

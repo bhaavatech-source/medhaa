@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark" data-bhava-mobile="nudge">
+<html data-bhava-laptop="off" data-bhava-readable="off" data-bhava-fit="off" lang="en" data-theme="dark" data-bhava-mobile="off">
 <head>
 <!-- MEDHAA-SEO-EXTRA-INJECTED -->
 <meta property="og:image" content="https://medhaa.net/medha_logo_transparent.png">
@@ -28,11 +28,12 @@
 <link rel="stylesheet" href="css/styles.css">
 <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="bhava-responsive.css">
+  <link rel="stylesheet" href="css/responsive-fix.css">
 </head>
 <body>
 <div id="app-root">
   <header id="app-header">
-    <h1 class="logo">Medhā <span>Build Your Cycle</span></h1>
+    <h1 class="logo">Medhā <span>Build Cycles</span></h1>
     <div id="theme-toggle" role="button" tabindex="0" aria-label="Toggle theme">🌗</div>
   </header>
 
@@ -40,24 +41,47 @@
 
   <template id="tpl-home-screen">
     <section class="screen home-screen glass-panel">
+      <div class="home-intro">
+        <h2>Build your own cycle 🚲</h2>
+        <p>New here? Start with <strong>Cycle Anatomy</strong>, then <strong>Build Cycle</strong>.</p>
+      </div>
       <nav class="home-menu" role="navigation" aria-label="Main menu">
-        <button data-action="build" data-bike="single_speed">Build Cycle</button>
-        <button data-action="build" data-bike="geared">Build Geared Cycle</button>
-        <button data-action="build" data-bike="mountain">Build Mountain Cycle</button>
-        <button data-action="build" data-bike="road">Build Road Cycle</button>
-        <button data-action="build" data-bike="bmx">Build BMX Cycle</button>
-        <button data-action="build" data-bike="electric">Build Electric Cycle</button>
-        <button data-action="anatomy">Cycle Anatomy</button>
-        <button data-action="lessons">How Cycles Work</button>
-        <button data-action="lab">Component Laboratory</button>
-        <button data-action="repair">Repair Workshop</button>
-        <button data-action="challenges">Challenges</button>
-        <button data-action="invent">Invent Cycle</button>
-        <button data-action="achievements">Achievements</button>
-        <button data-action="glossary">Glossary</button>
-        <button data-action="garage">Garage</button>
-        <button data-action="missions">Daily Missions</button>
-        <button data-action="continue">Continue</button>
+        <div class="home-group">
+          <h3>Start here</h3>
+          <div class="home-group-grid">
+            <button class="primary-2" data-action="anatomy"><span class="mi" aria-hidden="true">🔍</span>Cycle Anatomy</button>
+            <button class="primary" data-action="build" data-bike="single_speed"><span class="mi" aria-hidden="true">🚲</span>Build Cycle</button>
+            <button data-action="lessons"><span class="mi" aria-hidden="true">💡</span>How Cycles Work</button>
+          </div>
+        </div>
+        <div class="home-group">
+          <h3>Build more cycles</h3>
+          <div class="home-group-grid">
+            <button data-action="build" data-bike="geared"><span class="mi" aria-hidden="true">⚙️</span>Geared Cycle</button>
+            <button data-action="build" data-bike="mountain"><span class="mi" aria-hidden="true">⛰️</span>Mountain Cycle</button>
+            <button data-action="build" data-bike="road"><span class="mi" aria-hidden="true">🛣️</span>Road Cycle</button>
+            <button data-action="build" data-bike="bmx"><span class="mi" aria-hidden="true">🤸</span>BMX Cycle</button>
+            <button data-action="build" data-bike="electric"><span class="mi" aria-hidden="true">⚡</span>Electric Cycle</button>
+          </div>
+        </div>
+        <div class="home-group">
+          <h3>Fix, test and invent</h3>
+          <div class="home-group-grid">
+            <button data-action="repair"><span class="mi" aria-hidden="true">🛠️</span>Repair Workshop</button>
+            <button data-action="lab"><span class="mi" aria-hidden="true">🧪</span>Component Lab</button>
+            <button data-action="challenges"><span class="mi" aria-hidden="true">🏁</span>Challenges</button>
+            <button data-action="invent"><span class="mi" aria-hidden="true">✨</span>Invent Cycle</button>
+            <button data-action="missions"><span class="mi" aria-hidden="true">📅</span>Daily Missions</button>
+          </div>
+        </div>
+        <div class="home-group">
+          <h3>My workshop</h3>
+          <div class="home-group-grid">
+            <button data-action="garage"><span class="mi" aria-hidden="true">🏠</span>My Garage</button>
+            <button data-action="achievements"><span class="mi" aria-hidden="true">🏆</span>Achievements</button>
+            <button data-action="glossary"><span class="mi" aria-hidden="true">📖</span>Word Book</button>
+          </div>
+        </div>
       </nav>
     </section>
   </template>

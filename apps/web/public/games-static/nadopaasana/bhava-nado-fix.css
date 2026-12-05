@@ -1,0 +1,31 @@
+/* bhava-nado-fix.css — lift the tiny library text in Nādopāsanā (5 Dec 2026).
+   The app sets font-size inline, so we override it. Only applied on laptops. */
+@media (min-width: 900px) {
+  /* The dense raga list uses font-size: 0.65rem and 0.7rem inline */
+  #root [style*="font-size:0.65rem"],
+  #root [style*="font-size: 0.65rem"],
+  #root [style*="font-size:0.68rem"],
+  #root [style*="font-size: 0.68rem"],
+  #root [style*="font-size:0.7rem"],
+  #root [style*="font-size: 0.7rem"],
+  #root [style*="font-size:0.72rem"],
+  #root [style*="font-size: 0.72rem"] {
+    font-size: 0.82rem !important;
+  }
+  #root [style*="font-size:0.75rem"],
+  #root [style*="font-size: 0.75rem"],
+  #root [style*="font-size:0.78rem"],
+  #root [style*="font-size: 0.78rem"],
+  #root [style*="font-size:0.8rem"],
+  #root [style*="font-size: 0.8rem"] {
+    font-size: 0.88rem !important;
+  }
+  #root [style*="font-size:0.58rem"],
+  #root [style*="font-size: 0.58rem"],
+  #root [style*="font-size:0.6rem"],
+  #root [style*="font-size: 0.6rem"],
+  #root [style*="font-size:0.62rem"],
+  #root [style*="font-size: 0.62rem"] {
+    font-size: 0.78rem !important;
+  }
+}

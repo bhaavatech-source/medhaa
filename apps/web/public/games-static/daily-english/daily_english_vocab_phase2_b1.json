@@ -1,0 +1,3455 @@
+{
+  "vocabulary_engine": "Medhā Daily English & STEM Vocabulary Architecture",
+  "phase": "Phase 2",
+  "tier": "Tier 3: B1 Intermediate",
+  "cefr_level": "B1",
+  "target_age_group": "Ages 10–13 / Intermediate Fluency",
+  "pedagogical_framework": [
+    "Dual Coding Visual Association (DK English for Everyone)",
+    "Semantic Chunking & Collocations (Cambridge English Vocabulary in Use - Pre-Intermediate / Intermediate)",
+    "Narrative Context Anchoring (Paul Nation: 4000 Essential English Words 2 & 3)",
+    "Grammatical Precision & Prepositional Concordance (Wren & Martin High School English Grammar)"
+  ],
+  "total_clusters": 10,
+  "total_words": 100,
+  "total_challenges": 100,
+  "thematic_clusters": [
+    {
+      "cluster_id": "B1_C01_ENVIRONMENT",
+      "cluster_name": "Environment, Climate & Ecology",
+      "cefr_level": "B1",
+      "theme_overview": "Focuses on planetary systems, ecological challenges, and green energy solutions, helping young learners articulate climate stewardship.",
+      "words": [
+        {
+          "word": "pollution",
+          "part_of_speech": "noun",
+          "phonetic": "/pəˈluː.ʃən/",
+          "kid_definition": "Harmful substances like smoke, plastic, or chemicals that dirty our air, water, and land.",
+          "visual_cue": "icon_factory_smokestack_with_dark_smoke_and_trash_filtered_into_clean_sky",
+          "common_collocations": [
+            "air pollution",
+            "plastic pollution",
+            "reduce pollution"
+          ],
+          "word_family": {
+            "verb": "pollute",
+            "noun": "pollutant / pollution",
+            "adjective": "polluted"
+          },
+          "memory_anchor": "POLLUTE sounds like 'PULL-LUTE'—pulling dirty muck into the clean flute of nature!",
+          "story_context": "The junior science club measured air pollution near the city crossroads. By planting ten neem saplings, they helped filter out vehicle dust.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Solar and electric vehicles help reduce ________ in crowded cities.",
+              "options": [
+                "pollution",
+                "population",
+                "preparation",
+                "politeness"
+              ],
+              "correct": "pollution",
+              "explanation": "'Air pollution' refers to toxic contamination of the atmosphere."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist (Environment); DK English for Everyone Unit 32; Cambridge Vocabulary in Use (Intermediate) Unit 41"
+        },
+        {
+          "word": "renewable",
+          "part_of_speech": "adjective",
+          "phonetic": "/rɪˈnjuː.ə.bəl/",
+          "kid_definition": "Natural energy from wind, water, or sun that replaces itself naturally and never runs out.",
+          "visual_cue": "icon_solar_panel_and_wind_turbine_glowing_with_infinite_loop_arrows",
+          "common_collocations": [
+            "renewable energy",
+            "renewable resources",
+            "switch to renewables"
+          ],
+          "word_family": {
+            "verb": "renew",
+            "noun": "renewal",
+            "adjective": "renewable"
+          },
+          "memory_anchor": "RE (again) + NEW + ABLE = Able to be made NEW again and again!",
+          "story_context": "Our school roof was fitted with solar panels. Now, half of our science lab runs on clean, renewable power.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Wind, water, and sunshine are examples of ________ energy sources.",
+              "options": [
+                "renewable",
+                "exhaustible",
+                "artificial",
+                "poisonous"
+              ],
+              "correct": "renewable",
+              "explanation": "'Renewable' describes resources that cannot be depleted by human use."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2; Cambridge Vocabulary in Use Unit 41"
+        },
+        {
+          "word": "conservation",
+          "part_of_speech": "noun",
+          "phonetic": "/ˌkɒn.səˈveɪ.ʃən/",
+          "kid_definition": "The careful protection and saving of wildlife, forests, and water from damage or waste.",
+          "visual_cue": "icon_two_hands_sheltering_a_sprouting_green_plant_and_water_droplet",
+          "common_collocations": [
+            "wildlife conservation",
+            "water conservation",
+            "conservation project"
+          ],
+          "word_family": {
+            "verb": "conserve",
+            "noun": "conservation / conservationist",
+            "adjective": "conservative"
+          },
+          "memory_anchor": "CONSERVE = Keep SAFE and SERVE nature by not wasting a single drop!",
+          "story_context": "The forest rangers launched a tiger conservation reserve to guard endangered animals from illegal hunters.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Turning off taps while brushing is an easy step for water ________.",
+              "options": [
+                "conservation",
+                "conversation",
+                "conversion",
+                "consumption"
+              ],
+              "correct": "conservation",
+              "explanation": "'Conservation' is the practice of protecting and avoiding waste of vital resources."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 33; Wren & Martin Book II Ch. 18"
+        },
+        {
+          "word": "ecosystem",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈiː.kəʊˌsɪs.təm/",
+          "kid_definition": "A connected community of plants, animals, bacteria, and weather working together like a giant team.",
+          "visual_cue": "icon_forest_circle_showing_deer_trees_river_and_sunlight_connected_by_golden_threads",
+          "common_collocations": [
+            "fragile ecosystem",
+            "marine ecosystem",
+            "disrupt the ecosystem"
+          ],
+          "word_family": {
+            "noun": "ecology / ecosystem",
+            "adjective": "ecological"
+          },
+          "memory_anchor": "ECO (home) + SYSTEM (connected parts) = Nature's interconnected household!",
+          "story_context": "Removing just one top predator can throw an entire lake ecosystem off balance, allowing algae to overrun the water.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "Coral reefs are among the most colorful and diverse ________ on Earth.",
+              "options": [
+                "ecosystems",
+                "economies",
+                "equations",
+                "elevations"
+              ],
+              "correct": "ecosystems",
+              "explanation": "An 'ecosystem' is an interdependent biological community of living organisms."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 41; DK English for Everyone Unit 33"
+        },
+        {
+          "word": "biodegradable",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˌbaɪ.əʊ.dɪˈɡreɪ.də.bəl/",
+          "kid_definition": "Able to decay naturally into harmless soil matter through bacteria without harming nature.",
+          "visual_cue": "icon_banana_peel_turning_into_dark_rich_soil_with_tiny_earthworm",
+          "common_collocations": [
+            "biodegradable packaging",
+            "biodegradable waste",
+            "100% biodegradable"
+          ],
+          "word_family": {
+            "verb": "degrade",
+            "noun": "biodegradation",
+            "adjective": "biodegradable"
+          },
+          "memory_anchor": "BIO (life) + DEGRADE (break down) + ABLE = Living microbes can break it down!",
+          "story_context": "Instead of single-use plastic cups, the cafeteria introduced plates made from dried banana leaves that are 100% biodegradable.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Paper bags are ________, meaning they break down in compost heaps within weeks.",
+              "options": [
+                "biodegradable",
+                "indestructible",
+                "radioactive",
+                "permanent"
+              ],
+              "correct": "biodegradable",
+              "explanation": "'Biodegradable' means capable of being decomposed by bacteria or other living organisms."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 32"
+        },
+        {
+          "word": "deforestation",
+          "part_of_speech": "noun",
+          "phonetic": "/diːˌfɒr.ɪˈsteɪ.ʃən/",
+          "kid_definition": "The cutting down or clearing of vast areas of trees and forests by humans.",
+          "visual_cue": "icon_forest_stump_next_to_lonely_bird_watching_distant_trees",
+          "common_collocations": [
+            "prevent deforestation",
+            "rapid deforestation",
+            "deforestation of the rainforest"
+          ],
+          "word_family": {
+            "noun": "forest / deforestation",
+            "verb": "deforest / reforest"
+          },
+          "memory_anchor": "DE (remove) + FOREST + ATION = The removal of the forest!",
+          "story_context": "Deforestation in the hills caused soil erosion, which led to mudslides during the monsoon rains.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Planting a billion trees is a global initiative to reverse ________.",
+              "options": [
+                "deforestation",
+                "demonstration",
+                "decoration",
+                "dehydration"
+              ],
+              "correct": "deforestation",
+              "explanation": "'Deforestation' is the large-scale cutting down and clearance of forests."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge Vocabulary in Use Unit 41"
+        },
+        {
+          "word": "emissions",
+          "part_of_speech": "noun",
+          "phonetic": "/iˈmɪʃ.ənz/",
+          "kid_definition": "Gases or smoke released into the atmosphere from vehicles, airplanes, or industrial plants.",
+          "visual_cue": "icon_car_exhaust_pipe_with_cloud_stamped_with_CO2",
+          "common_collocations": [
+            "carbon emissions",
+            "zero emissions",
+            "reduce greenhouse emissions"
+          ],
+          "word_family": {
+            "verb": "emit",
+            "noun": "emission / emitter"
+          },
+          "memory_anchor": "EMIT = SEND OUT. Emissions are the fumes sent out into our shared sky!",
+          "story_context": "Electric buses produce zero tailpipe emissions, helping city dwellers breathe cleaner air.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Countries signed an agreement to cut their industrial carbon ________ by 50%.",
+              "options": [
+                "emissions",
+                "emotions",
+                "explosions",
+                "extensions"
+              ],
+              "correct": "emissions",
+              "explanation": "'Emissions' are airborne pollutants and greenhouse gases discharged into the air."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2; DK English for Everyone Unit 32"
+        },
+        {
+          "word": "recycle",
+          "part_of_speech": "verb",
+          "phonetic": "/ˌriːˈsaɪ.kəl/",
+          "kid_definition": "To collect used items like paper, glass, or aluminum and process them into brand-new products.",
+          "visual_cue": "icon_green_triangular_arrows_looping_around_tin_can_and_glass_jar",
+          "common_collocations": [
+            "recycle plastic",
+            "recycling bin",
+            "recycle waste"
+          ],
+          "word_family": {
+            "verb": "recycle",
+            "noun": "recycling",
+            "adjective": "recyclable"
+          },
+          "memory_anchor": "RE (again) + CYCLE (wheel) = Put materials back on the wheel to use again!",
+          "story_context": "Ravi put empty milk cartons into the blue recycling bin so they could be made into cardboard boxes.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Aluminum cans are great because we can ________ them over and over again.",
+              "options": [
+                "recycle",
+                "reject",
+                "replace",
+                "remain"
+              ],
+              "correct": "recycle",
+              "explanation": "'Recycle' means converting waste into reusable material."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 41"
+        },
+        {
+          "word": "extinction",
+          "part_of_speech": "noun",
+          "phonetic": "/ɪkˈstɪŋk.ʃən/",
+          "kid_definition": "When every single member of a plant or animal species dies out completely forever.",
+          "visual_cue": "icon_dodo_bird_silhouette_fading_into_amber_hourglass",
+          "common_collocations": [
+            "threatened with extinction",
+            "prevent extinction",
+            "mass extinction"
+          ],
+          "word_family": {
+            "adjective": "extinct",
+            "noun": "extinction"
+          },
+          "memory_anchor": "EX (out) + TINCT (quench like fire) = Snuffed out completely like a candle!",
+          "story_context": "The dodo bird suffered extinction centuries ago, but sanctuaries work tirelessly to save the snow leopard today.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Without strict anti-poaching laws, the black rhino faces complete ________.",
+              "options": [
+                "extinction",
+                "extension",
+                "exhibition",
+                "exhaustion"
+              ],
+              "correct": "extinction",
+              "explanation": "'Extinction' is the permanent disappearance of an entire biological species."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 3 Unit 15"
+        },
+        {
+          "word": "sustainable",
+          "part_of_speech": "adjective",
+          "phonetic": "/səˈsteɪ.nə.bəl/",
+          "kid_definition": "Using natural resources wisely so that future generations still have plenty left.",
+          "visual_cue": "icon_scale_balancing_tree_growth_with_wooden_house_construction",
+          "common_collocations": [
+            "sustainable farming",
+            "sustainable development",
+            "sustainable lifestyle"
+          ],
+          "word_family": {
+            "verb": "sustain",
+            "noun": "sustainability",
+            "adjective": "sustainable"
+          },
+          "memory_anchor": "SUSTAIN + ABLE = Able to be maintained continuously without crashing!",
+          "story_context": "The village practiced sustainable agriculture by rotating crops and using organic neem compost.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "Bamboo is a highly ________ material because it regrows quickly after being harvested.",
+              "options": [
+                "sustainable",
+                "suspicious",
+                "superficial",
+                "temporary"
+              ],
+              "correct": "sustainable",
+              "explanation": "'Sustainable' means harvesting or using a resource in a way that avoids long-term depletion."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 33"
+        }
+      ]
+    },
+    {
+      "cluster_id": "B1_C02_TRAVEL_GEOGRAPHY",
+      "cluster_name": "Travel, Geography & Cultural Exploration",
+      "cefr_level": "B1",
+      "theme_overview": "Covers journeys, itineraries, navigation, global landscapes, and intercultural appreciation.",
+      "words": [
+        {
+          "word": "itinerary",
+          "part_of_speech": "noun",
+          "phonetic": "/aɪˈtɪn.ər.ər.i/",
+          "kid_definition": "A detailed travel plan that lists the dates, times, and places you will visit on a trip.",
+          "visual_cue": "icon_folded_pocket_map_with_stamped_clock_and_route_pins",
+          "common_collocations": [
+            "travel itinerary",
+            "detailed itinerary",
+            "plan an itinerary"
+          ],
+          "word_family": {
+            "noun": "itinerary",
+            "adjective": "itinerant"
+          },
+          "memory_anchor": "IT-IS-NEAR-ARY: The checklist that shows what city is near next on your journey!",
+          "story_context": "Our holiday itinerary included a boat tour on Monday and a visit to the ancient fortress on Wednesday.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Before boarding the train, the guide handed each student a printed travel ________.",
+              "options": [
+                "itinerary",
+                "inventory",
+                "instrument",
+                "interval"
+              ],
+              "correct": "itinerary",
+              "explanation": "An 'itinerary' is a planned schedule showing the route and dates of a journey."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 36; DK English for Everyone Unit 28"
+        },
+        {
+          "word": "destination",
+          "part_of_speech": "noun",
+          "phonetic": "/ˌdes.tɪˈneɪ.ʃən/",
+          "kid_definition": "The final place you are traveling towards or where a parcel is being sent.",
+          "visual_cue": "icon_red_map_pin_standing_on_sunny_mountain_summit",
+          "common_collocations": [
+            "holiday destination",
+            "final destination",
+            "reach your destination"
+          ],
+          "word_family": {
+            "noun": "destiny / destination",
+            "verb": "destine"
+          },
+          "memory_anchor": "DESTINY's location: Where your journey is destined to conclude!",
+          "story_context": "After flying for eight hours across the ocean, the plane touched down safely at our destination.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The coastal town is a popular summer ________ for families seeking sunny beaches.",
+              "options": [
+                "destination",
+                "desperation",
+                "destruction",
+                "distinction"
+              ],
+              "correct": "destination",
+              "explanation": "'Destination' refers to the place to which someone or something is going."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 7"
+        },
+        {
+          "word": "scenery",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈsiː.nər.i/",
+          "kid_definition": "The beautiful natural features of a landscape, like mountains, lakes, forests, and valleys.",
+          "visual_cue": "icon_train_window_framing_snowcapped_mountain_and_sparkling_lake",
+          "common_collocations": [
+            "breathtaking scenery",
+            "mountain scenery",
+            "enjoy the scenery"
+          ],
+          "word_family": {
+            "noun": "scene / scenery",
+            "adjective": "scenic"
+          },
+          "memory_anchor": "GRAMMAR TRAP: Scenery is UNCOUNTABLE! Never say 'sceneries'—say 'the scenery is gorgeous'!",
+          "story_context": "As the toy train climbed into Darjeeling, the passengers marveled at the green tea garden scenery.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "Choose the grammatically correct sentence:",
+              "options": [
+                "The scenery of the Himalayas is magnificent.",
+                "The sceneries of the Himalayas are magnificent.",
+                "The scenery of the Himalayas are magnificent.",
+                "A scenery of the Himalayas was magnificent."
+              ],
+              "correct": "The scenery of the Himalayas is magnificent.",
+              "explanation": "'Scenery' is an uncountable singular noun; it never takes '-s' or plural verbs."
+            }
+          ],
+          "sources": "Wren & Martin Book II Ch. 18; CEFR B1 Wordlist; Cambridge Vocabulary in Use Unit 36"
+        },
+        {
+          "word": "expedition",
+          "part_of_speech": "noun",
+          "phonetic": "/ˌek.spəˈdɪʃ.ən/",
+          "kid_definition": "An organized journey undertaken by a team with a clear mission, like scientific research or polar exploration.",
+          "visual_cue": "icon_arctic_explorer_in_heavy_parka_pitching_tent_with_satellite_antenna",
+          "common_collocations": [
+            "scientific expedition",
+            "mountain expedition",
+            "lead an expedition"
+          ],
+          "word_family": {
+            "noun": "expedition",
+            "verb": "expedite",
+            "adjective": "expeditionary"
+          },
+          "memory_anchor": "EXPEDITION: EX-ped (foot outward)—stepping out on a brave journey of discovery!",
+          "story_context": "Marine biologists joined an Antarctic expedition to document the songs of blue whales under the sea ice.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Sir Edmund Hillary joined the 1953 British ________ that successfully scaled Mount Everest.",
+              "options": [
+                "expedition",
+                "exhibition",
+                "explosion",
+                "exception"
+              ],
+              "correct": "expedition",
+              "explanation": "An 'expedition' is a journey undertaken by a group of people with a particular purpose."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 12"
+        },
+        {
+          "word": "accommodation",
+          "part_of_speech": "noun",
+          "phonetic": "/əˌkɒm.əˈdeɪ.ʃən/",
+          "kid_definition": "A room, hotel, cottage, or tent where travelers stay and sleep during a trip.",
+          "visual_cue": "icon_cozy_wooden_cabin_with_glowing_window_and_keycard_symbol",
+          "common_collocations": [
+            "book accommodation",
+            "hotel accommodation",
+            "overnight accommodation"
+          ],
+          "word_family": {
+            "verb": "accommodate",
+            "noun": "accommodation"
+          },
+          "memory_anchor": "Double 'c' and double 'm': A-C-C-O-M-M-O-D-A-T-I-O-N has room for two Cs and two Ms!",
+          "story_context": "Before traveling to the national park, Dad booked our cottage accommodation three weeks in advance.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "During peak tourist season, it is wise to arrange hotel ________ early.",
+              "options": [
+                "accommodation",
+                "accumulation",
+                "administration",
+                "association"
+              ],
+              "correct": "accommodation",
+              "explanation": "'Accommodation' means temporary lodging or a place to stay while traveling."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 36; DK English for Everyone Unit 29"
+        },
+        {
+          "word": "reservation",
+          "part_of_speech": "noun",
+          "phonetic": "/ˌrez.əˈveɪ.ʃən/",
+          "kid_definition": "An arrangement where a table, hotel room, or train seat is kept specifically for you.",
+          "visual_cue": "icon_restaurant_table_with_small_stand_reading_RESERVED",
+          "common_collocations": [
+            "make a reservation",
+            "confirm a reservation",
+            "cancel a reservation"
+          ],
+          "word_family": {
+            "verb": "reserve",
+            "noun": "reservation",
+            "adjective": "reserved"
+          },
+          "memory_anchor": "RE-SERVE: Served again just for you because you phoned ahead!",
+          "story_context": "The restaurant was fully packed on Saturday, but Aunt Leela had already confirmed our table reservation.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "We called the airline counter to confirm our seat ________.",
+              "options": [
+                "reservation",
+                "preservation",
+                "observation",
+                "conversation"
+              ],
+              "correct": "reservation",
+              "explanation": "To 'make a reservation' means securing a booking in advance."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 28"
+        },
+        {
+          "word": "departure",
+          "part_of_speech": "noun",
+          "phonetic": "/dɪˈpɑː.tʃər/",
+          "kid_definition": "The act of leaving a place, especially at the start of a train, plane, or bus journey.",
+          "visual_cue": "icon_airport_board_showing_DEPARTURES_with_blinking_airplane_taking_off",
+          "common_collocations": [
+            "departure lounge",
+            "time of departure",
+            "on-time departure"
+          ],
+          "word_family": {
+            "verb": "depart",
+            "noun": "departure"
+          },
+          "memory_anchor": "DEPART = To leave. Departure is the leaving moment!",
+          "story_context": "Families gathered in the train station departure hall waiting for platform number four to open.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "What is the opposite of 'departure' at an airport terminal?",
+              "options": [
+                "Arrival",
+                "Delay",
+                "Detour",
+                "Boarding"
+              ],
+              "correct": "Arrival",
+              "explanation": "'Departure' is leaving, whereas 'Arrival' is reaching the destination."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 35"
+        },
+        {
+          "word": "souvenir",
+          "part_of_speech": "noun",
+          "phonetic": "/ˌsuː.vənˈɪər/",
+          "kid_definition": "A special small object you buy or keep to remember a happy place or memorable journey.",
+          "visual_cue": "icon_miniature_bronze_Eiffel_tower_paperweight_on_traveler_desk",
+          "common_collocations": [
+            "buy a souvenir",
+            "souvenir shop",
+            "keep as a souvenir"
+          ],
+          "word_family": {
+            "noun": "souvenir"
+          },
+          "memory_anchor": "From French 'se souvenir' (to remember): An object that holds a precious memory!",
+          "story_context": "Tara bought a hand-painted wooden bookmark from the village bazaar as a souvenir of her trip.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "He bought a miniature glass lighthouse as a ________ of his beach holiday.",
+              "options": [
+                "souvenir",
+                "signal",
+                "skeleton",
+                "spectrum"
+              ],
+              "correct": "souvenir",
+              "explanation": "A 'souvenir' is a memento purchased to recall a visited location."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 29"
+        },
+        {
+          "word": "culture",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈkʌl.tʃər/",
+          "kid_definition": "The traditions, art, food, music, and beliefs shared by a group of people or a nation.",
+          "visual_cue": "icon_globe_surrounded_by_traditional_drums_dances_and_cooking_pots",
+          "common_collocations": [
+            "rich culture",
+            "cultural heritage",
+            "learn about a culture"
+          ],
+          "word_family": {
+            "noun": "culture",
+            "adjective": "cultural",
+            "adverb": "culturally"
+          },
+          "memory_anchor": "CULTURE is what a society CULTIVATES—its languages, stories, festivals, and kindness!",
+          "story_context": "During the youth exchange festival, students from ten countries shared folk dances and traditional dishes from their culture.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Traveling abroad gives young people an opportunity to experience different ________.",
+              "options": [
+                "cultures",
+                "calculations",
+                "chemicals",
+                "currencies"
+              ],
+              "correct": "cultures",
+              "explanation": "'Culture' includes the customs, arts, and social institutions of a nation."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 8"
+        },
+        {
+          "word": "foreign",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˈfɒr.ɪn/",
+          "kid_definition": "Belonging to, from, or characteristic of a country other than your own.",
+          "visual_cue": "icon_passport_stamped_with_colorful_international_visas",
+          "common_collocations": [
+            "foreign language",
+            "foreign country",
+            "foreign currency"
+          ],
+          "word_family": {
+            "adjective": "foreign",
+            "noun": "foreigner"
+          },
+          "memory_anchor": "Silent 'g': F-O-R-E-I-G-N! Pronounce it 'FOR-in'.",
+          "story_context": "Learning a foreign language like Spanish or Japanese opens up friendships with people all over the globe.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "She practiced speaking every day until the ________ language felt as natural as her mother tongue.",
+              "options": [
+                "foreign",
+                "furious",
+                "fragile",
+                "frequent"
+              ],
+              "correct": "foreign",
+              "explanation": "'Foreign' means originating from or characteristic of another country."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 3"
+        }
+      ]
+    },
+    {
+      "cluster_id": "B1_C03_CAREERS_ENTERPRISE",
+      "cluster_name": "Careers, Enterprise & Technical Skill",
+      "cefr_level": "B1",
+      "theme_overview": "Focuses on professional aspirations, problem-solving, collaborative workplaces, and mechanical enterprise.",
+      "words": [
+        {
+          "word": "entrepreneur",
+          "part_of_speech": "noun",
+          "phonetic": "/ˌɒn.trə.prəˈnɜːr/",
+          "kid_definition": "A brave and creative person who starts a new business to turn an innovative idea into reality.",
+          "visual_cue": "icon_lightbulb_sprouting_gears_with_young_founder_presenting_blueprints",
+          "common_collocations": [
+            "successful entrepreneur",
+            "young entrepreneur",
+            "start-up entrepreneur"
+          ],
+          "word_family": {
+            "noun": "entrepreneur / entrepreneurship",
+            "adjective": "entrepreneurial"
+          },
+          "memory_anchor": "ON-tra-pra-NUR: A French-rooted word for an adventurous builder of new projects!",
+          "story_context": "At age fourteen, young entrepreneur Kabir developed a smartphone app that connects neighborhood bakers with hungry students.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "An ________ is someone who takes financial risks to establish new innovative enterprises.",
+              "options": [
+                "entrepreneur",
+                "examiner",
+                "employee",
+                "entertainer"
+              ],
+              "correct": "entrepreneur",
+              "explanation": "An 'entrepreneur' sets up businesses, taking on financial risk in the hope of profit."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 46"
+        },
+        {
+          "word": "colleague",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈkɒl.iːɡ/",
+          "kid_definition": "A person you cooperate and work alongside in the same school, laboratory, or office.",
+          "visual_cue": "icon_two_engineers_in_hard_hats_checking_circuit_board_together",
+          "common_collocations": [
+            "work colleague",
+            "trusted colleague",
+            "colleagues in the department"
+          ],
+          "word_family": {
+            "noun": "colleague"
+          },
+          "memory_anchor": "COLL- (together) + LEAGUE (team): Someone on your professional work league team!",
+          "story_context": "Dr. Sharma and her laboratory colleague worked late into the night testing their new solar battery cells.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "When Deepak was absent, his helpful ________ took notes during the engineering conference.",
+              "options": [
+                "colleague",
+                "customer",
+                "conductor",
+                "competitor"
+              ],
+              "correct": "colleague",
+              "explanation": "A 'colleague' is an associate or coworker in a profession or organization."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 23"
+        },
+        {
+          "word": "deadline",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈded.laɪn/",
+          "kid_definition": "The exact date and hour by which a job, project, or homework assignment must be finished.",
+          "visual_cue": "icon_calendar_page_with_red_circle_around_Friday_5PM_and_stopwatch",
+          "common_collocations": [
+            "meet a deadline",
+            "miss a deadline",
+            "tight deadline"
+          ],
+          "word_family": {
+            "noun": "deadline"
+          },
+          "memory_anchor": "The line past which time is 'dead'—finish before the clock stops!",
+          "story_context": "The robotics team stayed focused and completed assembling their drone two hours before the competition deadline.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "By dividing the coding project into small daily tasks, they managed to meet the Friday ________.",
+              "options": [
+                "deadline",
+                "guideline",
+                "borderline",
+                "streamline"
+              ],
+              "correct": "deadline",
+              "explanation": "To 'meet a deadline' means finishing assigned tasks on or before the due time."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 47"
+        },
+        {
+          "word": "qualification",
+          "part_of_speech": "noun",
+          "phonetic": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/",
+          "kid_definition": "An official degree, diploma, or certificate proving you have mastered the knowledge needed for a job.",
+          "visual_cue": "icon_ribboned_graduation_diploma_scroll_with_golden_stamp",
+          "common_collocations": [
+            "educational qualifications",
+            "gain qualifications",
+            "minimum qualification"
+          ],
+          "word_family": {
+            "verb": "qualify",
+            "noun": "qualification",
+            "adjective": "qualified"
+          },
+          "memory_anchor": "QUALITY in action: Proving you have the quality to do the job!",
+          "story_context": "A degree in mechanical engineering is the primary qualification needed to design motorcycle engines.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Anita earned an advanced flight ________ before becoming an airline pilot.",
+              "options": [
+                "qualification",
+                "quantity",
+                "quarrel",
+                "questionnaire"
+              ],
+              "correct": "qualification",
+              "explanation": "A 'qualification' is an official certification of skills or knowledge."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 22"
+        },
+        {
+          "word": "promotion",
+          "part_of_speech": "noun",
+          "phonetic": "/prəˈməʊ.ʃən/",
+          "kid_definition": "Moving up to a higher, more responsible, and better-paying position in your job.",
+          "visual_cue": "icon_staircase_with_arrows_pointing_up_to_lead_architect_office",
+          "common_collocations": [
+            "earn a promotion",
+            "get promoted",
+            "promotion opportunity"
+          ],
+          "word_family": {
+            "verb": "promote",
+            "noun": "promotion",
+            "adjective": "promotional"
+          },
+          "memory_anchor": "PRO (forward) + MOTION (movement): Moving forward up the career ladder!",
+          "story_context": "Because of his tireless dedication to vehicle safety, Arun received a promotion to chief safety inspector.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "After leading the bridge project to success, the engineer was rewarded with a ________ to senior manager.",
+              "options": [
+                "promotion",
+                "prevention",
+                "proportion",
+                "punctuation"
+              ],
+              "correct": "promotion",
+              "explanation": "'Promotion' means advancement in rank or position."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 46"
+        },
+        {
+          "word": "profession",
+          "part_of_speech": "noun",
+          "phonetic": "/prəˈfeʃ.ən/",
+          "kid_definition": "A career that requires special higher education, study, and training, such as medicine, law, or engineering.",
+          "visual_cue": "icon_trio_of_stethoscope_gavel_and_drafting_ruler",
+          "common_collocations": [
+            "medical profession",
+            "teaching profession",
+            "choose a profession"
+          ],
+          "word_family": {
+            "noun": "profession / professional",
+            "adverb": "professionally"
+          },
+          "memory_anchor": "PROFESS: What you openly dedicate your skill and intellect to doing in society!",
+          "story_context": "Teaching is a noble profession that shapes the minds of future scientists and civic leaders.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "Which of the following is considered a formal medical ________?",
+              "options": [
+                "Surgeon",
+                "Spectator",
+                "Pedestrian",
+                "Passenger"
+              ],
+              "correct": "Surgeon",
+              "explanation": "A 'profession' is a paid occupation involving prolonged training and formal qualification."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 22"
+        },
+        {
+          "word": "salary",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈsæl.ər.i/",
+          "kid_definition": "A fixed amount of money paid regularly (usually every month) to an employee for their professional work.",
+          "visual_cue": "icon_monthly_paycheck_envelope_marked_with_currency_symbol",
+          "common_collocations": [
+            "monthly salary",
+            "annual salary",
+            "earn a good salary"
+          ],
+          "word_family": {
+            "noun": "salary",
+            "adjective": "salaried"
+          },
+          "memory_anchor": "Historical fact: In ancient Rome, soldiers were given 'salarium' (money to buy valuable salt)!",
+          "story_context": "The software firm offered a competitive starting salary alongside medical insurance for young engineers.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Rather than getting paid hourly, teachers and civil engineers usually receive a fixed monthly ________.",
+              "options": [
+                "salary",
+                "scenery",
+                "souvenir",
+                "schedule"
+              ],
+              "correct": "salary",
+              "explanation": "'Salary' is fixed regular payment, typically paid on a monthly basis."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 46"
+        },
+        {
+          "word": "interview",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈɪn.tə.vjuː/",
+          "kid_definition": "A formal meeting where someone asks you questions to see if you are right for a job, school, or news article.",
+          "visual_cue": "icon_table_with_two_chairs_and_clipboard_checklist",
+          "common_collocations": [
+            "job interview",
+            "conduct an interview",
+            "prepare for an interview"
+          ],
+          "word_family": {
+            "noun": "interview / interviewer / interviewee",
+            "verb": "interview"
+          },
+          "memory_anchor": "INTER (between) + VIEW (look): Two people viewing each other's ideas face to face!",
+          "story_context": "Meera reviewed her robotics portfolio thoroughly the evening before her college admissions interview.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "She wore a clean blazer and spoke clearly during her university admissions ________.",
+              "options": [
+                "interview",
+                "interval",
+                "interruption",
+                "infection"
+              ],
+              "correct": "interview",
+              "explanation": "An 'interview' is a formal discussion to evaluate a candidate."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 10"
+        },
+        {
+          "word": "resume",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈrez.juː.meɪ/",
+          "kid_definition": "A short, formal document listing your education, work experience, and special skills for job applications.",
+          "visual_cue": "icon_neatly_formatted_one_page_document_with_profile_header_and_bullet_points",
+          "common_collocations": [
+            "send a resume",
+            "update your resume",
+            "one-page resume"
+          ],
+          "word_family": {
+            "noun": "resume"
+          },
+          "memory_anchor": "Pronounced 'REZ-oo-may'. A summary of your professional strengths on a single page!",
+          "story_context": "Kiran updated his resume to highlight that he won first prize in the national STEM coding contest.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "A document that summarizes an applicant's education and achievements is called a ________.",
+              "options": [
+                "resume",
+                "receipt",
+                "recipe",
+                "referee"
+              ],
+              "correct": "resume",
+              "explanation": "A 'resume' (or CV) outlines career achievements and educational history."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 23"
+        },
+        {
+          "word": "career",
+          "part_of_speech": "noun",
+          "phonetic": "/kəˈrɪər/",
+          "kid_definition": "The journey of jobs and professional achievements you pursue over a significant portion of your lifetime.",
+          "visual_cue": "icon_winding_pathway_rising_over_hills_marked_with_milestone_flags",
+          "common_collocations": [
+            "career choice",
+            "pursue a career",
+            "career path"
+          ],
+          "word_family": {
+            "noun": "career"
+          },
+          "memory_anchor": "CAREER is your life's highway, not just a temporary part-time summer stop!",
+          "story_context": "Passionate about marine wildlife since childhood, Rohan decided to pursue a lifelong career in oceanography.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Developing strong logical thinking early will help you in whatever ________ you choose.",
+              "options": [
+                "career",
+                "cargo",
+                "cushion",
+                "corridor"
+              ],
+              "correct": "career",
+              "explanation": "'Career' refers to an occupation undertaken for a significant period of a person's life."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 46"
+        }
+      ]
+    },
+    {
+      "cluster_id": "B1_C04_CHARACTER_SOCIAL",
+      "cluster_name": "Character, Emotional Intelligence & Social Behavior",
+      "cefr_level": "B1",
+      "theme_overview": "Expands on personality traits, moral integrity, self-discipline, and empathic interpersonal conduct.",
+      "words": [
+        {
+          "word": "reliable",
+          "part_of_speech": "adjective",
+          "phonetic": "/rɪˈlaɪ.ə.bəl/",
+          "kid_definition": "Someone or something you can count on completely to do what is right, keep promises, or work properly.",
+          "visual_cue": "icon_handshake_with_an_unbreakable_golden_shield_behind_it",
+          "common_collocations": [
+            "reliable friend",
+            "highly reliable",
+            "reliable source"
+          ],
+          "word_family": {
+            "verb": "rely",
+            "noun": "reliability",
+            "adjective": "reliable",
+            "adverb": "reliably"
+          },
+          "memory_anchor": "RELY + ABLE = Able to be relied upon without fail!",
+          "story_context": "Siddharth is our most reliable teammate; whenever he promises to bring the robot batteries, he is never late.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "If you want people to trust you, it is vital to be a ________ person who keeps promises.",
+              "options": [
+                "reliable",
+                "rebellious",
+                "reckless",
+                "reluctant"
+              ],
+              "correct": "reliable",
+              "explanation": "'Reliable' means consistently good in quality or performance, and trustworthy."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 38; DK English for Everyone Unit 19"
+        },
+        {
+          "word": "ambitious",
+          "part_of_speech": "adjective",
+          "phonetic": "/æmˈbɪʃ.əs/",
+          "kid_definition": "Having a strong drive and energetic determination to achieve great goals, succeed, or master a skill.",
+          "visual_cue": "icon_young_girl_looking_through_telescope_pointing_toward_distant_stars",
+          "common_collocations": [
+            "ambitious plan",
+            "highly ambitious",
+            "ambitious student"
+          ],
+          "word_family": {
+            "noun": "ambition",
+            "adjective": "ambitious",
+            "adverb": "ambitiously"
+          },
+          "memory_anchor": "AIM + BIG + OUS: Carrying big aims in your heart!",
+          "story_context": "The science club announced an ambitious project: to launch a high-altitude weather balloon with live camera sensors.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "She has an ________ goal of becoming an aerospace engineer and designing deep-space probes.",
+              "options": [
+                "ambitious",
+                "arrogant",
+                "awkward",
+                "aggressive"
+              ],
+              "correct": "ambitious",
+              "explanation": "'Ambitious' describes having or showing a strong desire and determination to succeed."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 4"
+        },
+        {
+          "word": "sincere",
+          "part_of_speech": "adjective",
+          "phonetic": "/sɪnˈsɪər/",
+          "kid_definition": "Completely honest, genuine, and expressing real feelings without any pretending or fakery.",
+          "visual_cue": "icon_open_palms_holding_a_radiant_crystal_heart",
+          "common_collocations": [
+            "sincere apology",
+            "sincere thanks",
+            "warm and sincere"
+          ],
+          "word_family": {
+            "noun": "sincerity",
+            "adjective": "sincere",
+            "adverb": "sincerely"
+          },
+          "memory_anchor": "Latin 'sine cera' (without wax): In ancient Rome, pure marble sculptures were not patched up with fake wax!",
+          "story_context": "When Varun accidentally stepped on his sister's painting, he offered a sincere apology and helped repaint the background.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "She expressed her ________ gratitude to the doctors who cared for her grandmother.",
+              "options": [
+                "sincere",
+                "shallow",
+                "suspicious",
+                "stiff"
+              ],
+              "correct": "sincere",
+              "explanation": "'Sincere' means proceeding from genuine feelings; free from pretense or deceit."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 38"
+        },
+        {
+          "word": "stubborn",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˈstʌb.ən/",
+          "kid_definition": "Determined not to change your mind, opinion, or course of action, even when good reasons are given.",
+          "visual_cue": "icon_little_donkey_dug_in_with_four_feet_refusing_to_cross_chalk_line",
+          "common_collocations": [
+            "stubborn as a mule",
+            "stubborn attitude",
+            "stubborn habit"
+          ],
+          "word_family": {
+            "adjective": "stubborn",
+            "noun": "stubbornness",
+            "adverb": "stubbornly"
+          },
+          "memory_anchor": "Like an immovable tree STUB in the ground that refuses to budge!",
+          "story_context": "Kavita was stubborn at first, but after seeing the mathematical data, she wisely agreed to change the rocket's fin design.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "Which idiom is commonly used to describe someone who is very ________?",
+              "options": [
+                "Stubborn as a mule",
+                "Sly as a fox",
+                "Busy as a bee",
+                "Proud as a peacock"
+              ],
+              "correct": "Stubborn as a mule",
+              "explanation": "'Stubborn as a mule' is the standard English idiom for unyielding obstinacy."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 19"
+        },
+        {
+          "word": "sensible",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˈsen.sə.bəl/",
+          "kid_definition": "Showing good judgment, practical common sense, and wise thinking.",
+          "visual_cue": "icon_raincoat_and_umbrella_packed_calmly_before_dark_clouds_arrive",
+          "common_collocations": [
+            "sensible decision",
+            "sensible advice",
+            "sensible approach"
+          ],
+          "word_family": {
+            "noun": "sense",
+            "adjective": "sensible",
+            "adverb": "sensibly"
+          },
+          "memory_anchor": "TRAP: 'Sensible' means WISE and practical. 'Sensitive' means easily hurt or feeling deeply. Don't mix them up!",
+          "story_context": "Carrying a refillable water bottle and an umbrella on a long summer hike was a sensible choice.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "It is not ________ to ride a bicycle down a steep hill without wearing a helmet.",
+              "options": [
+                "sensible",
+                "sensitive",
+                "sensational",
+                "sentimental"
+              ],
+              "correct": "sensible",
+              "explanation": "'Sensible' means possessing or showing good sense or practical judgment."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 38; Wren & Martin Book II Ch. 114"
+        },
+        {
+          "word": "sensitive",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˈsen.sɪ.tɪv/",
+          "kid_definition": "Quick to detect or be affected by slight changes, or easily hurt emotionally by harsh words.",
+          "visual_cue": "icon_mimosa_pudica_leaf_closing_gently_at_the_slightest_touch",
+          "common_collocations": [
+            "sensitive skin",
+            "sensitive to noise",
+            "sensitive person"
+          ],
+          "word_family": {
+            "noun": "sensitivity",
+            "adjective": "sensitive",
+            "adverb": "sensitively"
+          },
+          "memory_anchor": "SENSES on high alert: Reacting quickly to emotional or physical inputs!",
+          "story_context": "Rhea is sensitive to the feelings of others; when she noticed a new classmate sitting alone, she immediately invited her to lunch.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Microphones in sound studios are extremely ________ to quiet background whispers.",
+              "options": [
+                "sensitive",
+                "sensible",
+                "separate",
+                "secondary"
+              ],
+              "correct": "sensitive",
+              "explanation": "'Sensitive' means quick to detect or respond to slight changes or signals."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 38"
+        },
+        {
+          "word": "generous",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˈdʒen.ər.əs/",
+          "kid_definition": "Willing to give money, help, time, or kindness freely without expecting anything in return.",
+          "visual_cue": "icon_hands_sharing_fresh_warm_bread_and_ripe_fruit_with_neighbors",
+          "common_collocations": [
+            "generous donation",
+            "generous spirit",
+            "generous with time"
+          ],
+          "word_family": {
+            "noun": "generosity",
+            "adjective": "generous",
+            "adverb": "generously"
+          },
+          "memory_anchor": "GENEROUS people GENERATE happiness around them!",
+          "story_context": "Grandmother was always generous with her storybooks, lending them to every child on our street.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The community center thanked the donors for their ________ financial contribution.",
+              "options": [
+                "generous",
+                "greedy",
+                "gloomy",
+                "guilty"
+              ],
+              "correct": "generous",
+              "explanation": "'Generous' means showing a readiness to give more than is necessary or expected."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 19"
+        },
+        {
+          "word": "cooperative",
+          "part_of_speech": "adjective",
+          "phonetic": "/kəʊˈɒp.ər.ə.tɪv/",
+          "kid_definition": "Willing to work together cheerfully with others toward a shared victory or goal.",
+          "visual_cue": "icon_four_puzzle_pieces_fitted_snugly_together_by_different_hands",
+          "common_collocations": [
+            "cooperative effort",
+            "cooperative behavior",
+            "highly cooperative"
+          ],
+          "word_family": {
+            "verb": "cooperate",
+            "noun": "cooperation",
+            "adjective": "cooperative"
+          },
+          "memory_anchor": "CO (together) + OPERATE (work): Working together smoothly in harmony!",
+          "story_context": "In Medhā's multiplayer focus challenges, students score highest when they adopt a cooperative strategy.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Building the science exhibition dome required a ________ effort by the entire class.",
+              "options": [
+                "cooperative",
+                "competitive",
+                "critical",
+                "clumsy"
+              ],
+              "correct": "cooperative",
+              "explanation": "'Cooperative' involves mutual assistance in working toward a common goal."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 1"
+        },
+        {
+          "word": "empathy",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈem.pə.θi/",
+          "kid_definition": "The noble superpower of understanding and sharing another person's feelings by putting yourself in their shoes.",
+          "visual_cue": "icon_one_figure_holding_umbrella_over_another_in_the_rain_with_caring_eyes",
+          "common_collocations": [
+            "show empathy",
+            "feel empathy for",
+            "teach empathy"
+          ],
+          "word_family": {
+            "noun": "empathy",
+            "adjective": "empathetic",
+            "adverb": "empathetically"
+          },
+          "memory_anchor": "EM (into) + PATHOS (feeling): Walking right INTO another person's feelings!",
+          "story_context": "Playing 'Empathy Quest' helps children recognize how body language reveals sadness or courage.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "Understanding someone else's pain as if you were experiencing it yourself is called ________.",
+              "options": [
+                "empathy",
+                "energy",
+                "emphasis",
+                "emergency"
+              ],
+              "correct": "empathy",
+              "explanation": "'Empathy' is the ability to understand and share the feelings of another."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Medhā SEL Curriculum; Cambridge Vocabulary in Use Unit 38"
+        },
+        {
+          "word": "arrogant",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˈær.ə.ɡənt/",
+          "kid_definition": "Behaving proudly as if you are much more important, smarter, or better than everyone else.",
+          "visual_cue": "icon_peacock_strutting_with_chin_in_the_air_ignoring_friendly_sparrow",
+          "common_collocations": [
+            "arrogant behavior",
+            "arrogant tone",
+            "smug and arrogant"
+          ],
+          "word_family": {
+            "noun": "arrogance",
+            "adjective": "arrogant",
+            "adverb": "arrogantly"
+          },
+          "memory_anchor": "ARROGANT people think they are the ARROW at the top of the mountain!",
+          "story_context": "The reigning chess champion lost his match because his arrogant attitude caused him to underestimate his opponent.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Despite his brilliant intelligence, the scientist remained humble and was never ________.",
+              "options": [
+                "arrogant",
+                "accurate",
+                "alert",
+                "affectionate"
+              ],
+              "correct": "arrogant",
+              "explanation": "'Arrogant' means having or revealing an exaggerated sense of one's own importance or abilities."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 15"
+        }
+      ]
+    },
+    {
+      "cluster_id": "B1_C05_SCIENCE_SPACE_TECH",
+      "cluster_name": "Science, Astronomy & Digital Innovation",
+      "cefr_level": "B1",
+      "theme_overview": "Focuses on scientific method, cosmos exploration, automated systems, and empirical inquiry.",
+      "words": [
+        {
+          "word": "satellite",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈsæt.əl.aɪt/",
+          "kid_definition": "A spacecraft or celestial body that orbits around a planet to gather weather photos, communications, or space data.",
+          "visual_cue": "icon_solar_winged_spacecraft_orbiting_above_the_blue_curve_of_Earth",
+          "common_collocations": [
+            "weather satellite",
+            "artificial satellite",
+            "satellite imagery"
+          ],
+          "word_family": {
+            "noun": "satellite"
+          },
+          "memory_anchor": "SIT-AND-LIGHT up the orbit! Circling high above to relay signals back to Earth.",
+          "story_context": "Meteorologists examined satellite photos to track the cyclone as it approached the eastern coast.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The Moon is Earth's only natural ________, while thousands of artificial ones beam GPS data.",
+              "options": [
+                "satellite",
+                "spectrum",
+                "stranger",
+                "substance"
+              ],
+              "correct": "satellite",
+              "explanation": "A 'satellite' is an artificial body placed in orbit round the earth or moon or another planet."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 34"
+        },
+        {
+          "word": "artificial",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˌɑː.tɪˈfɪʃ.əl/",
+          "kid_definition": "Made or produced by human beings rather than occurring naturally in nature.",
+          "visual_cue": "icon_robotic_hand_holding_a_silicon_microchip_with_glowing_circuits",
+          "common_collocations": [
+            "artificial intelligence",
+            "artificial light",
+            "artificial flavors"
+          ],
+          "word_family": {
+            "adjective": "artificial",
+            "adverb": "artificially",
+            "noun": "artifact"
+          },
+          "memory_anchor": "ART-I-FICIAL: Created by human ART and design, not grown by Mother Nature!",
+          "story_context": "Self-driving rovers use artificial intelligence algorithms to navigate rocky craters without human drivers.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Machine learning and robotics are branches of modern ________ intelligence.",
+              "options": [
+                "artificial",
+                "accidental",
+                "automatic",
+                "affectionate"
+              ],
+              "correct": "artificial",
+              "explanation": "'Artificial intelligence' (AI) is intelligence demonstrated by machines."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 45"
+        },
+        {
+          "word": "gravity",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈɡræv.ə.ti/",
+          "kid_definition": "The invisible natural force that pulls all objects and people toward the center of the Earth.",
+          "visual_cue": "icon_red_apple_falling_from_tree_toward_sitting_scholar",
+          "common_collocations": [
+            "force of gravity",
+            "zero gravity",
+            "defy gravity"
+          ],
+          "word_family": {
+            "noun": "gravity / gravitation",
+            "adjective": "gravitational"
+          },
+          "memory_anchor": "GRAV- (heavy): The force that gives everything its weight and holds our oceans in place!",
+          "story_context": "Astronauts aboard the international space station float gracefully because they experience microgravity.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "What invisible physical force keeps the planets orbiting around the Sun?",
+              "options": [
+                "Gravity",
+                "Friction",
+                "Pressure",
+                "Magnetism"
+              ],
+              "correct": "Gravity",
+              "explanation": "Gravity is the universal force of attraction acting between all matter."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 14"
+        },
+        {
+          "word": "invention",
+          "part_of_speech": "noun",
+          "phonetic": "/ɪnˈven.ʃən/",
+          "kid_definition": "A brand-new device, machine, or process created for the very first time through human creativity.",
+          "visual_cue": "icon_ancient_wooden_wheel_side_by_side_with_modern_smartphone",
+          "common_collocations": [
+            "great invention",
+            "revolutionary invention",
+            "patent an invention"
+          ],
+          "word_family": {
+            "verb": "invent",
+            "noun": "invention / inventor",
+            "adjective": "inventive"
+          },
+          "memory_anchor": "DISCOVER is finding what already exists (like an island). INVENT is building what never existed before!",
+          "story_context": "The invention of the printing press by Gutenberg allowed books and knowledge to spread to ordinary citizens.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Alexander Graham Bell is famous for the ________ of the telephone in 1876.",
+              "options": [
+                "invention",
+                "intention",
+                "inspection",
+                "infection"
+              ],
+              "correct": "invention",
+              "explanation": "An 'invention' is a unique or novel device, method, composition, or process."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 45"
+        },
+        {
+          "word": "transmit",
+          "part_of_speech": "verb",
+          "phonetic": "/trænzˈmɪt/",
+          "kid_definition": "To broadcast or pass along electronic signals, messages, heat, or radio waves across space.",
+          "visual_cue": "icon_radio_tower_broadcasting_concentric_curved_energy_waves_into_sky",
+          "common_collocations": [
+            "transmit data",
+            "transmit a signal",
+            "transmit live"
+          ],
+          "word_family": {
+            "verb": "transmit",
+            "noun": "transmission / transmitter"
+          },
+          "memory_anchor": "TRANS (across) + MIT (send): To send across distances!",
+          "story_context": "The deep-space antenna on Earth transmitted instructions to the Mars rover three hundred million miles away.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Wi-Fi routers use radio frequencies to ________ internet data to laptops and tablets.",
+              "options": [
+                "transmit",
+                "transform",
+                "translate",
+                "transplant"
+              ],
+              "correct": "transmit",
+              "explanation": "'Transmit' means causing something to pass on from one person or place to another."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 13"
+        },
+        {
+          "word": "laboratory",
+          "part_of_speech": "noun",
+          "phonetic": "/ləˈbɒr.ə.tər.i/",
+          "kid_definition": "A specialized room equipped with beakers, microscopes, and sensors for conducting scientific experiments.",
+          "visual_cue": "icon_science_room_with_microscope_glass_flasks_and_periodic_table_poster",
+          "common_collocations": [
+            "science laboratory",
+            "research laboratory",
+            "laboratory equipment"
+          ],
+          "word_family": {
+            "noun": "laboratory",
+            "verb": "labor"
+          },
+          "memory_anchor": "LABOR (work) + ATORY (place): The place where scientists put hard mental labor to work!",
+          "story_context": "Students put on protective safety goggles before entering the chemistry laboratory to study crystal growth.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Scientists in the virology ________ worked around the clock testing the efficacy of the new vaccine.",
+              "options": [
+                "laboratory",
+                "lavatory",
+                "library",
+                "lobby"
+              ],
+              "correct": "laboratory",
+              "explanation": "A 'laboratory' is a room or building equipped for scientific experiments or research."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 34"
+        },
+        {
+          "word": "universe",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈjuː.nɪ.vɜːs/",
+          "kid_definition": "All of space, time, matter, galaxies, stars, and energy that exists anywhere.",
+          "visual_cue": "icon_spiral_galaxy_swirling_with_billions_of_sparkling_purple_stars",
+          "common_collocations": [
+            "vast universe",
+            "origin of the universe",
+            "explore the universe"
+          ],
+          "word_family": {
+            "noun": "universe",
+            "adjective": "universal",
+            "adverb": "universally"
+          },
+          "memory_anchor": "UNI (one) + VERSE (turned into one): Everything combined into one vast, interconnected cosmos!",
+          "story_context": "Looking through the planetarium telescope, the children realized how tiny our planet is within the observable universe.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "The study of the stars, celestial bodies, and the entire physical ________ is astronomy.",
+              "options": [
+                "universe",
+                "uniform",
+                "university",
+                "umbrella"
+              ],
+              "correct": "universe",
+              "explanation": "The 'universe' is all existing matter and space considered as a whole."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 12"
+        },
+        {
+          "word": "digital",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˈdɪdʒ.ɪ.təl/",
+          "kid_definition": "Storing, processing, or transmitting information in the form of numerical computer codes (zeros and ones).",
+          "visual_cue": "icon_smartwatch_screen_displaying_pixel_digits_and_circuit_lines",
+          "common_collocations": [
+            "digital clock",
+            "digital media",
+            "digital footprint"
+          ],
+          "word_family": {
+            "adjective": "digital",
+            "verb": "digitize",
+            "adverb": "digitally"
+          },
+          "memory_anchor": "DIGIT means finger or number. Digital devices count in computer digits!",
+          "story_context": "Unlike old analog wristwatches with mechanical gears, digital watches compute time using quartz crystals.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Teachers encouraged students to maintain a safe and responsible ________ footprint online.",
+              "options": [
+                "digital",
+                "durable",
+                "distant",
+                "delicate"
+              ],
+              "correct": "digital",
+              "explanation": "A 'digital footprint' is the record of someone's internet activity."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 35"
+        },
+        {
+          "word": "discover",
+          "part_of_speech": "verb",
+          "phonetic": "/dɪˈskʌv.ər/",
+          "kid_definition": "To find or see something for the very first time that was previously unknown or hidden.",
+          "visual_cue": "icon_archaeologist_brushing_dust_off_an_ancient_golden_coin",
+          "common_collocations": [
+            "discover a cure",
+            "discover a planet",
+            "discover the truth"
+          ],
+          "word_family": {
+            "verb": "discover",
+            "noun": "discovery / discoverer"
+          },
+          "memory_anchor": "DIS (un-) + COVER: To pull off the cover so everyone can see what was hidden!",
+          "story_context": "Deep in the Pacific trench, oceanographers discovered a glowing jellyfish that produces its own bioluminescent light.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Astronomers used the James Webb telescope to ________ water vapor in the atmosphere of an exoplanet.",
+              "options": [
+                "discover",
+                "destroy",
+                "dismiss",
+                "disguise"
+              ],
+              "correct": "discover",
+              "explanation": "'Discover' means to find unexpectedly or in the course of a search."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 45"
+        },
+        {
+          "word": "gadget",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈɡædʒ.ɪt/",
+          "kid_definition": "A clever, small, and useful mechanical or electronic tool designed to make life easier.",
+          "visual_cue": "icon_swiss_army_knife_with_miniature_flashlight_and_screwdriver",
+          "common_collocations": [
+            "electronic gadget",
+            "kitchen gadget",
+            "high-tech gadget"
+          ],
+          "word_family": {
+            "noun": "gadget / gadgetry"
+          },
+          "memory_anchor": "A handy GADGET is a tiny genius tool in your pocket!",
+          "story_context": "Uncle Vikram loves high-tech kitchen gadgets, especially his digital timer that measures water boiling temperature.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "A smartphone, smartwatch, or portable charger are all examples of modern electronic ________.",
+              "options": [
+                "gadgets",
+                "garments",
+                "glaciers",
+                "galleries"
+              ],
+              "correct": "gadgets",
+              "explanation": "A 'gadget' is a small mechanical or electronic device or tool, especially an ingenious or novel one."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 35"
+        }
+      ]
+    },
+    {
+      "cluster_id": "B1_C06_HEALTH_MEDICINE",
+      "cluster_name": "Health, Human Biology & Physical Wellbeing",
+      "cefr_level": "B1",
+      "theme_overview": "Teaches human physiology, healthy habits, medical diagnosis, and immune defenses.",
+      "words": [
+        {
+          "word": "symptom",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈsɪmp.təm/",
+          "kid_definition": "A physical change or feeling in your body (like fever or headache) that signals you might be unwell.",
+          "visual_cue": "icon_child_with_thermometer_in_mouth_resting_forehead_with_cool_towel",
+          "common_collocations": [
+            "common symptom",
+            "symptoms of flu",
+            "show no symptoms"
+          ],
+          "word_family": {
+            "noun": "symptom",
+            "adjective": "symptomatic"
+          },
+          "memory_anchor": "A SIGN from your system! Symptoms are clues your body gives the doctor.",
+          "story_context": "Sneezing, a runny nose, and a scratchy throat are the earliest symptoms of the common seasonal cold.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "A sudden high fever is a primary ________ of viral infections.",
+              "options": [
+                "symptom",
+                "system",
+                "syllable",
+                "symbol"
+              ],
+              "correct": "symptom",
+              "explanation": "A 'symptom' is a physical or mental feature indicating a condition of disease."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 18; Cambridge English Vocabulary in Use Unit 34"
+        },
+        {
+          "word": "recovery",
+          "part_of_speech": "noun",
+          "phonetic": "/rɪˈkʌv.ər.i/",
+          "kid_definition": "The process of getting healthy, strong, and well again after an illness or injury.",
+          "visual_cue": "icon_patient_putting_away_crutches_and_walking_joyfully_in_sunshine",
+          "common_collocations": [
+            "speedy recovery",
+            "full recovery",
+            "path to recovery"
+          ],
+          "word_family": {
+            "verb": "recover",
+            "noun": "recovery",
+            "adjective": "recoverable"
+          },
+          "memory_anchor": "RE (back) + COVER: Getting your health covered and restored back to normal!",
+          "story_context": "With plenty of warm soup and good sleep, Ananya made a speedy recovery from her chest infection.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "We sent our teacher a cheerful card wishing him a speedy ________ after his knee surgery.",
+              "options": [
+                "recovery",
+                "recreation",
+                "repetition",
+                "reduction"
+              ],
+              "correct": "recovery",
+              "explanation": "A 'speedy recovery' is the standard polite collocation wishing someone restored health."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 34"
+        },
+        {
+          "word": "immune",
+          "part_of_speech": "adjective",
+          "phonetic": "/ɪˈmjuːn/",
+          "kid_definition": "Protected against a particular disease because your body's white blood cells recognize and fight off the germ.",
+          "visual_cue": "icon_glowing_shield_deflecting_spiky_green_virus_particles",
+          "common_collocations": [
+            "immune system",
+            "immune to illness",
+            "build immunity"
+          ],
+          "word_family": {
+            "noun": "immunity / immunization",
+            "verb": "immunize",
+            "adjective": "immune"
+          },
+          "memory_anchor": "IMMUNITY is your body's personal army of superhero defense guards!",
+          "story_context": "Regular exercise, fresh fruit, and adequate sleep help keep your immune system strong against winter bugs.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "White blood cells form the core defense of our body's ________ system.",
+              "options": [
+                "immune",
+                "immediate",
+                "immense",
+                "impatient"
+              ],
+              "correct": "immune",
+              "explanation": "The 'immune system' is the host defense system comprising many biological structures."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 11"
+        },
+        {
+          "word": "prescription",
+          "part_of_speech": "noun",
+          "phonetic": "/prɪˈskrɪp.ʃən/",
+          "kid_definition": "An official written note from a doctor telling the pharmacist what medicine you need and how to take it.",
+          "visual_cue": "icon_notepad_with_doctor_Rx_symbol_and_medicine_bottle",
+          "common_collocations": [
+            "doctor's prescription",
+            "prescription medicine",
+            "fill a prescription"
+          ],
+          "word_family": {
+            "verb": "prescribe",
+            "noun": "prescription",
+            "adjective": "prescriptive"
+          },
+          "memory_anchor": "PRE (before) + SCRIPT (written): Written down beforehand by the expert doctor!",
+          "story_context": "Dad took the pediatrician's prescription to the neighborhood pharmacy to collect the antibiotic ear drops.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "You cannot buy certain strong antibiotics without an official ________ from a licensed physician.",
+              "options": [
+                "prescription",
+                "description",
+                "inscription",
+                "subscription"
+              ],
+              "correct": "prescription",
+              "explanation": "A 'prescription' is an instruction written by a medical practitioner that authorizes a patient to be provided a medicine."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 18"
+        },
+        {
+          "word": "infection",
+          "part_of_speech": "noun",
+          "phonetic": "/ɪnˈfek.ʃən/",
+          "kid_definition": "A condition where harmful bacteria, fungi, or viruses invade your body and multiply.",
+          "visual_cue": "icon_bandaid_protecting_a_small_cut_from_microscopic_germs",
+          "common_collocations": [
+            "bacterial infection",
+            "prevent infection",
+            "throat infection"
+          ],
+          "word_family": {
+            "verb": "infect",
+            "noun": "infection",
+            "adjective": "infectious"
+          },
+          "memory_anchor": "Wash your hands with soap to prevent bacteria from making an IN-FECTION inside cuts!",
+          "story_context": "The nurse cleaned the scraped knee with antiseptic liquid to prevent any bacterial infection from developing.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Washing hands regularly with soap is the single most effective way to prevent the spread of ________.",
+              "options": [
+                "infections",
+                "inventions",
+                "intentions",
+                "instruments"
+              ],
+              "correct": "infections",
+              "explanation": "'Infection' is the invasion of an organism's body tissues by disease-causing agents."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 34"
+        },
+        {
+          "word": "diagnosis",
+          "part_of_speech": "noun",
+          "phonetic": "/ˌdaɪ.əɡˈnəʊ.sɪs/",
+          "kid_definition": "The doctor's judgment identifying which specific illness or injury you have after examining tests.",
+          "visual_cue": "icon_doctor_viewing_illuminated_chest_Xray_and_taking_notes",
+          "common_collocations": [
+            "early diagnosis",
+            "accurate diagnosis",
+            "confirm a diagnosis"
+          ],
+          "word_family": {
+            "verb": "diagnose",
+            "noun": "diagnosis (plural: diagnoses)",
+            "adjective": "diagnostic"
+          },
+          "memory_anchor": "DIA (through) + GNOSIS (knowledge): Knowing through deep examination!",
+          "story_context": "After reviewing the blood test results, the pediatrician made an accurate diagnosis of iron deficiency.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Early ________ of vision problems in young children allows eye doctors to correct them quickly with glasses.",
+              "options": [
+                "diagnosis",
+                "dialogue",
+                "diagram",
+                "dialect"
+              ],
+              "correct": "diagnosis",
+              "explanation": "'Diagnosis' is the identification of the nature of an illness or problem by examination."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 11"
+        },
+        {
+          "word": "balanced",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˈbæl.ənst/",
+          "kid_definition": "Containing equal and healthy proportions of different food groups, like proteins, greens, and grains.",
+          "visual_cue": "icon_dinner_plate_split_into_green_spinach_carrots_whole_grains_and_lentils",
+          "common_collocations": [
+            "balanced diet",
+            "balanced lifestyle",
+            "balanced meal"
+          ],
+          "word_family": {
+            "noun": "balance",
+            "verb": "balance",
+            "adjective": "balanced"
+          },
+          "memory_anchor": "A seesaw in perfect equilibrium: Not all sugar, not all carbs, but the right amounts of everything!",
+          "story_context": "Eating a balanced diet with crunchy salads, lentils, and fresh fruits provides sustained energy for sports.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Nutritionists recommend maintaining a ________ diet rather than eating processed snacks every day.",
+              "options": [
+                "balanced",
+                "baffled",
+                "bitter",
+                "blunt"
+              ],
+              "correct": "balanced",
+              "explanation": "A 'balanced diet' provides the body with essential nutrition in the right proportions."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 18"
+        },
+        {
+          "word": "therapy",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈθer.ə.pi/",
+          "kid_definition": "Special exercises, movements, or counseling designed to help heal an injury or calm the mind.",
+          "visual_cue": "icon_physical_therapist_guiding_athlete_gently_on_balance_board",
+          "common_collocations": [
+            "physical therapy",
+            "speech therapy",
+            "music therapy"
+          ],
+          "word_family": {
+            "noun": "therapy / therapist",
+            "adjective": "therapeutic"
+          },
+          "memory_anchor": "THERAPY: Healing care that helps the body or mind rebuild strength step by step!",
+          "story_context": "After breaking his ankle playing soccer, Rohan attended physical therapy sessions twice a week to regain running agility.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "She attended weekly speech ________ to overcome her childhood stutter and speak confidently.",
+              "options": [
+                "therapy",
+                "theory",
+                "thesis",
+                "theatre"
+              ],
+              "correct": "therapy",
+              "explanation": "'Therapy' is treatment intended to relieve or heal a disorder."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 34"
+        },
+        {
+          "word": "energetic",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˌen.əˈdʒet.ɪk/",
+          "kid_definition": "Full of lively physical and mental energy, enthusiasm, and active movement.",
+          "visual_cue": "icon_child_jumping_over_hurdles_with_bright_sun_symbol_overhead",
+          "common_collocations": [
+            "energetic puppy",
+            "feel energetic",
+            "energetic workout"
+          ],
+          "word_family": {
+            "noun": "energy",
+            "adjective": "energetic",
+            "adverb": "energetically"
+          },
+          "memory_anchor": "ENERGY in human form: Ready to run, explore, build, and solve puzzles!",
+          "story_context": "A good night's rest left Maya feeling energetic and eager to tackle the morning robotics workshop.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The golden retriever puppy was playful and ________, chasing tennis balls across the lawn.",
+              "options": [
+                "energetic",
+                "exhausted",
+                "envious",
+                "elderly"
+              ],
+              "correct": "energetic",
+              "explanation": "'Energetic' means showing or involving great activity or vitality."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 19"
+        },
+        {
+          "word": "hygiene",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈhaɪ.dʒiːn/",
+          "kid_definition": "Daily practices that keep yourself and your surroundings clean to maintain good health and prevent disease.",
+          "visual_cue": "icon_toothbrush_foaming_soap_bar_and_sparkling_clean_hands",
+          "common_collocations": [
+            "personal hygiene",
+            "dental hygiene",
+            "good hygiene practices"
+          ],
+          "word_family": {
+            "noun": "hygiene",
+            "adjective": "hygienic",
+            "adverb": "hygienically"
+          },
+          "memory_anchor": "Named after Hygieia, the ancient goddess of health and cleanliness!",
+          "story_context": "Brushing your teeth twice a day and washing your hands before meals are fundamental rules of dental and personal hygiene.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The school cafeteria was awarded top marks for maintaining impeccable food ________ standards.",
+              "options": [
+                "hygiene",
+                "horizon",
+                "harmony",
+                "humidity"
+              ],
+              "correct": "hygiene",
+              "explanation": "'Hygiene' refers to conditions or practices conducive to maintaining health and preventing disease."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 34"
+        }
+      ]
+    },
+    {
+      "cluster_id": "B1_C07_MEDIA_ARTS_CULTURE",
+      "cluster_name": "Media, Arts & Creative Communication",
+      "cefr_level": "B1",
+      "theme_overview": "Covers journalism, film production, stage performance, literature, and visual arts.",
+      "words": [
+        {
+          "word": "documentary",
+          "part_of_speech": "noun",
+          "phonetic": "/ˌdɒk.jəˈmen.tər.i/",
+          "kid_definition": "A movie or television program that tells real facts and true stories about wildlife, science, or history.",
+          "visual_cue": "icon_video_camera_filming_a_migrating_herd_of_elephants_at_sunset",
+          "common_collocations": [
+            "nature documentary",
+            "film a documentary",
+            "award-winning documentary"
+          ],
+          "word_family": {
+            "noun": "document / documentary",
+            "verb": "document"
+          },
+          "memory_anchor": "DOCUMENTS the real world! Not fictional actors, but real facts captured on camera.",
+          "story_context": "We watched an awe-inspiring documentary about how coral reefs communicate using underwater sound waves.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "A non-fiction film that investigates real scientific or historical events is called a ________.",
+              "options": [
+                "documentary",
+                "drama",
+                "dictionary",
+                "drawing"
+              ],
+              "correct": "documentary",
+              "explanation": "A 'documentary' provides a factual record or report."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 43"
+        },
+        {
+          "word": "audience",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈɔː.di.əns/",
+          "kid_definition": "The assembled group of listeners or spectators who watch a performance, concert, or presentation.",
+          "visual_cue": "icon_auditorium_seats_filled_with_applauding_spectators_watching_stage",
+          "common_collocations": [
+            "live audience",
+            "target audience",
+            "enthusiastic audience"
+          ],
+          "word_family": {
+            "noun": "audience",
+            "adjective": "auditory",
+            "verb": "audit"
+          },
+          "memory_anchor": "AUDIO (sound): The listeners who tune in to hear and see your performance!",
+          "story_context": "At the conclusion of the school play, the entire audience stood up to give the young actors a cheering ovation.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The magician held the attention of the young ________ with dazzling optical illusions.",
+              "options": [
+                "audience",
+                "applause",
+                "author",
+                "auditor"
+              ],
+              "correct": "audience",
+              "explanation": "The 'audience' is the assembled spectators or listeners at a public event."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 31"
+        },
+        {
+          "word": "broadcast",
+          "part_of_speech": "verb",
+          "phonetic": "/ˈbrɔːd.kɑːst/",
+          "kid_definition": "To send out radio, television, or digital video programs over the airwaves or internet for many people to receive.",
+          "visual_cue": "icon_microphone_with_ON_AIR_sign_glowing_red",
+          "common_collocations": [
+            "broadcast live",
+            "radio broadcast",
+            "television broadcast"
+          ],
+          "word_family": {
+            "verb": "broadcast (past: broadcast)",
+            "noun": "broadcast / broadcaster"
+          },
+          "memory_anchor": "BROAD (wide) + CAST (throw): Throwing signals out widely across the world!",
+          "story_context": "The sports channel broadcast the football championship live to over sixty million households.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The lunar landing was ________ live across international television networks in 1969.",
+              "options": [
+                "broadcast",
+                "buried",
+                "borrowed",
+                "bargained"
+              ],
+              "correct": "broadcast",
+              "explanation": "'Broadcast' means transmitting a program or some information by radio or television."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 43"
+        },
+        {
+          "word": "headline",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈhed.laɪn/",
+          "kid_definition": "The large bold title printed at the top of a newspaper page or digital news article summarizing the main story.",
+          "visual_cue": "icon_folded_newspaper_with_massive_bold_letters_ROBOT_WINS_CONTEST",
+          "common_collocations": [
+            "front-page headline",
+            "grab the headlines",
+            "read the headlines"
+          ],
+          "word_family": {
+            "noun": "headline",
+            "verb": "headline"
+          },
+          "memory_anchor": "The line sitting at the HEAD of the page!",
+          "story_context": "The morning paper's front-page headline declared: 'Local High School Students Build Solar-Powered Car.'",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Before reading the full analytical report, she skimmed the front-page ________.",
+              "options": [
+                "headlines",
+                "hemispheres",
+                "haircuts",
+                "highways"
+              ],
+              "correct": "headlines",
+              "explanation": "A 'headline' is a heading at the top of an article or page in a newspaper or magazine."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 31"
+        },
+        {
+          "word": "publish",
+          "part_of_speech": "verb",
+          "phonetic": "/ˈpʌb.lɪʃ/",
+          "kid_definition": "To prepare, print, and make a book, magazine, scientific research paper, or web article available to the public.",
+          "visual_cue": "icon_printing_press_churning_out_fresh_bound_books_with_colorful_covers",
+          "common_collocations": [
+            "publish a book",
+            "publish research",
+            "online publishing"
+          ],
+          "word_family": {
+            "verb": "publish",
+            "noun": "publisher / publication"
+          },
+          "memory_anchor": "Make PUBLIC: Sharing your written thoughts with the entire world!",
+          "story_context": "The young author was thrilled when the regional children's magazine decided to publish her fantasy short story.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The university astronomy team will ________ their findings in a leading scientific journal next month.",
+              "options": [
+                "publish",
+                "punish",
+                "postpone",
+                "protect"
+              ],
+              "correct": "publish",
+              "explanation": "'Publish' means preparing and issuing a book, journal, piece of music, or other work for sale or distribution."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 5"
+        },
+        {
+          "word": "review",
+          "part_of_speech": "noun",
+          "phonetic": "/rɪˈvjuː/",
+          "kid_definition": "A critical written evaluation where someone shares their thoughtful opinion of a book, game, or film.",
+          "visual_cue": "icon_five_golden_stars_stamped_under_a_book_cover_with_thumbs_up",
+          "common_collocations": [
+            "book review",
+            "rave review",
+            "five-star review"
+          ],
+          "word_family": {
+            "noun": "review / reviewer",
+            "verb": "review"
+          },
+          "memory_anchor": "RE (again) + VIEW (look): Looking again carefully to judge quality!",
+          "story_context": "Before buying the board game, Aarav read a detailed review to see if the puzzles were fun for kids his age.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The new animated film received glowing five-star ________ from movie critics across the country.",
+              "options": [
+                "reviews",
+                "rewards",
+                "receipts",
+                "regrets"
+              ],
+              "correct": "reviews",
+              "explanation": "A 'review' is a critical appraisal of a book, play, movie, or exhibition."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 43"
+        },
+        {
+          "word": "performance",
+          "part_of_speech": "noun",
+          "phonetic": "/pəˈfɔː.məns/",
+          "kid_definition": "An act of presenting a musical piece, dramatic play, dance, or technical skill before an audience.",
+          "visual_cue": "icon_violinist_playing_on_stage_under_spotlight_with_floating_musical_notes",
+          "common_collocations": [
+            "live performance",
+            "musical performance",
+            "give a performance"
+          ],
+          "word_family": {
+            "verb": "perform",
+            "noun": "performance / performer"
+          },
+          "memory_anchor": "PER (thoroughly) + FORM: Putting your artistic skill into full physical form on stage!",
+          "story_context": "The orchestra gave an enchanting performance of Vivaldi's Four Seasons in the community concert hall.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The gymnast practiced for months to ensure her Olympic floor routine ________ was flawless.",
+              "options": [
+                "performance",
+                "permission",
+                "preference",
+                "population"
+              ],
+              "correct": "performance",
+              "explanation": "A 'performance' is an act of staging or presenting a play, concert, or other form of entertainment."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 31"
+        },
+        {
+          "word": "creative",
+          "part_of_speech": "adjective",
+          "phonetic": "/kriˈeɪ.tɪv/",
+          "kid_definition": "Having the imagination and original talent to invent new things, paint beautiful art, or solve tricky problems.",
+          "visual_cue": "icon_paint_palette_bursting_with_rainbow_colors_and_origami_birds",
+          "common_collocations": [
+            "creative thinking",
+            "creative writing",
+            "creative solution"
+          ],
+          "word_family": {
+            "verb": "create",
+            "noun": "creativity / creation / creator",
+            "adjective": "creative"
+          },
+          "memory_anchor": "CREATORS make things where nothing existed before!",
+          "story_context": "Engineering requires creative thinking to design bridges that withstand earthquakes while using fewer materials.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The competition rewarded students who offered ________ solutions to water filtration challenges.",
+              "options": [
+                "creative",
+                "careless",
+                "clumsy",
+                "cowardly"
+              ],
+              "correct": "creative",
+              "explanation": "'Creative' relating to or involving the imagination or original ideas."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 2"
+        },
+        {
+          "word": "festival",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈfes.tɪ.vəl/",
+          "kid_definition": "A joyous public celebration, often held annually, with music, feasts, colorful costumes, or films.",
+          "visual_cue": "icon_night_sky_lit_with_paper_lanterns_and_musical_stage",
+          "common_collocations": [
+            "music festival",
+            "film festival",
+            "cultural festival"
+          ],
+          "word_family": {
+            "noun": "festival",
+            "adjective": "festive"
+          },
+          "memory_anchor": "FEAST + CELEBRATION = A festive gathering of community joy!",
+          "story_context": "Every autumn, the town holds a storytelling festival where storytellers from different regions gather in the park.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The annual kite ________ attracts thousands of flyers with giant dragon and butterfly kites.",
+              "options": [
+                "festival",
+                "factory",
+                "fever",
+                "fracture"
+              ],
+              "correct": "festival",
+              "explanation": "A 'festival' is a day or period of celebration, typically a religious or cultural one."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 32"
+        },
+        {
+          "word": "original",
+          "part_of_speech": "adjective",
+          "phonetic": "/əˈrɪdʒ.ən.əl/",
+          "kid_definition": "Completely new, fresh, and not copied from someone else; or the very first version of something.",
+          "visual_cue": "icon_hand_holding_a_sketch_with_number_01_stamped_in_red",
+          "common_collocations": [
+            "original idea",
+            "original artwork",
+            "original condition"
+          ],
+          "word_family": {
+            "noun": "origin / originality",
+            "adjective": "original",
+            "verb": "originate"
+          },
+          "memory_anchor": "From ORIGIN (the starting root): Fresh from the starting source, never a copy!",
+          "story_context": "The judges praised Priya's science fair project because her method of extracting natural dyes from beetroot was completely original.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "What is the opposite of 'original' when describing an artwork or essay?",
+              "options": [
+                "Copied",
+                "Ancient",
+                "Valuable",
+                "Colorful"
+              ],
+              "correct": "Copied",
+              "explanation": "'Original' means created directly and personally by a particular artist; not a copy."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 6"
+        }
+      ]
+    },
+    {
+      "cluster_id": "B1_C08_SOCIETY_LAW_CIVICS",
+      "cluster_name": "Society, Law, Civics & Community Life",
+      "cefr_level": "B1",
+      "theme_overview": "Covers civic duty, legal principles, rights, democratic processes, and voluntary community service.",
+      "words": [
+        {
+          "word": "citizen",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈsɪt.ɪ.zən/",
+          "kid_definition": "A legally recognized member of a state or nation who enjoys civic rights and carries duties to protect the community.",
+          "visual_cue": "icon_people_standing_together_around_national_constitution_book",
+          "common_collocations": [
+            "responsible citizen",
+            "fellow citizens",
+            "senior citizens"
+          ],
+          "word_family": {
+            "noun": "citizen / citizenship"
+          },
+          "memory_anchor": "CITY-ZEN: A constructive member of the city and country who helps everyone thrive!",
+          "story_context": "Good citizens follow traffic rules, recycle plastics, and vote thoughtfully during neighborhood elections.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Planting trees and helping clean up neighborhood parks makes you a responsible ________.",
+              "options": [
+                "citizen",
+                "civilian",
+                "customer",
+                "conductor"
+              ],
+              "correct": "citizen",
+              "explanation": "A 'citizen' is a legally recognized subject or national of a state."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 26"
+        },
+        {
+          "word": "voluntary",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˈvɒl.ən.tər.i/",
+          "kid_definition": "Done, given, or acting of one's own free will without being forced or paid money.",
+          "visual_cue": "icon_raised_hands_offering_to_help_paint_community_wall",
+          "common_collocations": [
+            "voluntary work",
+            "voluntary contribution",
+            "voluntary organization"
+          ],
+          "word_family": {
+            "noun": "volunteer",
+            "verb": "volunteer",
+            "adjective": "voluntary",
+            "adverb": "voluntarily"
+          },
+          "memory_anchor": "VOLUNT (will): Guided by your own loving goodwill, not because someone ordered you!",
+          "story_context": "High school students offered voluntary tutoring every Saturday morning to help younger children learn English grammar.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "She spent her summer vacation doing ________ work at the animal rescue shelter.",
+              "options": [
+                "voluntary",
+                "violent",
+                "vague",
+                "vocal"
+              ],
+              "correct": "voluntary",
+              "explanation": "'Voluntary' means done or given of one's own free will."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 46"
+        },
+        {
+          "word": "justice",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈdʒʌs.tɪs/",
+          "kid_definition": "The fair and impartial treatment of all people under the law, ensuring truth and protection for everyone.",
+          "visual_cue": "icon_golden_balanced_scales_standing_above_courthouse_pillars",
+          "common_collocations": [
+            "seek justice",
+            "system of justice",
+            "sense of justice"
+          ],
+          "word_family": {
+            "noun": "justice",
+            "adjective": "just",
+            "verb": "justify"
+          },
+          "memory_anchor": "JUST: Justice ensures that what is JUST, fair, and right prevails over bullying!",
+          "story_context": "Courts exist to ensure justice, so that rich or poor, every citizen receives a fair hearing.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "The balanced scales held by Lady Justice represent ________ and fairness in law.",
+              "options": [
+                "impartiality",
+                "wealth",
+                "secrecy",
+                "anger"
+              ],
+              "correct": "impartiality",
+              "explanation": "Justice embodies fair, equal, and impartial treatment for all people."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 9"
+        },
+        {
+          "word": "responsibility",
+          "part_of_speech": "noun",
+          "phonetic": "/rɪˌspɒn.səˈbɪl.ə.ti/",
+          "kid_definition": "A duty to care for something, complete a task, or be held accountable for your choices.",
+          "visual_cue": "icon_hands_safely_protecting_a_sprouting_seedling_in_a_pot",
+          "common_collocations": [
+            "take responsibility",
+            "sense of responsibility",
+            "heavy responsibility"
+          ],
+          "word_family": {
+            "verb": "respond",
+            "adjective": "responsible",
+            "noun": "responsibility"
+          },
+          "memory_anchor": "RESPONSE + ABILITY: Having the ability to respond maturely and do what is right!",
+          "story_context": "Adopting a pet dog is a big responsibility because it needs daily walking, healthy food, and veterinary visits.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "When the robot crashed, the team captain bravely took ________ for the coding error.",
+              "options": [
+                "responsibility",
+                "reservation",
+                "repetition",
+                "reaction"
+              ],
+              "correct": "responsibility",
+              "explanation": "To 'take responsibility' means accepting accountability for an outcome or mistake."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 26"
+        },
+        {
+          "word": "privilege",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈprɪv.əl.ɪdʒ/",
+          "kid_definition": "A special advantage, honor, or benefit granted to a particular person or group.",
+          "visual_cue": "icon_golden_key_unlocking_an_ornate_library_doorway",
+          "common_collocations": [
+            "special privilege",
+            "a great privilege",
+            "abuse a privilege"
+          ],
+          "word_family": {
+            "noun": "privilege",
+            "adjective": "privileged"
+          },
+          "memory_anchor": "Spelling check: P-R-I-V-I-L-E-G-E (two I's, no D!).",
+          "story_context": "It was a rare privilege for the junior astronomy club to visit the national space observatory at night.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Having access to clean drinking water and good schools is a basic right, not just a ________.",
+              "options": [
+                "privilege",
+                "principle",
+                "penalty",
+                "posture"
+              ],
+              "correct": "privilege",
+              "explanation": "A 'privilege' is a special right, advantage, or immunity granted to a particular person or group."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 7"
+        },
+        {
+          "word": "tradition",
+          "part_of_speech": "noun",
+          "phonetic": "/trəˈdɪʃ.ən/",
+          "kid_definition": "A belief, custom, or festival passed down from grandparents and parents to children across generations.",
+          "visual_cue": "icon_family_lighting_clay_lamps_together_on_veranda",
+          "common_collocations": [
+            "family tradition",
+            "ancient tradition",
+            "break with tradition"
+          ],
+          "word_family": {
+            "noun": "tradition",
+            "adjective": "traditional",
+            "adverb": "traditionally"
+          },
+          "memory_anchor": "TRAD- (hand over): Customs handed over lovingly from generation to generation!",
+          "story_context": "Our school has a warm tradition of planting a tree every time a batch of senior students graduates.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Sharing sweets with all neighbors during Diwali is a cherished cultural ________.",
+              "options": [
+                "tradition",
+                "traffic",
+                "transaction",
+                "transport"
+              ],
+              "correct": "tradition",
+              "explanation": "A 'tradition' is the transmission of customs or beliefs from generation to generation."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 32"
+        },
+        {
+          "word": "authority",
+          "part_of_speech": "noun",
+          "phonetic": "/ɔːˈθɒr.ə.ti/",
+          "kid_definition": "The official power to give orders, make legal decisions, and enforce obedience.",
+          "visual_cue": "icon_policeman_badge_and_gavel_representing_lawful_power",
+          "common_collocations": [
+            "in authority",
+            "local authorities",
+            "authority figure"
+          ],
+          "word_family": {
+            "noun": "authority",
+            "verb": "authorize",
+            "adjective": "authoritative"
+          },
+          "memory_anchor": "AUTHOR: The one who writes the lawful rules has the authority to guide the city!",
+          "story_context": "The municipal water authority issued a notice asking citizens to conserve reservoir water during summer.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The school principal has the official ________ to declare a rainy-day holiday.",
+              "options": [
+                "authority",
+                "attitude",
+                "ambition",
+                "appetite"
+              ],
+              "correct": "authority",
+              "explanation": "'Authority' is the power or right to give orders, make decisions, and enforce obedience."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 26"
+        },
+        {
+          "word": "community",
+          "part_of_speech": "noun",
+          "phonetic": "/kəˈmjuː.nə.ti/",
+          "kid_definition": "A group of people living in the same local area, sharing common goals, parks, and culture.",
+          "visual_cue": "icon_circle_of_smiling_diverse_neighbors_holding_hands_around_community_garden",
+          "common_collocations": [
+            "local community",
+            "community service",
+            "sense of community"
+          ],
+          "word_family": {
+            "noun": "community",
+            "adjective": "communal"
+          },
+          "memory_anchor": "COMMON-UNITY: Living together with shared unity and mutual helpfulness!",
+          "story_context": "Our community organized a weekend cleanup drive to turn an empty gravel lot into a botanical garden.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "High schools encourage students to participate in ________ service to help elderly neighbors.",
+              "options": [
+                "community",
+                "commodity",
+                "committee",
+                "commercial"
+              ],
+              "correct": "community",
+              "explanation": "'Community service' is voluntary work intended to help people in a particular area."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 46"
+        },
+        {
+          "word": "law",
+          "part_of_speech": "noun",
+          "phonetic": "/lɔː/",
+          "kid_definition": "The system of official rules that a country creates and enforces through judges and police to maintain safety.",
+          "visual_cue": "icon_bound_law_book_with_gavel_resting_on_top",
+          "common_collocations": [
+            "obey the law",
+            "break the law",
+            "pass a new law"
+          ],
+          "word_family": {
+            "noun": "law / lawyer",
+            "adjective": "lawful"
+          },
+          "memory_anchor": "LAW keeps life SAFE and lawful so everyone can live peacefully!",
+          "story_context": "Traffic laws require every motorcycle driver and passenger to wear an approved safety helmet.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "Citizens who follow all legal regulations are said to be ________.",
+              "options": [
+                "Law-abiding",
+                "Law-breaking",
+                "Lawless",
+                "Lawmaker"
+              ],
+              "correct": "Law-abiding",
+              "explanation": "'Law-abiding' means obedient to the laws of society."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 9"
+        },
+        {
+          "word": "vote",
+          "part_of_speech": "verb",
+          "phonetic": "/vəʊt/",
+          "kid_definition": "To formally choose a leader, representative, or rule by marking a paper ballot or electronic machine.",
+          "visual_cue": "icon_hand_dropping_folded_paper_ballot_into_official_ballot_box",
+          "common_collocations": [
+            "cast a vote",
+            "vote in an election",
+            "right to vote"
+          ],
+          "word_family": {
+            "verb": "vote",
+            "noun": "vote / voter"
+          },
+          "memory_anchor": "YOUR VOICE in paper form: Voting lets your voice shape the future of your country!",
+          "story_context": "In democratic elections, every adult citizen over eighteen has the fundamental constitutional right to vote.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Students gathered in the assembly hall to cast their ________ for school captain.",
+              "options": [
+                "votes",
+                "voices",
+                "views",
+                "vows"
+              ],
+              "correct": "votes",
+              "explanation": "To 'cast a vote' means expressing one's choice in an election."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 26"
+        }
+      ]
+    },
+    {
+      "cluster_id": "B1_C09_MENTAL_COGNITION",
+      "cluster_name": "Mental States, Focus & Cognitive Decisions",
+      "cefr_level": "B1",
+      "theme_overview": "Directly reinforces Medhā's brain-training games—focus under distraction, memory retention, motivation, and anxiety control.",
+      "words": [
+        {
+          "word": "concentrate",
+          "part_of_speech": "verb",
+          "phonetic": "/ˈkɒn.sən.treɪt/",
+          "kid_definition": "To direct all your mental attention, gaze, and thoughts exclusively onto one task without drifting.",
+          "visual_cue": "icon_magnifying_glass_focusing_bright_sunlight_onto_single_laser_point",
+          "common_collocations": [
+            "concentrate on your work",
+            "hard to concentrate",
+            "concentrate your mind"
+          ],
+          "word_family": {
+            "verb": "concentrate",
+            "noun": "concentration",
+            "adjective": "concentrated"
+          },
+          "memory_anchor": "CON (together) + CENTER: Bringing all your scattered thoughts into the exact center target!",
+          "story_context": "In Medhā's 'Focus Under Distraction' game, players must concentrate on the center diamond while neon shapes flash around it.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Wren & Martin Preposition Rule: The verb 'concentrate' always takes the preposition ________.",
+              "options": [
+                "on",
+                "at",
+                "in",
+                "to"
+              ],
+              "correct": "on",
+              "explanation": "We say 'concentrate on' something (e.g., 'concentrate on your studies')."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Wren & Martin Book I Ch. 38; Medhā Cognitive Training Modules"
+        },
+        {
+          "word": "anxious",
+          "part_of_speech": "adjective",
+          "phonetic": "/ˈæŋk.ʃəs/",
+          "kid_definition": "Feeling nervous, worried, or uneasy about something uncertain that might happen.",
+          "visual_cue": "icon_child_taking_deep_calm_breath_to_relax_before_stepping_on_stage",
+          "common_collocations": [
+            "feel anxious",
+            "anxious about exams",
+            "anxious moments"
+          ],
+          "word_family": {
+            "noun": "anxiety",
+            "adjective": "anxious",
+            "adverb": "anxiously"
+          },
+          "memory_anchor": "Nervous butterflies in your stomach! Deep belly breaths calm anxious thoughts.",
+          "story_context": "Ravi felt anxious before the national spelling bee, but taking three deep breaths helped steady his pulse.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Practicing relaxation and meditation helps calm the mind when you feel ________ before tests.",
+              "options": [
+                "anxious",
+                "ancient",
+                "accurate",
+                "abrupt"
+              ],
+              "correct": "anxious",
+              "explanation": "'Anxious' means experiencing worry, unease, or nervousness."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 39; DK English for Everyone Unit 20"
+        },
+        {
+          "word": "hesitate",
+          "part_of_speech": "verb",
+          "phonetic": "/ˈhez.ɪ.teɪt/",
+          "kid_definition": "To pause or hold back for a moment before speaking or acting because you are unsure or nervous.",
+          "visual_cue": "icon_runner_foot_hovering_one_second_before_stepping_across_stream_stepping_stone",
+          "common_collocations": [
+            "hesitate to ask",
+            "without hesitation",
+            "hesitate for a second"
+          ],
+          "word_family": {
+            "verb": "hesitate",
+            "noun": "hesitation",
+            "adjective": "hesitant",
+            "adverb": "hesitantly"
+          },
+          "memory_anchor": "HES-I-TATE: Waiting on the gate, unsure whether to push it open!",
+          "story_context": "If you don't understand the physics formula, do not hesitate to ask your teacher for help.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "When the teacher asked for a volunteer, Maya stepped forward without a moment's ________.",
+              "options": [
+                "hesitation",
+                "humidity",
+                "harvest",
+                "hostility"
+              ],
+              "correct": "hesitation",
+              "explanation": "'Without hesitation' is a standard idiom meaning immediately and confidently."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 3"
+        },
+        {
+          "word": "motivate",
+          "part_of_speech": "verb",
+          "phonetic": "/ˈməʊ.tɪ.veɪt/",
+          "kid_definition": "To give someone enthusiasm, positive drive, and compelling reason to work hard and accomplish a goal.",
+          "visual_cue": "icon_spark_igniting_a_clean_rocket_engine_soaring_upward",
+          "common_collocations": [
+            "motivate students",
+            "highly motivated",
+            "stay motivated"
+          ],
+          "word_family": {
+            "verb": "motivate",
+            "noun": "motivation / motive",
+            "adjective": "motivated"
+          },
+          "memory_anchor": "MOTIVE (movement): Giving someone the inner engine that sets them into forward motion!",
+          "story_context": "Coach Raman knows how to motivate the soccer team at halftime with encouraging words and clear tactical advice.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Setting small daily milestones helps learners stay ________ throughout long study months.",
+              "options": [
+                "motivated",
+                "monotonous",
+                "motionless",
+                "miserable"
+              ],
+              "correct": "motivated",
+              "explanation": "'Motivated' means stimulated or enthusiasm-driven toward achieving an objective."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 39"
+        },
+        {
+          "word": "relief",
+          "part_of_speech": "noun",
+          "phonetic": "/rɪˈliːf/",
+          "kid_definition": "A wonderfully peaceful, reassuring feeling when worry, fear, pain, or trouble disappears.",
+          "visual_cue": "icon_exhaling_a_cloud_of_cool_sparkles_with_a_warm_peaceful_smile",
+          "common_collocations": [
+            "sigh of relief",
+            "what a relief",
+            "bring relief"
+          ],
+          "word_family": {
+            "verb": "relieve",
+            "noun": "relief",
+            "adjective": "relieved"
+          },
+          "memory_anchor": "RE-LEAF: Like a wilting plant getting fresh water and opening green leaves again!",
+          "story_context": "Parents breathed a collective sigh of relief when all twenty campers returned safely from the mountain hike.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Hearing that the biopsy results were completely normal brought immense ________ to the whole family.",
+              "options": [
+                "relief",
+                "regret",
+                "rumor",
+                "revolt"
+              ],
+              "correct": "relief",
+              "explanation": "'Relief' is a feeling of relaxation following release from anxiety or distress."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 20"
+        },
+        {
+          "word": "determine",
+          "part_of_speech": "verb",
+          "phonetic": "/dɪˈtɜː.mɪn/",
+          "kid_definition": "To firmly decide something after examination, or to establish the exact truth about a problem.",
+          "visual_cue": "icon_geologist_testing_rock_hardness_with_scratch_pick_to_find_mineral_type",
+          "common_collocations": [
+            "determine the cause",
+            "determined to succeed",
+            "determine the outcome"
+          ],
+          "word_family": {
+            "verb": "determine",
+            "noun": "determination",
+            "adjective": "determined"
+          },
+          "memory_anchor": "TERMINATE the doubt! Arriving at a firm, unshakable conclusion.",
+          "story_context": "The forensic engineers inspected the broken gear teeth to determine the exact cause of the engine breakdown.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Despite facing many setbacks, Thomas Edison was ________ to find a durable lightbulb filament.",
+              "options": [
+                "determined",
+                "destroyed",
+                "deceived",
+                "disturbed"
+              ],
+              "correct": "determined",
+              "explanation": "'Determined' means having made a firm decision and being resolved not to change it."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 7"
+        },
+        {
+          "word": "confusion",
+          "part_of_speech": "noun",
+          "phonetic": "/kənˈfjuː.ʒən/",
+          "kid_definition": "A state of being puzzled, disoriented, or unable to think clearly because things are mixed up.",
+          "visual_cue": "icon_tangled_ball_of_colorful_yarn_unraveling_into_a_straight_golden_thread",
+          "common_collocations": [
+            "widespread confusion",
+            "lead to confusion",
+            "clear up the confusion"
+          ],
+          "word_family": {
+            "verb": "confuse",
+            "noun": "confusion",
+            "adjective": "confused / confusing"
+          },
+          "memory_anchor": "CON (together) + FUSE (pour): Ideas poured together in a messy jumble!",
+          "story_context": "Clear road detour signs were erected to avoid any confusion among morning commuters.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Labeling chemical bottles clearly prevents dangerous ________ in the chemistry lab.",
+              "options": [
+                "confusion",
+                "conclusion",
+                "collision",
+                "compassion"
+              ],
+              "correct": "confusion",
+              "explanation": "'Confusion' is a lack of clarity or a state of uncertainty."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 39"
+        },
+        {
+          "word": "regret",
+          "part_of_speech": "verb",
+          "phonetic": "/rɪˈɡret/",
+          "kid_definition": "To feel deep sadness, sorrow, or disappointment over something you did or failed to do.",
+          "visual_cue": "icon_sad_face_looking_back_at_broken_pot_wishing_to_rewind_time",
+          "common_collocations": [
+            "regret doing something",
+            "deeply regret",
+            "express regret"
+          ],
+          "word_family": {
+            "verb": "regret",
+            "noun": "regret",
+            "adjective": "regretful",
+            "adverb": "regretfully"
+          },
+          "memory_anchor": "Looking in the rear-view mirror wishing you had chosen the kinder path!",
+          "story_context": "Kunal deeply regretted losing his temper during the debate and apologized warmly to his teammate the next day.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Wren & Martin Gerund Rule: After 'regret', use a gerund when remembering past actions: 'I regret ________ so loudly.'",
+              "options": [
+                "speaking",
+                "to speak",
+                "spoke",
+                "have spoken"
+              ],
+              "correct": "speaking",
+              "explanation": "We say 'regret doing something' when reflecting on past actions."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Wren & Martin Book I Ch. 28; DK English for Everyone Unit 20"
+        },
+        {
+          "word": "impression",
+          "part_of_speech": "noun",
+          "phonetic": "/ɪmˈpreʃ.ən/",
+          "kid_definition": "An idea, feeling, or opinion you form about someone or something right after meeting or seeing them.",
+          "visual_cue": "icon_rubber_stamp_leaving_crisp_ink_mark_on_clean_stationery",
+          "common_collocations": [
+            "first impression",
+            "make a good impression",
+            "lasting impression"
+          ],
+          "word_family": {
+            "verb": "impress",
+            "noun": "impression",
+            "adjective": "impressive"
+          },
+          "memory_anchor": "IM-PRESS: The mental stamp an experience presses upon your memory!",
+          "story_context": "Speaking politely and maintaining steady eye contact makes a wonderful first impression during interviews.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "You never get a second chance to make a great first ________.",
+              "options": [
+                "impression",
+                "inspection",
+                "instrument",
+                "interval"
+              ],
+              "correct": "impression",
+              "explanation": "'First impression' is the established English idiom for initial perception."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 4"
+        },
+        {
+          "word": "curiosity",
+          "part_of_speech": "noun",
+          "phonetic": "/ˌkjʊə.riˈɒs.ə.ti/",
+          "kid_definition": "A burning desire to know, learn, investigate, and understand how the universe works.",
+          "visual_cue": "icon_curious_cat_peeking_into_a_sparkling_treasure_chest_full_of_books",
+          "common_collocations": [
+            "natural curiosity",
+            "spark curiosity",
+            "out of curiosity"
+          ],
+          "word_family": {
+            "adjective": "curious",
+            "noun": "curiosity",
+            "adverb": "curiously"
+          },
+          "memory_anchor": "The fuel of all science! Without curiosity, no microscope or telescope would ever have been built.",
+          "story_context": "Albert Einstein once remarked: 'I have no special talent; I am only passionately curious.'",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "Hands-on STEM games like Medhā's motorcycle builds spark children's mechanical ________.",
+              "options": [
+                "curiosity",
+                "casualty",
+                "cruelty",
+                "caution"
+              ],
+              "correct": "curiosity",
+              "explanation": "'Curiosity' is a strong desire to know or learn something."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 39"
+        }
+      ]
+    },
+    {
+      "cluster_id": "B1_C10_COMMERCE_DECISIONS",
+      "cluster_name": "Consumer Life, Practical Finance & Smart Decisions",
+      "cefr_level": "B1",
+      "theme_overview": "Focuses on financial literacy, sensible consumer habits, budgeting, and practical life calculations.",
+      "words": [
+        {
+          "word": "budget",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈbʌdʒ.ɪt/",
+          "kid_definition": "A wise financial plan that tracks how much money you earn and decides how much you can safely spend.",
+          "visual_cue": "icon_piggy_bank_next_to_notebook_split_into_SAVINGS_and_SUPPLIES",
+          "common_collocations": [
+            "family budget",
+            "tight budget",
+            "stay within budget"
+          ],
+          "word_family": {
+            "noun": "budget",
+            "verb": "budget",
+            "adjective": "budgetary"
+          },
+          "memory_anchor": "Historical note: From old French 'bougette' (little leather money pouch)!",
+          "story_context": "The science club created a strict budget for their solar car project, allocating forty percent of funds to the motor.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "By shopping carefully during the discount fair, we managed to stay within our ________.",
+              "options": [
+                "budget",
+                "bulletin",
+                "barrier",
+                "bundle"
+              ],
+              "correct": "budget",
+              "explanation": "To 'stay within budget' means spending no more money than was originally planned."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 47"
+        },
+        {
+          "word": "receipt",
+          "part_of_speech": "noun",
+          "phonetic": "/rɪˈsiːt/",
+          "kid_definition": "A printed paper slip given by a shop confirming that you have paid for your goods.",
+          "visual_cue": "icon_paper_slip_with_printed_barcode_and_PAID_stamp",
+          "common_collocations": [
+            "keep the receipt",
+            "sales receipt",
+            "proof of purchase"
+          ],
+          "word_family": {
+            "noun": "receipt",
+            "verb": "receive"
+          },
+          "memory_anchor": "Silent 'p': R-E-C-E-I-P-T! Pronounce it 'ri-SEET'.",
+          "story_context": "Always keep the store receipt in your folder in case you need to exchange an incorrect shoe size.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "Which letter is completely silent in the word 'receipt'?",
+              "options": [
+                "The letter P",
+                "The letter C",
+                "The letter T",
+                "The letter R"
+              ],
+              "correct": "The letter P",
+              "explanation": "In 'receipt' (/rɪˈsiːt/), the letter 'p' is silent."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 27; Wren & Martin Book I Ch. 14"
+        },
+        {
+          "word": "bargain",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈbɑː.ɡɪn/",
+          "kid_definition": "Something bought for much less than its true value or normal price; or an agreement reached between buyers and sellers.",
+          "visual_cue": "icon_price_tag_cut_in_half_with_scissors_showing_50_percent_off",
+          "common_collocations": [
+            "real bargain",
+            "drive a hard bargain",
+            "bargain price"
+          ],
+          "word_family": {
+            "noun": "bargain",
+            "verb": "bargain"
+          },
+          "memory_anchor": "BAR-GAIN: Gaining high quality behind the sales bar for very little money!",
+          "story_context": "Buying that sturdy microscope at half price from the university yard sale was a real bargain.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "At just twenty dollars for five hardcover classics, the book collection was an incredible ________.",
+              "options": [
+                "bargain",
+                "barrier",
+                "burden",
+                "banner"
+              ],
+              "correct": "bargain",
+              "explanation": "A 'bargain' is a thing bought or offered for sale more cheaply than is usual or expected."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 47"
+        },
+        {
+          "word": "discount",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈdɪs.kaʊnt/",
+          "kid_definition": "A reduction in the usual price of an item or service.",
+          "visual_cue": "icon_red_circle_reading_SAVE_20_PERCENT_OFF",
+          "common_collocations": [
+            "student discount",
+            "get a discount",
+            "ten percent discount"
+          ],
+          "word_family": {
+            "noun": "discount",
+            "verb": "discount"
+          },
+          "memory_anchor": "DIS (minus) + COUNT: Counting away ten or twenty rupees from the original cost!",
+          "story_context": "Presenting your student identification card entitles you to a twenty percent discount on city bus passes.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "The bookstore offers a special ten percent ________ to teachers and students.",
+              "options": [
+                "discount",
+                "disorder",
+                "disgrace",
+                "disaster"
+              ],
+              "correct": "discount",
+              "explanation": "A 'discount' is a deduction from the usual cost of something."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 27"
+        },
+        {
+          "word": "afford",
+          "part_of_speech": "verb",
+          "phonetic": "/əˈfɔːd/",
+          "kid_definition": "To have enough money, time, or energy to buy or do something without putting yourself in hardship.",
+          "visual_cue": "icon_wallet_with_bills_comfortably_covering_the_cost_of_a_new_textbook",
+          "common_collocations": [
+            "can afford",
+            "cannot afford to waste",
+            "afford the cost"
+          ],
+          "word_family": {
+            "verb": "afford",
+            "adjective": "affordable",
+            "noun": "affordability"
+          },
+          "memory_anchor": "If you have the FORWARD funds, you can AFFORD the buy!",
+          "story_context": "By saving his festival money for six months, Nikhil could comfortably afford the mechanical toolbox he wanted.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "We cannot ________ to waste precious time playing video games the night before final exams.",
+              "options": [
+                "afford",
+                "affect",
+                "applaud",
+                "annoy"
+              ],
+              "correct": "afford",
+              "explanation": "'Can afford' can be used figuratively for time, energy, or consequences."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 5"
+        },
+        {
+          "word": "purchase",
+          "part_of_speech": "verb",
+          "phonetic": "/ˈpɜː.tʃəs/",
+          "kid_definition": "A formal, polite word that means to buy something by paying money.",
+          "visual_cue": "icon_smart_card_tapping_contactless_payment_terminal_with_green_checkmark",
+          "common_collocations": [
+            "purchase online",
+            "proof of purchase",
+            "make a purchase"
+          ],
+          "word_family": {
+            "verb": "purchase",
+            "noun": "purchase / purchaser"
+          },
+          "memory_anchor": "BUY is everyday conversation; PURCHASE is the formal commercial term!",
+          "story_context": "The school library purchased thirty new illustrated encyclopedias for the junior STEM laboratory.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Customers are asked to keep their printed receipt as official proof of ________.",
+              "options": [
+                "purchase",
+                "purpose",
+                "patience",
+                "posture"
+              ],
+              "correct": "purchase",
+              "explanation": "'Proof of purchase' is standard commercial phrasing for evidence of payment."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 27"
+        },
+        {
+          "word": "warranty",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈwɒr.ən.ti/",
+          "kid_definition": "A formal written promise from a manufacturer guaranteeing to repair or replace a faulty machine within a set time.",
+          "visual_cue": "icon_golden_certificate_reading_2_YEAR_GUARANTEE_REPAIR_FREE",
+          "common_collocations": [
+            "under warranty",
+            "two-year warranty",
+            "warranty expires"
+          ],
+          "word_family": {
+            "noun": "warranty / warrant",
+            "verb": "warrant"
+          },
+          "memory_anchor": "WARRANT (promise): A legal promise that protects you if a machine has a defect!",
+          "story_context": "When the screen of the newly purchased tablet stopped responding, the repair center fixed it for free because it was still under warranty.",
+          "challenges": [
+            {
+              "type": "sentence_completion",
+              "prompt": "The refrigerator comes with a five-year manufacturer's ________ on its cooling compressor.",
+              "options": [
+                "warranty",
+                "warning",
+                "wardrobe",
+                "warrior"
+              ],
+              "correct": "warranty",
+              "explanation": "A 'warranty' is a written guarantee issued to the purchaser of an article by its manufacturer."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Cambridge English Vocabulary in Use Unit 47"
+        },
+        {
+          "word": "expense",
+          "part_of_speech": "noun",
+          "phonetic": "/ɪkˈspens/",
+          "kid_definition": "The amount of money that must be spent on something, like rent, food, or petrol.",
+          "visual_cue": "icon_calculator_adding_up_utility_bills_and_grocery_totals",
+          "common_collocations": [
+            "daily expenses",
+            "at great expense",
+            "cut down on expenses"
+          ],
+          "word_family": {
+            "noun": "expense",
+            "adjective": "expensive"
+          },
+          "memory_anchor": "EX (out) + PEND (weigh/pay): Money paid OUT of your wallet!",
+          "story_context": "By bringing healthy packed lunches to school, students cut down on their weekly cafeteria expenses.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "To save up for a new laptop, Arjun decided to cut down on unnecessary daily ________.",
+              "options": [
+                "expenses",
+                "examples",
+                "exercises",
+                "extensions"
+              ],
+              "correct": "expenses",
+              "explanation": "'Expenses' are costs incurred in or required for something."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; DK English for Everyone Unit 27"
+        },
+        {
+          "word": "luxury",
+          "part_of_speech": "noun",
+          "phonetic": "/ˈlʌk.ʃər.i/",
+          "kid_definition": "Something very pleasant, comfortable, or expensive that you enjoy but do not actually need to survive.",
+          "visual_cue": "icon_plush_velvet_armchair_with_tray_of_deluxe_chocolates",
+          "common_collocations": [
+            "luxury hotel",
+            "pure luxury",
+            "afford luxuries"
+          ],
+          "word_family": {
+            "noun": "luxury",
+            "adjective": "luxurious",
+            "adverb": "luxuriously"
+          },
+          "memory_anchor": "NEED vs LUXURY: Water and rice are needs; diamond-encrusted pens are luxuries!",
+          "story_context": "Having hot running water on a freezing mountain expedition felt like an absolute luxury.",
+          "challenges": [
+            {
+              "type": "meaning_check",
+              "prompt": "What is the opposite of a 'luxury item' in economics?",
+              "options": [
+                "Basic necessity",
+                "Expensive car",
+                "Golden watch",
+                "Rare diamond"
+              ],
+              "correct": "Basic necessity",
+              "explanation": "A 'basic necessity' is essential for survival, whereas a luxury is non-essential."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Paul Nation 4000 Essential English Words 2 Unit 5"
+        },
+        {
+          "word": "invest",
+          "part_of_speech": "verb",
+          "phonetic": "/ɪnˈvest/",
+          "kid_definition": "To put money, effort, or time into something useful today so it grows and pays rich rewards in the future.",
+          "visual_cue": "icon_watering_can_watering_a_small_green_plant_with_golden_coins_sprouting_as_leaves",
+          "common_collocations": [
+            "invest time",
+            "invest money",
+            "invest in education"
+          ],
+          "word_family": {
+            "verb": "invest",
+            "noun": "investment / investor"
+          },
+          "memory_anchor": "Planting a financial or educational acorn today so it grows into a mighty oak tree tomorrow!",
+          "story_context": "Wise parents invest time reading with their children every night, knowing it builds lifelong language mastery.",
+          "challenges": [
+            {
+              "type": "collocation_match",
+              "prompt": "Wren & Martin Preposition Rule: The verb 'invest' takes the preposition ________ (e.g., invest time and energy ________ reading).",
+              "options": [
+                "in",
+                "at",
+                "for",
+                "with"
+              ],
+              "correct": "in",
+              "explanation": "We say 'invest in' something (e.g., 'invest in clean solar technology')."
+            }
+          ],
+          "sources": "CEFR B1 Wordlist; Wren & Martin Book I Ch. 38; Cambridge English Vocabulary in Use Unit 47"
+        }
+      ]
+    }
+  ],
+  "master_academic_references": {
+    "cefr_reference": "Council of Europe CEFR English Wordlist B1 (2020 Edition): Lexical units for Environment, Work, Social Relations, Astronomy, Media, Civics, and Economics.",
+    "dk_english_for_everyone": "DK English for Everyone: English Vocabulary Builder: Units 18 (Illness), 19 (Personality), 20 (Feelings), 22 (Work), 23 (The Workplace), 26 (Law & Society), 27 (Shopping & Money), 28 (Travel), 29 (Hotels), 31 (Media & Arts), 32 (Environment & Green Energy), 33 (Ecology), 34 (Science & Lab), 35 (Technology).",
+    "cambridge_vocabulary_in_use": "McCarthy & O'Dell: English Vocabulary in Use (Pre-intermediate & Intermediate - 4th Edition): Units 32 (Festivals), 34 (Health & Illness), 35 (Travel), 36 (Holidays & Tourism), 38 (Character), 39 (Emotions), 41 (Environment), 43 (Media), 45 (Science & Tech), 46 (Jobs & Work), 47 (Money & Business).",
+    "paul_nation_4000": "Paul Nation: 4000 Essential English Words Books 2 & 3: High-frequency tier-3 words, narrative contextual stories, and targeted sentence completion drills.",
+    "wren_and_martin": "Wren & Martin High School English Grammar & Composition: Book I Chapter 14 (Silent Letters & Phonetics in Words like Receipt and Honest), Book I Chapter 38 (Mandatory Preposition Collocations: 'invest in', 'concentrate on', 'sensitive to'), Book I Chapter 28 (Gerund Concordance after Regret), Book II Chapter 18 (Uncountable Mass Nouns: Scenery, Pollution, Traffic)."
+  }
+}

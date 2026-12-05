@@ -1,5 +1,6 @@
-import { Suspense, lazy } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { Suspense, lazy, type ReactElement } from 'react';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { OPEN_ACCESS } from './utils/openAccess';
 import { AuthProvider } from './contexts/AuthContext';
 import LoginPage from './pages/LoginPage';
 import HomePage from './pages/HomePage';
@@ -46,6 +47,12 @@ const UsagePolicyPage = lazy(() => import('./pages/UsagePolicyPage'));
 
 
 
+// While open access is on (utils/openAccess.ts), pages for accounts, plans and
+// payments send visitors straight to the games instead.
+function account(element: ReactElement) {
+  return OPEN_ACCESS ? <Navigate to="/student" replace /> : element;
+}
+
 function StudentDashboard() {
   return <StudentGamesPage apiUrl={API_URL} />;
 }
@@ -61,43 +68,43 @@ function App() {
         <Suspense fallback={<div style={{ padding: 40, textAlign: 'center', color: '#64748b' }}>Loading…</div>}>
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/login" element={<LoginPage />} />
-          <Route path="/forgot-password" element={<ForgotPasswordPage />} />
-          <Route path="/reset-password" element={<ResetPasswordPage />} />
+          <Route path="/login" element={account(<LoginPage />)} />
+          <Route path="/forgot-password" element={account(<ForgotPasswordPage />)} />
+          <Route path="/reset-password" element={account(<ResetPasswordPage />)} />
           <Route path="/parent/preview" element={<ParentDemo />} />
           <Route path="/teacher/preview" element={<TeacherDashboard />} />
           <Route path="/school-report" element={<SchoolReport />} />
-          <Route path="/login/parent" element={<ParentLoginPage />} />
-          <Route path="/login/teacher" element={<TeacherLoginPage />} />
-          <Route path="/login/student" element={<StudentLoginPage />} />
-          <Route path="/login/school" element={<SchoolLoginPage />} />
-          <Route path="/login/admin" element={<LoginPage role="admin" />} />
+          <Route path="/login/parent" element={account(<ParentLoginPage />)} />
+          <Route path="/login/teacher" element={account(<TeacherLoginPage />)} />
+          <Route path="/login/student" element={account(<StudentLoginPage />)} />
+          <Route path="/login/school" element={account(<SchoolLoginPage />)} />
+          <Route path="/login/admin" element={account(<LoginPage role="admin" />)} />
 
-          <Route path="/signup/student" element={<StudentSignupPage />} />
-          <Route path="/signup/parent" element={<ParentSignupPage />} />
-          <Route path="/signup/teacher" element={<TeacherSignupPage />} />
-          <Route path="/signup/school" element={<SchoolSignupPage />} />
+          <Route path="/signup/student" element={account(<StudentSignupPage />)} />
+          <Route path="/signup/parent" element={account(<ParentSignupPage />)} />
+          <Route path="/signup/teacher" element={account(<TeacherSignupPage />)} />
+          <Route path="/signup/school" element={account(<SchoolSignupPage />)} />
 
-          <Route path="/subscribe" element={<SubscribePage apiUrl={API_URL} />} />
-          <Route path="/subscribe/pay" element={<SubscribePayPage apiUrl={API_URL} />} />
+          <Route path="/subscribe" element={account(<SubscribePage apiUrl={API_URL} />)} />
+          <Route path="/subscribe/pay" element={account(<SubscribePayPage apiUrl={API_URL} />)} />
 
           <Route path="/student" element={<StudentDashboard />} />
           <Route path="/student/preview" element={<StudentDashboard />} />
-          <Route path="/achievements" element={<AchievementsPage />} />
-          <Route path="/parent/enrol-student" element={<ProtectedRoute role="parent"><StudentEnrollment /></ProtectedRoute>} />
+          <Route path="/achievements" element={account(<AchievementsPage />)} />
+          <Route path="/parent/enrol-student" element={account(<ProtectedRoute role="parent"><StudentEnrollment /></ProtectedRoute>)} />
           <Route path="/student/bcs-lite" element={<BCSLiteIntro />} />
           <Route path="/student/readiness" element={<LearningReadiness />} />
-          <Route path="/parent/progress" element={<ParentProgressReport />} />
-          <Route path="/parent/sharing" element={<SharingPermissions />} />
-          <Route path="/parent-dashboard" element={<ProtectedRoute role="parent"><ParentDashboard /></ProtectedRoute>} />
+          <Route path="/parent/progress" element={account(<ParentProgressReport />)} />
+          <Route path="/parent/sharing" element={account(<SharingPermissions />)} />
+          <Route path="/parent-dashboard" element={account(<ProtectedRoute role="parent"><ParentDashboard /></ProtectedRoute>)} />
           
           
           <Route path="/our-approach" element={<OurApproach />} />
-		<Route path="/teacher-workspace" element={<ProtectedRoute role="teacher"><TeacherWorkspace /></ProtectedRoute>} />
-		<Route path="/school-workspace" element={<ProtectedRoute role="admin"><SchoolWorkspace /></ProtectedRoute>} />
-		<Route path="/admin" element={<ProtectedRoute role="admin"><AdminConsole /></ProtectedRoute>} />
-          <Route path="/settings" element={<SettingsPage />} />
-          <Route path="/delete-account" element={<DeleteAccountPage />} />
+		<Route path="/teacher-workspace" element={account(<ProtectedRoute role="teacher"><TeacherWorkspace /></ProtectedRoute>)} />
+		<Route path="/school-workspace" element={account(<ProtectedRoute role="admin"><SchoolWorkspace /></ProtectedRoute>)} />
+		<Route path="/admin" element={account(<ProtectedRoute role="admin"><AdminConsole /></ProtectedRoute>)} />
+          <Route path="/settings" element={account(<SettingsPage />)} />
+          <Route path="/delete-account" element={account(<DeleteAccountPage />)} />
           <Route path="/usage-policy" element={<UsagePolicyPage />} />
         </Routes>
         </Suspense>

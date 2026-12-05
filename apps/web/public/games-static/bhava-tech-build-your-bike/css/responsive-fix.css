@@ -1,0 +1,177 @@
+/* responsive-fix.css — Build Cycles layout for phones, tablets and laptops,
+   in portrait and landscape (4 Dec 2026).
+   Loaded last, so it refines layout.css / styles.css without replacing them.
+
+   Approach: the whole page scrolls (no small boxes that scroll on their own),
+   touch targets are at least 48 px, and text is large enough for ages 8–10.
+   Breakpoints:
+     wide      ≥ 1024 px and not short  → 3 columns (parts · slots · ride/feedback)
+     medium    700–1023 px or short wide → 2 columns (parts · slots), ride below
+     narrow    < 700 px                  → 1 column, parts shown as a grid of chips
+*/
+
+/* ---------- Page frame ---------- */
+/* One scroller for every screen size: the window. The shared kit's
+   overflow-x:hidden turns <body> into its own scroll box, which stops the
+   sticky Ride bar working on some screens; "clip" hides sideways overflow
+   without creating a scroll box. */
+html, body, html.bhava-short, html.bhava-short body { height: auto !important; min-height: 100% !important; }
+html, html.bhava-short { overflow-x: clip !important; overflow-y: visible !important; }
+body, html.bhava-short body { overflow-x: clip !important; overflow-y: visible !important; }
+#app-root { height: auto; min-height: 100vh; min-height: 100dvh; }
+#screen-container { overflow: visible; flex: 1 0 auto; padding: 0 .75rem 1rem; }
+#app-header { position: sticky; top: 0; z-index: 20; padding: .6rem 1rem; }
+.logo { font-size: 1.15rem; }
+#theme-toggle { min-width: 44px; min-height: 44px; display: grid; place-items: center; }
+#screen-container > button:first-child { margin: .75rem 0 .75rem !important; min-height: 44px; }
+
+/* ---------- Text sizes for young readers ---------- */
+#screen-container p { line-height: 1.45; }
+#screen-container .lesson-card p,
+#screen-container .system-card p,
+#screen-container .level-card p { font-size: .95rem !important; }
+.lesson-card strong, .system-card strong { font-size: 1.05rem; text-transform: capitalize; }
+.parts-inline-list span { font-size: .85rem; text-transform: capitalize; }
+:root[data-theme="dark"] { --text-1: #c3ccd8; } /* lighter grey: easier to read on dark */
+
+/* ---------- Home menu: grouped, with icons ---------- */
+.home-screen { display: block; height: auto; min-height: 0; overflow: visible; padding: .5rem 0 1rem; }
+.home-intro { text-align: center; margin: .25rem auto 1rem; max-width: 640px; }
+.home-intro h2 { margin: 0 0 .25rem; font-size: clamp(1.3rem, 3.5vw, 1.8rem); }
+.home-intro p { margin: 0; color: var(--text-1); font-size: 1rem; }
+.home-menu { display: block; max-width: 1100px; margin: 0 auto; padding: 0; }
+.home-group { margin: 0 0 1.1rem; }
+.home-group h3 { font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: var(--text-1); margin: 0 0 .5rem .2rem; }
+.home-group-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: .65rem; }
+.home-menu button { display: flex; align-items: center; gap: .6rem; text-align: left; min-height: 56px;
+  font-size: 1rem; font-weight: 600; padding: .8rem .9rem; line-height: 1.2; }
+.home-menu button .mi { font-size: 1.5rem; flex: none; }
+.home-menu button.primary { background: linear-gradient(135deg, var(--accent), #3aa79d); color: #08201d; border: none; }
+.home-menu button.primary-2 { border: 2px solid var(--accent-2); }
+.home-menu button:hover { transform: translateY(-2px); }
+/* Let the shared "Start here" badge sit on the button's edge instead of over its text */
+.home-menu button { overflow: visible; }
+.home-group-grid { padding-top: .35rem; }
+
+/* ---------- Build screen ---------- */
+.build-screen { display: grid; gap: .75rem; padding: 0; height: auto; min-height: 0;
+  grid-template-columns: 260px minmax(0, 1fr) 280px; grid-template-areas: "tray board side"; align-items: start; }
+#parts-tray { grid-area: tray; max-height: none; overflow: visible; padding: 1rem; }
+#bike-canvas-wrap { grid-area: board; height: auto; max-height: none; overflow: visible; }
+#inspector-panel { grid-area: side; max-height: none; overflow: visible; padding: 1rem; }
+#slot-drop-area { height: auto !important; overflow: visible !important; padding: .9rem 1rem 1rem !important; }
+
+/* On wide screens the parts list and the Ride button stay in view while slots scroll */
+@media (min-width: 1024px) and (min-height: 560px) {
+  #parts-tray, #inspector-panel { position: sticky; top: 4.2rem; max-height: calc(100dvh - 9rem); overflow-y: auto; }
+}
+
+#parts-tray h3 { margin: 0 0 .4rem; font-size: 1.2rem; }
+.build-hint { font-size: .95rem !important; color: var(--text-1); margin: .5rem 0 .7rem; }
+.part-card { min-height: 52px; padding: .6rem .75rem; font-size: 1rem; }
+.part-card .part-name { text-transform: capitalize; font-weight: 600; font-size: 1rem; }
+.part-card .part-icon { font-size: 1.4rem; }
+.part-card.is-placed { opacity: .55; border-style: dashed; cursor: default; }
+.part-card.is-placed .part-name::after { content: " ✓"; color: var(--success); }
+
+#build-progress { padding: .8rem 1rem .2rem !important; }
+#build-progress .prog-line { display: flex; justify-content: space-between; font-size: 1rem; font-weight: 600; }
+.score-bar { height: 12px; }
+#slot-drop-area h4 { font-size: 1rem; margin: .4rem 0 .6rem; }
+.slot-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: .5rem; }
+.dropzone { min-height: 52px; font-size: .98rem; margin: 0; }
+.dropzone .slot-label { text-transform: capitalize; }
+.dropzone.slot-optional { border-color: rgba(246,173,85,.45); }
+
+#complete-build-btn { min-height: 60px; }
+#complete-build-btn[disabled] { background: var(--bg-2); color: var(--text-1); cursor: not-allowed; opacity: 1; box-shadow: none; transform: none; }
+.ride-hint { font-size: .95rem; color: var(--text-1); margin: .55rem 0 0; text-align: center; }
+#mentor-feed { margin-top: .6rem; }
+#mentor-feed .mentor-bubble { font-size: .95rem; }
+
+/* ---------- Result screen ---------- */
+.build-screen.is-complete { grid-template-columns: minmax(0, 1fr) 320px; grid-template-areas: "board side"; }
+.build-screen.is-complete #parts-tray { display: none; }
+.bike-reveal { min-height: 0; padding: 1.2rem 1rem 1.4rem; overflow: visible; border-radius: 1rem; }
+.reveal-title { font-size: clamp(1.4rem, 3.2vw, 2.1rem); }
+.bike-reveal > p { font-size: 1.05rem; }
+.completed-bike-svg { width: min(100%, 680px); max-height: 52vh; }
+.used-parts span { font-size: .9rem; text-transform: capitalize; }
+#inspector-panel h3 { font-size: 1.25rem; }
+#inspector-panel button { width: 100%; margin-top: .6rem; min-height: 52px; }
+
+/* ---------- Medium: tablets, small laptops, phones in landscape ---------- */
+@media (max-width: 1023px), (max-height: 559px) {
+  .build-screen { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); grid-template-areas: "tray board" "side side"; }
+  .build-screen.is-complete { grid-template-columns: minmax(0, 1fr); grid-template-areas: "board" "side"; }
+  .slot-grid { grid-template-columns: 1fr; }
+  #inspector-panel { position: sticky; bottom: calc(56px + env(safe-area-inset-bottom)); z-index: 15; }
+  .build-screen.is-complete #inspector-panel { position: static; }
+  #mentor-feed .mentor-bubble:not(:first-child) { display: none; } /* keep the bar short */
+  .completed-bike-svg { max-height: 46vh; }
+}
+@media (min-width: 700px) and (max-width: 1023px) and (min-height: 560px) {
+  .slot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .build-screen { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+}
+
+/* ---------- Narrow: phones in portrait ---------- */
+@media (max-width: 699px) and (min-height: 560px) {
+  #screen-container { padding: 0 .6rem 1rem; }
+  /* Parts first (tapping a part is the main action), then the slots, Ride bar at the bottom */
+  .build-screen { grid-template-columns: minmax(0, 1fr); grid-template-areas: "tray" "board" "side"; }
+  #inspector-panel { padding: .6rem .7rem; }
+  #complete-build-btn { min-height: 52px; padding: .7rem; }
+  .ride-hint { margin-top: .35rem; font-size: .88rem; }
+  #mentor-feed { display: none; }  /* keep the Ride bar small on phones; slots turn green instead */
+  #parts-tray { padding: .8rem; }
+  #parts-tray .parts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; }
+  #parts-tray .part-card { margin: 0; }
+  .slot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; }
+  .dropzone { flex-direction: column; align-items: flex-start; justify-content: center; gap: .15rem; padding: .45rem .55rem; font-size: .92rem; }
+  .dropzone .slot-status { font-size: .8rem; }
+  .home-group-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+  .home-menu button { min-height: 60px; font-size: .95rem; padding: .7rem .65rem; }
+  .completed-bike-svg { max-height: 34vh; }
+}
+
+/* Phones in landscape: two columns, compact header */
+@media (max-height: 559px) and (orientation: landscape) {
+  #app-header { position: static; padding: .35rem .9rem; }
+  .home-group-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .home-menu button { min-height: 48px; padding: .55rem .7rem; }
+  #parts-tray .parts-grid { display: block; }
+  .build-screen.is-complete { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); grid-template-areas: "board side"; }
+  .completed-bike-svg { max-height: 58vh; }
+  .reveal-title { font-size: 1.3rem; }
+  /* Compact Ride bar: the navigation sits on the right side in landscape */
+  #inspector-panel { bottom: .4rem; padding: .45rem .6rem; display: flex; align-items: center; gap: .7rem; }
+  #inspector-panel #complete-build-btn { min-height: 48px; padding: .55rem 1.2rem; width: auto; flex: 0 0 auto; margin: 0; }
+  .ride-hint { margin: 0; text-align: left; font-size: .9rem; flex: 1 1 auto; min-width: 0; }
+  #mentor-feed { display: none; }
+  .build-screen.is-complete #inspector-panel { display: block; }
+  .build-screen.is-complete #inspector-panel button { width: 100%; }
+}
+
+/* ---------- Other screens ---------- */
+.anatomy-hero { align-items: start; }               /* both lists start at the same height */
+.mission-card p, .lesson-card div { font-size: .95rem !important; }
+.mission-card button, .tabs button { min-height: 44px; }
+
+/* ---------- Finished-cycle picture (js/bikeArt.js) ---------- */
+.level-chip { display: inline-block; margin: .45rem 0 0 !important; padding: .2rem .7rem; border-radius: 999px;
+  background: rgba(79,209,197,.15); color: var(--accent) !important; font-size: .85rem !important; font-weight: 700; }
+.bike-features { max-width: 640px; margin: .2rem auto .6rem !important; font-size: .95rem; color: var(--text-0); line-height: 1.5; }
+.bike-features strong { color: var(--accent-2); }
+.completed-bike-svg .crank-spin { animation: wheelSpin 2s linear infinite; }
+.completed-bike-svg [data-parts] { transition: opacity .2s ease, filter .2s ease; }
+.completed-bike-svg.focus [data-parts]:not(.hl) { opacity: .22; }
+.completed-bike-svg .hl { filter: drop-shadow(0 0 6px #fff) drop-shadow(0 0 12px #f6e05e); }
+.chip-hint { font-size: .9rem; color: var(--text-1); margin: .2rem 0 .4rem !important; }
+.used-parts .part-chip { font: inherit; font-size: .9rem; text-transform: capitalize; cursor: pointer; min-height: 40px;
+  padding: .35rem .75rem; margin: .2rem; border-radius: 999px; border: 1px solid rgba(79,209,197,.35);
+  background: rgba(79,209,197,.1); color: var(--text-0); }
+.used-parts .part-chip[aria-pressed="true"] { background: var(--accent); color: #08201d; border-color: var(--accent); }
+
+/* Finish button on the result (5 Dec 2026): the "Well done" card opens only when pressed */
+#inspector-panel .finish-btn { background: linear-gradient(135deg, #34d399, #10b981); color: #052e1f; font-weight: 800; border: 0; }

@@ -1,0 +1,347 @@
+/* responsive-fix.css — Drone Engineer layout (same kit as Device Engineer) for phones, tablets and laptops,
+   in portrait and landscape (5 Dec 2026). Loaded last.
+
+   Layouts
+     ≥ 1200 px wide (laptops) : parts list · build board · diagnostics (3 columns)
+     < 1200 px (tablets in both orientations, phones)
+                              : one column — level, toolbar, slots, parts list, diagnostics
+   The main way to build on every size: tap a slot → choose a part.
+*/
+
+/* ---------- Page frame ---------- */
+body { padding-top: 0 !important; }
+html, body { height: auto !important; min-height: 100%; }
+html, body { overflow-x: clip !important; }
+#topbar { position: fixed; top: 0 !important; height: 60px; padding: 0 14px; }
+#app-root { padding-top: 72px !important; padding-bottom: 72px !important; }
+.screen { padding: 12px 16px 24px; }
+.brand-sub { white-space: nowrap; }
+.topbar-actions { gap: 8px; }
+.topbar-actions .icon-btn { width: 40px; height: 40px; min-width: 40px; }
+.xp-pill { line-height: 1.1; padding: 4px 12px; }
+
+/* Buttons are not given a text colour by the browser on every theme */
+.home-card, .palette-tab, .palette-item, .slot, .picker-option, .build-level, .btn { color: var(--text-1); }
+
+/* ---------- Home ---------- */
+.home-hero h1 { font-size: clamp(1.6rem, 4.5vw, 2.4rem); }
+.home-hero p { font-size: 1.02rem; color: var(--text-2); }
+.home-card span:last-child { font-size: 1rem; }
+.home-card { min-height: 120px; justify-content: center; }
+
+/* ---------- Build screen: grid ---------- */
+#screen-build .build-layout { height: auto !important; align-items: start; gap: 16px;
+  grid-template-columns: 300px minmax(0, 1fr) 280px; }
+#screen-build .palette-panel, #screen-build .diagnostics-panel {
+  position: sticky; top: 76px; max-height: calc(100dvh - 150px); overflow-y: auto; padding: 16px; }
+#screen-build .workspace-panel { min-width: 0; }
+#screen-build .board-area { overflow: visible; min-height: 0; height: auto; }
+#wire-layer { opacity: .35; }
+
+/* Level chooser */
+#screen-build .build-levels { display: block !important; }
+.build-level { min-height: 52px; width: 100%; text-align: left; }
+.build-level strong { font-size: .98rem; }
+.build-level small { font-size: .8rem; color: var(--text-2); }
+.level-progress { font-size: .9rem !important; font-weight: 700; }
+
+/* Toolbar */
+#screen-build .workspace-toolbar { display: flex !important; flex-wrap: wrap; gap: 10px; align-items: center; padding: 10px 14px; }
+#screen-build #device-title { display: block !important; font-size: 1.15rem; font-weight: 800; margin-right: auto; }
+#screen-build .toolbar-actions { display: flex !important; flex-wrap: wrap; gap: 8px; }
+#screen-build .toolbar-actions .btn { min-height: 44px; padding: 8px 14px; font-size: .92rem; white-space: nowrap; }
+#screen-build #btn-power { font-weight: 800; padding-inline: 18px; }
+
+/* Slots */
+#screen-build #slot-container { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)) !important;
+  gap: 10px !important; padding: 14px !important; height: auto !important; }
+.slot-section-title { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .8rem; margin: .4rem 0 0; }
+.slot-section-title strong { font-size: 1rem; color: var(--accent-1); }
+.slot-section-title span { font-size: .85rem; color: var(--text-2); }
+#screen-build #slot-container .slot { display: flex !important; align-items: center; gap: 10px; min-height: 64px !important;
+  padding: 10px 40px 10px 12px !important; overflow-wrap: normal !important; text-align: left; }
+.slot-icon { font-size: 1.5rem; flex: none; line-height: 1; }
+.slot-text { display: flex; flex-direction: column; min-width: 0; }
+#screen-build #slot-container .slot-label { font-size: .92rem !important; font-weight: 700; text-transform: none !important;
+  letter-spacing: 0 !important; color: var(--text-1) !important; line-height: 1.2; }
+#screen-build #slot-container .slot-empty-text { font-size: .8rem !important; color: var(--text-2) !important; margin-top: 2px; }
+.slot.slot-required:not(.filled) { border-color: rgba(0, 229, 255, .45); }
+.slot.slot-required:not(.filled) .slot-label::after { content: " • needed"; color: var(--accent-4); font-weight: 700; font-size: .75rem; }
+.slot.filled strong { font-size: .9rem; display: block; }
+.slot.filled small { font-size: .75rem; color: var(--text-2); }
+.slot-remove { width: 34px; height: 34px; top: 50% !important; transform: translateY(-50%); right: 6px !important;
+  border-radius: 10px; font-size: 1rem; display: grid; place-items: center; }
+.slot-remove:hover { background: rgba(255, 92, 122, .15) !important; }
+.slot:focus-visible, .palette-item:focus-visible, .picker-option:focus-visible { outline: 3px solid var(--accent-4); outline-offset: 2px; }
+.slot.target { border: 2px solid var(--accent-4) !important; background: rgba(255, 210, 63, .1) !important; animation: dePulse 1s ease-in-out infinite; }
+.slot.missing { border: 2px solid var(--danger) !important; background: rgba(255, 92, 122, .1) !important; animation: dePulse .8s ease-in-out 4; }
+@keyframes dePulse { 50% { box-shadow: 0 0 0 6px rgba(255, 210, 63, .18); } }
+
+/* Parts list */
+#screen-build .palette-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+#screen-build .palette-tab { min-height: 38px; font-size: .85rem; padding: 6px 11px; }
+#screen-build .palette-item { min-height: 56px; cursor: pointer; }
+#screen-build .palette-item strong { font-size: .95rem; }
+#screen-build .palette-item small { font-size: .78rem; }
+#screen-build .palette-item::after { content: none !important; }
+
+/* Toasts: one at a time, above the bottom bar, never over the parts */
+#toast-container { left: 50% !important; right: auto !important; transform: translateX(-50%);
+  bottom: calc(64px + env(safe-area-inset-bottom)) !important; width: min(560px, 92vw); align-items: center; }
+.toast { width: 100%; text-align: center; font-size: .95rem; background: rgba(10, 14, 26, .96) !important; }
+
+/* AI mentor button sits above the bottom bar */
+.ai-mentor { bottom: calc(66px + env(safe-area-inset-bottom)) !important; left: 12px !important; }
+.ai-mentor-btn { width: 46px; height: 46px; font-size: 1.2rem; }
+
+/* ---------- Part chooser (tap a slot) ---------- */
+/* Solid panel on a dark backdrop: nothing from the page shows through */
+.modal-overlay.active { background: rgba(3, 6, 14, .82); backdrop-filter: none; }
+.modal-content.picker-modal { max-width: 760px; width: min(760px, 94vw); background: #121a30 !important; backdrop-filter: none !important;
+  border: 1px solid rgba(255, 255, 255, .14); box-shadow: 0 20px 60px rgba(0, 0, 0, .6); padding: 20px 18px; }
+.picker-head { display: flex; align-items: center; gap: 12px; margin-right: 44px; }
+.picker-icon { font-size: 2.2rem; line-height: 1; }
+.picker-title { margin: 0; font-size: 1.35rem; color: #fff; }
+.picker-hint { margin: 2px 0 0; color: #c5cde6; font-size: .95rem; }
+.picker-tip { margin: 12px 0 14px; padding: 10px 12px; border-radius: 12px; background: rgba(255, 210, 63, .1);
+  border: 1px solid rgba(255, 210, 63, .3); color: #fff3c4; font-size: .92rem; line-height: 1.4; }
+.picker-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.picker-option { display: flex; flex-direction: column; align-items: stretch; gap: 4px; text-align: left; width: 100%;
+  padding: 12px 14px; border-radius: 14px; border: 2px solid rgba(255, 255, 255, .12); background: #1a2340;
+  cursor: pointer; font: inherit; color: #fff; transition: border-color .15s, transform .15s, background .15s; }
+@media (hover: hover) { .picker-option:hover { border-color: var(--accent-1); background: #1e2a4d; transform: translateY(-1px); } }
+.picker-option:active { border-color: var(--accent-1); background: #1e2a4d; }
+/* The chooser always sits above the shared bottom bar */
+.modal-overlay { z-index: 2147483000 !important; }
+.picker-option:focus { outline: none; }
+.picker-option:focus-visible { outline: 3px solid var(--accent-4); outline-offset: 2px; }
+.picker-option.current { border-color: var(--accent-5); background: #173329; }
+.po-top { display: flex; flex-wrap: wrap; gap: 6px; min-height: 22px; }
+.po-tier, .po-reco, .po-fitted { font-size: .75rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+.po-tier { background: rgba(255, 255, 255, .08); color: #dfe5f7; }
+.po-reco { background: var(--accent-4); color: #2a1d00; }
+.po-fitted { background: var(--accent-5); color: #03240f; }
+.po-headline { font-size: 1.45rem; font-weight: 900; color: var(--accent-1); line-height: 1.15; margin-top: 2px; }
+.po-name { font-weight: 700; font-size: .98rem; color: #fff; }
+.po-desc { font-size: .88rem; color: #c5cde6; line-height: 1.35; }
+.po-meters { display: grid; gap: 4px; margin-top: 6px; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, .08); }
+.pm-row { display: grid; grid-template-columns: 92px auto 1fr; align-items: center; gap: 8px; font-size: .82rem; }
+.pm-label { color: #c5cde6; }
+.pm-dots { display: inline-flex; gap: 4px; }
+.pm-dots i { width: 11px; height: 11px; border-radius: 50%; background: rgba(255, 255, 255, .14); display: inline-block; }
+.pm-price .pm-dots i.on { background: #ffd23f; }
+.pm-power .pm-dots i.on { background: #4fc3ff; }
+.pm-heat .pm-dots i.on { background: #ff6b6b; }
+.pm-val { color: #fff; font-weight: 700; text-align: right; }
+.pm-cool .pm-val { grid-column: 2 / -1; text-align: left; color: #9be7ff; }
+
+/* ---------- Anatomy & learn screens: frames fit the screen ---------- */
+#screen-anatomy .anatomy-container, #screen-learn .learn-content { min-height: 0 !important; height: calc(100dvh - 230px) !important; }
+
+/* ---------- Under 1200 (tablets in both orientations, phones): one column ---------- */
+@media (max-width: 1199px), (max-height: 559px) {
+  #screen-build .build-layout { display: flex !important; flex-direction: column; gap: 12px; }
+  #screen-build .palette-panel { order: 3; position: static !important; max-height: none !important; background: var(--glass-bg) !important; }
+  #screen-build .workspace-panel { order: 2; }
+  #screen-build .diagnostics-panel { order: 4; position: static; max-height: none; }
+  #screen-build .palette-panel h2 { font-size: 1rem; }
+  #screen-build .palette-list { max-height: none !important; }
+  /* The level chooser moves to the top as three buttons */
+  #screen-build .build-levels { order: 1; }
+  #wire-layer { display: none; }
+  #screen-build .workspace-toolbar { order: 1 !important; }
+  /* The checklist repeats the slots on small screens, so it is hidden there (less scrolling) */
+  #screen-build .palette-panel { display: none !important; }
+  #screen-build .workspace-panel > .build-levels { order: 0; padding: 10px 12px; margin: 0;
+    display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  #screen-build .workspace-panel > .build-levels .level-heading,
+  #screen-build .workspace-panel > .build-levels .level-progress { grid-column: 1 / -1; margin: 0; }
+  #screen-build .board-area { order: 2 !important; }
+  #screen-build .stat-strip { order: 3 !important; }
+}
+
+/* Phones in portrait */
+@media (max-width: 699px) and (min-height: 560px) {
+  #topbar { height: 56px; padding: 0 10px; }
+  #app-root { padding-top: 64px !important; }
+  .screen { padding: 8px 10px 20px; }
+  .brand-sub { display: none; }
+  .topbar-actions { gap: 5px; }
+  .topbar-actions .icon-btn { width: 36px; height: 36px; min-width: 36px; font-size: .95rem; }
+  .xp-pill { padding: 3px 8px; font-size: .7rem; }
+  .home-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+  .home-card { min-height: 104px; padding: 18px 8px !important; }
+  .hc-icon { font-size: 2rem; }
+  #screen-build .workspace-toolbar { top: 58px; padding: 8px; gap: 6px; }
+  #screen-build #device-title { width: 100%; font-size: 1rem; }
+  #screen-build .toolbar-actions { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; gap: 6px; }
+  #screen-build .toolbar-actions .btn { min-height: 44px; padding: 6px 4px; font-size: .82rem; white-space: normal; }
+  #screen-build #btn-power { grid-column: 1 / -1; order: -1; min-height: 50px; font-size: 1rem; }
+  #screen-build #slot-container { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; padding: 10px !important; }
+  #screen-build #slot-container .slot { min-height: 66px !important; padding: 8px 34px 8px 8px !important; gap: 7px; }
+  .slot-icon { font-size: 1.25rem; }
+  #screen-build #slot-container .slot-label { font-size: .85rem !important; }
+  .slot.slot-required:not(.filled) .slot-label::after { content: ""; }
+  .slot.slot-required:not(.filled)::before { content: "needed"; position: absolute; top: 4px; right: 6px; font-size: .62rem; font-weight: 800; color: var(--accent-4); }
+  .slot-remove { width: 30px; height: 30px; right: 3px !important; }
+  #screen-build .build-levels { padding: 10px !important; }
+  #screen-build .build-levels .level-heading { display: none; }
+  #screen-build .build-levels { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  #screen-build .build-level { flex-direction: column; align-items: center; text-align: center; padding: 6px 4px; min-height: 64px; }
+  #screen-build .build-level small { display: none; }
+  #screen-build .build-level strong { font-size: .78rem; }
+  #screen-build .level-progress { grid-column: 1 / -1; text-align: center; margin: 2px 0 0 !important; }
+  .modal-overlay.active { align-items: flex-end; }
+  .modal-content { width: 100% !important; max-width: 100% !important; max-height: 82vh !important; border-radius: 20px 20px 0 0 !important;
+    padding: 18px 14px calc(18px + env(safe-area-inset-bottom)) !important; }
+}
+
+/* Phones in landscape: compact header, two-column slots, picker as a side-friendly sheet */
+@media (max-height: 559px) and (orientation: landscape) {
+  #topbar { height: 50px; position: absolute; }
+  #app-root { padding-top: 56px !important; }
+  .brand-sub { display: none; }
+  .home-grid { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 10px !important; }
+  .home-card { min-height: 90px; padding: 12px 8px !important; }
+  .home-hero { margin: 4px auto 12px; }
+  .home-hero h1 { font-size: 1.4rem; }
+  #screen-build .workspace-toolbar { top: 0; flex-wrap: nowrap; padding: 6px 8px; gap: 8px; }
+  #screen-build #device-title { font-size: .9rem; margin-right: 0; white-space: nowrap; }
+  #screen-build .toolbar-actions { flex-wrap: nowrap !important; overflow-x: auto; gap: 6px; }
+  #screen-build .toolbar-actions .btn { min-height: 40px; padding: 6px 10px; font-size: .82rem; flex: none; }
+  #screen-build #slot-container { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  #screen-build .build-levels { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  #screen-build .build-levels .level-heading, #screen-build .build-level small { display: none; }
+  #screen-build .level-progress { grid-column: 1 / -1; }
+  .modal-content { max-height: 88vh !important; }
+  #toast-container { bottom: 12px !important; }
+  .ai-mentor { bottom: 12px !important; }
+}
+
+/* While the part chooser is open, messages wait (they covered the last option on phones) */
+.modal-overlay.active ~ #toast-container { display: none; }
+/* On phones in portrait the toolbar stays at the top of the build instead of following the page */
+@media (max-width: 699px) and (min-height: 560px) {
+  #screen-build .workspace-toolbar { position: static !important; }
+}
+/* While the part chooser is open, hide the shared Back/Home bar so it cannot cover the options */
+body:has(#modal-overlay.active) #bhava-game-nav { display: none !important; }
+#modal-overlay { inset: 0 !important; height: 100dvh; }
+
+/* ---------- Next step bar: always says what to do next ---------- */
+#next-step { position: sticky; top: 68px; z-index: 25; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  margin: 12px 14px 0; padding: 12px 14px; border-radius: 14px; background: #13203d; border: 2px solid var(--accent-1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }
+#next-step.ready { border-color: var(--accent-5); background: #11281f; }
+.ns-text { flex: 1 1 260px; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.ns-step { font-size: .78rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--accent-4); }
+.ns-main { font-size: 1.05rem; color: #fff; line-height: 1.3; }
+.ns-main strong { color: var(--accent-1); }
+#next-step.ready .ns-main strong { color: var(--accent-5); }
+.ns-hint { color: #c5cde6; font-size: .9rem; }
+.ns-bar { display: block; height: 6px; border-radius: 4px; background: rgba(255, 255, 255, .1); overflow: hidden; margin-top: 4px; }
+.ns-bar span { display: block; height: 100%; background: linear-gradient(90deg, var(--accent-1), var(--accent-5)); transition: width .3s; }
+.ns-go { flex: 0 0 auto; min-height: 48px; padding: 10px 18px !important; font-size: 1rem !important; font-weight: 800;
+  background: linear-gradient(135deg, var(--accent-1), var(--accent-2)) !important; color: #04070f !important; border: none !important; }
+#next-step.ready .ns-go { background: linear-gradient(135deg, var(--accent-5), #2bd6a0) !important; animation: dePulse 1.4s ease-in-out infinite; }
+
+/* ---------- Parts checklist (left panel on laptops) ---------- */
+.parts-checklist { display: flex !important; flex-direction: column; gap: 4px !important; flex-wrap: nowrap !important; }
+.ci-group { margin: 10px 0 4px; font-size: .75rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--accent-4); }
+.check-item { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 38px; padding: 6px 10px; border-radius: 10px;
+  border: 1px solid var(--glass-border); background: var(--glass-bg); color: var(--text-1); font: inherit; font-size: .9rem; cursor: pointer; text-align: left; }
+.check-item:hover { border-color: var(--accent-1); }
+.ci-icon { width: 1.4em; text-align: center; }
+.ci-label { flex: 1; }
+.ci-state { font-size: .72rem; font-weight: 800; color: var(--accent-4); }
+.check-item.done { border-color: rgba(57, 255, 143, .45); background: rgba(57, 255, 143, .07); }
+.check-item.done .ci-state { color: var(--accent-5); font-size: 1rem; }
+
+@media (max-width: 1199px), (max-height: 559px) {
+  #next-step { top: 64px; margin: 10px 10px 0; }
+}
+@media (max-width: 699px) and (min-height: 560px) {
+  #next-step { top: 58px; padding: 10px; gap: 8px; }
+  .ns-main { font-size: .98rem; }
+  .ns-hint { display: none; }
+  .ns-go { width: 100%; }
+}
+@media (max-height: 559px) and (orientation: landscape) {
+  #next-step { top: 0; padding: 8px 10px; flex-wrap: nowrap; }
+  .ns-hint, .ns-bar { display: none; }
+  .ns-go { min-height: 42px; }
+}
+
+/* ---------- Drone-only ---------- */
+#app-root { position: relative; min-height: 100vh; }
+/* Sound button: plain round icon (the green glow read as a broken square on phones) */
+.sound-btn { box-shadow: none !important; }
+/* A shared rule turns every button::after into a bigger invisible tap area; on the sound button
+   that area picked up the green "ON" badge colour and showed as a solid green square. */
+.sound-btn::after { content: "ON" !important; inset: auto -6px -6px auto !important; width: auto !important; height: auto !important;
+  padding: 1px 4px !important; font-size: 8px !important; line-height: 1.2; }
+.sound-btn.muted::after { content: "OFF" !important; }
+.modal-content { max-height: 88vh; overflow-y: auto; }
+.picker-modal .modal-close-btn { position: absolute; top: 12px; right: 12px; width: 40px; height: 40px; z-index: 2; }
+.home-card strong { font-size: 1rem; }
+.home-card small { font-size: .85rem; }
+.home-icon { font-size: 2rem; }
+.palette-type { font-size: .75rem; color: var(--accent-4); }
+body:has(#modal-overlay.active) #toast-container { display: none !important; }
+
+/* Drone picture beside the slots: parts appear on the picture as they are fitted */
+#screen-build .board-area { display: grid !important; grid-template-columns: minmax(200px, 36%) minmax(0, 1fr) !important;
+  gap: 14px; align-items: start; padding: 12px !important; min-height: 0 !important; }
+#screen-build #next-step { grid-column: 1 / -1; margin: 0 !important; }
+#screen-build .visual-drone-container { max-width: 100%; position: sticky; top: 170px; aspect-ratio: 1; }
+#screen-build .slot-side { min-width: 0; }
+#screen-build .slot-side #slot-container { padding: 0 !important; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)) !important; }
+.build-levels.collapsed .build-level:not(.active) { display: flex !important; }
+.build-levels.collapsed .build-level::after { content: none !important; }
+
+/* Phones in portrait: small picture on top, slots below */
+@media (max-width: 699px) and (min-height: 560px) {
+  #screen-build .board-area { grid-template-columns: minmax(0, 1fr) !important; padding: 10px !important; }
+  #screen-build .visual-drone-container { position: static; max-width: 190px; margin: 0 auto; }
+  #screen-build .slot-side #slot-container { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+/* Phones in landscape: picture on the left, slots on the right */
+@media (max-height: 559px) and (orientation: landscape) {
+  #screen-build .board-area { grid-template-columns: 170px minmax(0, 1fr) !important; }
+  #screen-build .visual-drone-container { top: 60px; }
+  #screen-build .slot-side #slot-container { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+/* No lift on hover: the lift made the button jump back and forth under a still mouse pointer */
+#next-step .ns-go:hover, .picker-option:hover, .check-item:hover { transform: none !important; }
+
+/* Top bar: the drone game had no styles for these, so the icons stacked and ran off the top */
+#topbar { background: rgba(7, 9, 20, .84); backdrop-filter: blur(12px); }
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.brand-name { font-weight: 700; font-size: 1.1rem; }
+.brand-sub { font-size: .8rem; opacity: .7; overflow: hidden; text-overflow: ellipsis; }
+.logo-dot { width: 14px; height: 14px; border-radius: 50%; background: linear-gradient(135deg, #5ad1ff, #8b6cff); box-shadow: 0 0 10px #8b6cff; flex: none; }
+.topbar-actions { display: flex; align-items: center; flex-wrap: nowrap; flex: 0 0 auto; }
+/* Phones in landscape: keep the XP badge clear of the shared Back/Home column on the right */
+@media (max-height: 559px) and (orientation: landscape) { #topbar { padding-right: 72px !important; } }
+
+/* ---------- Finish: celebration first, then the report (5 Dec 2026) ---------- */
+.celebration-overlay { z-index: 2147482500 !important; }
+body:has(.celebration-overlay.active) #bhava-game-nav,
+body:has(.celebration-overlay.active) #toast-container { display: none !important; }
+.celebration-card { max-height: calc(100dvh - 24px); overflow-y: auto; }
+.built-parts { margin: 4px 0 16px; text-align: left; }
+.bp-title { margin: 0 0 6px; font-size: .85rem; font-weight: 800; color: var(--text-2); text-align: center; }
+.bp-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.bp-chip { display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 999px; font-size: .78rem; font-weight: 700;
+  background: rgba(57, 255, 143, .1); border: 1px solid rgba(57, 255, 143, .35); color: var(--text-1); }
+.celebration-done { min-height: 48px; padding: 10px 22px !important; font-size: 1rem !important; font-weight: 800; }
+.report-done { display: block; width: 100%; min-height: 48px; margin-top: 16px; font-size: 1rem; font-weight: 800; }
+@media (max-height: 559px) and (orientation: landscape) {
+  .celebration-card { padding: 16px 18px !important; }
+  .celebration-card .launch-pad { height: 120px !important; }
+  .celebration-card .built-device { width: 72px !important; height: 100px !important; }
+  .celebration-card .built-device.laptop { width: 120px !important; height: 74px !important; }
+  .celebration-card .built-device span { font-size: 2.2rem !important; }
+  .celebration-kicker { margin-top: 8px !important; }
+  .celebration-card h2 { font-size: 1.5rem !important; }
+}

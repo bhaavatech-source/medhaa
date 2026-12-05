@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-bhava-mobile="off">
+<html data-bhava-laptop="off" data-bhava-readable="off" lang="en" data-bhava-mobile="off">
 <head>
 <!-- MEDHAA-SEO-EXTRA-INJECTED -->
 <meta property="og:image" content="https://medhaa.net/medha_logo_transparent.png">
@@ -84,8 +84,13 @@ button:disabled{opacity:0.5;cursor:not-allowed;border-color:var(--line)}
 .workhead{display:flex;justify-content:space-between;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:10px}
 .workhead>span{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .workhead button{font-size:11px;padding:7px}
-.guide{padding:10px 12px;background:#10304c;border:1px solid var(--cyan);border-radius:10px;color:#e9f8ff;margin-bottom:10px}
+.guide{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 12px;background:#10304c;border:2px solid var(--cyan);border-radius:10px;color:#e9f8ff;margin-bottom:10px}
 .guide b{color:var(--gold)}
+.guide-text{flex:1 1 200px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.guide-step{font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--gold)}
+.guide-go{flex:0 0 auto;min-height:44px;padding:9px 16px;border:0;border-radius:10px;cursor:pointer;font:inherit;font-weight:800;color:#06201a;background:linear-gradient(135deg,#6ee7b7,#34d399)}
+.guide.ready{border-color:var(--green);background:#12301f}
+.guide.ready .guide-step{color:var(--green)}
 .bikebox{height:540px;position:relative;overflow:hidden;border-radius:8px;background:linear-gradient(180deg,#234660,#182b41 70%,#263b43);border:1px solid var(--line)}
 .workspace-panel .bikebox{height:var(--bhava-workspace-height,540px)}
 .bikebox:after{content:'';position:absolute;bottom:18%;left:0;right:0;height:4px;background:repeating-linear-gradient(90deg,#ffe383 0 34px,transparent 34px 64px);opacity:.6}
@@ -136,18 +141,25 @@ button:disabled{opacity:0.5;cursor:not-allowed;border-color:var(--line)}
 .dot:hover, .dot.active { background: var(--gold); border-color: var(--cyan); transform: translate(-50%, -50%) scale(1.3); z-index: 15; }
 @media(max-width:1050px){.layout{grid-template-columns:1fr}.layout>aside.panel:last-child{display:none}.bikebox{height:500px}.homegrid{grid-template-columns:repeat(2,1fr)}.anatomy-container{grid-template-columns:1fr}}
 @media(max-width:1050px){.layout>aside.panel:first-child{max-height:310px;overflow-y:auto}}
+/* 5 Dec 2026: on phones and tablets the bike and the next-step bar come first, parts tray below */
+@media(max-width:1050px){
+    .layout{display:flex;flex-direction:column;gap:12px}
+    .layout>.workspace-panel{order:1}
+    .layout>.palette-panel{order:2}
+    .build-layout .guide{position:sticky;top:0;z-index:5}
+}
 @media(max-width:600px){
     header{padding:0 10px;}
     .brand{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;}
     .xp-badge{flex:0 0 auto;padding:7px 9px;font-size:11px;}
     .screen{padding:10px}
     .homegrid{grid-template-columns:1fr}
-    .layout>aside.panel:first-child{display:block;max-height:310px;overflow-y:auto;}
+    .layout>aside.panel:first-child{display:block;max-height:none;overflow:visible;}
     .layout>aside.panel:first-child h2{margin-bottom:8px;}
     .layout>aside.panel:first-child h3{font-size:15px;margin:10px 0 7px;}
     .layout>aside.panel:first-child .levels{display:grid;grid-template-columns:1fr;gap:4px;}
     .layout>aside.panel:first-child .levels button{margin:0;padding:8px 10px;font-size:12px;}
-    .layout>aside.panel:first-child #parts{max-height:190px;overflow-y:auto;}
+    .layout>aside.panel:first-child #parts{max-height:none;overflow:visible;}
     .layout>aside.panel:first-child .part{margin:5px 0;padding:8px;font-size:12px;}
     .install-part{display:block;padding:8px 10px;font-size:12px;}
     .bikebox{height:320px}
@@ -669,8 +681,42 @@ function render(){
         if(el) el.classList.add('on');
     });
     
-    document.getElementById('guide').innerHTML=selected?'<b>'+selected[1]+'</b> selected. Tap <b>Install</b> beside its name.':'Choose a component, then use its Install button in the parts tray.';
+    refreshGuide();
     diagnose()
+}
+
+// 5 Dec 2026: a clear "next step" bar so children always know which part comes next.
+function refreshGuide(){
+    const required=requiredParts(), missing=required.filter(k=>!installed[k]);
+    const done=required.length-missing.length;
+    const g=document.getElementById('guide');
+    if(selected){
+        g.className='guide';
+        g.innerHTML='<div class="guide-text"><b>'+selected[1]+'</b> is selected — tap the green <b>Install</b> button beside it.</div>';
+        return;
+    }
+    if(missing.length){
+        const next=missing[0];
+        g.className='guide';
+        g.innerHTML='<div class="guide-text"><span class="guide-step">Step '+(done+1)+' of '+required.length+'</span>'+
+            '<span>Next part: <b>'+slotLabel(next)+'</b></span></div>'+
+            '<button type="button" class="guide-go" onclick="jumpToSlot(\''+next+'\')">Show me →</button>';
+    } else {
+        g.className='guide ready';
+        g.innerHTML='<div class="guide-text"><span class="guide-step">All parts fitted!</span>'+
+            '<span>Your '+type.toLowerCase()+' is ready for its road test.</span></div>'+
+            '<button type="button" class="guide-go" onclick="roadTest()">🏁 Road test</button>';
+    }
+}
+
+// Open the tray on the next needed part and scroll to it.
+function jumpToSlot(slot){
+    currentTab=slot; selected=null; render();
+    try{ playSound('click'); }catch(e){}
+    const tray=document.querySelector('.palette-panel');
+    if(tray) tray.scrollTop=0;
+    const first=document.querySelector('#parts .part');
+    if(first&&window.matchMedia('(max-width:1050px)').matches) first.scrollIntoView({block:'nearest'});
 }
 
 function choose(i){
@@ -732,7 +778,8 @@ function roadTest(){
     
     playSound('rev');
     addXP(100);
-    setTimeout(function(){ try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(100);}catch(e){} }, 4000);
+    // 5 Dec 2026: the "Well done" card waits until the child closes the road test (it used to cover it after 4 s).
+    window.__motoEndPending = true;
     
     const simSky = document.getElementById('simSky');
     simSky.innerHTML = '<div class="scrolling-road"></div>';
@@ -755,6 +802,7 @@ function roadTest(){
 
 function closeSim(){
     modal.classList.remove('show');
+    if (window.__motoEndPending) { window.__motoEndPending = false; try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(100);}catch(e){} }
     document.getElementById('simSky').innerHTML = '';
 }
 

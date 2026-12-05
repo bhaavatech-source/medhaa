@@ -915,3 +915,28 @@
   };
 
 })();
+
+// Phones held sideways: load bhava-fit.js from the same folder as this file (5 Dec 2026).
+(function () {
+  try {
+    if (window.__bhavaFit || document.querySelector('script[data-bhava-fit]')) return;
+    var me = (document.currentScript && document.currentScript.src) || '';
+    if (!me) return;
+    var s = document.createElement('script');
+    s.src = me.replace(/bhava-game-nav\.js(\?.*)?$/, 'bhava-fit.js');
+    s.setAttribute('data-bhava-fit', '1');
+    (document.head || document.documentElement).appendChild(s);
+  } catch (e) {}
+})();
+
+// Readable minimum text on phones (5 Dec 2026).
+(function(){try{if(document.querySelector('link[data-bhava-readable]'))return;
+var me=(document.currentScript&&document.currentScript.src)||'';if(!me)return;
+var l=document.createElement('link');l.rel='stylesheet';l.href=me.replace(/bhava-game-nav\.js(\?.*)?$/,'bhava-readable.css');
+l.setAttribute('data-bhava-readable','1');(document.head||document.documentElement).appendChild(l);}catch(e){}})();
+
+// Readable laptop sizes (5 Dec 2026).
+(function(){try{if(document.querySelector('link[data-bhava-laptop]'))return;
+var me=(document.currentScript&&document.currentScript.src)||'';if(!me)return;
+var l=document.createElement('link');l.rel='stylesheet';l.href=me.replace(/bhava-game-nav\.js(\?.*)?$/,'bhava-laptop.css');
+l.setAttribute('data-bhava-laptop','1');(document.head||document.documentElement).appendChild(l);}catch(e){}})();

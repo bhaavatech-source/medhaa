@@ -8,7 +8,7 @@ import { VehicleSim } from './simulation/VehicleSim.js';
 import { MentorSystem } from './systems/MentorSystem.js';
 import { SoundManager } from './systems/SoundManager.js';
 import { bindHomeActions } from './ui/HomeScreen.js';
-import { renderParts } from './ui/BuildScreen.js';
+import { renderParts, renderNextStep, showCarCelebration } from './ui/BuildScreen.js';
 import { renderMission } from './ui/MissionScreen.js';
 import { renderDiagnostics } from './ui/DiagnosticsScreen.js';
 import { renderTelemetry } from './ui/ResultsScreen.js';
@@ -126,7 +126,8 @@ document.getElementById('missionStartBtn')?.addEventListener('click', () => {
   }
 
   setBuildMode(true);
-  jumpToSection('garagePanel');
+  // Phones and tablets: start at the car, which stays on top while the parts scroll below it.
+  jumpToSection(window.matchMedia('(max-width: 960px)').matches ? 'assemblyPanel' : 'garagePanel');
 });
 
 document.getElementById('simulateBtn')?.addEventListener('click', () => {
@@ -286,8 +287,12 @@ function refreshUI() {
   const installedIds = new Set(state.installedIds);
 
   renderParts(state.parts, installedIds, (partId) => togglePart(partId), state.mission);
-
   const result = state.lastResult || computeSimFrame();
+  renderNextStep({
+    parts: state.parts, installedIds, mission: state.mission, failures: result.failures,
+    onFit: (partId) => { if (!store.getState().installedIds.includes(partId)) togglePart(partId); },
+    onTest: () => { soundManager.click(); jumpToSection('testTrackPanel'); runSimulation(); }
+  });
 
   renderTelemetry({
     metrics: result.metrics,
@@ -678,6 +683,16 @@ function runSimulation() {
         note.textContent = 'Test complete. The car slowed down and stopped safely.';
       }
       setExploreVisible(true);
+      // 5 Dec 2026: a good test drive gets a celebration with the finished car,
+      // then the "Well done" card when the child presses Finish.
+      const missingRequired = state.mission.requiredParts.filter(id => !state.installedIds.includes(id));
+      if (!state.lastResult?.sim?.stall && missingRequired.length === 0) {
+        const score = state.lastResult?.scores?.overall ?? 0;
+        setTimeout(() => showCarCelebration({
+          parts: state.parts, installedIds: new Set(state.installedIds), score, level: state.mission.level,
+          onDone: () => { try { if (window.BhavaSession && typeof BhavaSession.end === 'function') BhavaSession.end(score); } catch (e) {} }
+        }), 600);
+      }
       return;
     }
 

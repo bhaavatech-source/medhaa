@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light" data-bhava-mobile="off">
+<html data-bhava-laptop="off" data-bhava-readable="off" lang="en" data-theme="light" data-bhava-mobile="off">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -223,6 +223,19 @@ a,button{transition:color var(--tr),background var(--tr),border-color var(--tr),
   .sidebar.collapsed{transform:translateX(-100%);width:280px}
   .app-body{overflow:hidden}
   .content{padding:1rem}
+  /* 5 Dec 2026: the long reading screen was a wall of text on phones. Put each
+     speaker's line in its own card with more breathing space between them. */
+  .convo-header{padding:1rem}
+  .convo-title{font-size:1.25rem;line-height:1.25}
+  .convo-headline{font-size:.95rem}
+  .dialogue{gap:1rem}
+  .dline{flex-direction:column;gap:.35rem;padding:.75rem .9rem;background:var(--surf);border:1px solid var(--div);border-radius:var(--r-lg)}
+  .spk{align-self:flex-start;margin-top:0}
+  .line-text{font-size:1rem;line-height:1.65}
+  .vw-tip{min-width:170px;max-width:220px;font-size:.78rem}
+  .tabs-bar{padding:0 .5rem}
+  .tab-btn{padding:.6rem .55rem;font-size:.82rem}
+  .tab-chip{display:none}
 }
 </style>
 <link rel="stylesheet" href="../../bhava-responsive.css">
