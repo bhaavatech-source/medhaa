@@ -1,13 +1,15 @@
 (() => {
   const app = document.getElementById('daily-english-app');
   const PROGRESS_KEY = 'medhaa-daily-english-progress-v1';
+  // Hindi, Telugu and the reading scripts are paused until the content is reviewed. Set to true to bring them back.
+  const HINDI_TELUGU_ENABLED = false;
   const READING_SCRIPT_KEY = 'medhaa-daily-english-reading-script-v1';
   // The quest page sits beside this script, so resolve its link from the script's own location.
   const PLAY_QUEST_URL = new URL('play.html', document.currentScript ? document.currentScript.src : location.href).href;
   const readingAid = window.DailyEnglishTransliteration;
   if (!readingAid) throw new Error('Daily English reading support did not load.');
 
-  const banks = [
+  const allBanks = [
     { id: 'phase1', file: 'daily_english_phase1_foundations.json', category: 'grammar', title: 'Sentence Garden', description: 'Grow clear sentences, one word at a time.', coverage: 'Sentence types · Parts of speech · Nouns · Articles · Subject and predicate', count: 100, icon: '🌱', tint: '#e8f7e9' },
     { id: 'phase2', file: 'daily_english_phase2_building_blocks.json', category: 'grammar', title: 'Word Builders', description: 'Put naming, action and describing words to work.', coverage: 'Pronouns · Adjectives · Verbs · Prepositions', count: 100, icon: '🧩', tint: '#eee8ff' },
     { id: 'phase3', file: 'daily_english_phase3_verb_mechanics.json', category: 'grammar', title: 'Action Words', description: 'Choose the right verb for every moment.', coverage: 'Tenses · Modals · Active and passive voice · Verb agreement', count: 100, icon: '⚙️', tint: '#e4f3ff' },
@@ -29,6 +31,7 @@
     { id: 'immersion-d', file: 'daily_english_immersion_bank_phase_d.json', category: 'vocabulary', contentType: 'immersion', title: 'Words in Context', description: 'Use 400 words in sentences from everyday, school and story settings.', coverage: '383 gap sentences · story sentences · 400 words', count: 383, reviewed_domain: 'Narrative Story Context', icon: '📚', tint: '#e4f3ff' },
     { id: 'immersion-bilingual', file: 'daily_english_immersion_multilingual_hi_te.json', category: 'grammar', contentType: 'immersion', bilingual: true, title: 'Say It in Your Language', description: 'Practise English sentences with their Hindi and Telugu translations beside them.', coverage: '390 gap sentences · Hindi & Telugu translations · 48 modules', count: 390, icon: '🌏', tint: '#fff8e1' },
   ];
+  const banks = allBanks.filter((bank) => HINDI_TELUGU_ENABLED || !bank.bilingual);
 
   const pathFilters = [
     { id: 'all', label: 'All paths' },
@@ -46,6 +49,7 @@
 
   const state = {
     scriptPickerOpen: false,
+    voiceOpen: false,
     packsOpen: false,
     bank: null,
     data: null,
@@ -64,7 +68,7 @@
     sessionScore: 0,
     statusMessage: '',
     pathFilter: 'all',
-    readingScript: readingAid.scripts.some((script) => script.id === savedReadingScript) ? savedReadingScript : 'deva',
+    readingScript: HINDI_TELUGU_ENABLED && ['off', 'deva', 'telu'].includes(savedReadingScript) ? savedReadingScript : 'off',
     understandTopics: null,
     understandCategory: 'all',
     understandSearch: '',
@@ -222,6 +226,7 @@
   };
 
   function currentLang() {
+    if (!HINDI_TELUGU_ENABLED) return 'en';
     const saved = readStorage(LANG_KEY, 'en');
     return LANGS[saved] ? saved : 'en';
   }
@@ -251,19 +256,12 @@
   }
 
   function renderLangBar() {
+    if (!HINDI_TELUGU_ENABLED) return '';
     const current = currentLang();
     const buttons = Object.entries(LANGS).map(([code, info]) => `
       <button type="button" class="lang-chip ${code === current ? 'is-active' : ''}" data-lang="${code}" aria-pressed="${code === current}">${escapeHtml(info.native)}</button>`).join('');
-    // Hindi, Telugu and English are the language chips above, so the scripts list has the rest.
-    const scripts = readingAid.scripts.filter((script) => script.id !== 'off' && !LANG_SCRIPTS.includes(script.id));
-    const scriptButtons = scripts.map((script) => `
-        <button type="button" class="lang-script ${state.readingScript === script.id ? 'is-active' : ''}" data-lang-script="${escapeAttr(script.id)}" aria-pressed="${state.readingScript === script.id}">${escapeHtml(script.label)}</button>`).join('');
-    const open = Boolean(state.scriptPickerOpen);
     return `<div class="lang-bar" role="group" aria-label="Select Language">
-      <div class="lang-bar-row"><span class="lang-bar-label">🌐 Select Language</span>${buttons}
-        <button type="button" class="script-toggle" data-lang-scripts-toggle aria-expanded="${open}">${open ? 'Hide scripts' : 'Show scripts'}</button>
-      </div>
-      ${open ? `<div class="lang-script-row">${scriptButtons}</div>` : ''}
+      <div class="lang-bar-row"><span class="lang-bar-label">🌐 Select Language</span>${buttons}</div>
     </div>`;
   }
   function bindLangBar() {
@@ -330,7 +328,6 @@
     }).join('');
 
     app.innerHTML = `
-      ${renderLangBar()}
       <section class="hero">
         <div class="hero-sparkles" aria-hidden="true"><span class="sparkle">✦</span><span class="sparkle">✧</span><span class="sparkle">✦</span></div>
         <p class="hero-kicker">Your English adventure starts here</p>
@@ -347,21 +344,6 @@
           <div><p class="eyebrow">Find your next step</p><h2>What would you like to practise?</h2></div>
           <p>Choose grammar, vocabulary or spelling. Then pick a topic and start playing.</p>
         </div>
-        <aside class="script-picker-card">
-          <div class="script-picker-intro">
-            <span class="script-picker-icon" aria-hidden="true">🌏</span>
-            <div>
-              <p class="eyebrow">Make words easier to say</p>
-              <h3>Choose a reading script</h3>
-              <p>See an approximate English pronunciation in a script you know.</p>
-            </div>
-          </div>
-          <div class="script-toggle-row">
-            <span>Script: <strong>${escapeHtml(readingAid.scripts.find((script) => script.id === state.readingScript)?.label ?? 'English')}</strong></span>
-          </div>
-          ${renderScriptReadingPreview('habitat', '/ˈhæb.ɪ.tæt/')}
-          <p class="script-picker-preview-note">Approximate sound guide, not a translation. Try it in a vocabulary activity, too.</p>
-        </aside>
         <div class="packs-toggle-row">
           <p>${banks.length} practice sets, grouped by topic.</p>
           <button class="script-toggle" type="button" data-packs-toggle aria-expanded="${state.packsOpen}">${state.packsOpen ? 'Hide games' : `Show all games (${banks.length})`}</button>
@@ -426,6 +408,7 @@
   }
 
   async function ensureBilingualVocab() {
+    if (!HINDI_TELUGU_ENABLED) return {};
     if (bilingualVocab) return bilingualVocab;
     bilingualVocab = {};
     try {
@@ -652,8 +635,61 @@
       examples,
       practice,
     });
-    const vowelExamples = pronunciationExamples(words, ['æ', 'ɪ', 'ə', 'ʊ', 'iː', 'uː'], 6, 'Vowel sound');
-    const consonantExamples = pronunciationExamples(words, ['θ', 'ð', 'ʃ', 'ʒ', 'ŋ', 'tʃ', 'dʒ'], 6, 'Consonant sound');
+    // The full English sound set (Received Pronunciation): 20 vowel sounds and 24 consonant sounds.
+    // Each sound has one everyday example word with its IPA.
+    const englishSounds = [
+      ['iː', 'green', '/ɡriːn/', 'The colour of grass and leaves.', 'vowel'],
+      ['ɪ', 'big', '/bɪɡ/', 'Large in size.', 'vowel'],
+      ['e', 'bed', '/bed/', 'A piece of furniture you sleep on.', 'vowel'],
+      ['æ', 'cat', '/kæt/', 'A small furry animal kept as a pet.', 'vowel'],
+      ['ɑː', 'car', '/kɑː/', 'A vehicle with four wheels.', 'vowel'],
+      ['ɒ', 'hot', '/hɒt/', 'High in temperature.', 'vowel'],
+      ['ɔː', 'door', '/dɔː/', 'The part you open to enter a room.', 'vowel'],
+      ['ʊ', 'book', '/bʊk/', 'Pages bound together for reading.', 'vowel'],
+      ['uː', 'blue', '/bluː/', 'The colour of a clear sky.', 'vowel'],
+      ['ʌ', 'cup', '/kʌp/', 'A container for drinking tea or water.', 'vowel'],
+      ['ɜː', 'bird', '/bɜːd/', 'An animal with feathers and wings.', 'vowel'],
+      ['ə', 'about', '/əˈbaʊt/', 'On the subject of.', 'vowel'],
+      ['eɪ', 'day', '/deɪ/', 'A period of 24 hours.', 'vowel'],
+      ['əʊ', 'go', '/ɡəʊ/', 'To move from one place to another.', 'vowel'],
+      ['aɪ', 'time', '/taɪm/', 'What a clock shows.', 'vowel'],
+      ['aʊ', 'now', '/naʊ/', 'At this moment.', 'vowel'],
+      ['ɔɪ', 'boy', '/bɔɪ/', 'A male child.', 'vowel'],
+      ['ɪə', 'near', '/nɪə/', 'Close to.', 'vowel'],
+      ['eə', 'hair', '/heə/', 'The strands that grow on your head.', 'vowel'],
+      ['ʊə', 'tour', '/tʊə/', 'A trip to see interesting places.', 'vowel'],
+      ['p', 'pen', '/pen/', 'Something you write with.', 'consonant'],
+      ['b', 'bag', '/bæɡ/', 'Something you carry things in.', 'consonant'],
+      ['t', 'top', '/tɒp/', 'The highest part of something.', 'consonant'],
+      ['d', 'dog', '/dɒɡ/', 'A friendly animal that barks.', 'consonant'],
+      ['k', 'key', '/kiː/', 'Opens a lock.', 'consonant'],
+      ['ɡ', 'game', '/ɡeɪm/', 'Something you play for fun.', 'consonant'],
+      ['f', 'fish', '/fɪʃ/', 'An animal that lives in water and swims.', 'consonant'],
+      ['v', 'van', '/væn/', 'A vehicle used to carry things or people.', 'consonant'],
+      ['θ', 'think', '/θɪŋk/', 'To use your mind to decide or believe.', 'consonant'],
+      ['ð', 'this', '/ðɪs/', 'Pointing at something near you.', 'consonant'],
+      ['s', 'sun', '/sʌn/', 'The bright star that lights our day.', 'consonant'],
+      ['z', 'zoo', '/zuː/', 'A place where animals are kept to be seen.', 'consonant'],
+      ['ʃ', 'shoe', '/ʃuː/', 'You wear it on your foot.', 'consonant'],
+      ['ʒ', 'vision', '/ˈvɪʒ.ən/', 'The ability to see.', 'consonant'],
+      ['h', 'hat', '/hæt/', 'You wear it on your head.', 'consonant'],
+      ['tʃ', 'chair', '/tʃeə/', 'Something you sit on.', 'consonant'],
+      ['dʒ', 'jump', '/dʒʌmp/', 'To push yourself up off the ground.', 'consonant'],
+      ['m', 'man', '/mæn/', 'An adult male person.', 'consonant'],
+      ['n', 'nose', '/nəʊz/', 'The part of your face you smell with.', 'consonant'],
+      ['ŋ', 'sing', '/sɪŋ/', 'To make music with your voice.', 'consonant'],
+      ['l', 'light', '/laɪt/', 'What lets you see in the dark.', 'consonant'],
+      ['r', 'run', '/rʌn/', 'To move quickly on your feet.', 'consonant'],
+      ['w', 'water', '/ˈwɔː.tə/', 'A clear liquid we drink.', 'consonant'],
+      ['j', 'yes', '/jes/', 'A word you say to agree.', 'consonant'],
+    ];
+    const englishSoundExamples = englishSounds.map(([symbol, word, phonetic, meaning, kind]) => ({
+      word,
+      phonetic,
+      meaning,
+      soundType: kind === 'vowel' ? 'Vowel sound' : 'Consonant sound',
+      soundFocus: symbol,
+    }));
     const markedStressExamples = words.filter((word) => /[ˈˌ]/.test(word.phonetic) && word.phonetic.includes('.')).slice(0, 6);
     const stressExamples = (markedStressExamples.length ? markedStressExamples : words.slice(0, 6))
       .map((word) => ({ ...word, soundType: 'Syllables and stress' }));
@@ -674,11 +710,11 @@
         'Vowel and consonant sounds',
         'Notice how speech sounds are formed and represented in IPA.',
         [
-          { title: 'Vowels', text: 'For a vowel sound, air moves relatively freely through the mouth. English has more vowel sounds than the five vowel letters; the exact sounds depend on the word and accent.' },
-          { title: 'Consonants', text: 'For a consonant sound, the airflow is narrowed or briefly stopped by the lips, teeth, or tongue.' },
+          { title: 'Vowels', text: 'For a vowel sound, air moves relatively freely through the mouth. British English (Received Pronunciation) has 20 vowel sounds: 12 single vowel sounds and 8 diphthongs, which glide from one vowel to another. The five vowel letters are not enough to show them all. American English has a few different vowel sounds.' },
+          { title: 'Consonants', text: 'For a consonant sound, the airflow is narrowed or briefly stopped by the lips, teeth, or tongue. British English has 24 consonant sounds. Some come in voiced and unvoiced pairs, such as /p/ and /b/: the voiced sound also makes your throat vibrate.' },
           { title: 'Try listening', text: 'Say each example slowly, listen for the sound shown in its IPA guide, then say the whole word naturally. Pronunciation can vary between English accents.' },
         ],
-        [...vowelExamples, ...consonantExamples].slice(0, 10),
+        englishSoundExamples,
       ),
       topic(
         'Syllables and word stress',
@@ -696,7 +732,7 @@
         [
           { title: 'A simple practice routine', text: 'Look at the word, check its IPA, say it slowly, notice the syllables and stress, then repeat it naturally. If you use the script aid, treat it as an approximation; it is not a translation and cannot represent every English sound exactly.' },
         ],
-        words.slice(0, 18),
+        words,
         true,
       ),
     ];
@@ -927,12 +963,6 @@
       </section>`).join('');
     const examples = topic.examples.map((word) => renderUnderstandPronunciationExample(word, topic.practice)).join('');
     return `
-      ${topic.practice ? `
-        <section class="understand-script-guide">
-          <h3>Choose a reading script</h3>
-          <p>The extra-script reading is approximate. Use the IPA as your sound reference.</p>
-          ${renderReadingScriptPicker()}
-        </section>` : ''}
       <div class="understand-phonetics-guide">${sections}</div>
       <section class="understand-field understand-pronunciation-list">
         <h3>${topic.practice ? 'Practice words' : 'Sound examples'}</h3>
@@ -944,7 +974,7 @@
     const details = `
       ${word.soundType ? `<p class="understand-sound-tag">${escapeHtml(word.soundType)}${word.soundFocus ? ` · /${escapeHtml(word.soundFocus)}/` : ''}</p>` : ''}
       ${word.meaning ? `<p>${escapeHtml(word.meaning)}</p>` : ''}
-      ${practice ? renderScriptReadingPreview(word.word, word.phonetic) : ''}`;
+    `;
     if (practice) {
       return `
         <details class="understand-pronunciation-example">
@@ -1031,7 +1061,7 @@
       return `
         <details class="understand-word">
           <summary><strong>${escapeHtml(wordTitle)}</strong>${word.part_of_speech ? `<span>${escapeHtml(word.part_of_speech)}</span>` : ''}</summary>
-          <div class="understand-word-content">${profile}${renderUnderstandQuestions(challenges)}</div>
+          <div class="understand-word-content">${scriptLineFor(word)}${profile}${renderUnderstandQuestions(challenges)}</div>
         </details>`;
     }).join('');
     return `${overview}<section class="understand-field understand-word-list"><h3>Words in this theme</h3>${words}</section>`;
@@ -1246,8 +1276,9 @@
         enumerable: true,
         configurable: true,
         get: () => {
+          // A translated field that is empty falls back to the English text, so nothing shows blank.
           const variant = variants[currentLang()];
-          return variant ? variant[field] : english[field];
+          return variant?.[field] || english[field];
         },
       });
     });
@@ -1299,7 +1330,7 @@
 
   function translationSections(example) {
     const t = example.translations;
-    if (!t) return [];
+    if (!HINDI_TELUGU_ENABLED || !t) return [];
     return [
       { title: 'हिन्दी अनुवाद · Hindi translation', text: [t.hi.sentence, t.hi.note].filter(Boolean).join(' — ') },
       { title: 'తెలుగు అనువాదం · Telugu translation', text: [t.te.sentence, t.te.note].filter(Boolean).join(' — ') },
@@ -1387,12 +1418,12 @@
       { label: 'Memory anchor', value: word.memory_anchor_technique ?? word.memory_anchor },
       { label: 'Mini-story', value: word.story_context },
       { label: 'Sources', value: word.source_references ?? word.sources },
-      { label: 'हिन्दी · Hindi pronunciation', value: bilingualVocab?.[String(word.word).toLowerCase()]?.hi_pronunciation },
-      { label: 'తెలుగు · Telugu pronunciation', value: bilingualVocab?.[String(word.word).toLowerCase()]?.te_pronunciation },
-      { label: 'हिन्दी · Hindi meaning', value: bilingualVocab?.[String(word.word).toLowerCase()]?.hi_meaning },
-      { label: 'తెలుగు · Telugu meaning', value: bilingualVocab?.[String(word.word).toLowerCase()]?.te_meaning },
-      { label: 'हिन्दी · Hindi meaning in full', value: bilingualVocab?.[String(word.word).toLowerCase()]?.hi_definition },
-      { label: 'తెలుగు · Telugu meaning in full', value: bilingualVocab?.[String(word.word).toLowerCase()]?.te_definition },
+      { label: 'हिन्दी · Hindi pronunciation', value: HINDI_TELUGU_ENABLED ? bilingualVocab?.[String(word.word).toLowerCase()]?.hi_pronunciation : undefined },
+      { label: 'తెలుగు · Telugu pronunciation', value: HINDI_TELUGU_ENABLED ? bilingualVocab?.[String(word.word).toLowerCase()]?.te_pronunciation : undefined },
+      { label: 'हिन्दी · Hindi meaning', value: HINDI_TELUGU_ENABLED ? bilingualVocab?.[String(word.word).toLowerCase()]?.hi_meaning : undefined },
+      { label: 'తెలుగు · Telugu meaning', value: HINDI_TELUGU_ENABLED ? bilingualVocab?.[String(word.word).toLowerCase()]?.te_meaning : undefined },
+      { label: 'हिन्दी · Hindi meaning in full', value: HINDI_TELUGU_ENABLED ? bilingualVocab?.[String(word.word).toLowerCase()]?.hi_definition : undefined },
+      { label: 'తెలుగు · Telugu meaning in full', value: HINDI_TELUGU_ENABLED ? bilingualVocab?.[String(word.word).toLowerCase()]?.te_definition : undefined },
     ].filter((entry) => entry.value !== undefined && entry.value !== null && entry.value !== '');
     const sections = [{ title: 'Word profile', entries: profile }];
     const themeDescription = cluster.description ?? cluster.theme_overview;
@@ -1499,6 +1530,7 @@
     }).join('');
 
     app.innerHTML = `
+      ${isVocabularyBank() ? renderLangBar() : ''}
       <section class="topic-picker">
         <button class="back-button" type="button" data-action="home">← Back to games</button>
         <header class="topic-picker-header">
@@ -1702,14 +1734,18 @@
   }
 
   function renderReadingScriptPicker() {
-    // Hindi and Telugu are chosen with the language chips, so they are not repeated here.
-    return `
-      <div class="reading-script-options" role="group" aria-label="Choose a pronunciation script">
-        ${readingAid.scripts.filter((script) => !LANG_SCRIPTS.includes(script.id)).map((script) => `
-          <button class="reading-script-option ${state.readingScript === script.id ? 'is-active' : ''}" type="button" data-reading-script="${escapeAttr(script.id)}" aria-pressed="${state.readingScript === script.id}">
-            ${escapeHtml(script.label)}
-          </button>`).join('')}
-      </div>`;
+    return '';
+  }
+
+  // Hindi and Telugu are offered only on vocabulary pages.
+  function isVocabularyBank() {
+    return Boolean(state.bank && state.bank.category === 'vocabulary');
+  }
+
+  // The chosen reading script for a word, shown on every word list (nothing when no script is chosen).
+  function scriptLineFor(word) {
+    if (!HINDI_TELUGU_ENABLED || state.readingScript === 'off' || !word || !word.phonetic) return '';
+    return renderScriptReadingPreview(word.word, word.phonetic);
   }
 
   function renderScriptReadingPreview(englishWord, pronunciation) {
@@ -1735,7 +1771,7 @@
   }
 
   function renderReadingAid(item) {
-    if (!item.pronunciation) return '';
+    if (!HINDI_TELUGU_ENABLED || !item.pronunciation || !isVocabularyBank()) return '';
     return `
       <aside class="reading-aid" aria-label="Word pronunciation help">
         <div class="reading-aid-heading">
@@ -1791,7 +1827,7 @@
           : touchInstruction(t('tapFits', 'Tap the word that fits.'), t('dragToBox', 'On a computer, you can drag it to the box.'));
 
     app.innerHTML = `
-      ${renderLangBar()}
+      ${isVocabularyBank() ? renderLangBar() : ''}
       <header class="game-header">
         <button class="back-button" type="button" data-action="home">← Back to the games</button>
         <div class="session-stats">
@@ -2092,6 +2128,9 @@
   }
 
   function speakText(text) {
+    if (window.DailyVoice) {
+      return window.DailyVoice.speak(String(text).replace(/<[^>]*>/g, ' ').replace(/_+/g, ' blank ').replace(/\s+/g, ' ').trim());
+    }
     if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) return false;
     window.speechSynthesis.cancel();
     const spokenText = String(text)
@@ -2136,7 +2175,11 @@
   app.addEventListener('click', (event) => {
     const target = event.target.closest ? event.target : null;
     if (!target) return;
-    const rerender = () => { if (state.items && state.items.length && state.bank) renderExercise(); else renderHome(); };
+    const rerender = () => {
+      if (state.items && state.items.length && state.bank) renderExercise();
+      else if (state.bank && state.fullItems && state.fullItems.length) renderTopicPicker();
+      else renderHome();
+    };
     const script = target.closest('.lang-bar [data-lang-script]');
     if (script) {
       state.readingScript = script.dataset.langScript;

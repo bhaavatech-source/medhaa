@@ -156,3 +156,15 @@ button { font: inherit; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Voice settings and read-aloud */
+.voice-slot { margin: 6px 0 10px; }
+.voice-slot[hidden] { display: none; }
+.voice-chip { cursor: pointer; border: 0; }
+.voice-speak { margin-top: 12px; border: 0; background: #efe9ff; color: var(--violet-deep); border-radius: 999px; padding: 8px 16px; font-weight: 700; cursor: pointer; }
+.voice-panel { background: #fff; border-radius: 18px; box-shadow: var(--shadow); padding: 14px 16px; display: grid; gap: 10px; }
+.voice-row { display: grid; gap: 6px; font-weight: 600; }
+.voice-row input { width: 100%; accent-color: var(--violet); }
+.voice-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.voice-test { border: 0; background: var(--violet); color: #fff; border-radius: 999px; padding: 9px 16px; font-weight: 700; cursor: pointer; }
+.voice-note { color: var(--muted); font-size: .85rem; margin: 0; }
