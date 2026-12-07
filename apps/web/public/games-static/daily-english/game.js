@@ -381,13 +381,47 @@
 
   // Hindi and Telugu meanings for every vocabulary word, keyed by lowercase word.
   let bilingualVocab = null;
+  // Citation fields and book names are removed from everything the game shows.
+  // The explanation text around them is kept.
+  const BOOK_KEYS = new Set([
+    'sources', 'source_references', 'book_reference', 'source_title', 'grammar_standard',
+    'pedagogical_standard', 'global_academic_references', 'master_academic_references',
+    'master_academic_bibliography', 'wren_and_martin', 'wren_martin_reference',
+    'pedagogical_framework', 'vocabulary_standards', 'phonetics_and_orthography',
+    'cambridge_vocabulary_in_use', 'dk_english_for_everyone',
+  ]);
+  const hasBookName = (text) => /wren|martin/i.test(text);
+  function bookFreeText(text) {
+    const cleaned = text
+      .replace(/\s*\(\s*(?:see\s+|per\s+)?(?:Wren\s*(?:&|and)\s*Martin|W&M)[^)]*\)/gi, '')
+      .replace(/\/?\s*Wren\s*(?:&|and)\s*Martin\b/gi, '')
+      .replace(/\s{2,}/g, ' ')
+      .replace(/^\s*[:\-–]\s*/, '')
+      .replace(/\s+([:,.;])/g, '$1')
+      .trim();
+    return cleaned.replace(/^[a-z]/, (letter) => letter.toUpperCase());
+  }
+  function bookFreeData(value) {
+    if (Array.isArray(value)) return value.map(bookFreeData);
+    if (value && typeof value === 'object') {
+      const out = {};
+      Object.entries(value).forEach(([key, item]) => {
+        if (BOOK_KEYS.has(key) || /wren|martin|cambridge|dk_english/i.test(key)) return;
+        out[key] = bookFreeData(item);
+      });
+      return out;
+    }
+    if (typeof value === 'string' && hasBookName(value)) return bookFreeText(value);
+    return value;
+  }
+
   async function ensureBilingualVocab() {
     if (bilingualVocab) return bilingualVocab;
     bilingualVocab = {};
     try {
       const response = await fetch('./daily-english/daily_english_vocab_multilingual_hi_te.json');
       if (!response.ok) return bilingualVocab;
-      const data = await response.json();
+      const data = bookFreeData(await response.json());
       Object.entries(data.quick_lookup_index ?? {}).forEach(([word, entry]) => {
         bilingualVocab[word.toLowerCase()] = entry;
       });
@@ -400,7 +434,7 @@
   async function fetchBank(bank) {
     const response = await fetch(`./daily-english/${bank.file}`);
     if (!response.ok) throw new Error(`Could not load ${bank.title}: HTTP ${response.status}`);
-    const data = await response.json();
+    const data = bookFreeData(await response.json());
     if (bank.contentType === 'vocabulary' || bank.contentType === 'master-vocabulary') {
       await ensureBilingualVocab();
     }

@@ -698,3 +698,6 @@ button:focus-visible, a:focus-visible, summary:focus-visible {
 .lang-script { border: 1px solid #c9bff0; background: #fff; color: #4a3fa0; border-radius: 999px; padding: 6px 12px; font: inherit; font-size: .88rem; cursor: pointer; }
 .lang-script:hover, .lang-script:focus-visible { background: #f1edff; }
 .lang-script.is-active { background: #4f46c8; color: #fff; border-color: #4f46c8; }
+
+a.button { text-decoration: none; }
+a.button:hover, a.button:focus-visible { text-decoration: none; }
