@@ -1,23 +1,38 @@
-# medhaa
-"Medhaa – Bhāva Tech's educational gaming platform for cognitive and emotional development" helps anyone (or future you) instantly understand the repo's purpose.
+# Medhā
+
+**Medhā** is an educational learning platform by **Bhāva Tech**, built around interactive games and activities that make learning engaging, exploratory, and meaningful.
+
+The platform brings together learning experiences across subjects, languages, logical thinking, and hands-on exploration. It is designed to encourage curiosity, active participation, and learning through practice.
+
+## What you'll find on Medhā
+
+- **Interactive learning:** Activities that invite learners to explore ideas and learn by doing.
+- **Thinking and problem-solving:** Challenges that involve observation, reasoning, patterns, and decision-making.
+- **Language and subject learning:** Learning experiences across languages and academic topics.
+- **Exploration and creation:** Activities that introduce concepts through practical, step-by-step experiences.
+
+Medhā is intended to complement learning in classrooms and at home. It does not replace teachers, schools, or structured education.
+
+## Our approach
+
+We believe learning should be more than reading or memorising information. Medhā uses interactive experiences to give learners opportunities to explore concepts, practise skills, make connections, and learn at their own pace.
+
+The platform is being developed progressively, with an emphasis on useful content, sound educational foundations, and a clear learning experience.
 
 ## Game development
 
-See the [Game Development Agent Handbook](docs/game-development-agent-notes.md) for architecture, knowledge coverage planning, game design standards, integration contracts, known failure patterns, and validation checklists.
+Medhā's activities are developed and reviewed through a structured process that considers learning objectives, content accuracy, usability, and quality.
 
-## Web sign-in
+For technical contributors, the [Game Development Agent Handbook](docs/game-development-agent-notes.md) describes the development workflow, design standards, integration requirements, and validation practices.
 
-Student and parent logins support email/password and Google. Email sign-in uses the existing password flow; it does not send a magic link. Apple sign-in is not enabled.
+## About Bhāva Tech
 
-To enable Google sign-in, create a **Web application** OAuth client ID in [Google Cloud Console](https://console.cloud.google.com/apis/credentials). Add the website's authorized JavaScript origins (for example, `http://localhost:5173`, `http://127.0.0.1:5173`, and `https://medhaa.net`). Set the same client ID in both places:
+**Bhāva Tech** develops digital learning experiences and educational tools. Medhā is its learning platform, with interactive activities as one of the ways learners engage with knowledge.
 
-- API environment: `GOOGLE_CLIENT_ID`
-- Web build environment: `VITE_GOOGLE_CLIENT_ID`
+## Explore Medhā
 
-Restart the API and web development server after changing these values, or redeploy both services. The Google button remains unavailable until the web client ID is set. Never put a Google client secret in the web application.
+Visit **[medhaa.net](https://medhaa.net)** to explore the platform.
 
-## Platform administrator access
+---
 
-The three designated platform accounts are maintained in `apps/api/src/services/platformAdmins.ts`. Password login, verified Google sign-in, and token refresh ensure their ADMIN role. They may sign in through any login portal and play all active games without a paid subscription on any device. Disabled accounts and disabled games remain blocked.
-
-Deploy the API migration to promote existing accounts, then sign out and back in to obtain an updated admin session. In **Admin > Subscriptions**, enter a registered recipient's email and select **Grant free lifetime access**. This creates or replaces their subscription with an ACTIVE, zero-cost LIFETIME plan without an expiry date; the grant is audit-logged. Non-admin accounts cannot grant subscriptions.
+**Medhā — Learning through exploration.**
