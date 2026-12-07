@@ -18,6 +18,7 @@ body {
   color: var(--ink);
   background: var(--cream);
   overflow-x: hidden;
+  padding-bottom: 72px; /* room for the Back / Home bar */
 }
 button { font: inherit; cursor: pointer; }
 

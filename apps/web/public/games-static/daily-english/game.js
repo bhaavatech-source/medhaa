@@ -2,6 +2,8 @@
   const app = document.getElementById('daily-english-app');
   const PROGRESS_KEY = 'medhaa-daily-english-progress-v1';
   const READING_SCRIPT_KEY = 'medhaa-daily-english-reading-script-v1';
+  // The quest page sits beside this script, so resolve its link from the script's own location.
+  const PLAY_QUEST_URL = new URL('play.html', document.currentScript ? document.currentScript.src : location.href).href;
   const readingAid = window.DailyEnglishTransliteration;
   if (!readingAid) throw new Error('Daily English reading support did not load.');
 
@@ -44,6 +46,7 @@
 
   const state = {
     scriptPickerOpen: false,
+    packsOpen: false,
     bank: null,
     data: null,
     items: [],
@@ -334,9 +337,8 @@
         <h1>Daily English</h1>
         <p class="hero-copy">Grow your vocabulary, sharpen grammar and spelling, and practise at your own pace. Choose a quick challenge or follow a full level.</p>
         <div class="hero-actions">
-          <button class="button button-primary" type="button" data-action="daily">✨ Play today's challenge</button>
           <button class="button button-secondary" type="button" data-action="understand">📘 Learn</button>
-          <a class="button button-primary" href="play.html">🎮 Play Quest</a>
+          <a class="button button-primary" href="${PLAY_QUEST_URL}">🎮 Play</a>
         </div>
       </section>
 
@@ -360,12 +362,21 @@
           ${renderScriptReadingPreview('habitat', '/ˈhæb.ɪ.tæt/')}
           <p class="script-picker-preview-note">Approximate sound guide, not a translation. Try it in a vocabulary activity, too.</p>
         </aside>
-        <div class="path-filters" role="group" aria-label="Filter learning paths">${filterMarkup}</div>
-        <div class="pack-grid">${cardMarkup}</div>
+        <div class="packs-toggle-row">
+          <p>${banks.length} practice sets, grouped by topic.</p>
+          <button class="script-toggle" type="button" data-packs-toggle aria-expanded="${state.packsOpen}">${state.packsOpen ? 'Hide games' : `Show all games (${banks.length})`}</button>
+        </div>
+        ${state.packsOpen ? `
+          <div class="path-filters" role="group" aria-label="Filter learning paths">${filterMarkup}</div>
+          <div class="pack-grid">${cardMarkup}</div>` : ''}
       </section>
       ${state.statusMessage ? `<p role="status">${escapeHtml(state.statusMessage)}</p>` : ''}`;
 
     bindReadingAid(renderHome);
+    app.querySelector('[data-packs-toggle]').addEventListener('click', () => {
+      state.packsOpen = !state.packsOpen;
+      renderHome();
+    });
     app.querySelectorAll('[data-filter]').forEach((button) => {
       button.addEventListener('click', () => {
         state.pathFilter = button.dataset.filter;
@@ -375,7 +386,6 @@
     app.querySelectorAll('[data-pack]').forEach((button) => {
       button.addEventListener('click', () => startPack(button.dataset.pack));
     });
-    app.querySelector('[data-action="daily"]').addEventListener('click', startDaily);
     app.querySelector('[data-action="understand"]').addEventListener('click', openUnderstand);
   }
 
