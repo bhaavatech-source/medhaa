@@ -1,0 +1,461 @@
+{
+  "schema_version": "2.0.0",
+  "bundle_id": "power_on_v2_bundle_05_config_economy_ui",
+  "description": "Updated 2-tier (10-14, 15+) Master Manifest, Economy & Tariffs, Reports & Rubrics, and Game UI/Animation/Audio Copy.",
+  "manifest": {
+    "game_title": "Power On: Interactive Energy Management Simulation",
+    "schema_version": "2.1.0",
+    "age_tiers": [
+      "ages_10_14",
+      "ages_15_plus"
+    ],
+    "bundles": [
+      "power_on_v2_bundle_01_simulations_and_engine.json",
+      "power_on_v2_bundle_02_concepts_curriculum.json",
+      "power_on_v2_bundle_03_missions.json",
+      "power_on_v2_bundle_04_assessments.json",
+      "power_on_v2_bundle_05_config_economy_ui.json"
+    ],
+    "counts": {
+      "energy_forms": 11,
+      "conversion_matrix_entries": 18,
+      "energy_chains": 5,
+      "domains": 10,
+      "modules": 30,
+      "missions": 10,
+      "power_plants": 12,
+      "what_if_rules": 9
+    },
+    "game_architecture_guide": {
+      "how_to_render": [
+        "1. Load all 5 bundles via Promise.all().",
+        "2. Select user tier: 'ages_10_14' or 'ages_15_plus'.",
+        "3. Render the interactive Skill & Topic Map using bundle_02.knowledge_graph (nodes + relation edges).",
+        "4. Teach Energy Types, Possible Changes, Processes, and Dissipation using bundle_01.energy_taxonomy, energy_conversion_matrix, and energy_chains.",
+        "5. Launch Mission gameplay from bundle_03 using bundle_01 simulations + what_if_rules, and grade via bundle_04."
+      ]
+    },
+    "release_candidate": "2.1.0",
+    "supported_age_tiers": [
+      "ages_10_14",
+      "ages_15_plus"
+    ],
+    "excluded_tier_note": "Ages 5–9 are not included in this release candidate; they require a dedicated simplified curriculum, interaction model and safety review."
+  },
+  "economy_tariffs": {
+    "schema_version": "1.0.0",
+    "module": "engine/economy_tariffs",
+    "description": "Watts & Energy Calculation Lab formulas, tariff structures, and Expert financial appraisal parameters.",
+    "watts_energy_lab": {
+      "formula": "Energy (kWh) = Power (W) * Time (hours) / 1000",
+      "worked_example": {
+        "device_power_w": 100,
+        "hours_per_day": 5,
+        "days": 30,
+        "tariff_per_kwh": 7,
+        "daily_energy_kwh": 0.5,
+        "monthly_energy_kwh": 15.0,
+        "estimated_monthly_cost": 105
+      },
+      "mandatory_disclaimer": "Cost estimate excludes fixed charges, taxes, and progressive tariff slabs.",
+      "tariff_note": "The ₹/kWh input is an illustrative user-entered rate. Actual Indian domestic tariffs vary by State/Distribution Company, consumer category, billing period, slab, fixed charges, taxes and subsidies. Do not present ₹7/kWh as a current universal tariff."
+    },
+    "unit_conversions": {
+      "1_kwh_kcal": 860,
+      "1_kwh_gj": 0.0036,
+      "1_btu_joules": 1055,
+      "1_cal_joules": 4.186,
+      "1_kwh_mj": 3.6,
+      "1_kwh_btu_approx": 3412.14
+    },
+    "industrial_tariff_components": [
+      "Maximum demand charges (kVA, 30-minute peak window)",
+      "Energy charges (kWh)",
+      "Time-of-Day (TOD) peak/non-peak charges",
+      "Power factor (PF) penalty/incentive",
+      "High-tension (HT) vs Low-tension (LT) slab rates"
+    ],
+    "expert_financial_appraisal": {
+      "metrics": [
+        {
+          "id": "simple_payback",
+          "formula": "Capital_Cost / Annual_Net_Savings"
+        },
+        {
+          "id": "roi",
+          "formula": "(Net_Annual_Savings / Capital_Cost) * 100"
+        },
+        {
+          "id": "npv",
+          "formula": "Sum(CF_t / (1 + i)^t) - Initial_Investment"
+        },
+        {
+          "id": "irr",
+          "definition": "Discount rate at which NPV = 0"
+        }
+      ],
+      "project_priority_grades": [
+        "A (Immediate)",
+        "B (Short-term)",
+        "C (Medium-term)",
+        "D (Long-term)"
+      ],
+      "financing_models": [
+        "Self-financing",
+        "ESCO (Energy Service Company) performance contracting"
+      ]
+    },
+    "financial_appraisal_note": "World 10 project capex, annual savings, O&M, discount rate, NPV and IRR values are illustrative game assumptions denominated in Indian rupees. They are not supplier quotations, market benchmarks or investment advice. Real project appraisal requires vendor bids, measured baselines, tax/depreciation treatment, financing assumptions, escalation, degradation and risk analysis."
+  },
+  "reports_rubrics": {
+    "schema_version": "1.0.0",
+    "module": "engine/reports_rubrics",
+    "description": "Energy Engineer Report templates, skill rubrics, and pre/post learning gain tracking for Medha.",
+    "skill_domains": [
+      {
+        "id": "energy_management",
+        "label": "Energy Management",
+        "weight": 0.34
+      },
+      {
+        "id": "scientific_understanding",
+        "label": "Scientific Understanding",
+        "weight": 0.33
+      },
+      {
+        "id": "problem_solving",
+        "label": "Problem Solving",
+        "weight": 0.33
+      }
+    ],
+    "engineer_ranks": [
+      {
+        "min_overall_pct": 0,
+        "title": "Apprentice Explorer"
+      },
+      {
+        "min_overall_pct": 60,
+        "title": "Level 1 Engineer"
+      },
+      {
+        "min_overall_pct": 75,
+        "title": "Level 2 Grid Specialist"
+      },
+      {
+        "min_overall_pct": 90,
+        "title": "Master Energy Engineer"
+      }
+    ],
+    "illustrative_report_example": {
+      "rank": "Level 1 Engineer",
+      "energy_management_pct": 88,
+      "scientific_understanding_pct": 92,
+      "problem_solving_pct": 85,
+      "mission_challenges_completed": "4/5",
+      "skills_demonstrated": [
+        "Identifying different energy sources",
+        "Understanding electricity generation",
+        "Calculating power consumption",
+        "Managing limited energy resources"
+      ],
+      "recommended_next_learning": "Battery storage and electricity distribution"
+    },
+    "pre_post_assessment_tracking": {
+      "learning_gain_formula": "post_score_pct - pre_score_pct",
+      "normalized_gain_formula": "(post_score_pct - pre_score_pct) / (100 - pre_score_pct)"
+    }
+  },
+  "ui_and_av_copy": {
+    "schema_version": "1.0.0",
+    "module": "ui_and_av_copy",
+    "description": "Visual design tokens, SVG/Canvas animation triggers, Web Audio API sound cues, and age-tiered UI labels/feedback for Power On.",
+    "visual_identity": {
+      "theme_name": "Futuristic Scientific Control Room",
+      "backgrounds": {
+        "primary_control_room": "#0A192F",
+        "secondary_panel": "#112240",
+        "card_surface": "#1D3557"
+      },
+      "energy_flow_colors": {
+        "electricity_cyan": "#00E5FF",
+        "solar_yellow": "#FFD600",
+        "thermal_orange": "#FF6D00",
+        "renewable_green": "#00E676",
+        "overload_red": "#FF1744",
+        "standby_amber": "#FFAB00"
+      },
+      "typography_and_layout": {
+        "responsive_targets": [
+          "desktop",
+          "tablet",
+          "mobile"
+        ],
+        "interactive_diagrams": "Dismantle-and-rebuild SVG/Canvas schematics where animations demonstrate real scientific principles"
+      }
+    },
+    "animation_triggers": {
+      "wire_electricity_flow": {
+        "renderer": "SVG animated stroke-dasharray path",
+        "speed_variable": "current_amps",
+        "color_variable": "voltage_tier_or_load_status",
+        "description": "Flow speed increases with current; dims or turns red on overload/fault."
+      },
+      "wind_turbine_rotation": {
+        "renderer": "CSS/SVG rotation transform",
+        "speed_variable": "wind_speed_ms",
+        "cut_in_ms": 3.0,
+        "cut_out_ms": 25.0,
+        "description": "Blades stationary below cut-in or above cut-out (feathered); RPM scales smoothly between 3 and 9.5 m/s."
+      },
+      "hydro_turbine_flow": {
+        "renderer": "Canvas 2D / SVG",
+        "speed_variable": "water_flow_rate",
+        "description": "Water stream thickness and turbine RPM scale with flow rate."
+      },
+      "solar_panel_irradiance": {
+        "renderer": "SVG brightness + tilt angle",
+        "variables": [
+          "solar_irradiance_wm2",
+          "panel_tilt_deg",
+          "cloud_cover_pct"
+        ],
+        "description": "Panel glow and output meter respond to sun angle, cloud shadows, and nightfall."
+      },
+      "battery_charge_discharge": {
+        "renderer": "SVG level bar + directional pulse",
+        "variables": [
+          "soc_pct",
+          "power_flow_kw"
+        ],
+        "description": "Green upward pulse when charging; cyan downward pulse when discharging; warning pulse at low SoC."
+      },
+      "live_meters_and_gauges": {
+        "widgets": [
+          "Live Watt Meter",
+          "Grid Frequency Gauge (Hz)",
+          "Voltage & Current Readout",
+          "CO2 Emissions Counter",
+          "3,000 W House Breaker Bar"
+        ]
+      },
+      "mission_celebration": {
+        "trigger": "mission_completed",
+        "effect": "Celebratory particle/glow animation + Energy Engineer Report reveal"
+      }
+    },
+    "web_audio_cues": {
+      "engine": "Web Audio API (synthesized procedural SFX, no external MP3 dependencies)",
+      "cues": [
+        {
+          "id": "circuit_connect",
+          "trigger": "wire_or_component_snapped",
+          "character": "Crisp high-tech click + brief harmonic chime"
+        },
+        {
+          "id": "power_flow_hum",
+          "trigger": "station_online",
+          "character": "Soft low-frequency electrical hum scaled by load"
+        },
+        {
+          "id": "breaker_trip",
+          "trigger": "house_overload_gt_3000w",
+          "character": "Sharp mechanical clunk + descending warning beep"
+        },
+        {
+          "id": "blackout_alarm",
+          "trigger": "city_demand_exceeds_supply",
+          "character": "Gentle two-tone alert pulse"
+        },
+        {
+          "id": "mission_complete",
+          "trigger": "mission_passed",
+          "character": "Uplifting 4-note major arpeggio"
+        }
+      ]
+    },
+    "age_tiered_ui_copy": {
+      "ages_10_14": {
+        "hud_labels": {
+          "generation": "Generation Output (kW)",
+          "demand": "Total Load Demand (kW)",
+          "storage": "Battery State of Charge (%)",
+          "breaker": "Virtual-House Load Cap (3,000 W)",
+          "efficiency": "System Efficiency (%)"
+        },
+        "feedback": {
+          "overload": "The virtual-house simulation load cap has been exceeded. This is a game scenario limit, not a real breaker rating.",
+          "night_solar": "Solar PV output falls to zero at night in this simplified scenario. Use stored energy or dispatchable backup.",
+          "mission_win": "Mission complete! Review your Energy Engineer Report."
+        }
+      },
+      "ages_15_plus": {
+        "hud_labels": {
+          "generation": "Active Power Output (kW)",
+          "demand": "Load Demand (kW / kVA as applicable)",
+          "storage": "Stored Energy & Round-Trip Efficiency",
+          "breaker": "Modeled Feeder / Load Constraint",
+          "efficiency": "Conversion Efficiency & Cost"
+        },
+        "feedback": {
+          "overload": "The modeled feeder or virtual-house constraint has been exceeded. Real protection settings require an engineered circuit model.",
+          "night_solar": "PV output is zero when irradiance is zero in this model. Dispatch storage or other generation and monitor system constraints.",
+          "mission_win": "Model validated. Review assumptions, calculations, costs and emissions."
+        }
+      }
+    },
+    "age_tier_ui_copy": {
+      "ages_10_14": {
+        "tier_name": "Explorer (10–14)",
+        "badge": "School Explorer",
+        "tagline": "Discover all 11 energy forms, build transformation chains, and run clean power grids!",
+        "overload_alert": "The modeled 3,000 W virtual-house load cap has been exceeded. This is an educational scenario limit, not a real circuit-breaker rating.",
+        "dissipation_tip": "Energy is never destroyed—the missing percentage turned into warmth or sound in the surroundings!"
+      },
+      "ages_15_plus": {
+        "tier_name": "Engineer (15+)",
+        "badge": "College & Engineering",
+        "tagline": "Model thermodynamics, I²R losses, Carnot limits, VFD affinity laws, and financial payback.",
+        "overload_alert": "The modeled 3,000 W virtual-house load cap has been exceeded. This is an educational scenario limit, not a real circuit-breaker rating.",
+        "dissipation_tip": "Second Law dissipation: η·E_in performs useful work while (1-η)·E_in degrades into low-grade thermal entropy."
+      }
+    }
+  },
+  "release_metadata": {
+    "release_candidate": "2.1.0",
+    "last_scientific_review": "2026-12-14",
+    "review_status": "corrected_against_listed_authoritative_references; full subject-matter-expert sign-off still required",
+    "scope": {
+      "supported_age_tiers": [
+        "ages_10_14",
+        "ages_15_plus"
+      ],
+      "not_in_this_release": [
+        "ages_5_9",
+        "ages_10_13",
+        "ages_14_17 as separate selectable tiers"
+      ],
+      "note": "The playable hub exposes two tiers: Explorer (10–14) and Engineer (15+). The legacy three-tier copy is not an active selectable curriculum."
+    },
+    "safety_note": "Educational simulation only. Not a wiring, electrical installation, battery handling, high-voltage, or emergency-response instruction."
+  },
+  "scientific_reference_register": [
+    {
+      "id": "NASA_TSI_2024",
+      "organization": "NASA Goddard Space Flight Center",
+      "title": "Solar Irradiance Science",
+      "url": "https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science",
+      "supports": [
+        "Total solar irradiance reference near 1361 W/m²; varies over time."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGI_CH7",
+      "organization": "IPCC",
+      "title": "Climate Change 2021: The Physical Science Basis, Chapter 7",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "supports": [
+        "Original AR6 WGI Chapter 7 background; for corrected GWP table values use the official 7 October 2025 errata (IPCC_AR6_WGI_ERRATA_2025)."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGIII_ANNEX_II",
+      "organization": "IPCC",
+      "title": "AR6 WGIII Annex II: Definitions, Units and Conventions",
+      "url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-II.pdf",
+      "supports": [
+        "Published WGIII Annex II inventory-accounting convention that distinguishes methane source categories (27 for biogenic/fossil combustion and 29.8 for fossil fugitive/process); keep this reporting convention distinct from the corrected WGI physical GWP table in the 2025 errata."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "NREL_H2_ROUNDTRIP",
+      "organization": "National Renewable Energy Laboratory",
+      "title": "ARIES / Flatirons Facility – Hydrogen energy storage, NREL/TP-5700-79747 (2021)",
+      "url": "https://www.nrel.gov/docs/fy21osti/79747.pdf",
+      "supports": [
+        "Demonstrated 55% electrolyser system efficiency, 50% fuel-cell system efficiency and approximately 27% net AC-to-AC round-trip energy-storage efficiency for the documented PEM system."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "BEE_LABELS",
+      "organization": "Bureau of Energy Efficiency, Government of India",
+      "title": "Standards and Labelling Programme",
+      "url": "https://beeindia.gov.in/show_content.php?level=1&lid=322&ls_id=372",
+      "supports": [
+        "Appliance energy performance should use applicable product-specific label period and test protocol, not generic wattage assumptions."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "INDIA_SUPPLY_VOLTAGE",
+      "organization": "Punjab State Power Corporation Limited / Supply Code reference",
+      "title": "System of Supply and Supply Voltage",
+      "url": "https://pspcl.in/pdfs/twenty-seventeen/07/SupplyCode20242507.pdf",
+      "supports": [
+        "Example Indian low-voltage supply values: 230 V single phase and 400 V three phase; verify applicable local regulations and current utility code."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "THREE_PHASE_POWER",
+      "organization": "Bharat Skills, Directorate General of Training, Government of India",
+      "title": "Electrician (Power Distribution), Theory, 1st Year",
+      "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/64/English/TT/Electrician%20%28PD%29%20-%201st%20Year%20-%20TT%20%282022%29.pdf",
+      "supports": [
+        "Balanced three-phase real power formula P = √3 V_L I_L PF."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "FRAUNHOFER_PV_2025",
+      "organization": "Fraunhofer Institute for Solar Energy Systems ISE",
+      "title": "Photovoltaics Report (2025 edition; commercial module efficiency data through Q4 2024)",
+      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf",
+      "supports": [
+        "Commercial crystalline-silicon PV module efficiency range and shipment-weighted average for Q4 2024."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "NREL_ATB_BATTERY_2024",
+      "organization": "National Renewable Energy Laboratory",
+      "title": "Annual Technology Baseline 2024 – Utility-Scale PV-Plus-Battery",
+      "url": "https://atb.nlr.gov/electricity/2024/2023/utility-scale_pv-plus-battery",
+      "supports": [
+        "Illustrative AC round-trip efficiency assumptions of 85% for grid-charged and 87% for PV-coupled battery storage."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "EIA_BATTERY_RTE",
+      "organization": "U.S. Energy Information Administration",
+      "title": "Utility-scale batteries and pumped storage return about 80% of the electricity they store",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=46756",
+      "supports": [
+        "Observed fleet-average round-trip efficiency context; efficiency depends on system and measurement boundary."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGI_ERRATA_2025",
+      "organization": "Intergovernmental Panel on Climate Change (IPCC)",
+      "title": "AR6 WGI Errata, Version 7 October 2025 – corrected Chapter 7 GWP tables",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Errata.pdf",
+      "supports": [
+        "Corrected WGI GWP100 values following a calculation error: methane fossil 28.1, methane non-fossil 25.3, nitrous oxide 267; CO2=1. The errata supersedes the original 2021 Chapter 7 table for these values."
+      ],
+      "accessed": "2026-12-14"
+    }
+  ],
+  "mission_10_financial_model_notes": {
+    "roi_interpretation": "Simple annual ROI is a screening ratio (annual net savings divided by initial capital cost). It does not account for cash-flow timing and must not be compared directly with a discount rate. Use NPV and IRR for discounted cash-flow appraisal.",
+    "model_boundaries": [
+      "Illustrative 8-year horizon with constant annual net cash flow.",
+      "Excludes inflation, taxes, financing structure, escalation, equipment degradation, replacement capex, salvage value and residual value.",
+      "NPV and IRR are scenario outputs, not real-world investment guarantees."
+    ]
+  }
+}

@@ -4,6 +4,7 @@
 // When a game is added or moved, update both this file and seed.ts.
 
 export const GAME_ENTRY_PATHS: Record<string, string> = {
+  'power-on': 'power-on/Power_On_v2_—_Unified_Mission_Hub___Integration_Shell.html',
   'bhava-build-device-engineer': 'bhava-build-device-engineer/index.html',
   'build-anything': 'build-anything/index.html',
   'bhava-smriti': 'bhava-smriti/index.html',

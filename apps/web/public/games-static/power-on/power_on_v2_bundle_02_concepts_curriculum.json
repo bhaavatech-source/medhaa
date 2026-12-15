@@ -1,0 +1,2756 @@
+{
+  "schema_version": "2.0.0",
+  "bundle_id": "power_on_v2_bundle_02_concepts_curriculum",
+  "description": "Updated 2-tier (10-14, 15+) deep-dive concept library: 10 domains, 30 modules, 11 energy forms, conversion/dissipation principles, solar thermal, nuclear, geothermal, boilers/waste heat recovery, and full knowledge graph.",
+  "age_tiers": [
+    "ages_10_14",
+    "ages_15_plus"
+  ],
+  "knowledge_graph": {
+    "description": "Natural learning progression and cross-domain topic relationships for interactive game map rendering.",
+    "nodes": [
+      {
+        "module_id": "d01_m01_what_is_energy",
+        "title": "What Is Energy? Work, Heat, Radiation & Conservation",
+        "domain_id": "domain_01_energy_and_power_basics"
+      },
+      {
+        "module_id": "d01_m02_energy_vs_power",
+        "title": "Energy vs. Power: The Rate vs. The Total",
+        "domain_id": "domain_01_energy_and_power_basics"
+      },
+      {
+        "module_id": "d01_m03_resource_classifications",
+        "title": "Classifying Energy Sources: Primary, Secondary, Commercial & Renewable",
+        "domain_id": "domain_01_energy_and_power_basics"
+      },
+      {
+        "module_id": "d01_m04_energy_conversion_and_dissipation",
+        "title": "Possible Energy Changes, Processes & Dissipation (Why Energy Isn't 'Lost')",
+        "domain_id": "domain_01_energy_and_power_basics"
+      },
+      {
+        "module_id": "d02_m01_conversion_modes",
+        "title": "Direct vs. Multistage Energy Conversion & Efficiency",
+        "domain_id": "domain_02_electricity_generation"
+      },
+      {
+        "module_id": "d02_m02_solar_pv_and_cstp",
+        "title": "Solar Energy: Photovoltaic (PV) Physics & Concentrating Solar Thermal (CSTP)",
+        "domain_id": "domain_02_electricity_generation"
+      },
+      {
+        "module_id": "d02_m03_wind_hydro_biomass_otec",
+        "title": "Wind, Hydro, Biomass, OTEC, Hybrid & Emerging Harvesters",
+        "domain_id": "domain_02_electricity_generation"
+      },
+      {
+        "module_id": "d02_m04_solar_thermal_geothermal_nuclear",
+        "title": "Solar Thermal Collectors, Geothermal Systems & Nuclear Energy",
+        "domain_id": "domain_02_electricity_generation"
+      },
+      {
+        "module_id": "d03_m01_why_store_energy",
+        "title": "Why Electricity Must Be Stored & Balanced",
+        "domain_id": "domain_03_energy_storage_and_grid_stability"
+      },
+      {
+        "module_id": "d03_m02_storage_technologies",
+        "title": "Comparing Storage Technologies: Batteries, Pumped Hydro, Flywheels, CAES, SMES & Supercapacitors",
+        "domain_id": "domain_03_energy_storage_and_grid_stability"
+      },
+      {
+        "module_id": "d03_m03_grid_services",
+        "title": "Conventional & Renewable Grid Services of Storage",
+        "domain_id": "domain_03_energy_storage_and_grid_stability"
+      },
+      {
+        "module_id": "d04_m01_transformers_and_ac",
+        "title": "Why AC & Transformers? Step-Up and Step-Down Voltage",
+        "domain_id": "domain_04_transmission_and_distribution"
+      },
+      {
+        "module_id": "d04_m02_i2r_line_losses",
+        "title": "Ohmic Line Losses (I²R) & Why High Voltage Saves Energy",
+        "domain_id": "domain_04_transmission_and_distribution"
+      },
+      {
+        "module_id": "d04_m03_supply_chain_losses",
+        "title": "Cumulative Supply-Demand Chain Losses (19% Useful Output)",
+        "domain_id": "domain_04_transmission_and_distribution"
+      },
+      {
+        "module_id": "d05_m01_household_energy_breakdown",
+        "title": "Where Household Energy Goes & Circuit Breaker Overloads",
+        "domain_id": "domain_05_consumption_and_standby"
+      },
+      {
+        "module_id": "d05_m02_standby_leaking_electricity",
+        "title": "Standby Power ('Leaking Electricity') & The 1-Watt Solution",
+        "domain_id": "domain_05_consumption_and_standby"
+      },
+      {
+        "module_id": "d06_m01_dsm_vs_efficiency",
+        "title": "Demand-Side Management (DSM) vs. Energy Efficiency",
+        "domain_id": "domain_06_demand_and_industrial_management"
+      },
+      {
+        "module_id": "d06_m02_industrial_controllers",
+        "title": "Maximum Demand & Automatic Power Factor Controllers",
+        "domain_id": "domain_06_demand_and_industrial_management"
+      },
+      {
+        "module_id": "d06_m03_motors_soft_starters_vsds",
+        "title": "Energy-Efficient Motors, Soft Starters & Variable Speed Drives",
+        "domain_id": "domain_06_demand_and_industrial_management"
+      },
+      {
+        "module_id": "d06_m04_boilers_furnaces_waste_heat",
+        "title": "Boilers, Furnaces & Industrial Waste Heat Recovery",
+        "domain_id": "domain_06_demand_and_industrial_management"
+      },
+      {
+        "module_id": "d07_m01_blackout_rescue",
+        "title": "City Blackout Rescue & Load Prioritization",
+        "domain_id": "domain_07_grid_emergencies_and_resilience"
+      },
+      {
+        "module_id": "d07_m02_grid_protection_and_islanding",
+        "title": "Fault Isolation, Circuit Breakers & Microgrid Islanding",
+        "domain_id": "domain_07_grid_emergencies_and_resilience"
+      },
+      {
+        "module_id": "d08_m01_air_pollutants_and_acid_rain",
+        "title": "Air Pollutants, Acid Rain & Ozone Layer Depletion",
+        "domain_id": "domain_08_environment_and_policy"
+      },
+      {
+        "module_id": "d08_m02_climate_change_and_gwp",
+        "title": "Greenhouse Effect, Global Warming Potential & Fuel Carbon Ratios",
+        "domain_id": "domain_08_environment_and_policy"
+      },
+      {
+        "module_id": "d08_m03_policy_and_sustainability",
+        "title": "Global Treaties, Energy Conservation Policy & Sustainable Development",
+        "domain_id": "domain_08_environment_and_policy"
+      },
+      {
+        "module_id": "d09_m01_microgrids_and_ders",
+        "title": "Distributed Energy Resources (DERs) & Microgrids",
+        "domain_id": "domain_09_future_energy_technologies"
+      },
+      {
+        "module_id": "d09_m02_smart_homes_evs_hydrogen",
+        "title": "Smart Homes, Networked Appliances, EVs & Hydrogen",
+        "domain_id": "domain_09_future_energy_technologies"
+      },
+      {
+        "module_id": "d10_m01_energy_auditing",
+        "title": "Preliminary vs. Detailed Energy Audits & 10-Step Methodology",
+        "domain_id": "domain_10_auditing_emis_and_economics"
+      },
+      {
+        "module_id": "d10_m02_emis",
+        "title": "Energy Management Information Systems (EMIS)",
+        "domain_id": "domain_10_auditing_emis_and_economics"
+      },
+      {
+        "module_id": "d10_m03_financial_appraisal",
+        "title": "Financial Appraisal, LCOE & ESCO Performance Contracting",
+        "domain_id": "domain_10_auditing_emis_and_economics"
+      }
+    ],
+    "edges": [
+      {
+        "from": "d01_m01_what_is_energy",
+        "to": "d01_m02_energy_vs_power",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d01_m01_what_is_energy",
+        "to": "d01_m04_energy_conversion_and_dissipation",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d01_m01_what_is_energy",
+        "to": "d03_m02_storage_technologies",
+        "relation": "stores_forms_in"
+      },
+      {
+        "from": "d01_m01_what_is_energy",
+        "to": "d04_m01_transformers_and_ac",
+        "relation": "uses_magnetic_field_in"
+      },
+      {
+        "from": "d01_m02_energy_vs_power",
+        "to": "d05_m01_household_energy_breakdown",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d01_m02_energy_vs_power",
+        "to": "d10_m03_financial_appraisal",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d01_m02_energy_vs_power",
+        "to": "d06_m02_industrial_controllers",
+        "relation": "governs_kVA_demand_billing"
+      },
+      {
+        "from": "d01_m03_resource_classifications",
+        "to": "d02_m01_conversion_modes",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d01_m03_resource_classifications",
+        "to": "d08_m01_air_pollutants_and_acid_rain",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d01_m03_resource_classifications",
+        "to": "d08_m03_policy_and_sustainability",
+        "relation": "guides_transition_of"
+      },
+      {
+        "from": "d01_m04_energy_conversion_and_dissipation",
+        "to": "d02_m01_conversion_modes",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d01_m04_energy_conversion_and_dissipation",
+        "to": "d04_m03_supply_chain_losses",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d01_m04_energy_conversion_and_dissipation",
+        "to": "d06_m04_boilers_furnaces_waste_heat",
+        "relation": "recovers_dissipated_heat_in"
+      },
+      {
+        "from": "d02_m01_conversion_modes",
+        "to": "d02_m02_solar_pv_and_cstp",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d02_m01_conversion_modes",
+        "to": "d02_m03_wind_hydro_biomass_otec",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d02_m01_conversion_modes",
+        "to": "d04_m03_supply_chain_losses",
+        "relation": "starts_chain_for"
+      },
+      {
+        "from": "d02_m02_solar_pv_and_cstp",
+        "to": "d02_m04_solar_thermal_geothermal_nuclear",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d02_m02_solar_pv_and_cstp",
+        "to": "d03_m01_why_store_energy",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d02_m02_solar_pv_and_cstp",
+        "to": "d09_m01_microgrids_and_ders",
+        "relation": "powers_rooftop_ders"
+      },
+      {
+        "from": "d02_m03_wind_hydro_biomass_otec",
+        "to": "d03_m01_why_store_energy",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d02_m03_wind_hydro_biomass_otec",
+        "to": "d03_m03_grid_services",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d02_m03_wind_hydro_biomass_otec",
+        "to": "d08_m02_climate_change_and_gwp",
+        "relation": "reduces_emissions_in"
+      },
+      {
+        "from": "d02_m04_solar_thermal_geothermal_nuclear",
+        "to": "d03_m02_storage_technologies",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d02_m04_solar_thermal_geothermal_nuclear",
+        "to": "d08_m02_climate_change_and_gwp",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d02_m04_solar_thermal_geothermal_nuclear",
+        "to": "d06_m04_boilers_furnaces_waste_heat",
+        "relation": "shares_rankine_heat_transfer"
+      },
+      {
+        "from": "d03_m01_why_store_energy",
+        "to": "d03_m02_storage_technologies",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d03_m01_why_store_energy",
+        "to": "d03_m03_grid_services",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d03_m01_why_store_energy",
+        "to": "d07_m01_blackout_rescue",
+        "relation": "provides_backup_for"
+      },
+      {
+        "from": "d03_m02_storage_technologies",
+        "to": "d03_m03_grid_services",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d03_m02_storage_technologies",
+        "to": "d09_m02_smart_homes_evs_hydrogen",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d03_m02_storage_technologies",
+        "to": "d01_m04_energy_conversion_and_dissipation",
+        "relation": "round_trip_dissipation"
+      },
+      {
+        "from": "d03_m03_grid_services",
+        "to": "d04_m01_transformers_and_ac",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d03_m03_grid_services",
+        "to": "d07_m02_grid_protection_and_islanding",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d03_m03_grid_services",
+        "to": "d06_m01_dsm_vs_efficiency",
+        "relation": "complements_peak_shaving"
+      },
+      {
+        "from": "d04_m01_transformers_and_ac",
+        "to": "d04_m02_i2r_line_losses",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d04_m01_transformers_and_ac",
+        "to": "d01_m01_what_is_energy",
+        "relation": "uses_magnetic_induction"
+      },
+      {
+        "from": "d04_m02_i2r_line_losses",
+        "to": "d04_m03_supply_chain_losses",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d04_m02_i2r_line_losses",
+        "to": "d06_m02_industrial_controllers",
+        "relation": "power_factor_reduces_I2R"
+      },
+      {
+        "from": "d04_m03_supply_chain_losses",
+        "to": "d05_m01_household_energy_breakdown",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d04_m03_supply_chain_losses",
+        "to": "d10_m01_energy_auditing",
+        "relation": "quantified_by"
+      },
+      {
+        "from": "d05_m01_household_energy_breakdown",
+        "to": "d05_m02_standby_leaking_electricity",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d05_m01_household_energy_breakdown",
+        "to": "d06_m01_dsm_vs_efficiency",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d05_m01_household_energy_breakdown",
+        "to": "d09_m02_smart_homes_evs_hydrogen",
+        "relation": "automated_by"
+      },
+      {
+        "from": "d05_m02_standby_leaking_electricity",
+        "to": "d08_m03_policy_and_sustainability",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d05_m02_standby_leaking_electricity",
+        "to": "d01_m04_energy_conversion_and_dissipation",
+        "relation": "no_load_transformer_dissipation"
+      },
+      {
+        "from": "d06_m01_dsm_vs_efficiency",
+        "to": "d06_m02_industrial_controllers",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d06_m01_dsm_vs_efficiency",
+        "to": "d06_m03_motors_soft_starters_vsds",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d06_m01_dsm_vs_efficiency",
+        "to": "d07_m01_blackout_rescue",
+        "relation": "load_shedding_links_to"
+      },
+      {
+        "from": "d06_m02_industrial_controllers",
+        "to": "d06_m03_motors_soft_starters_vsds",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d06_m02_industrial_controllers",
+        "to": "d04_m02_i2r_line_losses",
+        "relation": "cuts_reactive_current"
+      },
+      {
+        "from": "d06_m03_motors_soft_starters_vsds",
+        "to": "d06_m04_boilers_furnaces_waste_heat",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d06_m03_motors_soft_starters_vsds",
+        "to": "d01_m04_energy_conversion_and_dissipation",
+        "relation": "minimizes_5_motor_losses"
+      },
+      {
+        "from": "d06_m04_boilers_furnaces_waste_heat",
+        "to": "d10_m01_energy_auditing",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d06_m04_boilers_furnaces_waste_heat",
+        "to": "d02_m04_solar_thermal_geothermal_nuclear",
+        "relation": "heat_exchanger_physics"
+      },
+      {
+        "from": "d07_m01_blackout_rescue",
+        "to": "d07_m02_grid_protection_and_islanding",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d07_m01_blackout_rescue",
+        "to": "d09_m01_microgrids_and_ders",
+        "relation": "stabilized_by_islanding"
+      },
+      {
+        "from": "d07_m02_grid_protection_and_islanding",
+        "to": "d09_m01_microgrids_and_ders",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d07_m02_grid_protection_and_islanding",
+        "to": "d03_m03_grid_services",
+        "relation": "black_start_support"
+      },
+      {
+        "from": "d08_m01_air_pollutants_and_acid_rain",
+        "to": "d08_m02_climate_change_and_gwp",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d08_m01_air_pollutants_and_acid_rain",
+        "to": "d02_m03_wind_hydro_biomass_otec",
+        "relation": "mitigated_by_clean_gen"
+      },
+      {
+        "from": "d08_m02_climate_change_and_gwp",
+        "to": "d08_m03_policy_and_sustainability",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d08_m02_climate_change_and_gwp",
+        "to": "d02_m04_solar_thermal_geothermal_nuclear",
+        "relation": "low_lifecycle_ghg_in"
+      },
+      {
+        "from": "d08_m03_policy_and_sustainability",
+        "to": "d09_m01_microgrids_and_ders",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d08_m03_policy_and_sustainability",
+        "to": "d10_m03_financial_appraisal",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d08_m03_policy_and_sustainability",
+        "to": "d10_m01_energy_auditing",
+        "relation": "mandates_audits_via_EC_Act"
+      },
+      {
+        "from": "d09_m01_microgrids_and_ders",
+        "to": "d09_m02_smart_homes_evs_hydrogen",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d09_m01_microgrids_and_ders",
+        "to": "d03_m03_grid_services",
+        "relation": "provides_local_ancillary_support"
+      },
+      {
+        "from": "d09_m02_smart_homes_evs_hydrogen",
+        "to": "d10_m01_energy_auditing",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d09_m02_smart_homes_evs_hydrogen",
+        "to": "d03_m02_storage_technologies",
+        "relation": "uses_batteries_and_h2"
+      },
+      {
+        "from": "d10_m01_energy_auditing",
+        "to": "d10_m02_emis",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d10_m01_energy_auditing",
+        "to": "d10_m03_financial_appraisal",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d10_m01_energy_auditing",
+        "to": "d08_m03_policy_and_sustainability",
+        "relation": "enforces_standards"
+      },
+      {
+        "from": "d10_m02_emis",
+        "to": "d10_m03_financial_appraisal",
+        "relation": "leads_to"
+      },
+      {
+        "from": "d10_m02_emis",
+        "to": "d06_m02_industrial_controllers",
+        "relation": "monitors_real_time_meters"
+      },
+      {
+        "from": "d10_m03_financial_appraisal",
+        "to": "d08_m03_policy_and_sustainability",
+        "relation": "funds_efficiency_via_ESCOs"
+      }
+    ]
+  },
+  "domains": [
+    {
+      "schema_version": "1.0.0",
+      "domain_id": "domain_01_energy_and_power_basics",
+      "title": "Understanding Energy, Power, Units & Classifications",
+      "linked_missions": [
+        "mission_01_energy_explorer"
+      ],
+      "linked_simulations": [
+        "sim_e_household_consumption",
+        "watts_energy_lab"
+      ],
+      "sources": [
+        "Chapter2.pdf",
+        "what_is_energy.pdf",
+        "04fc758ace9b18_Energy Resources, Utilization and Technologies_Introduction-Energy Fundamental Concepts, Sources and Utilization.pdf",
+        "Unit-1.pdf",
+        "Fundamentals of Renewable Energy.docx",
+        "SM_6th-Sem_Elect_RENEWABLE-ENERGY-SYSTEM.pdf",
+        "n5d6f7f40766f2.pdf",
+        "Medha_Power_On_Game_Concept.pdf"
+      ],
+      "modules": [
+        {
+          "module_id": "d01_m01_what_is_energy",
+          "title": "What Is Energy? Work, Heat, Radiation & Conservation",
+          "ages_10_14": {
+            "core_idea": "In physical science, energy is the capacity to do work—where work means applying a force to move an object in the direction of that force (Work = Force × Distance). More completely, energy is a property of matter that can be converted into work, heat, or radiation.",
+            "conservation_law": "Law of Conservation of Energy (First Law of Thermodynamics): The total amount of energy in the universe is constant. It cannot be created or destroyed, only transformed from one form to another.",
+            "forms_overview": {
+              "potential_stored": [
+                "Chemical energy (stored in molecular bonds of food, wood, coal, batteries)",
+                "Gravitational potential energy (stored by height above Earth: PE = m × g × h)",
+                "Mechanical/elastic energy (stretched rubber band, wound spring)",
+                "Nuclear energy (stored in atomic nuclei via fission or fusion)"
+              ],
+              "kinetic_working": [
+                "Movement/motion energy (KE = 0.5 × m × v²)",
+                "Electrical energy (electrons moving through a conductor under voltage)",
+                "Thermal energy (random motion/vibration of atoms and molecules)",
+                "Radiant energy (electromagnetic waves: sunlight, microwaves, X-rays)",
+                "Sound energy (compression waves moving through air, liquids, or solids—cannot travel through a vacuum)"
+              ]
+            },
+            "common_misconception": "Heat is not a substance inside an object; heat is energy being transferred between two objects because of a temperature difference.",
+            "analogy": "Energy is like money in a piggy bank, while movement, heat, and light are the ways you spend it.",
+            "interactive_hook": "Click on a toaster, a bicycle, and a stretched rubber band to see which kind of energy each one uses.",
+            "key_takeaways": [
+              "Energy is needed to make anything change or move.",
+              "Energy is never created from nothing and never disappears—it just changes form."
+            ],
+            "starter_summary": "Energy makes things move. It makes things light up and warm up. You cannot hold energy in your hand. A ball at the top of a slide has energy, and so does a bike rolling down a hill.",
+            "energy_forms_11": [
+              {
+                "id": "chemical",
+                "name": "Chemical Energy",
+                "category": "potential_store",
+                "summary": "Energy stored in the chemical bonds of food, batteries, wood, coal, oil, gas, and hydrogen."
+              },
+              {
+                "id": "gravitational_potential",
+                "name": "Gravitational Potential Energy",
+                "category": "potential_store",
+                "summary": "Energy stored because an object is lifted high above the ground, like water behind a hydro dam."
+              },
+              {
+                "id": "elastic_mechanical",
+                "name": "Elastic / Mechanical Potential Energy",
+                "category": "potential_store",
+                "summary": "Energy stored when you stretch, compress, or twist something like a rubber band, bowstring, or spring."
+              },
+              {
+                "id": "nuclear",
+                "name": "Nuclear Energy",
+                "category": "potential_store",
+                "summary": "Huge energy locked inside the center (nucleus) of atoms, released by splitting heavy atoms (fission) or joining light atoms (fusion in the Sun)."
+              },
+              {
+                "id": "magnetic_field",
+                "name": "Magnetic-Field Energy",
+                "category": "potential_store",
+                "summary": "Energy stored in the invisible magnetic field around a magnet or a coil carrying electric current—essential inside generators, transformers, and superconducting coils."
+              },
+              {
+                "id": "electrostatic",
+                "name": "Electrostatic Energy",
+                "category": "potential_store",
+                "summary": "Energy stored when positive and negative electric charges are separated and held apart—like static charge on a balloon or energy inside a supercapacitor."
+              },
+              {
+                "id": "kinetic_motion",
+                "name": "Kinetic (Motion) Energy",
+                "category": "dynamic_form",
+                "summary": "Energy of anything moving—like wind, flowing river water, a spinning turbine, or a moving car."
+              },
+              {
+                "id": "electrical",
+                "name": "Electrical Energy",
+                "category": "dynamic_form",
+                "summary": "Energy carried by electric charges (electrons) pushed through wires by voltage to power lights, motors, and electronics."
+              },
+              {
+                "id": "thermal_internal",
+                "name": "Thermal / Internal Energy",
+                "category": "dynamic_form",
+                "summary": "Energy from the jiggling and vibration of tiny atoms and molecules inside matter. Faster jiggling means higher temperature!"
+              },
+              {
+                "id": "radiant_em",
+                "name": "Radiant (Electromagnetic) Energy",
+                "category": "dynamic_form",
+                "summary": "Energy that travels in invisible or visible waves—sunlight, X-rays, radio waves, and microwaves—even through empty space."
+              },
+              {
+                "id": "sound_acoustic",
+                "name": "Sound (Acoustic) Energy",
+                "category": "dynamic_form",
+                "summary": "Energy carried by vibrations moving through air, water, or solids as compression waves. It cannot travel through empty space!"
+              }
+            ],
+            "transfer_pathways": [
+              {
+                "id": "work",
+                "name": "Mechanical Work (W)",
+                "definition": "Ordered energy transfer when a force moves an object through a distance (W = F·d)."
+              },
+              {
+                "id": "heat",
+                "name": "Heat (Q)",
+                "definition": "Thermal energy transferred across a boundary solely due to a temperature difference (conduction, convection, radiation)."
+              },
+              {
+                "id": "radiation_flux",
+                "name": "Electromagnetic Radiation",
+                "definition": "Energy emitted and absorbed as photons across space without requiring a medium."
+              },
+              {
+                "id": "electrical_work",
+                "name": "Electrical Work",
+                "definition": "Ordered transfer of energy by driving electric charge across a potential difference (W_e = V·I·t)."
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "core_idea": "Classical macroscopic thermodynamics categorizes system energy into macroscopic kinetic energy (0.5·m·V²), macroscopic gravitational potential energy (m·g·Z), and internal energy (U, encompassing microscopic molecular kinetic/potential energy and chemical bonds). Energy transfer across a system boundary occurs as work (W, ordered/high-value energy) or heat (Q, disordered/low-value energy).",
+            "equations": [
+              {
+                "name": "Closed System Energy Balance",
+                "formula": "E2 - E1 = (U2 - U1) + 0.5*m*(V2^2 - V1^2) + m*g*(Z2 - Z1) = Q12 - W12"
+              },
+              {
+                "name": "Open System (Control Volume) Steady/Transient Balance",
+                "formula": "dE_cv/dt = Q_dot_cv - W_dot_cv + m_dot_i*(h_i + 0.5*V_i^2 + g*Z_i) - m_dot_e*(h_e + 0.5*V_e^2 + g*Z_e)"
+              },
+              {
+                "name": "Kinetic Energy",
+                "formula": "KE = 0.5 * m * v^2"
+              },
+              {
+                "name": "Gravitational Potential Energy",
+                "formula": "PE = m * g * h"
+              }
+            ],
+            "thermodynamic_limits": "While the First Law guarantees energy conservation across any conversion, the Second Law of Thermodynamics introduces entropy (disorder) and dictates that heat cannot be 100% converted into work in a cyclic process without rejecting waste heat (Carnot efficiency: η_max = (T_H - T_L) / T_H). Conversely, 100% of electrical energy can be converted to heat in a resistor, but that disordered heat cannot be fully converted back to electricity.",
+            "energy_forms_11": [
+              {
+                "id": "chemical",
+                "name": "Chemical Energy",
+                "category": "potential_store",
+                "summary": "Internal molecular bond enthalpy released or absorbed during chemical reactions (combustion, electrochemical oxidation in batteries/fuel cells).",
+                "formula": ""
+              },
+              {
+                "id": "gravitational_potential",
+                "name": "Gravitational Potential Energy",
+                "category": "potential_store",
+                "summary": "Macroscopic position energy in a gravitational field (PE = m·g·Z); harnessed in hydroelectric reservoirs and pumped-storage hydropower.",
+                "formula": "PE = m * g * h"
+              },
+              {
+                "id": "elastic_mechanical",
+                "name": "Elastic / Mechanical Potential Energy",
+                "category": "potential_store",
+                "summary": "Reversible strain energy stored in deformed elastic solids or compressed gases (e.g., springs, flywheels' mechanical coupling, CAES pressure vessels).",
+                "formula": "PE_elastic = 0.5 * k * x^2"
+              },
+              {
+                "id": "nuclear",
+                "name": "Nuclear Energy",
+                "category": "potential_store",
+                "summary": "Nuclear binding energy governed by mass-energy equivalence (E = mc²); fission of U-235 (1 t U ≈ 3.5 Mt coal) and fusion of hydrogen nuclei.",
+                "formula": "E = delta_m * c^2"
+              },
+              {
+                "id": "magnetic_field",
+                "name": "Magnetic-Field Energy",
+                "category": "potential_store",
+                "summary": "Energy stored in magnetic flux density B (u_B = B²/(2μ₀)) and inductive coils (0.5·L·I²); directly utilized in SMES (Superconducting Magnetic Energy Storage), transformers, and induction machines.",
+                "formula": "E_mag = 0.5 * L * I^2"
+              },
+              {
+                "id": "electrostatic",
+                "name": "Electrostatic Energy",
+                "category": "potential_store",
+                "summary": "Energy stored in an electric field between separated charges (0.5·C·V², energy density u_E = 0.5·ε·E²); utilized in capacitors, supercapacitors, and triboelectric nanogenerators (TENGs).",
+                "formula": "E_elec = 0.5 * C * V^2"
+              },
+              {
+                "id": "kinetic_motion",
+                "name": "Kinetic (Motion) Energy",
+                "category": "dynamic_form",
+                "summary": "Macroscopic translational (0.5·m·v²) and rotational (0.5·I·ω²) kinetic energy; governs wind turbines (P ∝ v³), hydro runners, and flywheel storage.",
+                "formula": "KE = 0.5 * m * v^2 (linear), 0.5 * I * omega^2 (rotational)"
+              },
+              {
+                "id": "electrical",
+                "name": "Electrical Energy",
+                "category": "dynamic_form",
+                "summary": "Ordered electromagnetic energy transport via electric current under potential difference (P = V·I·cosφ in AC); a high-grade secondary energy carrier.",
+                "formula": "E = V * I * t = P * t"
+              },
+              {
+                "id": "thermal_internal",
+                "name": "Thermal / Internal Energy",
+                "category": "dynamic_form",
+                "summary": "Microscopic internal energy (U) of random molecular translation, vibration, rotation, and intermolecular forces; distinct from Temperature (average molecular KE) and Heat Q (thermal energy in transit).",
+                "formula": ""
+              },
+              {
+                "id": "radiant_em",
+                "name": "Radiant (Electromagnetic) Energy",
+                "category": "dynamic_form",
+                "summary": "Electromagnetic wave energy propagating at c (visible light, IR, UV, microwaves); total solar irradiance outside Earth’s atmosphere near 1 AU is approximately 1,361 W/m² (AM0) and varies slightly; PV STC is 1,000 W/m² at 25 °C cell temperature and AM1.5 spectrum.",
+                "formula": "E_photon = h * f"
+              },
+              {
+                "id": "sound_acoustic",
+                "name": "Sound (Acoustic) Energy",
+                "category": "dynamic_form",
+                "summary": "Longitudinal mechanical compression waves propagating through a material medium; often a minor dissipation pathway in transformers, motors, and combustion.",
+                "formula": ""
+              }
+            ],
+            "heat_vs_temperature": "Temperature measures average translational kinetic energy per molecule; Heat (Q) is thermal energy in transit due to ΔT."
+          },
+          "topic_connections": {
+            "prerequisites": [],
+            "leads_to": [
+              "d01_m02_energy_vs_power",
+              "d01_m04_energy_conversion_and_dissipation"
+            ],
+            "related": [
+              {
+                "target": "d03_m02_storage_technologies",
+                "relation": "stores_forms_in"
+              },
+              {
+                "target": "d04_m01_transformers_and_ac",
+                "relation": "uses_magnetic_field_in"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Energy Alchemy Lab",
+            "interactive_mechanic": "energy_chain_builder_and_conversion_matrix",
+            "animation_spec": "Glowing particles change color by energy form; heat/sound ripples branch off at each converter"
+          }
+        },
+        {
+          "module_id": "d01_m02_energy_vs_power",
+          "title": "Energy vs. Power: The Rate vs. The Total",
+          "ages_10_14": {
+            "core_idea": "Power is the rate at which energy is produced or consumed over time: Power = Energy / Time, and Energy = Power × Time. Remember the golden rule of energy economics: we buy appliances by their power rating (watts), but we pay the utility bill for the energy consumed (kilowatt-hours).",
+            "example": "Car A accelerates to 60 mph in 20 seconds using power P1. Car B reaches 60 mph in 10 seconds and needs 2 × P1 power, even though both cars consumed the same total kinetic energy.",
+            "units": {
+              "watt": "1 Watt (W) = 1 Joule per second (1 J/s)",
+              "kilowatt": "1 kW = 1,000 W",
+              "kilowatt_hour": "1 kWh = 1,000 W used for 1 hour = 3,600,000 Joules (3.6 MJ)",
+              "horsepower": "1 hp = 746 W (approx. 0.746 kW)"
+            },
+            "analogy": "Think of filling a bucket: Power is how fast water pours out of the tap; Energy is how much water ends up in the bucket.",
+            "interactive_hook": "Run a 9 W LED bulb and a 1,500 W air conditioner for 1 hour and compare how fast the meter spins.",
+            "starter_summary": "Power is how fast you use energy. Energy is the total amount you used. A big hair dryer uses energy very fast (high power), while a tiny nightlight uses energy very slowly (low power)."
+          },
+          "ages_15_plus": {
+            "core_idea": "Dimensional analysis and unit interconversion allow engineers to compare electricity, thermal fuels, and mechanical work on a unified scale. Utility billing reflects both power (kVA maximum demand) and energy (kWh consumption).",
+            "unit_conversions": {
+              "1_joule": "1 W·s = 1 kg·m²/s² = 10^7 ergs = 0.2388 cal = 9.478×10^-4 BTU = 2.778×10^-7 kWh = 6.242×10^18 eV",
+              "1_BTU": "1,055 J (heat to raise 1 lb of water by 1 °F from 63 to 64 °F)",
+              "1_calorie": "4.189 J (heat to raise 1 g of water from 14.5 to 15.5 °C)",
+              "1_kWh": "3.6 MJ = 3,412 BTU = 860 kcal",
+              "1_watt": "1 J/s = 3.412 BTU/h = 0.001341 hp",
+              "power_of_ten_prefixes": {
+                "p": 1e-12,
+                "n": 1e-09,
+                "u": 1e-06,
+                "m": 0.001,
+                "k": 1000.0,
+                "M": 1000000.0,
+                "G": 1000000000.0,
+                "T": 1000000000000.0,
+                "quad": 1000000000000000.0
+              }
+            }
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d01_m01_what_is_energy"
+            ],
+            "leads_to": [
+              "d05_m01_household_energy_breakdown",
+              "d10_m03_financial_appraisal"
+            ],
+            "related": [
+              {
+                "target": "d06_m02_industrial_controllers",
+                "relation": "governs_kVA_demand_billing"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Energy Alchemy Lab",
+            "interactive_mechanic": "energy_chain_builder_and_conversion_matrix",
+            "animation_spec": "Glowing particles change color by energy form; heat/sound ripples branch off at each converter"
+          }
+        },
+        {
+          "module_id": "d01_m03_resource_classifications",
+          "title": "Classifying Energy Sources: Primary, Secondary, Commercial & Renewable",
+          "ages_10_14": {
+            "core_idea": "Energy resources are classified along four axes: (1) Usability (Primary vs. Secondary), (2) Market Transaction (Commercial vs. Non-Commercial), (3) Replenishment (Renewable vs. Non-Renewable), and (4) Maturity (Conventional vs. Non-Conventional).",
+            "definitions": {
+              "primary_energy": "Found naturally without man-made conversion (coal, crude oil, natural gas, biomass/wood, uranium, solar radiation, wind, geothermal heat, falling water).",
+              "secondary_energy": "Energy carriers produced by converting primary sources (electricity, gasoline/petrol, steam, hydrogen).",
+              "commercial_energy": "Bought and sold in the market at a definite price (electricity, coal, lignite, refined petroleum products).",
+              "non_commercial_energy": "Traditionally gathered and not bought at a market price, common in rural households (firewood, cattle dung, agricultural waste, solar drying)."
+            },
+            "starter_summary": "Some energy comes straight from nature—like sunshine, wind, rivers, and wood. Other energy, like electricity, has to be made in a power station before it reaches our wall sockets."
+          },
+          "ages_15_plus": {
+            "core_idea": "Distinguishing between stocks (finite fossil and nuclear reserves) and flows (renewable solar, wind, hydro, and geothermal fluxes) is essential for national energy accounting. Non-commercial fuels are frequently omitted from formal energy statistics despite supplying substantial rural heat. Furthermore, primary resources like coal and natural gas also serve non-energy industrial roles (e.g., fertilizer feedstocks).",
+            "energy_sinks": "In any system energy budget, both energy sources and energy sinks (components or reservoirs absorbing lost or non-transferable energy) must be accounted for to close the balance."
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d01_m01_what_is_energy"
+            ],
+            "leads_to": [
+              "d02_m01_conversion_modes",
+              "d08_m01_air_pollutants_and_acid_rain"
+            ],
+            "related": [
+              {
+                "target": "d08_m03_policy_and_sustainability",
+                "relation": "guides_transition_of"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Energy Alchemy Lab",
+            "interactive_mechanic": "energy_chain_builder_and_conversion_matrix",
+            "animation_spec": "Glowing particles change color by energy form; heat/sound ripples branch off at each converter"
+          }
+        },
+        {
+          "module_id": "d01_m04_energy_conversion_and_dissipation",
+          "title": "Possible Energy Changes, Processes & Dissipation (Why Energy Isn't 'Lost')",
+          "ages_10_14": {
+            "starter_summary": "Every machine takes energy in and puts some of it to useful work. The rest escapes as heat or sound. Nothing vanishes. It just spreads out somewhere you cannot use it.",
+            "core_idea": "Any energy form can change into another through a device or natural process—this is the Master Transformation Pattern: Input Energy -> Device -> Useful Output + Dissipated Heat/Sound. Nothing ever vanishes; 'lost' energy just spreads out into the surroundings as warmth or sound that can't do useful work anymore.",
+            "analogy": "Think of pouring water from a pitcher into a glass: some lands in the glass (useful output), and some splashes onto the table (dissipated energy). The total water is still in the room!",
+            "interactive_hook": "Use the Energy-Chain Builder to snap Sun -> Panel -> Battery -> Fan together and watch how much energy does useful work vs. warms the air at each step.",
+            "key_takeaways": [
+              "Every energy change follows: Input Energy = Useful Output + Dissipated Energy.",
+              "Direct conversions (like Solar PV: Light -> Electricity) have fewer steps than multistage conversions (like Coal -> Heat -> Steam -> Motion -> Electricity).",
+              "Fewer conversion steps usually mean higher overall efficiency."
+            ]
+          },
+          "ages_15_plus": {
+            "core_idea": "Unit-1.pdf formalizes any converter as E_in -> η·E_in (useful work) + (1 - η)·E_in (dissipated energy, Q). Under the First Law of Thermodynamics, total energy is strictly conserved. Under the Second Law, every real irreversible process increases total entropy (ΔS_total > 0), degrading concentrated high-exergy energy into dispersed low-grade thermal energy (waste heat) or acoustic noise.",
+            "equations": [
+              {
+                "name": "Universal Converter Energy Balance",
+                "formula": "Delta_E = W_useful + Q_dissipated"
+              },
+              {
+                "name": "Chain Efficiency",
+                "formula": "eta_total = eta_1 * eta_2 * ... * eta_n"
+              }
+            ],
+            "common_misconceptions": [
+              "Misconception: 'Energy is used up or destroyed in a resistor.' Correction: 100% of electrical energy converts to thermal energy, but its quality/exergy drops so it cannot spontaneously turn back into electricity.",
+              "Misconception: 'Heat and temperature are the same.' Correction: Temperature measures average molecular KE; heat Q is thermal energy in transit due to ΔT."
+            ]
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d01_m01_what_is_energy"
+            ],
+            "leads_to": [
+              "d02_m01_conversion_modes",
+              "d04_m03_supply_chain_losses"
+            ],
+            "related": [
+              {
+                "target": "d06_m04_boilers_furnaces_waste_heat",
+                "relation": "recovers_dissipated_heat_in"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Energy Alchemy Lab",
+            "interactive_mechanic": "energy_chain_builder_and_conversion_matrix",
+            "animation_spec": "Glowing particles change color by energy form; heat/sound ripples branch off at each converter"
+          }
+        }
+      ],
+      "worked_examples": [
+        {
+          "id": "ex_d01_01",
+          "level": "intermediate_10_13",
+          "title": "100 W Light Bulb Cost",
+          "problem": "A 100 W bulb runs for 8 hours at ₹7 per unit. Calculate the energy used and what it costs.",
+          "solution": "Energy = (100 W × 8 h) / 1,000 = 0.8 kWh. Cost = 0.8 kWh × ₹7 = ₹5.60."
+        },
+        {
+          "id": "ex_d01_02",
+          "level": "intermediate_10_13",
+          "title": "Hair Dryer 15-Minute Run",
+          "problem": "A 1,600 W hair dryer is used for 15 minutes (0.25 h) at ₹8 per unit.",
+          "solution": "Energy = 1.6 kW × 0.25 h = 0.4 kWh. Cost = 0.4 × ₹8 = ₹3.20."
+        },
+        {
+          "id": "ex_d01_03",
+          "level": "expert_14_17",
+          "title": "Car Acceleration Power vs. Energy",
+          "problem": "Calculate the kinetic energy of a 4,000 kg vehicle moving at 20 m/s, and compare power needed for 10 s vs 20 s acceleration.",
+          "solution": "KE = 0.5 × 4,000 × 20^2 = 800,000 J (800 kJ). Over 20 s, average power = 40 kW; over 10 s, average power = 80 kW."
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0.0",
+      "domain_id": "domain_02_electricity_generation",
+      "title": "Electricity Generation, Conversion Chains & Renewable Technologies",
+      "linked_missions": [
+        "mission_02_power_generator"
+      ],
+      "linked_simulations": [
+        "sim_a_power_station_builder",
+        "sim_b_generation_lab"
+      ],
+      "sources": [
+        "Unit-1.pdf",
+        "Fundamentals of Renewable Energy.docx",
+        "SM_6th-Sem_Elect_RENEWABLE-ENERGY-SYSTEM.pdf",
+        "renewable_energy.pdf",
+        "Types-of-energy-sources.pdf",
+        "Medha_Power_On_Game_Concept.pdf"
+      ],
+      "modules": [
+        {
+          "module_id": "d02_m01_conversion_modes",
+          "title": "Direct vs. Multistage Energy Conversion & Efficiency",
+          "ages_10_14": {
+            "core_idea": "Electricity generation happens through either Direct Energy Conversion (no intermediate mechanical step) or Multistage Energy Conversion (converting through heat and motion). Every step loses some energy as waste heat.",
+            "direct_methods": [
+              "Photoelectric (Solar PV): photons strike a semiconductor p-n junction and free electrons directly as DC electricity.",
+              "Thermoelectric (Thermocouple / TEG): heating a junction of two different metals/semiconductors produces a voltage.",
+              "Electrochemical (Fuel Cell / Battery): chemical energy converts directly into electrical energy with no moving parts."
+            ],
+            "multistage_thermal_chain": [
+              "Step 1: Chemical energy (coal/gas/biomass) → Thermal energy in boiler.",
+              "Step 2: Thermal energy → Kinetic energy of high-pressure steam.",
+              "Step 3: Steam kinetic energy → Mechanical rotational energy in turbine.",
+              "Step 4: Mechanical energy → Electrical energy in generator."
+            ],
+            "efficiency_formula": "η = Useful Work Output / Total Energy Input; Waste Heat = (1 - η) × E_in.",
+            "interactive_hook": "Spin the water wheel and steam turbine in the Generation Lab to watch the lightbulb glow brighter as flow increases.",
+            "starter_summary": "Most power stations spin a wheel called a turbine connected to a generator to make electricity. Water, wind, or hot steam can spin the turbine. Solar panels are special—they turn sunlight straight into electricity with no spinning parts!"
+          },
+          "ages_15_plus": {
+            "core_idea": "Thermal plant efficiency depends on fuel, cycle design, operating conditions and system boundary. In this game, the coal reference cases use 28% baseline and 32% improved efficiency; these are scenario values, not universal thermal-plant limits. Hydro and PV use different conversion pathways.",
+            "device_mapping": {
+              "heat_to_electricity": [
+                "Thermoelectric generator (TEG)",
+                "Geothermal flash/binary plant",
+                "OTEC (open/closed cycle)"
+              ],
+              "gravitational_to_electricity": [
+                "Hydroelectric dam"
+              ],
+              "chemical_to_electricity": [
+                "Fuel cell (hydrogen + oxidant)"
+              ],
+              "light_to_electricity": [
+                "Solar PV cell"
+              ]
+            }
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d01_m04_energy_conversion_and_dissipation"
+            ],
+            "leads_to": [
+              "d02_m02_solar_pv_and_cstp",
+              "d02_m03_wind_hydro_biomass_otec"
+            ],
+            "related": [
+              {
+                "target": "d04_m03_supply_chain_losses",
+                "relation": "starts_chain_for"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Power Station Builder",
+            "interactive_mechanic": "plant_dispatch_and_weather_sliders",
+            "animation_spec": "Spinning turbines, solar irradiance beams, steam plumes, and nuclear/geothermal heat loops"
+          }
+        },
+        {
+          "module_id": "d02_m02_solar_pv_and_cstp",
+          "title": "Solar Energy: Photovoltaic (PV) Physics & Concentrating Solar Thermal (CSTP)",
+          "ages_10_14": {
+            "core_idea": "Solar PV cells use a semiconductor junction to convert light into DC electricity. Cells are connected in series and parallel to form modules and arrays. An inverter converts the array’s DC electricity into grid-compatible AC; voltage and frequency depend on the local electricity system. Module efficiency varies by technology and product. In the cited commercial crystalline-silicon module snapshot, leading products were about 18.9–24.8%; this is not a guarantee for every panel.",
+            "cstp_types": [
+              "Power Tower: field of dual-axis tracking mirrors (heliostats) focusing light onto a central tower receiver (>1,000 °C).",
+              "Parabolic Trough: U-shaped mirrors heating synthetic oil or molten salt in a focal tube (up to 30% efficiency).",
+              "Dish Stirling: parabolic dish powering a Stirling gas-expansion engine."
+            ],
+            "starter_summary": "Solar panels catch sunlight and make electricity quietly with no smoke. Mirrors can also focus sunlight to boil water and spin a steam turbine!"
+          },
+          "ages_15_plus": {
+            "core_idea": "A PV cell's electrical behavior is modeled by its I-V and P-V characteristic curves and the single-diode equivalent circuit with series resistance (R_s, ohmic contact/semiconductor losses reducing I_sc) and shunt resistance (R_sh, recombination leakage paths reducing V_oc).",
+            "equations": [
+              {
+                "name": "Single-Diode I-V Equation",
+                "formula": "I = I_ph - I_s * (exp(q*(V + I*R_s)/(n*k*T)) - 1) - (V + I*R_s)/R_sh"
+              },
+              {
+                "name": "Reverse Saturation (Dark) Current Estimate",
+                "formula": "I_s = I_sc / (exp(q*V_oc/(n*k*T)) - 1)"
+              },
+              {
+                "name": "Fill Factor",
+                "formula": "FF = (V_mp * I_mp) / (V_oc * I_sc) = P_max / (V_oc * I_sc)  [typical Si: 0.8 - 0.9]"
+              },
+              {
+                "name": "Power Conversion Efficiency",
+                "formula": "η = P_max / (Irradiance * Area)"
+              }
+            ],
+            "cstp_advantage": "Unlike PV, CSTP with molten-salt thermal storage resists brief cloud transients and extends generation after sunset, though it requires dedicated land and cannot be roof-mounted."
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d02_m01_conversion_modes"
+            ],
+            "leads_to": [
+              "d02_m04_solar_thermal_geothermal_nuclear",
+              "d03_m01_why_store_energy"
+            ],
+            "related": [
+              {
+                "target": "d09_m01_microgrids_and_ders",
+                "relation": "powers_rooftop_ders"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Power Station Builder",
+            "interactive_mechanic": "plant_dispatch_and_weather_sliders",
+            "animation_spec": "Spinning turbines, solar irradiance beams, steam plumes, and nuclear/geothermal heat loops"
+          }
+        },
+        {
+          "module_id": "d02_m03_wind_hydro_biomass_otec",
+          "title": "Wind, Hydro, Biomass, OTEC, Hybrid & Emerging Harvesters",
+          "ages_10_14": {
+            "core_idea": "Wind turbines convert moving air into rotor motion and then electricity. Their output depends strongly on wind speed and is limited by cut-in, rated and cut-out operating speeds. Hydroelectric plants convert the gravitational potential energy of elevated water into turbine motion and electricity. Biomass can be converted through combustion, gasification, pyrolysis or anaerobic digestion.",
+            "hybrid_systems": "Combining PV + Wind + Battery or PV + Hydro + Diesel (HRES) overcomes single-source intermittency using an MPPT controller, bidirectional inverter, and dummy load protection.",
+            "starter_summary": "Wind pushes giant blades to spin a generator. Falling water from dams spins water turbines. Plants and farm waste (biomass) can make gas or heat for power."
+          },
+          "ages_15_plus": {
+            "core_idea": "Utility wind turbines integrate yaw drives, blade pitch control, active power control (torque/pitch matching grid demand), reactive power control (power electronics injecting/absorbing kVAr for voltage stability), and emergency shutdown sensors. Biomass thermochemical pathways scale by temperature and oxygen stoichiometry: Torrefaction (200–300 °C, 90% energy retained in briquettes), Pyrolysis (280–800 °C, 0% O2; fast pyrolysis yields 60–75% bio-oil, 15–25% char, 10–20% gas), and Gasification (800–1,000 °C, 0.2–0.4 O2 stoichiometry).",
+            "otec_and_emerging": {
+              "otec": "Uses ~20 °C surface-to-1,000 m deep ocean temperature difference in Open Cycle (flash evaporation yielding desalinated water) or Closed Cycle (ammonia/propane working fluid).",
+              "emerging_harvesters": [
+                "Piezoelectric (33-mode and 31-mode mechanical stress to voltage: V = g_ij * sigma_ij * t)",
+                "Thermoelectric (Seebeck S = -ΔV/ΔT, figure of merit ZT = S²T/(ρκ))",
+                "Triboelectric Nanogenerators (TENG, vertical contact-separation and sliding modes)"
+              ]
+            }
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d02_m01_conversion_modes"
+            ],
+            "leads_to": [
+              "d03_m01_why_store_energy",
+              "d03_m03_grid_services"
+            ],
+            "related": [
+              {
+                "target": "d08_m02_climate_change_and_gwp",
+                "relation": "reduces_emissions_in"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Power Station Builder",
+            "interactive_mechanic": "plant_dispatch_and_weather_sliders",
+            "animation_spec": "Spinning turbines, solar irradiance beams, steam plumes, and nuclear/geothermal heat loops"
+          }
+        },
+        {
+          "module_id": "d02_m04_solar_thermal_geothermal_nuclear",
+          "title": "Solar Thermal Collectors, Geothermal Systems & Nuclear Energy",
+          "ages_10_14": {
+            "starter_summary": "Not every solar panel makes electricity. Some simply heat water for the taps. Deep underground the Earth is hot enough to make steam on its own. And splitting atoms releases enormous heat inside a nuclear station.",
+            "core_idea": "Besides solar PV panels that make electricity directly, Solar Thermal Collectors capture sunbeams as heat for hot water (using natural thermo-syphon circulation or pumps) and Solar Ponds trap heat under salty water layers. Deep underground, Geothermal plants tap Earth's heat, while Nuclear plants split Uranium atoms to boil water into steam without burning fossil fuels.",
+            "key_takeaways": [
+              "Flat-plate & evacuated-tube collectors heat water at 30–80% efficiency; salinity-gradient solar ponds reach >90°C at the bottom.",
+              "Geothermal plants use dry steam, flash steam, or binary fluids and need very little land (404 m²/GWh).",
+              "1 tonne of Uranium produces as much energy as 3.5 million tonnes of coal or 12 million tonnes of oil, with zero operational CO₂—but requires strict radioactive waste management."
+            ]
+          },
+          "ages_15_plus": {
+            "core_idea": "Solar thermal utilization spans non-concentrating collectors (Flat Plate, Evacuated Tube with natural thermo-syphon vs. forced circulation), Solar Absorption Refrigeration, and Salinity Gradient Solar Ponds (UCZ, NCZ, LCZ: 14% useful heat, 84% atmospheric loss, 2% ground loss). Geothermal covers Flash Steam (up to 110 MW, condensing vs. back-pressure), Binary ORC (70–170°C), Enhanced Geothermal Systems (EGS), and Ground-Coupled Heat Pumps (GCHP). Nuclear fission (U-235 chain reaction) and solar fusion follow E = Δm·c².",
+            "benchmarks": {
+              "solar_pumping_900w": "50,000 L/day over 30 ft head (1–2 acres irrigation)",
+              "geothermal_land_m2_per_gwh": 404,
+              "uranium_equivalence": "1 t U ≈ 3.5 Mt coal ≈ 12 Mt oil"
+            }
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d02_m02_solar_pv_and_cstp"
+            ],
+            "leads_to": [
+              "d03_m02_storage_technologies",
+              "d08_m02_climate_change_and_gwp"
+            ],
+            "related": [
+              {
+                "target": "d06_m04_boilers_furnaces_waste_heat",
+                "relation": "shares_rankine_heat_transfer"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Power Station Builder",
+            "interactive_mechanic": "plant_dispatch_and_weather_sliders",
+            "animation_spec": "Spinning turbines, solar irradiance beams, steam plumes, and nuclear/geothermal heat loops"
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0.0",
+      "domain_id": "domain_03_energy_storage_and_grid_stability",
+      "title": "Energy Storage Technologies, Losses & Grid Services",
+      "linked_missions": [
+        "mission_03_energy_vault"
+      ],
+      "linked_simulations": [
+        "sim_c_power_storage_challenge",
+        "sim_a_power_station_builder"
+      ],
+      "sources": [
+        "Fundamentals of Renewable Energy.docx",
+        "SM_6th-Sem_Elect_RENEWABLE-ENERGY-SYSTEM.pdf",
+        "Medha_Power_On_Game_Concept.pdf"
+      ],
+      "modules": [
+        {
+          "module_id": "d03_m01_why_store_energy",
+          "title": "Why Electricity Must Be Stored & Balanced",
+          "ages_10_14": {
+            "core_idea": "Electricity supplied to an AC grid must be balanced with demand continuously. Ordinary grid batteries do not store the grid’s AC waveform directly: power electronics convert electricity so energy can be stored in chemical, gravitational, kinetic, compressed-air or other forms, then converted back when needed. Every real storage pathway has losses.",
+            "city_example": "If a city generates 500 kW during the day but needs 700 kW in the evening, storage bridges the 200 kW shortfall.",
+            "interactive_hook": "In the Storage Challenge, save daytime solar power in batteries so the city does not go dark at 7 PM.",
+            "starter_summary": "A power grid must keep electricity supply and demand balanced. To save extra electricity for later, a storage system changes it into another form—such as chemical energy in a battery or gravitational energy in water stored uphill—and converts it back when the city needs it."
+          },
+          "ages_15_plus": {
+            "core_idea": "High renewable penetration can create weather-driven supply ramps and frequency/voltage challenges. Energy Storage Systems (ESSs) shift energy across time and can provide grid services. Battery Management Systems (BMS) monitor cell voltage, temperature and current and enforce chemistry- and product-specific operating limits; the limits are not universal."
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d02_m02_solar_pv_and_cstp",
+              "d02_m03_wind_hydro_biomass_otec"
+            ],
+            "leads_to": [
+              "d03_m02_storage_technologies",
+              "d03_m03_grid_services"
+            ],
+            "related": [
+              {
+                "target": "d07_m01_blackout_rescue",
+                "relation": "provides_backup_for"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "City Energy Vault",
+            "interactive_mechanic": "day_night_500_to_700kw_balancer",
+            "animation_spec": "Battery/pumped-hydro/flywheel charge bars pulsing green (charge) and cyan (discharge)"
+          }
+        },
+        {
+          "module_id": "d03_m02_storage_technologies",
+          "title": "Comparing Storage Technologies: Batteries, Pumped Hydro, Flywheels, CAES, SMES & Supercapacitors",
+          "ages_10_14": {
+            "core_idea": "Different storage technologies serve different timescales: Supercapacitors and flywheels deliver rapid bursts of power (high power density), batteries serve hourly residential/grid needs, and pumped hydro or CAES store massive bulk energy.",
+            "comparison_summary": [
+              "Batteries (Lead-acid, Li-ion, NaS): most cost-effective and widely used; NaS scales from 0.8 to 10 MW.",
+              "Pumped Hydro: pumps water from lower to upper reservoir; up to 80% round-trip efficiency.",
+              "Flywheels: spinning rotor storing kinetic energy; 70–80% efficiency, ~100,000 cycles, ~10× power density of batteries.",
+              "Supercapacitors: rapid charge/discharge due to very low internal resistance."
+            ],
+            "starter_summary": "Batteries store energy inside chemicals. Pumped hydro works differently. Spare power pumps water up a hill. Later the water falls back down and spins a turbine on the way."
+          },
+          "ages_15_plus": {
+            "core_idea": "Advanced grid storage includes Compressed Air Energy Storage (CAES—storing compressed air in underground reservoirs and expanding it through turbogenerators, e.g. 290 MW in Germany and 60 MW in Alabama) and Superconducting Magnetic Energy Storage (SMES—storing DC current in a cryogenically cooled superconducting coil using liquid helium or nitrogen).",
+            "safety_and_lifecycle": "Lithium-ion systems require strict thermal/BMS protection due to reactive metallic lithium hazards (e.g., Tsukuba 2011 incident), whereas flywheels trade lower energy capacity (0.5–10 kWh modules) for 100,000-cycle durability."
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d03_m01_why_store_energy",
+              "d01_m01_what_is_energy"
+            ],
+            "leads_to": [
+              "d03_m03_grid_services",
+              "d09_m02_smart_homes_evs_hydrogen"
+            ],
+            "related": [
+              {
+                "target": "d01_m04_energy_conversion_and_dissipation",
+                "relation": "round_trip_dissipation"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "City Energy Vault",
+            "interactive_mechanic": "day_night_500_to_700kw_balancer",
+            "animation_spec": "Battery/pumped-hydro/flywheel charge bars pulsing green (charge) and cyan (discharge)"
+          }
+        },
+        {
+          "module_id": "d03_m03_grid_services",
+          "title": "Conventional & Renewable Grid Services of Storage",
+          "ages_10_14": {
+            "core_idea": "ESSs provide 7 conventional services (Energy Arbitrage, Peak Shaving, Load Leveling, Generator Bridging, Generator Ramping/Load Following, Transmission Investment Deferral, and Black-Start) plus 2 critical renewable services (Curtailment Minimization and Ancillary Services Support).",
+            "starter_summary": "Big grid batteries do three jobs for a city. They save cheap daytime power for busy evenings. They hold the lights steady when a cloud passes. And they help restart the city after a blackout."
+          },
+          "ages_15_plus": {
+            "core_idea": "Distinguish between Energy Arbitrage (economic buy-low/sell-high), Peak Shaving (technical peak clipping to avoid peaking plant dispatch), and Load Leveling (flattening the entire load curve). For renewables, ESSs prevent curtailment of surplus solar/wind and synthesize Ancillary Services—inertia emulation, rapid frequency response, and voltage regulation—compensating for inverter-based resources lacking synchronous mechanical inertia."
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d03_m02_storage_technologies"
+            ],
+            "leads_to": [
+              "d04_m01_transformers_and_ac",
+              "d07_m02_grid_protection_and_islanding"
+            ],
+            "related": [
+              {
+                "target": "d06_m01_dsm_vs_efficiency",
+                "relation": "complements_peak_shaving"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "City Energy Vault",
+            "interactive_mechanic": "day_night_500_to_700kw_balancer",
+            "animation_spec": "Battery/pumped-hydro/flywheel charge bars pulsing green (charge) and cyan (discharge)"
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0.0",
+      "domain_id": "domain_04_transmission_and_distribution",
+      "title": "Transformers, High-Voltage Transmission & Supply-Chain Efficiency",
+      "linked_missions": [
+        "mission_04_power_network"
+      ],
+      "linked_simulations": [
+        "sim_d_transform_and_transmit"
+      ],
+      "sources": [
+        "Fundamentals of Renewable Energy.docx",
+        "Medha_Power_On_Game_Concept.pdf",
+        "Module12_0.pdf",
+        "3Ch10.pdf"
+      ],
+      "modules": [
+        {
+          "module_id": "d04_m01_transformers_and_ac",
+          "title": "Why AC & Transformers? Step-Up and Step-Down Voltage",
+          "ages_10_14": {
+            "core_idea": "Power grids use Alternating Current (AC) because transformers can efficiently step voltages up and down using Faraday's Law of electromagnetic induction across a magnetic core with primary and secondary coils (V_primary / V_secondary = N_primary / N_secondary). Generation occurs at ≤20 kV, transmission at 132–765 kV, and Indian low-voltage distribution is commonly referenced as 230 V single-phase line-to-neutral or 400 V three-phase line-to-line; check the applicable State/utility supply code.",
+            "starter_summary": "Transformers are magic voltage changers! Step-up transformers boost electricity to super-high voltage so it can travel far without getting tired. Step-down transformers make it safe before it enters your house."
+          },
+          "ages_15_plus": {
+            "core_idea": "Conventional grain-oriented silicon steel transformer cores suffer iron (hysteresis and eddy current) core losses. Replacing them with Amorphous Metal (metallic glass alloy) cores up to 1,600 kVA cuts core losses by ~70% and achieves 98.5% efficiency even at 35% light load."
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d03_m03_grid_services"
+            ],
+            "leads_to": [
+              "d04_m02_i2r_line_losses"
+            ],
+            "related": [
+              {
+                "target": "d01_m01_what_is_energy",
+                "relation": "uses_magnetic_induction"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "High-Voltage Grid Network",
+            "interactive_mechanic": "step_up_step_down_i2r_visualizer",
+            "animation_spec": "Wire glow shifts from hot orange (high I²R heat) to cool cyan (765 kV low loss)"
+          }
+        },
+        {
+          "module_id": "d04_m02_i2r_line_losses",
+          "title": "Ohmic Line Losses (I²R) & Why High Voltage Saves Energy",
+          "ages_10_14": {
+            "core_idea": "Since P = V × I, transmitting the same power P at a higher voltage V reduces the current I. Because resistive heat loss in a wire follows P_loss = 3 × I_line² × R_phase for a balanced three-phase line, cutting current by 6× reduces line losses by 36×!",
+            "worked_benchmark": "Illustrative balanced three-phase AC case: 5 MW real power, 1,480 km equivalent line, PF 0.57735 and 202 Ω per-phase resistance. At 120 kV: I ≈ 41.67 A, total 3-phase I²R loss ≈ 1.05 MW, efficiency ≈ 78.96%. At 765 kV: I ≈ 6.54 A, loss ≈ 25.89 kW, efficiency ≈ 99.48%. This intentionally simplified teaching model omits reactive power flow, line charging, corona, voltage regulation, temperature and network constraints; it is not a transmission-line design example.",
+            "starter_summary": "When lots of electricity crowds through a long wire, the wire gets hot and wastes energy. Raising the voltage lets the same power travel with less crowding (less current), so the wire stays cool!"
+          },
+          "ages_15_plus": {
+            "core_idea": "Long-distance overhead lines use copper or aluminum conductors (ACSR or high-capacity low-sag ACCC composite core). In AC networks, power flow across N buses is governed by complex apparent power S_i = P_i + jQ_i = V_i · I_i* and the bus admittance matrix (Y-bus) derived from Kirchhoff's Current Law. Loads are resistive (consuming real power P = IV cos θ), inductive, or capacitive (exchanging oscillating reactive power Q)."
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d04_m01_transformers_and_ac"
+            ],
+            "leads_to": [
+              "d04_m03_supply_chain_losses"
+            ],
+            "related": [
+              {
+                "target": "d06_m02_industrial_controllers",
+                "relation": "power_factor_reduces_I2R"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "High-Voltage Grid Network",
+            "interactive_mechanic": "step_up_step_down_i2r_visualizer",
+            "animation_spec": "Wire glow shifts from hot orange (high I²R heat) to cool cyan (765 kV low loss)"
+          }
+        },
+        {
+          "module_id": "d04_m03_supply_chain_losses",
+          "title": "Cumulative Supply-Demand Chain Losses (19% Useful Output)",
+          "ages_10_14": {
+            "core_idea": "Losses compound multiplicatively across the energy chain. In this illustrative coal-to-hot-water teaching case (not a universal grid efficiency): 2% coal handling loss (98% eff.) → 72% power station loss (28% eff.) → 13% T&D loss (87% eff.) → 20% water heater loss (80% eff.). Overall efficiency = 0.98 × 0.28 × 0.87 × 0.80 = 19.1%! The assumed stage values and system boundary are documented in the simulation bundle; changing the fuel, plant, grid, appliance or boundary changes the result.",
+            "starter_summary": "From a lump of coal to hot water at home, energy leaks out at every step—at the power plant, in the wires, and in the appliance. Fixing leaks at every step saves a huge amount of fuel!"
+          },
+          "ages_15_plus": {
+            "core_idea": "Losses divide into Intrinsic (thermodynamic/physical minimums) and Avoidable (leaks, uninsulated pipes, undersized cables, poor combustion). Supply-Side Management (SSM) improves generation (waste heat recovery, cogeneration, SCADA) and T&D (phase balancing, power factor correction, low-loss amorphous transformers, distributed generation), raising end-to-end chain efficiency from 19.1% toward 24.3%+. The assumed stage values and system boundary are documented in the simulation bundle; changing the fuel, plant, grid, appliance or boundary changes the result."
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d04_m02_i2r_line_losses",
+              "d01_m04_energy_conversion_and_dissipation"
+            ],
+            "leads_to": [
+              "d05_m01_household_energy_breakdown"
+            ],
+            "related": [
+              {
+                "target": "d10_m01_energy_auditing",
+                "relation": "quantified_by"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "High-Voltage Grid Network",
+            "interactive_mechanic": "step_up_step_down_i2r_visualizer",
+            "animation_spec": "Wire glow shifts from hot orange (high I²R heat) to cool cyan (765 kV low loss)"
+          }
+        }
+      ],
+      "localization_note": "The game uses an illustrative Indian low-voltage reference of 230 V single phase (phase-to-neutral) and 400 V three phase (line-to-line). Actual supply conditions and limits are governed by the applicable State/utility code and current CEA/BIS requirements."
+    },
+    {
+      "schema_version": "1.0.0",
+      "domain_id": "domain_05_consumption_and_standby",
+      "title": "Household Consumption, Circuit Overloads & Standby ('Vampire') Power",
+      "linked_missions": [
+        "mission_05_watt_detective"
+      ],
+      "linked_simulations": [
+        "sim_e_household_consumption",
+        "watts_energy_lab"
+      ],
+      "sources": [
+        "02_swift_fact_sheet_appliances.pdf",
+        "clasp_mohanty.pdf",
+        "Medha_Power_On_Game_Concept.pdf",
+        "Chapter2.pdf"
+      ],
+      "modules": [
+        {
+          "module_id": "d05_m01_household_energy_breakdown",
+          "title": "Where Household Energy Goes & Circuit Breaker Overloads",
+          "ages_10_14": {
+            "core_idea": "Households represent 29% of global final energy consumption. Inside a home (IEA19 data), energy goes to Space Heating (53%), Electrical Appliances (21%), Water Heating (16%), Cooking (5%), and Lighting (5%). In our 3,000 W virtual-house simulation cap, running AC (1,500 W) + Iron (1,000 W) + Fridge (150 W) + Fan (75 W) + Lights (100 W) = 2,825 W. Adding a 500 W device hits 3,325 W and triggers the simulated overload event.",
+            "starter_summary": "Heating and cooling rooms can use substantial energy. In this game, the virtual-house load cap triggers a simulated overload event when exceeded. Real circuit breakers protect a correctly designed circuit according to rated current and device characteristics; the game cap is not a real breaker specification."
+          },
+          "ages_15_plus": {
+            "core_idea": "While large appliances have improved in efficiency, rapid proliferation of small electronics drives growing residential electricity demand. Calculating monthly bills uses kWh = (Watts × Hours_per_day × Days) / 1,000, while peak demand management prevents residential feeder overloads. Practical conservation includes full-load washing at lower temperatures, keeping freezers away from heat sources, and using energy performance labels. Appliance wattages in the game are illustrative; use the appliance nameplate or current BEE product label for real products. The 3,000 W virtual-house threshold is a game load cap, not a circuit-breaker rating."
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d01_m02_energy_vs_power",
+              "d04_m03_supply_chain_losses"
+            ],
+            "leads_to": [
+              "d05_m02_standby_leaking_electricity",
+              "d06_m01_dsm_vs_efficiency"
+            ],
+            "related": [
+              {
+                "target": "d09_m02_smart_homes_evs_hydrogen",
+                "relation": "automated_by"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "3,000 W Smart House",
+            "interactive_mechanic": "breaker_overload_and_standby_hunter",
+            "animation_spec": "Live watt bar turning red at >3,000 W; glowing amber standby dots on unplugged bricks"
+          }
+        },
+        {
+          "module_id": "d05_m02_standby_leaking_electricity",
+          "title": "Standby Power ('standby power dissipation (often called 'leaking electricity')') & The 1-Watt Solution",
+          "ages_10_14": {
+            "core_idea": "Standby power ('standby power dissipation (often called 'leaking electricity')') is energy consumed when appliances are idle or switched off—typically 1 W to 30 W per device. Across households, standby accounts for 5% (USA, 50 W/home) to 9.4% (Japan, 46 W/home) to 11.6% (Australia, 86.8 W/home) of residential electricity—totaling 15 GW across OECD homes! Office surveys show idle shares of 53% for PCs and >90% for copiers, printers, and fax machines.",
+            "starter_summary": "A television can look switched off and still use electricity. So can a microwave or a charger. It keeps a tiny clock running, or waits for the remote control. Pulling out the plug stops that small leak."
+          },
+          "ages_15_plus": {
+            "core_idea": "Products fall into three standby categories: On-Off (loss in external wall-pack linear transformers unless switched on the primary/high-voltage side), Standby (clock/remote/timer circuits), and Networked (maintaining external network links). Techno-economic redesign—replacing linear wall-packs with self-exciting switching power supplies (0.1–0.3 W no-load loss, 70–80% efficiency), low-dropout voltage regulators, and LED displays—cuts standby losses up to 90% at near-zero incremental cost, enabling the IEA 1-Watt global target."
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d05_m01_household_energy_breakdown"
+            ],
+            "leads_to": [
+              "d08_m03_policy_and_sustainability"
+            ],
+            "related": [
+              {
+                "target": "d01_m04_energy_conversion_and_dissipation",
+                "relation": "no_load_transformer_dissipation"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "3,000 W Smart House",
+            "interactive_mechanic": "breaker_overload_and_standby_hunter",
+            "animation_spec": "Live watt bar turning red at >3,000 W; glowing amber standby dots on unplugged bricks"
+          }
+        }
+      ],
+      "localization_note": "Appliance wattages shown in gameplay are illustrative only. For India-specific examples, use the current BEE star label and product-specific test period/annual consumption, or the appliance nameplate. Do not imply a single fixed wattage for all products."
+    },
+    {
+      "domain_id": "domain_06_demand_and_industrial_management",
+      "title": "Demand-Side & Industrial Energy Management",
+      "missions": [
+        "mission_06"
+      ],
+      "modules": [
+        {
+          "module_id": "d06_m01_dsm_vs_efficiency",
+          "title": "Demand-Side Management (DSM) vs. Energy Efficiency",
+          "ages_10_14": {
+            "starter_summary": "If everyone switches on at the same moment, power stations have to work flat out. Moving some jobs to quieter hours flattens that rush. It saves building a power station we would need for only one hour a day.",
+            "concepts": [
+              {
+                "concept_id": "peak_lopping_and_load_shifting",
+                "title": "Peak Lopping, Load Shifting & Ripple Control",
+                "summary": "Demand-Side Management (DSM) modifies electricity load profiles—using peak lopping or load shifting—to improve load factor and postpone costly power plant or grid capacity expansion.",
+                "key_mechanics": [
+                  "Energy Efficiency reduces energy per unit of output (e.g., kWh per ton of cement) without reducing comfort or production.",
+                  "DSM focuses on *when* electricity is used to flatten peak demand.",
+                  "Ripple control sends a frequency-superimposed pulse over the grid to temporarily switch off non-urgent loads like domestic water heaters during peak demand."
+                ]
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "concepts": [
+              {
+                "concept_id": "peak_lopping_and_load_shifting",
+                "title": "Peak Lopping, Load Shifting & Ripple Control",
+                "summary": "DSM targets utility load-factor optimization and capacity deferral, whereas industrial Energy Efficiency lowers energy intensity (energy/GDP or kWh/unit output). Utilities sometimes hesitate on DSM because lower kWh sales can reduce short-term revenue unless tariff structures decouple profit from volume.",
+                "definitions": {
+                  "DSM": "Actions modifying electricity load profiles (peak lopping, load shifting) for higher system efficiency.",
+                  "SSM": "Supply-Side Management: efficient generation, transmission, and distribution.",
+                  "Energy_Intensity": "Ratio of energy consumption to GDP (e.g., tons of standard coal per dollar GDP)."
+                }
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "peak_lopping_and_load_shifting",
+              "title": "Peak Lopping, Load Shifting & Ripple Control",
+              "ages_10_14": {
+                "summary": "Demand-Side Management (DSM) modifies electricity load profiles—using peak lopping or load shifting—to improve load factor and postpone costly power plant or grid capacity expansion.",
+                "key_mechanics": [
+                  "Energy Efficiency reduces energy per unit of output (e.g., kWh per ton of cement) without reducing comfort or production.",
+                  "DSM focuses on *when* electricity is used to flatten peak demand.",
+                  "Ripple control sends a frequency-superimposed pulse over the grid to temporarily switch off non-urgent loads like domestic water heaters during peak demand."
+                ],
+                "starter_summary": "If everyone runs heavy machines at the exact same time, the power station gets overworked. Spreading tasks out across the day keeps the town's power smooth and steady.",
+                "key_example": "Running the washing machine or charging batteries in the afternoon instead of during the busy evening dinner rush."
+              },
+              "ages_15_plus": {
+                "summary": "DSM targets utility load-factor optimization and capacity deferral, whereas industrial Energy Efficiency lowers energy intensity (energy/GDP or kWh/unit output). Utilities sometimes hesitate on DSM because lower kWh sales can reduce short-term revenue unless tariff structures decouple profit from volume.",
+                "definitions": {
+                  "DSM": "Actions modifying electricity load profiles (peak lopping, load shifting) for higher system efficiency.",
+                  "SSM": "Supply-Side Management: efficient generation, transmission, and distribution.",
+                  "Energy_Intensity": "Ratio of energy consumption to GDP (e.g., tons of standard coal per dollar GDP)."
+                }
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d05_m01_household_energy_breakdown"
+            ],
+            "leads_to": [
+              "d06_m02_industrial_controllers",
+              "d06_m03_motors_soft_starters_vsds"
+            ],
+            "related": [
+              {
+                "target": "d07_m01_blackout_rescue",
+                "relation": "load_shedding_links_to"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Smart City & Factory Control",
+            "interactive_mechanic": "mdc_apfc_vfd_optimizer",
+            "animation_spec": "30-min demand gauge, capacitor bank switches, and VFD cube-law power meter"
+          }
+        },
+        {
+          "module_id": "d06_m02_industrial_controllers",
+          "title": "Maximum Demand & Automatic Power Factor Controllers",
+          "ages_10_14": {
+            "starter_summary": "A factory pays extra for its single busiest half hour of the month. A controller watches the meter and pauses machines that can wait, so that peak never climbs too high.",
+            "concepts": [
+              {
+                "concept_id": "maximum_demand_controller",
+                "title": "Maximum Demand Controller (MDC)",
+                "summary": "High-tension (HT) industrial consumers pay a Maximum Demand charge based on their highest power draw in any 30-minute window during the month. An MDC monitors meter pulses and sheds non-essential loads in a preset sequence before a spike triggers a month-long penalty.",
+                "workflow": [
+                  "Utility meter pulse + kW transducer feed live demand to the MDC.",
+                  "Alarm sounds as demand approaches preset limit.",
+                  "24V DC relays shed non-essential loads (Loads 1–64) in programmed sequence and restart them when demand drops."
+                ]
+              },
+              {
+                "concept_id": "apfc_and_ipfc",
+                "title": "Automatic & Intelligent Power Factor Controllers (APFC / IPFC)",
+                "summary": "Inductive loads like motors cause lagging power factor, drawing extra current and incurring utility penalties. An APFC switches capacitor banks in steps using Voltage Control (when load drops voltage 4–5%) or kVAr Control (using incoming current and voltage).",
+                "protections": [
+                  "Dead band prevents rapid on/off 'hunting' near the target power factor.",
+                  "Under-current blocking switches capacitors off during very light loads.",
+                  "Discharge timing ensures capacitors fully discharge before re-switching to prevent over-voltage transients."
+                ]
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "concepts": [
+              {
+                "concept_id": "maximum_demand_controller",
+                "title": "Maximum Demand Controller (MDC)",
+                "summary": "Because one isolated 30-minute peak can set the monthly HT kVA demand charge, MDCs integrate real-time kW/kVA transducers with programmable load-shedding contactors and audio/visual annunciations to cap peak demand without halting core production."
+              },
+              {
+                "concept_id": "apfc_and_ipfc",
+                "title": "Automatic & Intelligent Power Factor Controllers (APFC / IPFC)",
+                "summary": "Conventional APFC relays switch equal-rated capacitor steps via FIFO or FILO sequences. An Intelligent Power Factor Controller (IPFC) measures and stores each step's exact capacitance during its first hour of operation, then selects the optimal combination of steps to eliminate hunting."
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "maximum_demand_controller",
+              "title": "Maximum Demand Controller (MDC)",
+              "ages_10_14": {
+                "summary": "High-tension (HT) industrial consumers pay a Maximum Demand charge based on their highest power draw in any 30-minute window during the month. An MDC monitors meter pulses and sheds non-essential loads in a preset sequence before a spike triggers a month-long penalty.",
+                "workflow": [
+                  "Utility meter pulse + kW transducer feed live demand to the MDC.",
+                  "Alarm sounds as demand approaches preset limit.",
+                  "24V DC relays shed non-essential loads (Loads 1–64) in programmed sequence and restart them when demand drops."
+                ],
+                "starter_summary": "A smart factory watchman that rings a bell when too many machines turn on at once and pauses non-urgent machines so the factory avoids a giant power bill.",
+                "key_example": "Temporarily pausing an air compressor for a few minutes while a main furnace finishes heating."
+              },
+              "ages_15_plus": {
+                "summary": "Because one isolated 30-minute peak can set the monthly HT kVA demand charge, MDCs integrate real-time kW/kVA transducers with programmable load-shedding contactors and audio/visual annunciations to cap peak demand without halting core production."
+              }
+            },
+            {
+              "concept_id": "apfc_and_ipfc",
+              "title": "Automatic & Intelligent Power Factor Controllers (APFC / IPFC)",
+              "ages_10_14": {
+                "summary": "Inductive loads like motors cause lagging power factor, drawing extra current and incurring utility penalties. An APFC switches capacitor banks in steps using Voltage Control (when load drops voltage 4–5%) or kVAr Control (using incoming current and voltage).",
+                "protections": [
+                  "Dead band prevents rapid on/off 'hunting' near the target power factor.",
+                  "Under-current blocking switches capacitors off during very light loads.",
+                  "Discharge timing ensures capacitors fully discharge before re-switching to prevent over-voltage transients."
+                ],
+                "starter_summary": "Electric motors need a little extra 'push' from magnetic fields. Special helpers called capacitors supply that push locally so power lines don't get clogged.",
+                "key_example": "Switching on helper capacitor boxes next to big factory motors."
+              },
+              "ages_15_plus": {
+                "summary": "Conventional APFC relays switch equal-rated capacitor steps via FIFO or FILO sequences. An Intelligent Power Factor Controller (IPFC) measures and stores each step's exact capacitance during its first hour of operation, then selects the optimal combination of steps to eliminate hunting."
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d06_m01_dsm_vs_efficiency"
+            ],
+            "leads_to": [
+              "d06_m03_motors_soft_starters_vsds"
+            ],
+            "related": [
+              {
+                "target": "d04_m02_i2r_line_losses",
+                "relation": "cuts_reactive_current"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Smart City & Factory Control",
+            "interactive_mechanic": "mdc_apfc_vfd_optimizer",
+            "animation_spec": "30-min demand gauge, capacitor bank switches, and VFD cube-law power meter"
+          }
+        },
+        {
+          "module_id": "d06_m03_motors_soft_starters_vsds",
+          "title": "Energy-Efficient Motors, Soft Starters & Variable Speed Drives",
+          "ages_10_14": {
+            "starter_summary": "Efficient motors convert more input electricity into useful rotation and less into heat. A variable-speed drive can slow a fan or centrifugal pump when full flow is not needed, but the energy saved depends on the system and how it is operated.",
+            "concepts": [
+              {
+                "concept_id": "efficient_motors",
+                "title": "Minimizing Watts Loss in 3-Phase Induction Motors",
+                "summary": "Energy-efficient motors reduce several loss areas: iron-core losses, stator and rotor copper I²R losses, friction and windage, and stray-load losses. Higher operating temperatures can accelerate insulation aging; motor life also depends on insulation class, cooling, load, maintenance and environment.",
+                "design_guidelines": [
+                  "Select motor rating and duty using the measured load profile and manufacturer performance curves. Avoid persistent overload and check whether a motor is materially oversized.",
+                  "Check starting torque, speed range, motor/drive compatibility, voltage quality, cooling and harmonic effects before selecting a drive."
+                ]
+              },
+              {
+                "concept_id": "soft_starters_and_vsds",
+                "title": "Soft Starters vs. Variable Speed Drives (VFDs) & Affinity Laws",
+                "summary": "Direct-on-line starting current is commonly several times a motor’s full-load current; the exact inrush depends on motor design and supply conditions. A soft starter controls the starting voltage/current ramp. A VFD rectifies AC to a DC link and synthesizes variable-frequency AC for speed control.",
+                "affinity_laws": [
+                  "For a geometrically similar centrifugal fan or pump near the affinity-law assumptions, flow is approximately proportional to speed (Q ∝ N).",
+                  "Head is approximately proportional to speed squared (H ∝ N²), and shaft power is approximately proportional to speed cubed (P ∝ N³).",
+                  "At 50% speed, the ideal shaft-power ratio is 12.5%. This is not a guaranteed electrical-energy saving: static head, system curve, motor/drive efficiency, minimum speed and control strategy affect actual results."
+                ]
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "concepts": [
+              {
+                "concept_id": "efficient_motors",
+                "title": "Minimizing Watts Loss in 3-Phase Induction Motors",
+                "summary": "Motor efficiency improvements target core hysteresis/eddy-current losses, stator and rotor copper I²R losses, friction and windage, and stray-load losses. Replacement economics depend on operating hours, load profile, energy tariff, motor condition, maintenance and the cost of the efficient replacement. Use manufacturer efficiency/load curves rather than assuming a fixed efficiency gain."
+              },
+              {
+                "concept_id": "soft_starters_and_vsds",
+                "title": "Soft Starters vs. Variable Speed Drives (VFDs) & Affinity Laws",
+                "summary": "Constant-torque loads and variable-torque centrifugal loads have different speed/power behavior. For similar centrifugal pump/fan operating conditions, affinity laws approximate Q ∝ N, H ∝ N² and shaft power ∝ N³. VFD input-power savings are system-dependent; account for static head, throttling/control strategy, motor and drive losses, harmonics, cooling and minimum-speed limits. Use vendor curves and measured load profiles for a project appraisal."
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "efficient_motors",
+              "title": "Minimizing Watts Loss in 3-Phase Induction Motors",
+              "ages_10_14": {
+                "summary": "Energy-efficient motors cut five loss areas: Iron (thinner, lower-loss core steel), Stator I²R (more copper), Rotor I²R (larger rotor bars), Friction & Windage (low-loss fans), and Stray Load Loss. Higher operating temperatures can accelerate insulation aging; lifetime depends on insulation class, cooling, load, maintenance and environment.",
+                "design_guidelines": [
+                  "Select a 1.15 service factor and size for ~85% of rated load.",
+                  "Lower slip means energy-efficient motors run ~1% faster than standard motors and may have lower starting torque."
+                ],
+                "starter_summary": "Better-built electric motors waste less electricity as heat, stay cooler, and last much longer.",
+                "key_example": "Using thicker copper wires and smoother cooling fans inside a motor."
+              },
+              "ages_15_plus": {
+                "summary": "Motor efficiency improvements target core eddy-current/hysteresis losses, stator/rotor copper I²R losses, windage, and stray load losses. Replacement is most economical for continuously running motors, high tariff rates, oversized units, or previously rewound/damaged motors—though incoming power quality and load starting-torque requirements must be checked."
+              }
+            },
+            {
+              "concept_id": "soft_starters_and_vsds",
+              "title": "Soft Starters vs. Variable Speed Drives (VFDs) & Affinity Laws",
+              "ages_10_14": {
+                "summary": "Direct-on-line (DOL) motor starting current is commonly several times full-load current; the exact inrush depends on motor design and supply conditions and stress belts/gears; Star-Delta only partly helps. Soft starters smoothly ramp voltage/current on start and stop. VFDs rectify 50 Hz AC to DC and synthesize variable-frequency AC for precise speed control.",
+                "affinity_laws": [
+                  "Flow is proportional to speed (Q ∝ N).",
+                  "Head and Torque are proportional to speed squared (H ∝ N², T ∝ N²).",
+                  "Power is proportional to speed cubed (P ∝ N³): at 50% speed, ideal shaft power is 12.5% under the affinity-law assumptions; actual electrical energy savings depend on the system curve, static head, motor/drive efficiency, minimum speed and control strategy."
+                ],
+                "starter_summary": "Starting a big motor all at once causes a huge electrical jolt. Soft starters gently ramp it up, and Variable Speed Drives let fans and pumps slow down when full speed isn't needed.",
+                "key_example": "Slowing a fan to half speed uses way less than half the electricity!"
+              },
+              "ages_15_plus": {
+                "summary": "Constant-torque loads (conveyors, crushers, punch presses) maintain a constant V/Hz ratio, whereas variable-torque centrifugal loads (pumps, HVAC fans) obey Affinity Laws (P ∝ N³), potentially reducing energy use when the process genuinely needs less flow or head; drive efficiency varies by size and operating point, and savings must be estimated from the system curve and manufacturer data. Trade-offs include supply harmonics (requiring motor derating if severe), compared against Eddy Current Drives (poor low-speed efficiency) and Slip Power Recovery Systems (economical at high power and ≤1:5 speed range)."
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d06_m02_industrial_controllers"
+            ],
+            "leads_to": [
+              "d06_m04_boilers_furnaces_waste_heat"
+            ],
+            "related": [
+              {
+                "target": "d01_m04_energy_conversion_and_dissipation",
+                "relation": "minimizes_5_motor_losses"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Smart City & Factory Control",
+            "interactive_mechanic": "mdc_apfc_vfd_optimizer",
+            "animation_spec": "30-min demand gauge, capacitor bank switches, and VFD cube-law power meter"
+          },
+          "engineering_note": "Affinity laws are approximations for similar operating conditions in centrifugal pumps/fans. They are not general laws for every motor-driven load. Do not promise a fixed percentage of electricity savings without a system curve and measured or manufacturer performance data."
+        },
+        {
+          "module_id": "d06_m04_boilers_furnaces_waste_heat",
+          "title": "Boilers, Furnaces & Industrial Waste Heat Recovery",
+          "ages_10_14": {
+            "starter_summary": "Factory chimneys throw away a great deal of hot air. Special devices catch that heat before it escapes and use it to warm the water going in. Cooling the exhaust by just 22 °C saves about one per cent of the fuel.",
+            "core_idea": "Factories use boilers and furnaces to make steam and high heat, but hot exhaust gases often escape up the chimney. Waste Heat Recovery devices—like Economizers, Heat Wheels, Heat Pipes, and Heat Pumps—catch that escaping heat and reuse it to pre-warm water or air, cutting fuel use.",
+            "key_takeaways": [
+              "Cooling exhaust flue gas by 22°C with an economizer saves about 1% of boiler fuel.",
+              "Heat pipes transfer heat 100× better than solid copper with no moving parts.",
+              "Heat pumps use a small amount of electricity to move low-temperature heat 'uphill' to a useful higher temperature."
+            ]
+          },
+          "ages_15_plus": {
+            "core_idea": "Industrial thermal efficiency is evaluated via Direct Method (η = Q(h_g - h_f)/(q·GCV) × 100) and Indirect Heat-Loss Method subtracting 7 streams: dry flue gas, H₂ combustion water, fuel moisture, air moisture, unburnt fly ash, unburnt bottom ash, and radiation/unaccounted losses. Waste heat is graded by temperature (High >650°C, Medium 230–650°C, Low <230°C) and recovered via Metallic/Ceramic Recuperators, Regenerators, Heat Wheels (85% sensible), Heat Pipes (60–80%), Economizers, Shell-and-Tube/Plate Heat Exchangers, and Vapor-Compression Heat Pumps (Carnot COP_HP = T_H/(T_H - T_L))."
+          },
+          "topic_connections": {
+            "prerequisites": [
+              "d01_m04_energy_conversion_and_dissipation",
+              "d06_m03_motors_soft_starters_vsds"
+            ],
+            "leads_to": [
+              "d10_m01_energy_auditing"
+            ],
+            "related": [
+              {
+                "target": "d02_m04_solar_thermal_geothermal_nuclear",
+                "relation": "heat_exchanger_physics"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Smart City & Factory Control",
+            "interactive_mechanic": "mdc_apfc_vfd_optimizer",
+            "animation_spec": "30-min demand gauge, capacitor bank switches, and VFD cube-law power meter"
+          }
+        }
+      ]
+    },
+    {
+      "domain_id": "domain_07_grid_emergencies_and_resilience",
+      "title": "Grid Emergencies, Blackouts & Resilience",
+      "missions": [
+        "mission_07"
+      ],
+      "modules": [
+        {
+          "module_id": "d07_m01_blackout_rescue",
+          "title": "City Blackout Rescue & Load Prioritization",
+          "ages_10_14": {
+            "starter_summary": "When a power station fails there is not enough electricity to go round. Somebody has to decide what stays on. Hospitals and water pumps come first, then schools, then everything else.",
+            "concepts": [
+              {
+                "concept_id": "emergency_load_prioritization",
+                "title": "Essential Services & Controlled Load Shedding",
+                "summary": "During a major generator failure in a city (100 homes, 2 hospitals, 3 schools, 1 water pumping station, 2 factories, streetlights, public transport), the Energy Manager must match remaining supply + battery/solar backup to prioritized demand.",
+                "priority_order": [
+                  "Tier 1 (Critical): Hospitals & Water Pumping Station.",
+                  "Tier 2 (Essential Public): Public Transport & Core Residential/Schools.",
+                  "Tier 3 (Curtailable): Streetlights (dim/alternate) & Factories (shed or shift)."
+                ]
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "concepts": [
+              {
+                "concept_id": "emergency_load_prioritization",
+                "title": "Essential Services & Controlled Load Shedding",
+                "summary": "Grid emergencies create severe active-power deficits that drive frequency and voltage outside allowable equipment thresholds. Controlled, tiered load shedding prevents cascading tripping and total blackout, buying time for battery black-start, distributed solar/DER dispatch, and generator restoration."
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "emergency_load_prioritization",
+              "title": "Essential Services & Controlled Load Shedding",
+              "ages_10_14": {
+                "summary": "During a major generator failure in a city (100 homes, 2 hospitals, 3 schools, 1 water pumping station, 2 factories, streetlights, public transport), the Energy Manager must match remaining supply + battery/solar backup to prioritized demand.",
+                "priority_order": [
+                  "Tier 1 (Critical): Hospitals & Water Pumping Station.",
+                  "Tier 2 (Essential Public): Public Transport & Core Residential/Schools.",
+                  "Tier 3 (Curtailable): Streetlights (dim/alternate) & Factories (shed or shift)."
+                ],
+                "starter_summary": "If the city's main power plant breaks down, we don't have enough electricity for everything at once. We must protect hospitals and clean water first!",
+                "key_example": "Keeping hospital lights and water pumps ON while factories pause and every other streetlight dims."
+              },
+              "ages_15_plus": {
+                "summary": "Grid emergencies create severe active-power deficits that drive frequency and voltage outside allowable equipment thresholds. Controlled, tiered load shedding prevents cascading tripping and total blackout, buying time for battery black-start, distributed solar/DER dispatch, and generator restoration."
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d03_m01_why_store_energy",
+              "d06_m01_dsm_vs_efficiency"
+            ],
+            "leads_to": [
+              "d07_m02_grid_protection_and_islanding"
+            ],
+            "related": [
+              {
+                "target": "d09_m01_microgrids_and_ders",
+                "relation": "stabilized_by_islanding"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Blackout Rescue Dispatch",
+            "interactive_mechanic": "critical_load_triage_and_islanding",
+            "animation_spec": "City map with hospitals/water pulsing priority-1; fault isolators snapping open"
+          }
+        },
+        {
+          "module_id": "d07_m02_grid_protection_and_islanding",
+          "title": "Fault Isolation, Circuit Breakers & Microgrid Islanding",
+          "ages_10_14": {
+            "starter_summary": "Safety switches watch the wires all the time. If one section develops a fault they cut it off within milliseconds, before the rest of the grid is dragged down. A neighbourhood with its own solar panels and batteries can also unhook itself and keep going alone.",
+            "concepts": [
+              {
+                "concept_id": "protection_and_islanding",
+                "title": "Isolating Faults Without Collapsing the Grid",
+                "summary": "Distributed circuit breakers detect dangerous short-circuit currents and isolate faulty grid segments within milliseconds before the rest of the network destabilizes. Microgrids can also disconnect ('island') during main-grid disturbances to keep local critical loads powered.",
+                "key_mechanisms": [
+                  "Distributed circuit breakers interrupt short-circuit faults locally.",
+                  "Energy Storage Systems provide Black-Start capability to re-energize dead lines before large generators return."
+                ]
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "concepts": [
+              {
+                "concept_id": "protection_and_islanding",
+                "title": "Isolating Faults Without Collapsing the Grid",
+                "summary": "Modern power systems deploy coordinated protection relays and distributed circuit breakers across generation, transmission, and distribution segments to clear short-circuit faults without triggering wide-area instability. When upstream disturbances occur, microgrids with generation capacity > peak local load seamlessly transition to islanded mode, balancing flexible loads and ESS dispatch."
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "protection_and_islanding",
+              "title": "Isolating Faults Without Collapsing the Grid",
+              "ages_10_14": {
+                "summary": "Distributed circuit breakers detect dangerous short-circuit currents and isolate faulty grid segments within milliseconds before the rest of the network destabilizes. Microgrids can also disconnect ('island') during main-grid disturbances to keep local critical loads powered.",
+                "key_mechanisms": [
+                  "Distributed circuit breakers interrupt short-circuit faults locally.",
+                  "Energy Storage Systems provide Black-Start capability to re-energize dead lines before large generators return."
+                ],
+                "starter_summary": "Smart safety switches cut off just the broken wire or neighborhood so the rest of the city stays bright.",
+                "key_example": "A neighborhood microgrid disconnecting from a stormy main grid to run on its own solar panels and batteries."
+              },
+              "ages_15_plus": {
+                "summary": "Modern power systems deploy coordinated protection relays and distributed circuit breakers across generation, transmission, and distribution segments to clear short-circuit faults without triggering wide-area instability. When upstream disturbances occur, microgrids with generation capacity > peak local load seamlessly transition to islanded mode, balancing flexible loads and ESS dispatch."
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d07_m01_blackout_rescue"
+            ],
+            "leads_to": [
+              "d09_m01_microgrids_and_ders"
+            ],
+            "related": [
+              {
+                "target": "d03_m03_grid_services",
+                "relation": "black_start_support"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Blackout Rescue Dispatch",
+            "interactive_mechanic": "critical_load_triage_and_islanding",
+            "animation_spec": "City map with hospitals/water pulsing priority-1; fault isolators snapping open"
+          }
+        }
+      ]
+    },
+    {
+      "domain_id": "domain_08_environment_and_policy",
+      "title": "Environmental Impact, Emissions & Energy Policy",
+      "missions": [
+        "mission_08"
+      ],
+      "modules": [
+        {
+          "module_id": "d08_m01_air_pollutants_and_acid_rain",
+          "title": "Air Pollutants, Acid Rain & Ozone Layer Depletion",
+          "ages_10_14": {
+            "starter_summary": "Burning coal and oil releases gases and tiny particles into the air. Some of them irritate people's lungs. Others mix with water in the clouds and fall as acid rain, which harms trees and lakes.",
+            "summary": "Fossil fuel power plants and vehicles emit Sulfur Dioxide (SO₂), Nitrogen Oxides (NOx), Particulate Matter (PM10 < 10 µm and finer PM2.5), Carbon Monoxide (CO, 90% from road traffic), VOCs (benzene, 1,3-butadiene), and Lead (Pb). SO₂ and NOx react with atmospheric water vapor to form sulfuric and nitric acids (acid rain). Stratospheric ozone (10–50 km altitude) filters harmful UV-B radiation. Man-made CFCs (e.g., CFCl₃) drift to the stratosphere where UV breaks off chlorine atoms; a single Cl atom catalytically destroys 10,000–100,000 ozone molecules. Measured in Dobson units, ozone depletion is countered by the Montreal Protocol.",
+            "sub_concepts": [
+              {
+                "concept_id": "criteria_pollutants_and_acid_rain",
+                "title": "Fossil Combustion Pollutants & Acid Deposition",
+                "summary": "Fossil fuel power plants and vehicles emit Sulfur Dioxide (SO₂), Nitrogen Oxides (NOx), Particulate Matter (PM10 < 10 µm and finer PM2.5), Carbon Monoxide (CO, 90% from road traffic), VOCs (benzene, 1,3-butadiene), and Lead (Pb). SO₂ and NOx react with atmospheric water vapor to form sulfuric and nitric acids (acid rain).",
+                "secondary_pollutants": [
+                  "Acid Rain: acidifies lakes/soils, leaches aluminum, harms forests, corrodes stone/buildings.",
+                  "Ground-level Ozone (O₃): formed when sunlight reacts with NO₂ and hydrocarbons/VOCs."
+                ]
+              },
+              {
+                "concept_id": "ozone_depletion",
+                "title": "Stratospheric Ozone Depletion & Montreal Protocol",
+                "summary": "Stratospheric ozone (10–50 km altitude) filters harmful UV-B radiation. Man-made CFCs (e.g., CFCl₃) drift to the stratosphere where UV breaks off chlorine atoms; a single Cl atom catalytically destroys 10,000–100,000 ozone molecules. Measured in Dobson units, ozone depletion is countered by the Montreal Protocol.",
+                "reaction_steps": [
+                  "CFCl₃ + UV → CFCl₂ + Cl",
+                  "Cl + O₃ → ClO + O₂",
+                  "ClO + O → Cl + O₂ (Cl atom is freed to repeat)"
+                ]
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "summary": "Combustion emits primary pollutants (SO₂, NOx, CO, PM10/PM2.5, VOCs, TOMPs such as PAHs/PCBs/dioxins/furans, and heavy metals) plus secondary long-range pollutants (acid rain and photochemical O₃). Notably, urban NO destroys O₃ to form NO₂+O₂, so O₃ often accumulates downwind in rural areas. Natural stratospheric O₃ equilibrium (UV < 240 nm formation vs. > 290 nm destruction) is disrupted by stable ODS (CFCs, HCFCs, halons, carbon tetrachloride, methyl bromide). Countermeasures include the Montreal Protocol (1974/1987 phase-outs), ODS taxes, recycling, and lower-ODP substitutes.",
+            "sub_concepts": [
+              {
+                "concept_id": "criteria_pollutants_and_acid_rain",
+                "title": "Fossil Combustion Pollutants & Acid Deposition",
+                "summary": "Combustion emits primary pollutants (SO₂, NOx, CO, PM10/PM2.5, VOCs, TOMPs such as PAHs/PCBs/dioxins/furans, and heavy metals) plus secondary long-range pollutants (acid rain and photochemical O₃). Notably, urban NO destroys O₃ to form NO₂+O₂, so O₃ often accumulates downwind in rural areas."
+              },
+              {
+                "concept_id": "ozone_depletion",
+                "title": "Stratospheric Ozone Depletion & Montreal Protocol",
+                "summary": "Natural stratospheric O₃ equilibrium (UV < 240 nm formation vs. > 290 nm destruction) is disrupted by stable ODS (CFCs, HCFCs, halons, carbon tetrachloride, methyl bromide). Countermeasures include the Montreal Protocol (1974/1987 phase-outs), ODS taxes, recycling, and lower-ODP substitutes."
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "criteria_pollutants_and_acid_rain",
+              "title": "Fossil Combustion Pollutants & Acid Deposition",
+              "ages_10_14": {
+                "summary": "Fossil fuel power plants and vehicles emit Sulfur Dioxide (SO₂), Nitrogen Oxides (NOx), Particulate Matter (PM10 < 10 µm and finer PM2.5), Carbon Monoxide (CO, 90% from road traffic), VOCs (benzene, 1,3-butadiene), and Lead (Pb). SO₂ and NOx react with atmospheric water vapor to form sulfuric and nitric acids (acid rain).",
+                "secondary_pollutants": [
+                  "Acid Rain: acidifies lakes/soils, leaches aluminum, harms forests, corrodes stone/buildings.",
+                  "Ground-level Ozone (O₃): formed when sunlight reacts with NO₂ and hydrocarbons/VOCs."
+                ],
+                "starter_summary": "Burning coal and oil puts dirty smoke and invisible gases into the air that can make people cough and turn rain sour (acid rain).",
+                "key_example": "Smoke from coal plants mixing with clouds to create acid rain that harms trees and lakes."
+              },
+              "ages_15_plus": {
+                "summary": "Combustion emits primary pollutants (SO₂, NOx, CO, PM10/PM2.5, VOCs, TOMPs such as PAHs/PCBs/dioxins/furans, and heavy metals) plus secondary long-range pollutants (acid rain and photochemical O₃). Notably, urban NO destroys O₃ to form NO₂+O₂, so O₃ often accumulates downwind in rural areas."
+              }
+            },
+            {
+              "concept_id": "ozone_depletion",
+              "title": "Stratospheric Ozone Depletion & Montreal Protocol",
+              "ages_10_14": {
+                "summary": "Stratospheric ozone (10–50 km altitude) filters harmful UV-B radiation. Man-made CFCs (e.g., CFCl₃) drift to the stratosphere where UV breaks off chlorine atoms; a single Cl atom catalytically destroys 10,000–100,000 ozone molecules. Measured in Dobson units, ozone depletion is countered by the Montreal Protocol.",
+                "reaction_steps": [
+                  "CFCl₃ + UV → CFCl₂ + Cl",
+                  "Cl + O₃ → ClO + O₂",
+                  "ClO + O → Cl + O₂ (Cl atom is freed to repeat)"
+                ],
+                "starter_summary": "High in the sky, an invisible ozone blanket blocks harsh sunburn rays. Old fridge chemicals (CFCs) poked holes in it, so countries teamed up to ban them.",
+                "key_example": "Fixing the sky's UV shield by replacing CFCs in old refrigerators and air conditioners."
+              },
+              "ages_15_plus": {
+                "summary": "Natural stratospheric O₃ equilibrium (UV < 240 nm formation vs. > 290 nm destruction) is disrupted by stable ODS (CFCs, HCFCs, halons, carbon tetrachloride, methyl bromide). Countermeasures include the Montreal Protocol (1974/1987 phase-outs), ODS taxes, recycling, and lower-ODP substitutes."
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d01_m03_resource_classifications"
+            ],
+            "leads_to": [
+              "d08_m02_climate_change_and_gwp"
+            ],
+            "related": [
+              {
+                "target": "d02_m03_wind_hydro_biomass_otec",
+                "relation": "mitigated_by_clean_gen"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Green Planet Atmosphere",
+            "interactive_mechanic": "gwp_emission_and_policy_simulator",
+            "animation_spec": "CO₂/SO₂/O₃ layer gauges reacting to fuel mix and efficiency labels"
+          }
+        },
+        {
+          "module_id": "d08_m02_climate_change_and_gwp",
+          "title": "Greenhouse Effect, Global Warming Potential & Fuel Carbon Ratios",
+          "ages_10_14": {
+            "starter_summary": "Different greenhouse gases have different warming impacts. Scientists compare equal masses over a stated time period (often 100 years); methane values depend on where the methane came from.",
+            "summary": "Greenhouse gases absorb and re-emit some outgoing infrared radiation, helping keep Earth warm. Human activities—especially burning coal, oil and natural gas, and changes in land use—add greenhouse gases and strengthen this warming. Different gases have different impacts, so comparisons must state the time horizon and the amount emitted.",
+            "sub_concepts": [
+              {
+                "concept_id": "ghg_and_gwp",
+                "title": "Enhanced Greenhouse Effect & Global Warming Potentials",
+                "summary": "Greenhouse gases absorb and re-emit some outgoing infrared radiation, helping keep Earth warm. Human activities—especially burning coal, oil and natural gas, and changes in land use—add greenhouse gases and strengthen this warming. Different gases have different impacts, so comparisons must state the time horizon and the amount emitted.",
+                "gwp_values": {
+                  "CO2_GWP100": 1,
+                  "CH4_fossil_GWP100": 28.1,
+                  "CH4_non_fossil_GWP100": 25.3,
+                  "N2O_GWP100": 267
+                }
+              }
+            ],
+            "gwp_values": {
+              "CO2_GWP100": 1,
+              "CH4_fossil_GWP100": 28.1,
+              "CH4_non_fossil_GWP100": 25.3,
+              "N2O_GWP100": 267
+            }
+          },
+          "ages_15_plus": {
+            "summary": "Human-caused greenhouse-gas emissions increase radiative forcing and contribute to global warming. Compare gases using a stated metric and time horizon. For IPCC AR6 GWP100, use CO₂=1; CH₄ fossil=28.1 and non-fossil=25.3; N₂O=267 (IPCC AR6 WGI 2025 errata). GWP is the time-integrated climate impact of equal masses emitted over the chosen horizon, not a per-molecule heat multiplier. Emissions inventories also require a defined system boundary and activity data.",
+            "sub_concepts": [
+              {
+                "concept_id": "ghg_and_gwp",
+                "title": "Enhanced Greenhouse Effect & Global Warming Potentials",
+                "summary": "Human-caused greenhouse-gas emissions increase radiative forcing and contribute to global warming. Compare gases using a stated metric and time horizon. For IPCC AR6 GWP100, use CO₂=1; CH₄ fossil=28.1 and non-fossil=25.3; N₂O=267 (IPCC AR6 WGI 2025 errata). GWP is the time-integrated climate impact of equal masses emitted over the chosen horizon, not a per-molecule heat multiplier. Emissions inventories also require a defined system boundary and activity data.",
+                "gwp_values": {
+                  "CO2_GWP100": 1,
+                  "CH4_fossil_GWP100": 28.1,
+                  "CH4_non_fossil_GWP100": 25.3,
+                  "N2O_GWP100": 267
+                }
+              }
+            ],
+            "gwp_values": {
+              "CO2_GWP100": 1,
+              "CH4_fossil_GWP100": 28.1,
+              "CH4_non_fossil_GWP100": 25.3,
+              "N2O_GWP100": 267
+            }
+          },
+          "concepts": [
+            {
+              "concept_id": "ghg_and_gwp",
+              "title": "Enhanced Greenhouse Effect & Global Warming Potentials",
+              "ages_10_14": {
+                "summary": "Greenhouse gases absorb and re-emit some outgoing infrared radiation, helping keep Earth warm. Human activities—especially burning coal, oil and natural gas, and changes in land use—add greenhouse gases and strengthen this warming. Different gases have different impacts, so comparisons must state the time horizon and the amount emitted.",
+                "gwp_values": {
+                  "CO2_GWP100": 1,
+                  "CH4_fossil_GWP100": 28.1,
+                  "CH4_non_fossil_GWP100": 25.3,
+                  "N2O_GWP100": 267
+                },
+                "starter_summary": "Greenhouse gases act like a warm blanket around Earth. Burning fossil fuels makes the blanket too thick, warming the planet and changing weather.",
+                "key_example": "Switching from coal to solar or wind keeps Earth's blanket just the right thickness."
+              },
+              "ages_15_plus": {
+                "summary": "Human-caused greenhouse-gas emissions increase radiative forcing and contribute to global warming. Compare gases using a stated metric and time horizon. For IPCC AR6 GWP100, use CO₂=1; CH₄ fossil=28.1 and non-fossil=25.3; N₂O=267 (IPCC AR6 WGI 2025 errata). GWP is the time-integrated climate impact of equal masses emitted over the chosen horizon, not a per-molecule heat multiplier. Emissions inventories also require a defined system boundary and activity data.",
+                "gwp_values": {
+                  "CO2_GWP100": 1,
+                  "CH4_fossil_GWP100": 28.1,
+                  "CH4_non_fossil_GWP100": 25.3,
+                  "N2O_GWP100": 267
+                }
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d08_m01_air_pollutants_and_acid_rain"
+            ],
+            "leads_to": [
+              "d08_m03_policy_and_sustainability"
+            ],
+            "related": [
+              {
+                "target": "d02_m04_solar_thermal_geothermal_nuclear",
+                "relation": "low_lifecycle_ghg_in"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Green Planet Atmosphere",
+            "interactive_mechanic": "gwp_emission_and_policy_simulator",
+            "animation_spec": "CO₂/SO₂/O₃ layer gauges reacting to fuel mix and efficiency labels"
+          },
+          "scientific_note": "For physical GWP100 values, use the corrected IPCC AR6 WGI table in the 7 October 2025 errata: CO₂=1; fossil CH₄=28.1; non-fossil CH₄=25.3; N₂O=267. These are the corrected WGI physical metrics. The separately published AR6 WGIII Annex II inventory convention lists source-category values 27 (biogenic/fossil combustion) and 29.8 (fossil fugitive/process); do not mix the two approaches. Formal inventories must follow the reporting framework and version required by the regulator.",
+          "source_refs": [
+            "IPCC_AR6_WGI_ERRATA_2025",
+            "IPCC_AR6_WGIII_ANNEX_II"
+          ]
+        },
+        {
+          "module_id": "d08_m03_policy_and_sustainability",
+          "title": "Global Treaties, Energy Conservation Policy & Sustainable Development",
+          "ages_10_14": {
+            "starter_summary": "No country can solve climate change on its own. Nations sign agreements promising to cut what they release, then pass their own laws to back those promises up. The efficiency labels on appliances come from laws like these.",
+            "summary": "International frameworks like UNFCCC (1992) and the Kyoto Protocol (1997, covering 6 GHGs with Emissions Trading, Joint Implementation, and Clean Development Mechanism) coordinate climate action. Nationally, laws like India's Energy Conservation Act (2001) created the Bureau of Energy Efficiency (BEE), Standards & Labeling, Energy Conservation Building Codes (≥500 kW / 600 kVA), and mandatory audits for Designated Consumers.",
+            "sub_concepts": [
+              {
+                "concept_id": "treaties_and_ec_act",
+                "title": "UNFCCC, Kyoto Protocol & National Energy Conservation Laws",
+                "summary": "International frameworks like UNFCCC (1992) and the Kyoto Protocol (1997, covering 6 GHGs with Emissions Trading, Joint Implementation, and Clean Development Mechanism) coordinate climate action. Nationally, laws like India's Energy Conservation Act (2001) created the Bureau of Energy Efficiency (BEE), Standards & Labeling, Energy Conservation Building Codes (≥500 kW / 600 kVA), and mandatory audits for Designated Consumers.",
+                "key_policies": [
+                  "Energy Star & Top Runner: voluntary vs. mandatory appliance labeling.",
+                  "Net Metering & Interconnection Standards: let homes sell surplus solar power back to the grid."
+                ]
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "summary": "Sustainable development—meeting present needs without compromising future generations—balances economic security, social advancement, and environmental sustainability: non-renewables are depleted only as substitutes emerge, renewables are used within regeneration rates, and wastes stay within ecosphere assimilation capacity. Policy instruments span Kyoto CDM/JI/ETS, BEE/EC Act (2001) compliance (Rs 10,000 + Rs 1,000/day penalties), and Output-Based Environmental Regulations.",
+            "sub_concepts": [
+              {
+                "concept_id": "treaties_and_ec_act",
+                "title": "UNFCCC, Kyoto Protocol & National Energy Conservation Laws",
+                "summary": "Sustainable development—meeting present needs without compromising future generations—balances economic security, social advancement, and environmental sustainability: non-renewables are depleted only as substitutes emerge, renewables are used within regeneration rates, and wastes stay within ecosphere assimilation capacity. Policy instruments span Kyoto CDM/JI/ETS, BEE/EC Act (2001) compliance (Rs 10,000 + Rs 1,000/day penalties), and Output-Based Environmental Regulations."
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "treaties_and_ec_act",
+              "title": "UNFCCC, Kyoto Protocol & National Energy Conservation Laws",
+              "ages_10_14": {
+                "summary": "International frameworks like UNFCCC (1992) and the Kyoto Protocol (1997, covering 6 GHGs with Emissions Trading, Joint Implementation, and Clean Development Mechanism) coordinate climate action. Nationally, laws like India's Energy Conservation Act (2001) created the Bureau of Energy Efficiency (BEE), Standards & Labeling, Energy Conservation Building Codes (≥500 kW / 600 kVA), and mandatory audits for Designated Consumers.",
+                "key_policies": [
+                  "Energy Star & Top Runner: voluntary vs. mandatory appliance labeling.",
+                  "Net Metering & Interconnection Standards: let homes sell surplus solar power back to the grid."
+                ],
+                "starter_summary": "Countries around the world make agreements to share clean technology, label efficient appliances (like Energy Star), and protect nature for kids growing up tomorrow.",
+                "key_example": "Looking for efficiency star labels when buying a new fridge or air conditioner."
+              },
+              "ages_15_plus": {
+                "summary": "Sustainable development—meeting present needs without compromising future generations—balances economic security, social advancement, and environmental sustainability: non-renewables are depleted only as substitutes emerge, renewables are used within regeneration rates, and wastes stay within ecosphere assimilation capacity. Policy instruments span Kyoto CDM/JI/ETS, BEE/EC Act (2001) compliance (Rs 10,000 + Rs 1,000/day penalties), and Output-Based Environmental Regulations."
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d08_m02_climate_change_and_gwp",
+              "d05_m02_standby_leaking_electricity"
+            ],
+            "leads_to": [
+              "d09_m01_microgrids_and_ders",
+              "d10_m03_financial_appraisal"
+            ],
+            "related": [
+              {
+                "target": "d10_m01_energy_auditing",
+                "relation": "mandates_audits_via_EC_Act"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Green Planet Atmosphere",
+            "interactive_mechanic": "gwp_emission_and_policy_simulator",
+            "animation_spec": "CO₂/SO₂/O₃ layer gauges reacting to fuel mix and efficiency labels"
+          }
+        }
+      ],
+      "schema_version": "2.0.0"
+    },
+    {
+      "domain_id": "domain_09_future_energy_technologies",
+      "title": "Future Energy Technologies",
+      "missions": [
+        "mission_09"
+      ],
+      "modules": [
+        {
+          "module_id": "d09_m01_microgrids_and_ders",
+          "title": "Distributed Energy Resources (DERs) & Microgrids",
+          "ages_10_14": {
+            "starter_summary": "Instead of one huge power station far away, small solar panels and batteries can sit right where people live. Group them together and you have a microgrid, a small grid that can keep running if the main one fails.",
+            "summary": "Distributed Energy Resources (DERs) are small-scale generators (solar PV, wind) and storage units located close to users, cutting transmission losses and build time. A Microgrid groups interconnected loads and DERs within clear electrical boundaries as a single controllable entity.",
+            "sub_concepts": [
+              {
+                "concept_id": "microgrid_architecture",
+                "title": "Grid-Connected vs. Islanded Microgrids",
+                "summary": "Distributed Energy Resources (DERs) are small-scale generators (solar PV, wind) and storage units located close to users, cutting transmission losses and build time. A Microgrid groups interconnected loads and DERs within clear electrical boundaries as a single controllable entity.",
+                "key_attributes": [
+                  "Clear electrical boundaries.",
+                  "Central controller managing DERs and flexible loads.",
+                  "Installed capacity exceeding peak local load so it can disconnect and run in 'islanded mode'."
+                ]
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "summary": "Per the U.S. DOE definition, a microgrid operates in both grid-connected and islanded modes. Benefits include self-healing reliability, higher power quality, reduced T&D deferral costs, lower carbon emissions, and real-time price responsiveness—though meteorological variability of renewable DGs requires coordinated ESS dispatch and flexible-load curtailment.",
+            "sub_concepts": [
+              {
+                "concept_id": "microgrid_architecture",
+                "title": "Grid-Connected vs. Islanded Microgrids",
+                "summary": "Per the U.S. DOE definition, a microgrid operates in both grid-connected and islanded modes. Benefits include self-healing reliability, higher power quality, reduced T&D deferral costs, lower carbon emissions, and real-time price responsiveness—though meteorological variability of renewable DGs requires coordinated ESS dispatch and flexible-load curtailment."
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "microgrid_architecture",
+              "title": "Grid-Connected vs. Islanded Microgrids",
+              "ages_10_14": {
+                "summary": "Distributed Energy Resources (DERs) are small-scale generators (solar PV, wind) and storage units located close to users, cutting transmission losses and build time. A Microgrid groups interconnected loads and DERs within clear electrical boundaries as a single controllable entity.",
+                "key_attributes": [
+                  "Clear electrical boundaries.",
+                  "Central controller managing DERs and flexible loads.",
+                  "Installed capacity exceeding peak local load so it can disconnect and run in 'islanded mode'."
+                ],
+                "starter_summary": "Instead of one giant power plant miles away, neighborhoods can make their own clean power with rooftop solar, batteries, and smart controls—like a mini-grid!",
+                "key_example": "A school or neighborhood running on its own solar + battery microgrid during a storm."
+              },
+              "ages_15_plus": {
+                "summary": "Per the U.S. DOE definition, a microgrid operates in both grid-connected and islanded modes. Benefits include self-healing reliability, higher power quality, reduced T&D deferral costs, lower carbon emissions, and real-time price responsiveness—though meteorological variability of renewable DGs requires coordinated ESS dispatch and flexible-load curtailment."
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d07_m02_grid_protection_and_islanding",
+              "d02_m02_solar_pv_and_cstp"
+            ],
+            "leads_to": [
+              "d09_m02_smart_homes_evs_hydrogen"
+            ],
+            "related": [
+              {
+                "target": "d03_m03_grid_services",
+                "relation": "provides_local_ancillary_support"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Future Microgrid & H₂ Hub",
+            "interactive_mechanic": "prosumer_microgrid_and_ev_scheduler",
+            "animation_spec": "Two-way net-metering arrows, EV charging waves, and H₂ electrolyzer bubbles"
+          }
+        },
+        {
+          "module_id": "d09_m02_smart_homes_evs_hydrogen",
+          "title": "Smart Homes, Networked Appliances, EVs & Hydrogen",
+          "ages_10_14": {
+            "starter_summary": "Sensors can switch the lights off when a room empties. A smart meter shows a family what they are using right now. Spare electricity can also split water apart to make hydrogen, which stores clean energy for months.",
+            "summary": "Smart technologies eliminate waste automatically: occupancy sensors (infrared, acoustic, ultrasonic, microwave) and daylight-linked controls cut lighting energy; electronic ballasts replace lossy magnetic chokes; and networked power management (e.g., Intel 'Instantly Available' dropping 80 W PCs to 5 W sleep, or OpenPLANET remote building servers) cuts idle drain. Electrolysis passes an electric current through water to split it into hydrogen ions (H⁺) and hydroxide ions (OH⁻), producing hydrogen gas (H₂) and oxygen (O₂) that can be stored and later used to generate electricity.",
+            "sub_concepts": [
+              {
+                "concept_id": "smart_homes_and_lighting",
+                "title": "Smart Meters, Networked Power Management & Sensors",
+                "summary": "Smart technologies eliminate waste automatically: occupancy sensors (infrared, acoustic, ultrasonic, microwave) and daylight-linked controls cut lighting energy; electronic ballasts replace lossy magnetic chokes; and networked power management (e.g., Intel 'Instantly Available' dropping 80 W PCs to 5 W sleep, or OpenPLANET remote building servers) cuts idle drain.",
+                "ev_and_smart_meter": "Smart meters enable real-time pricing and two-way tracking for rooftop solar and electric vehicles (EVs)."
+              },
+              {
+                "concept_id": "hydrogen_energy",
+                "title": "Hydrogen Energy & Electrolysis",
+                "summary": "Electrolysis passes an electric current through water to split it into hydrogen ions (H⁺) and hydroxide ions (OH⁻), producing hydrogen gas (H₂) and oxygen (O₂) that can be stored and later used to generate electricity.",
+                "role_in_grid": "Acts as a clean chemical energy carrier and long-duration storage option for surplus renewable power."
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "summary": "Intelligent energy distribution integrates AMI smart meters, building automation (server-based device scheduling), and aggressive low-power sleep states for always-connected loads, alongside EV charging coordination and Variable Speed/PFC equipment. Water electrolysis converts surplus renewable electricity into storable hydrogen fuel (H₂ + O₂ separation), enabling sector coupling for heavy transport, industrial heat, and seasonal energy storage within sustainable grids.",
+            "sub_concepts": [
+              {
+                "concept_id": "smart_homes_and_lighting",
+                "title": "Smart Meters, Networked Power Management & Sensors",
+                "summary": "Intelligent energy distribution integrates AMI smart meters, building automation (server-based device scheduling), and aggressive low-power sleep states for always-connected loads, alongside EV charging coordination and Variable Speed/PFC equipment."
+              },
+              {
+                "concept_id": "hydrogen_energy",
+                "title": "Hydrogen Energy & Electrolysis",
+                "summary": "Water electrolysis converts surplus renewable electricity into storable hydrogen fuel (H₂ + O₂ separation), enabling sector coupling for heavy transport, industrial heat, and seasonal energy storage within sustainable grids."
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "smart_homes_and_lighting",
+              "title": "Smart Meters, Networked Power Management & Sensors",
+              "ages_10_14": {
+                "summary": "Smart technologies eliminate waste automatically: occupancy sensors (infrared, acoustic, ultrasonic, microwave) and daylight-linked controls cut lighting energy; electronic ballasts replace lossy magnetic chokes; and networked power management (e.g., Intel 'Instantly Available' dropping 80 W PCs to 5 W sleep, or OpenPLANET remote building servers) cuts idle drain.",
+                "ev_and_smart_meter": "Smart meters enable real-time pricing and two-way tracking for rooftop solar and electric vehicles (EVs).",
+                "starter_summary": "Smart homes use sensors to turn lights off when rooms are empty and smart meters to show families how much power they use right now.",
+                "key_example": "Classroom lights automatically dimming when sunlight pours through the windows."
+              },
+              "ages_15_plus": {
+                "summary": "Intelligent energy distribution integrates AMI smart meters, building automation (server-based device scheduling), and aggressive low-power sleep states for always-connected loads, alongside EV charging coordination and Variable Speed/PFC equipment."
+              }
+            },
+            {
+              "concept_id": "hydrogen_energy",
+              "title": "Hydrogen Energy & Electrolysis",
+              "ages_10_14": {
+                "summary": "Electrolysis passes an electric current through water to split it into hydrogen ions (H⁺) and hydroxide ions (OH⁻), producing hydrogen gas (H₂) and oxygen (O₂) that can be stored and later used to generate electricity.",
+                "role_in_grid": "Acts as a clean chemical energy carrier and long-duration storage option for surplus renewable power.",
+                "starter_summary": "Electricity from sun or wind can split water into hydrogen gas, which stores clean energy to power vehicles or generators later.",
+                "key_example": "Using solar electricity to split water (H₂O) into hydrogen (H₂) and oxygen (O₂)."
+              },
+              "ages_15_plus": {
+                "summary": "Water electrolysis converts surplus renewable electricity into storable hydrogen fuel (H₂ + O₂ separation), enabling sector coupling for heavy transport, industrial heat, and seasonal energy storage within sustainable grids."
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d09_m01_microgrids_and_ders",
+              "d05_m01_household_energy_breakdown"
+            ],
+            "leads_to": [
+              "d10_m01_energy_auditing"
+            ],
+            "related": [
+              {
+                "target": "d03_m02_storage_technologies",
+                "relation": "uses_batteries_and_h2"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Future Microgrid & H₂ Hub",
+            "interactive_mechanic": "prosumer_microgrid_and_ev_scheduler",
+            "animation_spec": "Two-way net-metering arrows, EV charging waves, and H₂ electrolyzer bubbles"
+          }
+        }
+      ],
+      "schema_version": "2.0.0"
+    },
+    {
+      "domain_id": "domain_10_auditing_emis_and_economics",
+      "title": "Energy Auditing, EMIS & Engineering Economics",
+      "missions": [
+        "mission_10"
+      ],
+      "modules": [
+        {
+          "module_id": "d10_m01_energy_auditing",
+          "title": "Preliminary vs. Detailed Energy Audits & 10-Step Methodology",
+          "ages_10_14": {
+            "starter_summary": "An energy audit is a health check for a building. A quick one reads the bills and spots the easy savings. A full one measures every major machine and traces where all the energy actually goes.",
+            "summary": "Energy audits fall into two types: Preliminary Audits (quick check using existing bills/data to spot no/low-cost savings) and Detailed Audits (a 3-phase, 10-step investigation measuring every major system and building an Energy & Material Balance).",
+            "sub_concepts": [
+              {
+                "concept_id": "audit_types_and_steps",
+                "title": "10-Step Detailed Energy Audit & Energy/Material Balance",
+                "summary": "Energy audits fall into two types: Preliminary Audits (quick check using existing bills/data to spot no/low-cost savings) and Detailed Audits (a 3-phase, 10-step investigation measuring every major system and building an Energy & Material Balance).",
+                "three_phases": [
+                  "Phase I (Pre-Audit): Steps 1–2 — Walk-through, team setup, interviews, awareness meeting.",
+                  "Phase II (Audit): Steps 3–9 — Process/utility diagrams, portable instrument surveys (kW, kVA, PF, RPM, flue gas), 24-hr trials, energy/material balance, ENCON ideas, cost-benefit analysis, management report.",
+                  "Phase III (Post-Audit): Step 10 — Implementation, action schedule, periodic follow-up."
+                ]
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "summary": "Detailed audits quantify energy intensity per unit product, reconcile calculated equipment consumption against utility invoices, and classify Energy Conservation (ENCON) options by capital tier (No/Low-cost housekeeping saving 5–10%, Medium-term <1–2 yr payback, Long-term capex saving another 10–15%) and Project Priority (A-Good, B-Maybe, C-Held, D-No).",
+            "sub_concepts": [
+              {
+                "concept_id": "audit_types_and_steps",
+                "title": "10-Step Detailed Energy Audit & Energy/Material Balance",
+                "summary": "Detailed audits quantify energy intensity per unit product, reconcile calculated equipment consumption against utility invoices, and classify Energy Conservation (ENCON) options by capital tier (No/Low-cost housekeeping saving 5–10%, Medium-term <1–2 yr payback, Long-term capex saving another 10–15%) and Project Priority (A-Good, B-Maybe, C-Held, D-No)."
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "audit_types_and_steps",
+              "title": "10-Step Detailed Energy Audit & Energy/Material Balance",
+              "ages_10_14": {
+                "summary": "Energy audits fall into two types: Preliminary Audits (quick check using existing bills/data to spot no/low-cost savings) and Detailed Audits (a 3-phase, 10-step investigation measuring every major system and building an Energy & Material Balance).",
+                "three_phases": [
+                  "Phase I (Pre-Audit): Steps 1–2 — Walk-through, team setup, interviews, awareness meeting.",
+                  "Phase II (Audit): Steps 3–9 — Process/utility diagrams, portable instrument surveys (kW, kVA, PF, RPM, flue gas), 24-hr trials, energy/material balance, ENCON ideas, cost-benefit analysis, management report.",
+                  "Phase III (Post-Audit): Step 10 — Implementation, action schedule, periodic follow-up."
+                ],
+                "starter_summary": "An energy audit is like a health checkup for a building or factory—engineers measure where energy goes, find leaks, and plan fixes.",
+                "key_example": "Walking through a school with a meter to find lights, fans, or heaters wasting power."
+              },
+              "ages_15_plus": {
+                "summary": "Detailed audits quantify energy intensity per unit product, reconcile calculated equipment consumption against utility invoices, and classify Energy Conservation (ENCON) options by capital tier (No/Low-cost housekeeping saving 5–10%, Medium-term <1–2 yr payback, Long-term capex saving another 10–15%) and Project Priority (A-Good, B-Maybe, C-Held, D-No)."
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d04_m03_supply_chain_losses",
+              "d06_m04_boilers_furnaces_waste_heat"
+            ],
+            "leads_to": [
+              "d10_m02_emis",
+              "d10_m03_financial_appraisal"
+            ],
+            "related": [
+              {
+                "target": "d08_m03_policy_and_sustainability",
+                "relation": "enforces_standards"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Master Engineer Command",
+            "interactive_mechanic": "10_step_audit_and_roi_payback_lab",
+            "animation_spec": "Sankey energy balance + payback/NPV investment meter"
+          }
+        },
+        {
+          "module_id": "d10_m02_emis",
+          "title": "Energy Management Information Systems (EMIS)",
+          "ages_10_14": {
+            "starter_summary": "A monitoring system puts every machine's energy use on one screen. It compares today against what the figure should be, so waste shows up at once instead of hiding inside a monthly bill.",
+            "summary": "An EMIS makes energy performance visible by tracking energy consumption, useful production output, and external drivers (temperature, humidity, occupancy). It reduces operational variability and benchmarks sites.",
+            "sub_concepts": [
+              {
+                "concept_id": "emis_architecture",
+                "title": "5-Layer EMIS & Operational Variability Reduction",
+                "summary": "An EMIS makes energy performance visible by tracking energy consumption, useful production output, and external drivers (temperature, humidity, occupancy). It reduces operational variability and benchmarks sites.",
+                "five_layers": [
+                  "1. Energy Account Centres (EACs) — furnaces, boilers, compressors, process lines.",
+                  "2. Metering & Inputs — energy, production, and environmental sensors.",
+                  "3. Data Capture & Integration — data historians.",
+                  "4. Data Analysis & Reporting — comparing actual vs. target kWh/ton.",
+                  "5. Management Systems — people & procedures acting on reports."
+                ]
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "summary": "EMIS alone saves nothing without organizational action; paired with structured management, it drives continuous improvement (communication, integration, optimized performance), narrows operational variability toward Target and Theoretical kWh/tonne, and reduces business risk from energy price volatility.",
+            "sub_concepts": [
+              {
+                "concept_id": "emis_architecture",
+                "title": "5-Layer EMIS & Operational Variability Reduction",
+                "summary": "EMIS alone saves nothing without organizational action; paired with structured management, it drives continuous improvement (communication, integration, optimized performance), narrows operational variability toward Target and Theoretical kWh/tonne, and reduces business risk from energy price volatility."
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "emis_architecture",
+              "title": "5-Layer EMIS & Operational Variability Reduction",
+              "ages_10_14": {
+                "summary": "An EMIS makes energy performance visible by tracking energy consumption, useful production output, and external drivers (temperature, humidity, occupancy). It reduces operational variability and benchmarks sites.",
+                "five_layers": [
+                  "1. Energy Account Centres (EACs) — furnaces, boilers, compressors, process lines.",
+                  "2. Metering & Inputs — energy, production, and environmental sensors.",
+                  "3. Data Capture & Integration — data historians.",
+                  "4. Data Analysis & Reporting — comparing actual vs. target kWh/ton.",
+                  "5. Management Systems — people & procedures acting on reports."
+                ],
+                "starter_summary": "An EMIS is a smart dashboard that watches every machine's energy use all the time so operators can spot waste right away.",
+                "key_example": "A live screen showing kWh per ton of product and alerting workers if a machine starts wasting power."
+              },
+              "ages_15_plus": {
+                "summary": "EMIS alone saves nothing without organizational action; paired with structured management, it drives continuous improvement (communication, integration, optimized performance), narrows operational variability toward Target and Theoretical kWh/tonne, and reduces business risk from energy price volatility."
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d10_m01_energy_auditing"
+            ],
+            "leads_to": [
+              "d10_m03_financial_appraisal"
+            ],
+            "related": [
+              {
+                "target": "d06_m02_industrial_controllers",
+                "relation": "monitors_real_time_meters"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Master Engineer Command",
+            "interactive_mechanic": "10_step_audit_and_roi_payback_lab",
+            "animation_spec": "Sankey energy balance + payback/NPV investment meter"
+          }
+        },
+        {
+          "module_id": "d10_m03_financial_appraisal",
+          "title": "Financial Appraisal, LCOE & ESCO Performance Contracting",
+          "ages_10_14": {
+            "starter_summary": "A more efficient machine costs money now and saves money later. Payback asks how many years pass before it has paid for itself. Other methods also allow for the fact that money today is worth more than money in ten years.",
+            "summary": "Energy investments are judged using Simple Payback Period = First Cost / (Yearly Benefits − Yearly Costs), Return on Investment (ROI), Internal Rate of Return (IRR), and Net Present Value (NPV). For power plants, Levelized Cost of Energy (LCOE) divides lifetime discounted costs by lifetime energy output.",
+            "sub_concepts": [
+              {
+                "concept_id": "payback_roi_npv_irr_lcoe_esco",
+                "title": "Evaluating Clean Energy & Efficiency Investments",
+                "summary": "Energy investments are judged using Simple Payback Period = First Cost / (Yearly Benefits − Yearly Costs), Return on Investment (ROI), Internal Rate of Return (IRR), and Net Present Value (NPV). For power plants, Levelized Cost of Energy (LCOE) divides lifetime discounted costs by lifetime energy output.",
+                "worked_example": "Combining a DG cooling tower with the main cooling tower saves 40 kW (336,000 kWh/yr, Rs. 13.4 Lakh/yr) for a Rs. 1.5 Lakh piping cost → Simple Payback < 2 months."
+              }
+            ]
+          },
+          "ages_15_plus": {
+            "summary": "Total project appraisal captures direct capex, incremental O&M, and staff training alongside non-energy benefits (productivity, product quality, reduced maintenance). Where internal capital is constrained, Energy Service Companies (ESCOs) provide end-to-end Energy Performance Contracting—financing, designing, and installing upgrades repaid directly from verified energy savings.",
+            "sub_concepts": [
+              {
+                "concept_id": "payback_roi_npv_irr_lcoe_esco",
+                "title": "Evaluating Clean Energy & Efficiency Investments",
+                "summary": "Total project appraisal captures direct capex, incremental O&M, and staff training alongside non-energy benefits (productivity, product quality, reduced maintenance). Where internal capital is constrained, Energy Service Companies (ESCOs) provide end-to-end Energy Performance Contracting—financing, designing, and installing upgrades repaid directly from verified energy savings."
+              }
+            ]
+          },
+          "concepts": [
+            {
+              "concept_id": "payback_roi_npv_irr_lcoe_esco",
+              "title": "Evaluating Clean Energy & Efficiency Investments",
+              "ages_10_14": {
+                "summary": "Energy investments are judged using Simple Payback Period = First Cost / (Yearly Benefits − Yearly Costs), Return on Investment (ROI), Internal Rate of Return (IRR), and Net Present Value (NPV). For power plants, Levelized Cost of Energy (LCOE) divides lifetime discounted costs by lifetime energy output.",
+                "worked_example": "Combining a DG cooling tower with the main cooling tower saves 40 kW (336,000 kWh/yr, Rs. 13.4 Lakh/yr) for a Rs. 1.5 Lakh piping cost → Simple Payback < 2 months.",
+                "starter_summary": "Before buying a better machine or solar panel, engineers check how many months or years it takes for the electricity savings to pay back the price!",
+                "key_example": "If an ₹8,000 upgrade saves ₹4,000 every year, it pays for itself in 2 years."
+              },
+              "ages_15_plus": {
+                "summary": "Total project appraisal captures direct capex, incremental O&M, and staff training alongside non-energy benefits (productivity, product quality, reduced maintenance). Where internal capital is constrained, Energy Service Companies (ESCOs) provide end-to-end Energy Performance Contracting—financing, designing, and installing upgrades repaid directly from verified energy savings."
+              }
+            }
+          ],
+          "topic_connections": {
+            "prerequisites": [
+              "d10_m01_energy_auditing",
+              "d01_m02_energy_vs_power"
+            ],
+            "leads_to": [],
+            "related": [
+              {
+                "target": "d08_m03_policy_and_sustainability",
+                "relation": "funds_efficiency_via_ESCOs"
+              }
+            ]
+          },
+          "game_design_hooks": {
+            "visual_metaphor": "Master Engineer Command",
+            "interactive_mechanic": "10_step_audit_and_roi_payback_lab",
+            "animation_spec": "Sankey energy balance + payback/NPV investment meter"
+          }
+        }
+      ],
+      "schema_version": "2.0.0"
+    }
+  ],
+  "release_metadata": {
+    "release_candidate": "2.1.0",
+    "last_scientific_review": "2026-12-14",
+    "review_status": "corrected_against_listed_authoritative_references; full subject-matter-expert sign-off still required",
+    "scope": {
+      "supported_age_tiers": [
+        "ages_10_14",
+        "ages_15_plus"
+      ],
+      "not_in_this_release": [
+        "ages_5_9",
+        "ages_10_13",
+        "ages_14_17 as separate selectable tiers"
+      ],
+      "note": "The playable hub exposes two tiers: Explorer (10–14) and Engineer (15+). The legacy three-tier copy is not an active selectable curriculum."
+    },
+    "safety_note": "Educational simulation only. Not a wiring, electrical installation, battery handling, high-voltage, or emergency-response instruction."
+  },
+  "scientific_reference_register": [
+    {
+      "id": "NASA_TSI_2024",
+      "organization": "NASA Goddard Space Flight Center",
+      "title": "Solar Irradiance Science",
+      "url": "https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science",
+      "supports": [
+        "Total solar irradiance reference near 1361 W/m²; varies over time."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGI_CH7",
+      "organization": "IPCC",
+      "title": "Climate Change 2021: The Physical Science Basis, Chapter 7",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "supports": [
+        "Original AR6 WGI Chapter 7 background; for corrected GWP table values use the official 7 October 2025 errata (IPCC_AR6_WGI_ERRATA_2025)."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGIII_ANNEX_II",
+      "organization": "IPCC",
+      "title": "AR6 WGIII Annex II: Definitions, Units and Conventions",
+      "url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-II.pdf",
+      "supports": [
+        "Published WGIII Annex II inventory-accounting convention that distinguishes methane source categories (27 for biogenic/fossil combustion and 29.8 for fossil fugitive/process); keep this reporting convention distinct from the corrected WGI physical GWP table in the 2025 errata."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "NREL_H2_ROUNDTRIP",
+      "organization": "National Renewable Energy Laboratory",
+      "title": "ARIES / Flatirons Facility – Hydrogen energy storage, NREL/TP-5700-79747 (2021)",
+      "url": "https://www.nrel.gov/docs/fy21osti/79747.pdf",
+      "supports": [
+        "Demonstrated 55% electrolyser system efficiency, 50% fuel-cell system efficiency and approximately 27% net AC-to-AC round-trip energy-storage efficiency for the documented PEM system."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "BEE_LABELS",
+      "organization": "Bureau of Energy Efficiency, Government of India",
+      "title": "Standards and Labelling Programme",
+      "url": "https://beeindia.gov.in/show_content.php?level=1&lid=322&ls_id=372",
+      "supports": [
+        "Appliance energy performance should use applicable product-specific label period and test protocol, not generic wattage assumptions."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "INDIA_SUPPLY_VOLTAGE",
+      "organization": "Punjab State Power Corporation Limited / Supply Code reference",
+      "title": "System of Supply and Supply Voltage",
+      "url": "https://pspcl.in/pdfs/twenty-seventeen/07/SupplyCode20242507.pdf",
+      "supports": [
+        "Example Indian low-voltage supply values: 230 V single phase and 400 V three phase; verify applicable local regulations and current utility code."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "THREE_PHASE_POWER",
+      "organization": "Bharat Skills, Directorate General of Training, Government of India",
+      "title": "Electrician (Power Distribution), Theory, 1st Year",
+      "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/64/English/TT/Electrician%20%28PD%29%20-%201st%20Year%20-%20TT%20%282022%29.pdf",
+      "supports": [
+        "Balanced three-phase real power formula P = √3 V_L I_L PF."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "FRAUNHOFER_PV_2025",
+      "organization": "Fraunhofer Institute for Solar Energy Systems ISE",
+      "title": "Photovoltaics Report (2025 edition; commercial module efficiency data through Q4 2024)",
+      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf",
+      "supports": [
+        "Commercial crystalline-silicon PV module efficiency range and shipment-weighted average for Q4 2024."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "NREL_ATB_BATTERY_2024",
+      "organization": "National Renewable Energy Laboratory",
+      "title": "Annual Technology Baseline 2024 – Utility-Scale PV-Plus-Battery",
+      "url": "https://atb.nlr.gov/electricity/2024/2023/utility-scale_pv-plus-battery",
+      "supports": [
+        "Illustrative AC round-trip efficiency assumptions of 85% for grid-charged and 87% for PV-coupled battery storage."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "EIA_BATTERY_RTE",
+      "organization": "U.S. Energy Information Administration",
+      "title": "Utility-scale batteries and pumped storage return about 80% of the electricity they store",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=46756",
+      "supports": [
+        "Observed fleet-average round-trip efficiency context; efficiency depends on system and measurement boundary."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGI_ERRATA_2025",
+      "organization": "Intergovernmental Panel on Climate Change (IPCC)",
+      "title": "AR6 WGI Errata, Version 7 October 2025 – corrected Chapter 7 GWP tables",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Errata.pdf",
+      "supports": [
+        "Corrected WGI GWP100 values following a calculation error: methane fossil 28.1, methane non-fossil 25.3, nitrous oxide 267; CO2=1. The errata supersedes the original 2021 Chapter 7 table for these values."
+      ],
+      "accessed": "2026-12-14"
+    }
+  ]
+}

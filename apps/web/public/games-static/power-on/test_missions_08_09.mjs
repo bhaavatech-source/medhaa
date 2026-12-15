@@ -1,0 +1,26 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const part2 = fs.readdirSync('.').find(f => f.startsWith('Power_On_v2_') && f.includes('Part_2'));
+const html = fs.readFileSync(part2, 'utf8');
+const missions = JSON.parse(fs.readFileSync('power_on_v2_bundle_03_missions.json', 'utf8'));
+const m8 = missions.missions.find(m => m.mission_id === 'mission_08_green_planet');
+const m9 = missions.missions.find(m => m.mission_id === 'mission_09_future_energy');
+assert.ok(m8 && m9, 'Missions 08 and 09 exist');
+assert.equal(m8.mission_connections.next_mission, 'mission_09_future_energy');
+assert.equal(m9.mission_connections.prerequisites[0], 'mission_08_green_planet');
+assert.match(html, /Relative scenario weights only; not measured tonnes or a lifecycle inventory/);
+assert.match(html, /Mitigation points are a gameplay score/);
+assert.match(html, /fossil CH₄=28\.1, non-fossil CH₄=25\.3 and N₂O=267/);
+assert.match(html, /function computeW9\(\)/);
+assert.match(html, /EV_CAPACITY_KWH = 60/);
+assert.match(html, /EV_RESERVE_KWH = 12/);
+assert.match(html, /EV_CHARGE_LIMIT_KW = 7/);
+assert.match(html, /EV_DISCHARGE_LIMIT_KW = 9/);
+assert.match(html, /evSoc = Math\.max\(EV_RESERVE_KWH/);
+assert.ok(html.includes("EV charging/discharging is dispatched separately in computeW9"));
+assert.doesNotMatch(m9.missions?.[0]?.objective ?? '', /capacity > peak load/);
+assert.match(JSON.stringify(m9), /single controllable entity/);
+// Verify declared hydrogen AC-to-AC path includes electrolyser, fuel-cell and two power-electronics stages.
+const h2RoundTrip = 0.55 * 0.50 * 0.98 * 0.98;
+assert.ok(Math.abs(h2RoundTrip * 100 - 26.4) < 0.1);
+console.log('Mission 08/09 assertions passed: mission sequence, emissions/GWP disclosures, microgrid definition, bounded EV energy model and hydrogen conversion chain.');

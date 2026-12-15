@@ -15,6 +15,7 @@ import { API_URL } from './utils/apiConfig';
 const ForgotPasswordPage = lazy(() => import('./pages/ForgotPasswordPage'));
 const ResetPasswordPage = lazy(() => import('./pages/ResetPasswordPage'));
 const ParentDemo = lazy(() => import('./pages/ParentDemo'));
+const MyMedhaaDemo = lazy(() => import('./pages/MyMedhaaDemo'));
 const TeacherDashboard = lazy(() => import('./pages/TeacherDashboard'));
 const TeacherLoginPage = lazy(() => import('./pages/TeacherLoginPage'));
 const SchoolReport = lazy(() => import('./pages/SchoolReport'));
@@ -72,6 +73,7 @@ function App() {
           <Route path="/forgot-password" element={account(<ForgotPasswordPage />)} />
           <Route path="/reset-password" element={account(<ResetPasswordPage />)} />
           <Route path="/parent/preview" element={<ParentDemo />} />
+          <Route path="/my-medhaa/preview" element={<MyMedhaaDemo />} />
           <Route path="/teacher/preview" element={<TeacherDashboard />} />
           <Route path="/school-report" element={<SchoolReport />} />
           <Route path="/login/parent" element={account(<ParentLoginPage />)} />
@@ -85,7 +87,7 @@ function App() {
           <Route path="/signup/teacher" element={account(<TeacherSignupPage />)} />
           <Route path="/signup/school" element={account(<SchoolSignupPage />)} />
 
-          <Route path="/subscribe" element={account(<SubscribePage apiUrl={API_URL} />)} />
+          <Route path="/subscribe" element={<SubscribePage apiUrl={API_URL} />} />
           <Route path="/subscribe/pay" element={account(<SubscribePayPage apiUrl={API_URL} />)} />
 
           <Route path="/student" element={<StudentDashboard />} />

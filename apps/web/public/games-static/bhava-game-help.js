@@ -16,6 +16,46 @@ window.BHAVA_GAME_HELP = {
 
   // ── Games that live in their own folder (added 2026-11-26) ─────────────────
   // Key = the folder name. Big "hub" games: tell the child exactly where to start.
+  // Power On lives in power-on/ but is opened by its full file name, so the key
+  // is that name rather than the folder. The second key covers power-on/ itself,
+  // which redirects to the same page.
+  'power_on_v2_—_unified_mission_hub___integration_shell': {
+    title: 'Power On',
+    goal: 'Travel ten worlds to learn where electricity comes from, then design a city\u2019s power yourself.',
+    steps: [
+      ['🗺️', 'Pick a world on the map and tap Launch. Start with W01.'],
+      ['📖', 'Read the short lesson, then open "Try it" and move the sliders until the target is met.'],
+      ['✅', 'Tap "Check yourself" and answer the questions to finish the world.'],
+    ],
+    tip: 'Every world is open from the start, but they make most sense in order.',
+    auto: false,
+  },
+
+  // Part 2 of Power On — the extra city activities for worlds 06–10.
+  'power_on_v2_—_part_2__worlds_06–10_(smart_city,_blackout_r': {
+    title: 'Power On — City Activities',
+    goal: 'Try the hands-on city activities that go with worlds 6 to 10 of Power On.',
+    steps: [
+      ['🏙️', 'Pick the activity for the world you are on.'],
+      ['🎛️', 'Change the settings and watch what happens to the city.'],
+      ['↩️', 'Tap Back when you are done to return to Power On.'],
+    ],
+    tip: 'These go with worlds 6 to 10. Finish the lesson there first.',
+    auto: false,
+  },
+
+  'power-on': {
+    title: 'Power On',
+    goal: 'Travel ten worlds to learn where electricity comes from, then design a city\u2019s power yourself.',
+    steps: [
+      ['🗺️', 'Pick a world on the map and tap Launch. Start with W01.'],
+      ['📖', 'Read the short lesson, then open "Try it" and move the sliders until the target is met.'],
+      ['✅', 'Tap "Check yourself" and answer the questions to finish the world.'],
+    ],
+    tip: 'Every world is open from the start, but they make most sense in order.',
+    auto: false,
+  },
+
   'bhava-smriti': {
     title: 'Medhā-smṛti',
     goal: 'Pick a world and find the matching pairs of picture cards.',

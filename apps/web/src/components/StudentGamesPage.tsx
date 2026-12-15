@@ -211,7 +211,10 @@ function buildFallbackGames(): GameWithAccess[] {
  * everyone, built from the local catalogue so no API call is needed.
  * The public Cognitive Assessment is left out because it needs the server.
  */
-const OPEN_ACCESS_HIDDEN_SLUGS = new Set(['medhaa-cognitive-assessment']);
+// bcs-lite-v3 is the My Medhā check-in itself. It is kept out of the open
+// catalogue for the same reason the panel is locked: the record it builds is
+// what a subscription pays for.
+const OPEN_ACCESS_HIDDEN_SLUGS = new Set(['medhaa-cognitive-assessment', 'bcs-lite-v3']);
 function buildOpenAccessGames(): GameWithAccess[] {
   return buildFallbackGames()
     .filter((game) => !OPEN_ACCESS_HIDDEN_SLUGS.has(game.slug))
@@ -236,6 +239,7 @@ function buildOpenAccessGames(): GameWithAccess[] {
 const CURATED_GAME_SLUGS: Record<Exclude<AgeGroup, 'aspirants'>, string[]> = {
   '5-9': [
     'dharana-arena',
+    'power-on',
     'focus-flash',
     'bhava-smriti',
     'memory-match-puzzle',
@@ -252,6 +256,7 @@ const CURATED_GAME_SLUGS: Record<Exclude<AgeGroup, 'aspirants'>, string[]> = {
   ],
   '10-13': [
     'dharana-arena',
+    'power-on',
     'focus-flash',
     'neuroflash-memory',
     'bhava-smriti',
@@ -275,6 +280,7 @@ const CURATED_GAME_SLUGS: Record<Exclude<AgeGroup, 'aspirants'>, string[]> = {
   ],
   '14-17': [
     'focus-under-distraction',
+    'power-on',
     'iq-test-level-3',
     'dharana-arena',
     'bhava-math-grid',
@@ -1188,6 +1194,20 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
       : entryPath
       ? `/games-static/${entryPath}`
       : folderBasedSlugs.has(slug) ? `/games-static/${slug}/index.html` : `/games-static/${slug}.html`;
+    if (slug === 'power-on') {
+      const tier = ageGroup === '5-9'
+        ? 'intermediate'
+        : ageGroup === '14-17' || ageGroup === 'aspirants'
+          ? 'expert'
+          : 'intermediate';
+      try {
+        localStorage.setItem('medhaa:power-on:profile', childStudentId ?? user?.id ?? 'guest');
+      } catch (error) {
+        console.error('Could not set the Power On profile storage key', error);
+      }
+      window.location.href = `${path}?tier=${tier}`;
+      return;
+    }
     window.location.href = path;
   }
 
@@ -1312,6 +1332,11 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
     };
   }, [lastCheckInAt]);
 
+  // My Medhā keeps a record over a year, which is the thing a subscription
+  // pays for, so the check-in itself is for subscribers. The section still
+  // shows what it is and where to read more — a bare padlock explains nothing.
+  const myMedhaaUnlocked = subscription?.status === 'ACTIVE';
+
   const myMedhaaCheckpoints = [
     { key: 'baseline', label: 'Baseline' },
     { key: '30', label: '30 days' },
@@ -1398,11 +1423,11 @@ const disclaimerBanner = (
     <Palette size={18} aria-hidden="true" /> <span className="student-header__nav-label">Age &amp; Theme</span>
   </button>
 
-  {OPEN_ACCESS ? null : subscription?.status === 'ACTIVE' ? (
+  {!OPEN_ACCESS && subscription?.status === 'ACTIVE' ? (
   <span className="student-header__subscribed">
     ✓ <span className="student-header__nav-label">Subscribed</span>
   </span>
-) : subscription?.status === 'PENDING' ? (
+) : !OPEN_ACCESS && subscription?.status === 'PENDING' ? (
   <span className="student-header__subscribed" style={{ opacity: 0.75 }}>
     <Clock3 size={18} aria-hidden="true" /> <span className="student-header__nav-label">Verifying Payment</span>
   </span>
@@ -1511,6 +1536,9 @@ const disclaimerBanner = (
             <div className="student-my-medhaa__icon" aria-hidden="true">✦</div>
             <div className="student-my-medhaa__eyebrow-wrap">
               <span className="student-section-kicker">MY MEDHĀ</span>
+              {!myMedhaaUnlocked && (
+                <span className="student-my-medhaa__student-name">🔒 For subscribers</span>
+              )}
             </div>
             <span className="student-my-medhaa__toggle" aria-hidden="true">{myMedhaaOpen ? '−' : '+'}</span>
           </button>
@@ -1519,14 +1547,18 @@ const disclaimerBanner = (
             <div className="student-my-medhaa__content">
               {studentName && <span className="student-my-medhaa__student-name">{studentName}'s journey</span>}
               <h2>
-                {myMedhaaStatus.state === 'baseline'
-                  ? 'Track your progress with My Medhā'
-                  : myMedhaaStatus.state === 'ready'
-                    ? 'Check My Medhā again'
-                    : 'Keep your Medhā journey going'}
+                {!myMedhaaUnlocked
+                  ? 'Follow your progress over a whole year'
+                  : myMedhaaStatus.state === 'baseline'
+                    ? 'Track your progress with My Medhā'
+                    : myMedhaaStatus.state === 'ready'
+                      ? 'Check My Medhā again'
+                      : 'Keep your Medhā journey going'}
               </h2>
               <p>
-                {myMedhaaStatus.state === 'baseline'
+                {!myMedhaaUnlocked
+                  ? 'My Medhā checks the same skills again at 30, 90 and 180 days and after a year, so you can see what has actually changed. The games all stay free — this is the part that keeps the record.'
+                  : myMedhaaStatus.state === 'baseline'
                   ? ''
                   : myMedhaaStatus.state === 'ready'
                     ? 'It is a good time for another free check-in. Repeating it helps you follow your journey over time.'
@@ -1557,17 +1589,45 @@ const disclaimerBanner = (
             </div>
 
             <div className="student-my-medhaa__actions">
+              {myMedhaaUnlocked ? (
+                <>
+                  <button
+                    type="button"
+                    className="student-my-medhaa__button"
+                    onClick={() => {
+                      playClick();
+                      navigate('/student/bcs-lite');
+                    }}
+                  >
+                    {myMedhaaStatus.state === 'baseline' ? 'Check My Medhā ' : 'Check My Medhā →'}
+                  </button>
+                  <span className="student-my-medhaa__free-note">Included in your plan</span>
+                </>
+              ) : (
+                <>
+                  <button
+                    type="button"
+                    className="student-my-medhaa__button"
+                    onClick={() => {
+                      playClick();
+                      navigate('/subscribe');
+                    }}
+                  >
+                    Plans for parents →
+                  </button>
+                  <span className="student-my-medhaa__free-note">Every game stays free</span>
+                </>
+              )}
               <button
                 type="button"
-                className="student-my-medhaa__button"
+                className="student-my-medhaa__secondary"
                 onClick={() => {
                   playClick();
-                  navigate('/student/bcs-lite');
+                  navigate('/my-medhaa/preview');
                 }}
               >
-                {myMedhaaStatus.state === 'baseline' ? 'Check My Medhā ' : 'Check My Medhā →'}
+                See a year of check-ins
               </button>
-              <span className="student-my-medhaa__free-note">Free check-in </span>
             </div>
           </div>}
 
@@ -1751,11 +1811,21 @@ const disclaimerBanner = (
         <section className="student-progress-strip">
           <div>
             <span className="student-section-kicker">KEEP GOING</span>
-            <h2>Play, explore, then check in again.</h2>
-            <p>My Medhā offers a separate check-in. Game activity is shown only when a game records it.</p>
+            <h2>{myMedhaaUnlocked ? 'Play, explore, then check in again.' : 'Play as much as you like.'}</h2>
+            <p>
+              {myMedhaaUnlocked
+                ? 'My Medhā offers a separate check-in. Game activity is shown only when a game records it.'
+                : 'Every game here is free. My Medhā keeps the record of how things change, and comes with a plan.'}
+            </p>
           </div>
-          <button type="button" onClick={() => { playClick(); navigate('/student/bcs-lite'); }}>
-            Check My Medhā →
+          <button
+            type="button"
+            onClick={() => {
+              playClick();
+              navigate(myMedhaaUnlocked ? '/student/bcs-lite' : '/subscribe');
+            }}
+          >
+            {myMedhaaUnlocked ? 'Check My Medhā →' : 'Plans for parents →'}
           </button>
         </section>
       </main>

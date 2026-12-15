@@ -1,0 +1,2914 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="aurora">
+  <title>Power On — City and Future Activities</title>
+  <script>
+    /* Local icon set — Lucide (ISC licence), inlined so this page needs no
+       network. It replaces the former https://unpkg.com/lucide script, which
+       left both icons blank whenever the CDN was unreachable. */
+    (function () {
+      var P = {
+        'compass': '<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>',
+        'cpu': '<rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>'
+      };
+      function svgFor(name) {
+        var body = P[name];
+        if (!body) return '';
+        return '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"'
+          + ' fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"'
+          + ' stroke-linejoin="round" class="po-icon" aria-hidden="true">' + body + '</svg>';
+      }
+      window.lucide = {
+        createIcons: function () {
+          var nodes = document.querySelectorAll('[data-lucide]');
+          for (var i = 0; i < nodes.length; i++) {
+            var el = nodes[i];
+            var html = svgFor(el.getAttribute('data-lucide'));
+            if (!html) { continue; }
+            var tmp = document.createElement('div');
+            tmp.innerHTML = html;
+            var svg = tmp.firstChild;
+            if (el.className && typeof el.className === 'string') {
+              svg.setAttribute('class', 'po-icon ' + el.className);
+            }
+            el.replaceWith(svg);
+          }
+        },
+        iconSvg: svgFor
+      };
+    })();
+  </script>
+  <!-- Shared shell stylesheet; bhava-game-nav.js and bhava-responsive.js
+       both depend on it. -->
+  <link rel="stylesheet" href="../bhava-responsive.css">
+  <style>
+    .skip-link {
+      position: absolute;
+      z-index: 9999;
+      top: 0.75rem;
+      left: 0.75rem;
+      padding: 0.7rem 1rem;
+      color: #081214;
+      background: #b8f1f5;
+      border: 2px solid currentColor;
+      border-radius: 0.5rem;
+      font-weight: 700;
+      transform: translateY(-160%);
+    }
+    .skip-link:focus {
+      transform: translateY(0);
+      outline: 3px solid #ffffff;
+      outline-offset: 3px;
+    }
+
+    :root {
+      color-scheme: dark;
+
+      /* Page and surfaces: deep oceanic slate steps (Aurora) */
+      --background: #0c1214;
+      --surface-container-low: #111a1e;
+      --surface-container: #152024;
+      --surface-container-high: #1c2a30;
+
+      /* Text */
+      --on-surface: #edf3f5;
+      --on-surface-variant: #94a8b0;
+
+      /* Borders */
+      --outline: #38515c;
+      --outline-variant: #213138;
+
+      /* Accents */
+      --primary: #63c7d6;
+      --on-primary: #081214;
+      --primary-container: #163840;
+      --on-primary-container: #c7f0f7;
+      --secondary: #5d7882;
+      --tertiary: #87d69b;
+      --error: #f27474;
+      --on-error: #1a0606;
+
+      /* Data series */
+      --data-1: #63c7d6;
+      --data-2: #87d69b;
+      --data-3: #e8b954;
+      --data-4: #f08c70;
+      --data-context: #415861;
+
+      /* Semantic */
+      --positive: #87d69b;
+      --warning: #e8b954;
+      --focus: #63c7d6;
+
+      /* Fonts */
+      /* System font stack, matching the hub: already on the device, so it
+         paints at once and needs no request to fonts.googleapis.com. */
+      --font-headline: 'Segoe UI Variable Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, system-ui, sans-serif;
+      --font-body: 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, system-ui, sans-serif;
+      --font-label: ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', 'SF Mono', Menlo, Consolas, monospace;
+
+      /* Type scale (Focused Tool / Simulation) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+
+      /* Shape */
+      --rounded: 0.5rem;
+      --rounded-lg: 0.75rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --hairline: 1px solid var(--outline-variant);
+      --hairline-strong: 1px solid var(--outline);
+      --panel-gradient: linear-gradient(180deg, #162226 0%, #111a1e 100%);
+      --heading-tracking: -0.025em;
+      --label-tracking: 0.06em;
+      --sage-tint: color-mix(in srgb, var(--tertiary) 14%, transparent);
+      --cyan-tint: color-mix(in srgb, var(--primary) 14%, transparent);
+      --amber-tint: color-mix(in srgb, var(--warning) 14%, transparent);
+      --error-tint: color-mix(in srgb, var(--error) 14%, transparent);
+      --focus-ring: 0 0 0 2px var(--background), 0 0 0 4px var(--focus);
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    button, input, select {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .app-shell {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .app-shell * { min-width: 0; }
+
+    /* Top Bar */
+    .top-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--hairline);
+    }
+    .title-block h1 {
+      margin: 0;
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.1;
+      color: var(--on-surface);
+    }
+    .title-block p {
+      margin: var(--space-xs) 0 0 0;
+      color: var(--on-surface-variant);
+      max-width: 62ch;
+      font-size: var(--body-size);
+    }
+
+    .header-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    /* Segmented Tier Switcher */
+    .tier-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .data-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+    .segmented-track {
+      display: inline-flex;
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-xs);
+      gap: var(--space-xs);
+    }
+    .seg-btn {
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border: 0;
+      border-radius: calc(var(--rounded) - 2px);
+      background: transparent;
+      color: var(--on-surface-variant);
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .seg-btn:hover { color: var(--on-surface); background: var(--surface-container); }
+    .seg-btn[aria-pressed="true"] {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--primary) 45%, transparent);
+    }
+
+    .mastery-summary {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      background: var(--surface-container);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 44px;
+    }
+    .mastery-count {
+      font-family: var(--font-label);
+      font-weight: 600;
+      color: var(--tertiary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* World Selector Rail */
+    .world-rail {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .world-tab {
+      min-height: 64px;
+      text-align: left;
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-sm) var(--space-md);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .world-tab:hover {
+      background: var(--surface-container-high);
+    }
+    .world-tab.active {
+      background: var(--panel-gradient);
+      box-shadow: inset 0 0 0 1px var(--primary), 0 0 0 1px var(--primary);
+    }
+    .world-tab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .world-num {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      color: var(--primary);
+      text-transform: uppercase;
+    }
+    .world-name {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--on-surface);
+      line-height: 1.2;
+    }
+    .status-dot {
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+      padding: 2px 6px;
+      border-radius: var(--rounded);
+      background: var(--surface-container-high);
+      color: var(--on-surface-variant);
+    }
+    .status-dot.done {
+      background: var(--sage-tint);
+      color: var(--tertiary);
+    }
+
+    /* Panels */
+    .panel {
+      background: var(--panel-gradient);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .well {
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+
+    /* World Banner & Phase Stepper */
+    .world-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--hairline);
+      margin-bottom: var(--space-lg);
+    }
+    .world-title-wrap h2 {
+      margin: var(--space-xs) 0 0 0;
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.15;
+    }
+    .world-subtitle {
+      margin: var(--space-xs) 0 0 0;
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+    }
+
+    .phase-switcher {
+      display: inline-flex;
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-xs);
+      gap: var(--space-xs);
+    }
+    .phase-btn {
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border: 0;
+      border-radius: calc(var(--rounded) - 2px);
+      background: transparent;
+      color: var(--on-surface-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .phase-btn:hover { color: var(--on-surface); background: var(--surface-container); }
+    .phase-btn.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 600;
+    }
+
+    /* Explain First Layout */
+    .explain-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .concept-stage {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .concept-stepper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+    .step-pill {
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--hairline);
+      background: var(--background);
+      color: var(--on-surface-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .step-pill:hover { background: var(--surface-container-high); color: var(--on-surface); }
+    .step-pill.active {
+      background: var(--cyan-tint);
+      color: var(--primary);
+      box-shadow: inset 0 0 0 1px var(--primary);
+    }
+
+    .svg-stage {
+      min-height: 290px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .svg-stage svg {
+      width: 100%;
+      height: auto;
+      max-height: 310px;
+      display: block;
+    }
+
+    .concept-copy-card {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      animation: cardFadeIn var(--dur-short) var(--ease-out);
+    }
+    @keyframes cardFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .concept-copy-card h3 {
+      margin: 0;
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+    .concept-copy-card p {
+      margin: 0;
+      color: var(--on-surface);
+      max-width: 65ch;
+    }
+    .formula-box {
+      background: var(--background);
+      border-left: 3px solid var(--primary);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+      font-family: var(--font-label);
+      font-size: 0.85rem;
+      color: var(--on-primary-container);
+    }
+    .conservation-note {
+      background: var(--sage-tint);
+      border: 1px solid color-mix(in srgb, var(--tertiary) 35%, transparent);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      font-size: 0.875rem;
+      color: var(--on-surface);
+      display: flex;
+      gap: var(--space-sm);
+      align-items: flex-start;
+    }
+    .conservation-note strong { color: var(--tertiary); }
+
+    .bridge-banner {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      gap: var(--space-sm);
+      align-items: flex-start;
+    }
+    .bridge-banner .bridge-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--warning);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      white-space: nowrap;
+    }
+
+    /* Action Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+      justify-content: space-between;
+    }
+    .btn {
+      min-height: 44px;
+      padding: 0 var(--space-lg);
+      border-radius: var(--rounded);
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 0.9375rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      border: 0;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out), opacity var(--dur-micro);
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: color-mix(in srgb, var(--primary) 88%, var(--on-surface));
+    }
+    .btn-secondary {
+      background: transparent;
+      border: var(--hairline-strong);
+      color: var(--on-surface);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      background: var(--surface-container-high);
+    }
+    .btn-success {
+      background: var(--tertiary);
+      color: var(--on-primary);
+    }
+
+    /* Play Second Layout */
+    .play-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(155px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .metric-tile {
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .metric-value {
+      font-family: var(--font-headline);
+      font-size: 1.5rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: var(--heading-tracking);
+      color: var(--on-surface);
+      line-height: 1.1;
+    }
+    .metric-delta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .metric-delta.good { color: var(--tertiary); }
+    .metric-delta.warn { color: var(--warning); }
+    .metric-delta.bad { color: var(--error); }
+
+    /* Controls Form */
+    .control-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .control-item {
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .control-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+    }
+    .control-header label {
+      font-weight: 600;
+      color: var(--on-surface);
+      font-size: 0.9375rem;
+    }
+    .control-readout {
+      font-family: var(--font-label);
+      font-size: 0.875rem;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+    .control-hint {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+    input[type="range"] {
+      width: 100%;
+      min-height: 36px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    .toggle-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      background: var(--background);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 54px;
+    }
+    .toggle-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .toggle-meta strong {
+      font-size: 0.9375rem;
+      font-weight: 600;
+    }
+    .toggle-meta span {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+    .switch-btn {
+      min-width: 78px;
+      min-height: 44px;
+      border-radius: var(--rounded);
+      border: var(--hairline-strong);
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .switch-btn[aria-pressed="true"] {
+      background: var(--sage-tint);
+      color: var(--tertiary);
+      border-color: var(--tertiary);
+    }
+
+    /* Interactive SVG Schematic & Charts */
+    .sim-visual-well {
+      min-height: 320px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .sim-visual-well svg {
+      width: 100%;
+      height: auto;
+      min-height: 240px;
+      display: block;
+    }
+    .clickable-svg-node {
+      cursor: pointer;
+      transition: opacity var(--dur-micro) var(--ease-out);
+    }
+    .clickable-svg-node:hover { opacity: 0.85; }
+
+    /* Objective Checklist */
+    .objective-box {
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .obj-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .obj-item {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+    .obj-item.met { color: var(--tertiary); }
+
+    /* Coach Popup (Inline Cause-and-Effect Drawer/Popover) */
+    .coach-popup {
+      margin-top: var(--space-md);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      border: 1px solid var(--primary);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      display: none;
+      flex-direction: column;
+      gap: var(--space-sm);
+      animation: cardFadeIn var(--dur-short) var(--ease-out);
+    }
+    .coach-popup.visible { display: flex; }
+    .coach-popup.success {
+      border-color: var(--tertiary);
+      background: color-mix(in srgb, var(--tertiary) 16%, var(--surface-container-low));
+      color: var(--on-surface);
+    }
+    .coach-popup.warning {
+      border-color: var(--warning);
+      background: color-mix(in srgb, var(--warning) 16%, var(--surface-container-low));
+      color: var(--on-surface);
+    }
+    .coach-popup.error {
+      border-color: var(--error);
+      background: color-mix(in srgb, var(--error) 16%, var(--surface-container-low));
+      color: var(--on-surface);
+    }
+    .coach-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .coach-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .coach-close {
+      min-width: 44px;
+      min-height: 44px;
+      background: transparent;
+      border: var(--hairline-strong);
+      border-radius: var(--rounded);
+      color: inherit;
+      cursor: pointer;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+    }
+    .coach-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .coach-cell {
+      background: color-mix(in srgb, var(--background) 65%, transparent);
+      border: var(--hairline);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .coach-cell strong {
+      display: block;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--primary);
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+    }
+    th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface-variant);
+      text-align: left;
+      padding: var(--space-sm);
+      border-bottom: var(--hairline-strong);
+    }
+    td {
+      padding: var(--space-sm);
+      border-bottom: var(--hairline);
+      font-variant-numeric: tabular-nums;
+    }
+    .num { text-align: right; font-family: var(--font-label); }
+
+    /* SVG Animations */
+    .flow-dash {
+      stroke-dasharray: 8 6;
+      animation: dashFlow 1.4s linear infinite;
+    }
+    .flow-dash-slow {
+      stroke-dasharray: 6 6;
+      animation: dashFlow 2.2s linear infinite;
+    }
+    .spin-slow {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: spinSlow 6s linear infinite;
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -28; }
+    }
+    @keyframes spinSlow {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: var(--hairline);
+      padding-top: var(--space-md);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      color: var(--on-surface-variant);
+      font-size: 0.8125rem;
+    }
+
+    @media (max-width: 900px) {
+      .world-rail { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .explain-grid, .play-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .app-shell { padding: var(--space-sm); }
+      .world-rail { grid-template-columns: 1fr; }
+      .panel { padding: var(--space-md); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#app-main">Skip to main content</a>
+<main class="app-shell" id="app-main">
+    <header class="top-header">
+      <div class="title-block">
+        <h1>Power On: Cities and the Future</h1>
+        <p>Interactive energy engineering missions covering smart city efficiency, blackout rescue, climate science, future microgrids, and financial appraisal.</p>
+      </div>
+      <div class="header-controls">
+        <a class="btn btn-secondary" id="return-to-hub" href="./Power_On_v2_%23U2014_Unified_Mission_Hub___Integration_Shell.html">← All worlds</a>
+        <div class="tier-group">
+          <span class="data-label">Age group</span>
+          <div class="segmented-track" role="group" aria-label="Choose your age group">
+            <button type="button" class="seg-btn" id="tier-explorer" aria-pressed="true" onclick="setTier('explorer')">
+              <i data-lucide="compass" width="16" height="16"></i>
+              Ages 10–14
+            </button>
+            <button type="button" class="seg-btn" id="tier-engineer" aria-pressed="false" onclick="setTier('engineer')">
+              <i data-lucide="cpu" width="16" height="16"></i>
+              Ages 15+
+            </button>
+          </div>
+        </div>
+        <div class="tier-group">
+          <span class="data-label">Your progress</span>
+          <div class="mastery-summary">
+            <span class="mastery-count" id="mastery-readout">0 / 5 worlds completed</span>
+            <button type="button" class="btn btn-secondary" id="reset-btn" style="min-height: 36px; padding: 0 var(--space-sm); font-size: 0.75rem;" onclick="handleReset(this)">Reset progress</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="world-rail" aria-label="Worlds 06 to 10">
+      <button type="button" class="world-tab active" id="tab-w6" onclick="selectWorld(6)">
+        <div class="world-tab-top">
+          <span class="world-num">World 06</span>
+          <span class="status-dot" id="badge-w6">Ready</span>
+        </div>
+        <span class="world-name">Smart City</span>
+      </button>
+      <button type="button" class="world-tab" id="tab-w7" onclick="selectWorld(7)">
+        <div class="world-tab-top">
+          <span class="world-num">World 07</span>
+          <span class="status-dot" id="badge-w7">Ready</span>
+        </div>
+        <span class="world-name">Blackout Rescue</span>
+      </button>
+      <button type="button" class="world-tab" id="tab-w8" onclick="selectWorld(8)">
+        <div class="world-tab-top">
+          <span class="world-num">World 08</span>
+          <span class="status-dot" id="badge-w8">Ready</span>
+        </div>
+        <span class="world-name">Green Planet</span>
+      </button>
+      <button type="button" class="world-tab" id="tab-w9" onclick="selectWorld(9)">
+        <div class="world-tab-top">
+          <span class="world-num">World 09</span>
+          <span class="status-dot" id="badge-w9">Ready</span>
+        </div>
+        <span class="world-name">Future Energy</span>
+      </button>
+      <button type="button" class="world-tab" id="tab-w10" onclick="selectWorld(10)">
+        <div class="world-tab-top">
+          <span class="world-num">World 10</span>
+          <span class="status-dot" id="badge-w10">Ready</span>
+        </div>
+        <span class="world-name">Master Engineer</span>
+      </button>
+    </nav>
+
+    <section class="panel" id="workspace" aria-live="polite">
+      <div class="world-header-bar">
+        <div class="world-title-wrap">
+          <span class="data-label" id="world-kicker">World 06 · Learn the idea</span>
+          <h2 id="world-title">Smart City: Efficiency &amp; Waste-Heat Recovery</h2>
+          <p class="world-subtitle" id="world-subtitle"></p>
+        </div>
+        <div class="phase-switcher" role="group" aria-label="Choose an activity">
+          <button type="button" class="phase-btn active" id="phase-explain" onclick="setPhase('explain')">Understand the idea</button>
+          <button type="button" class="phase-btn" id="phase-play" onclick="setPhase('play')">Try the simulation</button>
+        </div>
+      </div>
+
+      <!-- Phase 1: Explain First -->
+      <div id="explain-container">
+        <div class="explain-grid">
+          <div class="concept-stage">
+            <div class="concept-stepper" id="concept-stepper"></div>
+            <div class="well svg-stage" id="concept-svg-stage" aria-label="Animated concept diagram"></div>
+            <div class="bridge-banner" id="world-bridge"></div>
+          </div>
+          <div class="concept-copy-card" id="concept-copy"></div>
+        </div>
+      </div>
+
+      <!-- Phase 2: Play Second -->
+      <div id="play-container" style="display: none;">
+        <div class="metrics-strip" id="sim-metrics"></div>
+        <div class="play-grid">
+          <div class="well sim-visual-well" id="sim-visual"></div>
+          <div class="control-stack">
+            <div class="objective-box" id="sim-objectives"></div>
+            <div id="sim-controls" class="control-stack"></div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary" onclick="setPhase('explain')">← Review the idea</button>
+              <button type="button" class="btn btn-primary" id="evaluate-btn" onclick="evaluateCurrentWorld()">Check my solution</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Inline Coach Popup -->
+      <aside class="coach-popup" id="coach-popup" role="status" aria-live="polite">
+        <div class="coach-head">
+          <div class="coach-title" id="coach-title">Engineering Coach</div>
+          <button type="button" class="coach-close" onclick="hideCoach()">Dismiss</button>
+        </div>
+        <div id="coach-body"></div>
+      </aside>
+    </section>
+
+    <footer class="site-footer">
+      <span>Energy is conserved as it moves through every system. Some spreads into the surroundings as heat, sound, or other forms.</span>
+      <span>Sources: Energy Fundamental Concepts, Electrical Efficiency Systems, Renewable Energy Systems, EMIS &amp; Financial Appraisal, Standby Power Studies (IEA/CLASP).</span>
+      <span id="part2-state-status">Your progress is saved with the game.</span>
+    </footer>
+  </main>
+
+  <api-shim></api-shim>
+  <script>
+    const DEFAULT_STATE = {
+      tier: 'explorer',
+      activeWorld: 6,
+      activePhase: 'explain',
+      conceptStep: { 6: 0, 7: 0, 8: 0, 9: 0, 10: 0 },
+      completedWorlds: [],
+      w6: { vfdSpeed: 100, flueDrop: 0, mdc: false, apfc: false, ballast: false, heatPump: false },
+      w7: { scenario: 'fault', cbFaultOpen: false, shedMall: false, shedLights: false, shedHospital: false, storageOn: false, islanded: false },
+      w8: { coal: 45, gas: 25, hydroGeo: 12, windSolar: 13, biogas: 5, labelling: false, methaneCapture: false, scrubbers: false },
+      w9: { hour: 13, pvKw: 40, storageKwh: 60, h2System: false, smartStandby: false, v2g: false, islandMode: false },
+      w10: { discountRate: 10, ems: false, vfd: false, econ: false, led: false, solar: false, heatPump: false }
+    };
+
+    function cloneDefaults() {
+      return JSON.parse(JSON.stringify(DEFAULT_STATE));
+    }
+
+    const HUB_STATE_PATH = './Power_On_v2_%23U2014_Unified_Mission_Hub___Integration_Shell.html';
+    let stateLoadError = '';
+
+    let appState = cloneDefaults();
+    const POWER_ON_STORAGE_KEY = 'medha.powerOn.v2.state';
+
+    function readPowerOnLocalState() {
+      try {
+        const raw = window.localStorage.getItem(POWER_ON_STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : {};
+        return parsed && typeof parsed === 'object' ? parsed : {};
+      } catch (error) { return {}; }
+    }
+
+    function writePowerOnLocalState(nextState) {
+      try {
+        window.localStorage.setItem(POWER_ON_STORAGE_KEY, JSON.stringify(nextState));
+        return true;
+      } catch (error) { return false; }
+    }
+
+    const WORLDS_META = {
+      6: {
+        num: `World 06`,
+        title: `Smart City: Demand Control, Motors & Waste-Heat Recovery`,
+        explorerSub: `Discover how smart controllers, variable-speed motors, boiler economisers, and heat pumps cut unnecessary fuel burn and prevent power surges.`,
+        engineerSub: `Optimise Demand-Side Management (DSM), Affinity Law VFD drives, illustrative economiser heat-recovery model with a modeled flue-exit/dew-point limit, and vapour-compression cycles.`,
+        bridgeTo: `World 07 (Blackout Rescue)`,
+        bridgeText: `When factories shave 30-minute demand spikes and smooth power factor in World 06, the main grid avoids the sudden overloads that trigger emergencies in World 07.`
+      },
+      7: {
+        num: `World 07`,
+        title: `Blackout Rescue: Fault Protection, Load Shedding & Islanding`,
+        explorerSub: `Act as grid dispatcher! Isolate a damaged power line, protect hospitals, and use batteries to keep the city at 50 Hz.`,
+        engineerSub: `Execute selective short-circuit breaker isolation, priority load shedding, fast ESS frequency response, and microgrid islanding.`,
+        bridgeTo: `World 08 (Green Planet)`,
+        bridgeText: `Using clean batteries and flywheels for peak rescue in World 07 avoids firing up smoky emergency diesel and coal plants in World 08.`
+      },
+      8: {
+        num: `World 08`,
+        title: `Green Planet: Emissions, Acid Rain, GWP & Sustainable Mix`,
+        explorerSub: `Balance the planet's energy budget! Stop acid rain, capture landfill methane, and build a cleaner electricity mix.`,
+        engineerSub: `Analyse Earth's 240 W/m² radiative balance, anthropogenic CO₂ (80% fossil share), GWP methane mitigation, and Energy Intensity policy.`,
+        bridgeTo: `World 09 (Future Energy)`,
+        bridgeText: `Retiring fossil-fuel generation in World 08 creates the need for smart, decentralised microgrids, EVs, and green hydrogen in World 09.`
+      },
+      9: {
+        num: `World 09`,
+        title: `Future Energy: Microgrids, DERs, EVs & Hydrogen`,
+        explorerSub: `Design a 24-hour smart neighbourhood that powers itself using rooftop solar, smart appliances, EV batteries, and hydrogen fuel cells.`,
+        engineerSub: `Architect an islandable DER microgrid integrating V2G storage, standby-load elimination, electrolysis, and zero-moving-part fuel cells.`,
+        bridgeTo: `World 10 (Master Engineer)`,
+        bridgeText: `A brilliant technical microgrid in World 09 still needs an energy audit, EMIS monitoring, and positive NPV/IRR in World 10 to win approval.`
+      },
+      10: {
+        num: `World 10`,
+        title: `Master Engineer: Energy Audits, EMIS & Financial Appraisal`,
+        explorerSub: `Trace energy from fuel to tap, install an Energy Management Information System, and pick upgrades that pay for themselves quickly!`,
+        engineerSub: `Combine primary-to-end-use conversion audits, EMIS governance, Simple Payback Period, ROI, NPV, and IRR capital budgeting.`,
+        bridgeTo: `System Mastery Complete`,
+        bridgeText: `Worlds 06–10 form one connected loop: smart efficiency lowers grid stress, clean storage prevents blackouts, renewables cut emissions, and sound finance scales it all.`
+      }
+    };
+
+    const CONCEPTS = {
+      6: [
+        {
+          title: `Demand-Side Management & Controllers (MDC & APFC)`,
+          explorer: `High-voltage factories pay extra for their single highest 30-minute surge of power in a month! A Maximum Demand Controller (MDC) sounds an alarm and temporarily switches off non-essential machines in order. Meanwhile, an Automatic Power Factor Controller (APFC) balances electrical current so lines stay cool instead of heating up.`,
+          engineer: `High-tension tariffs penalise isolated 30-minute maximum demand peaks. An MDC monitors real-time kVA/kW demand and executes sequential contactor load shedding before the preset limit. An Intelligent Power Factor Controller (IPFC) measures capacitor step ratings during its first hour to switch kVAr banks cleanly without hunting, reducing reactive current and I²R thermal dissipation.`,
+          formula: `Apparent Power S (kVA) = Real Power P (kW) / Power Factor (cos φ) · Target PF ≥ 0.95`,
+          conservation: `Improving power factor does not create energy; it reduces oscillating reactive current in cables, lowering unwanted resistive thermal dissipation.`,
+          svg: `w6_c1`
+        },
+        {
+          title: `Motors, Soft Starters, VFDs & Smart Lighting`,
+          explorer: `Across-the-line motor starting can draw several times rated current; the exact inrush depends on the motor and load. A Soft Starter limits the starting-current surge, while a Variable Speed Drive (VFD) adjusts pump and fan speed. At 80% speed, the ideal centrifugal-load shaft-power estimate is 0.8³ = 51.2% of the full-speed value under suitable affinity-law assumptions; actual electrical input depends on the system. Electronic ballasts and occupancy/daylight controls can reduce lighting energy use.`,
+          engineer: `Centrifugal pumps and fans obey the Affinity Laws: Flow ∝ N, Head ∝ N², Torque ∝ N², and Power ∝ N³. Throttling a valve converts excess shaft work into turbulent thermal dissipation, whereas a VFD lowers supply frequency so P drops cubically (0.8³ = 51.2%). Electronic ballasts operate lamps using high-frequency electronic conversion and can avoid some magnetic-ballast losses; occupancy and daylight controls reduce operating hours. The game’s lighting retrofit saving is an illustrative package assumption, not a universal frequency-based efficiency rule.`,
+          formula: `Affinity Law: P₂ / P₁ = (N₂ / N₁)³ · At 80% speed: P₂ = (0.80)³ = 51.2% (48.8% conserved)`,
+          conservation: `Instead of throttling fluid flow and dissipating mechanical energy as heat across a valve, a VFD adjusts electrical input directly to the work required.`,
+          svg: `w6_c2`
+        },
+        {
+          title: `Waste-Heat Recovery: Economisers, Heat Wheels & Heat Pipes`,
+          explorer: `Hot gases rushing up a factory chimney still carry valuable thermal energy! An Economiser uses that hot exhaust gas to pre-warm cold water entering the boiler: the game uses an illustrative 1% fuel-saving point for each 22°C of flue-temperature reduction; actual savings and safe limits depend on the boiler, fuel and system design. Heat Wheels spin between warm exhaust and cool fresh air, while sealed Heat Pipes transfer heat rapidly using evaporating liquid.`,
+          engineer: `Flue-gas economisers recover sensible thermal energy to preheat boiler feedwater; for this gameplay scenario, each 22°C reduction represents 1% modeled fuel savings. Actual savings are not universal; flue-gas exit temperature must remain above a fuel- and system-dependent corrosion/dew-point limit. Rotary Heat Wheels regenerate sensible/latent heat between counter-flowing ducts, and passive Heat Pipes transfer thermal energy via sealed evaporation-condensation cycles with no moving parts.`,
+          formula: `Game scenario only: ΔT_flue = 22°C → 1.0% modeled fuel saving; verify real boiler data and dew point`,
+          conservation: `Thermal energy that would otherwise disperse into the outdoor atmosphere is transferred back into the feedwater or incoming air stream.`,
+          svg: `w6_c3`
+        },
+        {
+          title: `Vapour-Compression Heat Pumps`,
+          explorer: `A heat pump does not burn fuel to make heat—it moves existing thermal energy from a cooler place to a warmer place, just like a refrigerator in reverse! Using a compressor, condenser, expansion valve, and evaporator (plus a reversing valve), 1 unit of electricity can deliver 3 to 4 units of useful warmth.`,
+          engineer: `Per the Clausius statement of the Second Law of Thermodynamics, moving heat from a low-temperature reservoir (Q_L) to a higher-temperature reservoir (Q_H) requires mechanical compressor work (W). A 4-component vapour-compression cycle (evaporator → compressor → condenser → expansion valve) with a 3-way switching valve reverses between summer cooling and winter heating.`,
+          formula: `Q_H = Q_L + W_compressor · Coefficient of Performance COP_heating = Q_H / W`,
+          conservation: `Heat pumps obey conservation of energy: useful heat delivered (Q_H) equals thermal energy absorbed from the ground/air (Q_L) plus electrical work input (W).`,
+          svg: `w6_c4`
+        }
+      ],
+      7: [
+        {
+          title: `Grid Balance & Bus Power Flow`,
+          explorer: `Electricity cannot sit idle in standard AC wires—at every single second, power stations must supply the exact power homes and factories are using. If demand suddenly exceeds supply (like plugging in too many heavy appliances at once), circuit breakers trip to protect cables from overheating.`,
+          engineer: `Modern power networks interconnect generators and loads across transmission buses. Because AC grid energy cannot be stored directly in conductors, active generation must match total load plus network thermal dissipation instantaneously, maintaining system frequency at 50.0 Hz.`,
+          formula: `Σ P_generation = Σ P_loads + Σ P_thermal_dissipation · Nominal Frequency f = 50.0 Hz`,
+          conservation: `Imbalance between mechanical turbine torque and electrical load torque changes generator rotor kinetic energy, showing up immediately as a frequency drop or rise.`,
+          svg: `w7_c1`
+        },
+        {
+          title: `Short-Circuit Faults & Selective Protection`,
+          explorer: `When storm damage or failed insulation touches a live wire to the ground, a short circuit lets massive current surge toward the fault. Smart circuit breakers are placed across every branch so they snap open in milliseconds—isolating only the broken section while keeping the rest of the city lit!`,
+          engineer: `Short-circuit faults connect a current-carrying conductor unintentionally to ground, drawing destructive fault currents that threaten voltage collapse and cascading blackouts. Distributed protection relays and circuit breakers selectively isolate only the faulted bus segment without destabilising healthy network sections.`,
+          formula: `Fault Isolation Time < 100 ms · Selective Trip = Isolate Faulted Feeder Only`,
+          conservation: `Uncontrolled fault current converts vast electrical energy rapidly into destructive heat and arc light; fast breakers interrupt the path safely.`,
+          svg: `w7_c2`
+        },
+        {
+          title: `Priority Load Shedding`,
+          explorer: `During an emergency power shortage, dispatchers cannot treat every plug equally. Essential services—hospitals, water pumps, and emergency radios—stay powered while flexible loads like shopping centre air conditioning or decorative floodlights are temporarily paused.`,
+          engineer: `Under-frequency load shedding (UFLS) and Demand-Side Management curtail flexible, non-critical loads in ranked priority tiers to restore active power balance and act according to system-specific frequency thresholds, delays and coordination settings to protect critical infrastructure; no single UFLS threshold applies to every grid.`,
+          formula: `Load Shed Required ≥ P_deficit · Priority 1: Hospitals & Water (Protected)`,
+          conservation: `Reducing non-essential load lowers electromagnetic braking torque on remaining generators, allowing stored rotational kinetic energy to stabilise frequency.`,
+          svg: `w7_c3`
+        },
+        {
+          title: `Islanding & Energy Storage Systems (ESS)`,
+          explorer: `If the main grid goes down, a smart neighbourhood with its own solar panels and batteries can flip a boundary switch and run safely as an independent "island"! Flywheels, batteries, and pumped-hydro reservoirs bridge the gap in milliseconds and can even "black-start" a dark grid.`,
+          engineer: `Energy Storage Systems convert electrical energy into electrochemical (batteries), kinetic (flywheels), or gravitational potential (pumped hydro) forms. During grid disturbances, an islandable microgrid disconnects at the Point of Common Coupling (PCC), using ESS for rapid frequency response, generator bridging, and black-start energisation.`,
+          formula: `Island Stability: P_DER + P_ESS ≥ P_critical_load · Black-Start Capable`,
+          conservation: `Because AC electricity cannot be stored directly, ESS converts electrical energy into chemical, kinetic, or potential energy and transforms it back on demand.`,
+          svg: `w7_c4`
+        }
+      ],
+      8: [
+        {
+          title: `Earth's Energy Budget & Climate Change`,
+          explorer: `Every year, Earth's land, oceans, and air absorb an average of 240 watts of solar power per square metre. A natural blanket of greenhouse gases keeps our planet warm enough for life, but burning coal, oil, and gas adds extra CO₂—causing Earth to take in more thermal energy than it radiates back to space.`,
+          engineer: `Earth absorbs ~240 W/m² of solar irradiance on average. Fossil fuel combustion (power stations, transport, industry) drives roughly 80% of anthropogenic CO₂ emissions. Rising infrared-absorbing gas concentrations create radiative forcing, warming global surface temperatures at ~0.3°C per decade.`,
+          formula: `Solar Absorbed ≈ 240 W/m² · Fossil Combustion ≈ 80% of Anthropogenic CO₂`,
+          conservation: `Global warming is an energy-budget imbalance: Earth absorbs solar radiation faster than infrared radiation can transfer thermal energy back out to space.`,
+          svg: `w8_c1`
+        },
+        {
+          title: `Air Pollutants & Transboundary Acid Rain`,
+          explorer: `Burning coal and vehicle fuels does not just release CO₂—it also emits soot particles, mercury, ozone-forming gases, and sulphur and nitrogen compounds. Winds carry these pollutants across borders, mixing with cloud moisture to fall as acid rain that harms forests, rivers, and buildings.`,
+          engineer: `Coal-fired stations emit particulate matter, mercury, and SO₂/NOₓ, while vehicle exhaust adds nitrogen compounds. Atmospheric oxidation converts SO₂ and NOₓ into sulphuric and nitric acids, driving transboundary acid rain and exposing urban populations to unhealthy particulate and ozone levels.`,
+          formula: `SO₂ / NOₓ + H₂O + O₂ → Acid Deposition · Mitigation: Scrubbers + Clean Electrification`,
+          conservation: `Chemical impurities in fossil fuels do not vanish on combustion; atoms rearrange into airborne pollutants unless captured or replaced by clean energy.`,
+          svg: `w8_c2`
+        },
+        {
+          title: `Global Warming Potential (GWP) & Biogas Capture`,
+          explorer: `Not all greenhouse gases trap heat equally! Methane (CH₄) from rotting landfill food waste has a higher 100-year warming impact per kilogram than CO₂; the exact GWP depends on methane source and the assessment metric. Yet if we capture that methane in an anaerobic digester and burn it as clean biogas (55–65% CH₄) to generate electricity, we prevent potent methane release and displace coal!`,
+          engineer: `Global Warming Potential (GWP) benchmarks heat-trapping impact relative to CO₂ (GWP = 1). For the physical GWP100 metric, the IPCC AR6 WGI errata (7 Oct 2025) gives fossil CH₄=28.1, non-fossil CH₄=25.3 and N₂O=267 (CO₂=1). The separately published WGIII Annex II inventory convention uses source-category methane factors 27 and 29.8; formal inventories must follow the required reporting framework and must not mix the two sets. Converting agricultural or municipal organic waste into biogas (55–65% CH₄, 18.8–26.4 MJ/m³) avoids uncontrolled anaerobic CH₄ venting while offsetting fossil generation.`,
+          formula: `GWP(CO₂) = 1 · CH₄ (Biogas) Calorific Value: 18.8–26.4 MJ/m³`,
+          conservation: `Capturing biomass gas converts chemical energy stored in organic bonds into useful electricity and heat instead of releasing high-GWP gas.`,
+          svg: `w8_c3`
+        },
+        {
+          title: `Sustainable Development, Energy Intensity & Policy`,
+          explorer: `Sustainable development means meeting our needs today without harming the planet for future generations. Policies like Energy Star labels, mandatory Top Runner standards, and lowering Energy Intensity (using less energy per pound of economic value) help countries grow cleanly.`,
+          engineer: `Sustainable planning tracks Energy Intensity (energy consumption per unit of GDP) and Energy Elasticity. Effective policy mixes combine appliance labelling (Energy Star, Top Runner), R&D support, incentive/penalty mechanisms, and shifting the energy mix toward hydro, wind, solar PV, geothermal, and sustainable biomass.`,
+          formula: `Energy Intensity = Total Energy Consumed / GDP · Consumption Rate ≤ Regeneration Rate`,
+          conservation: `Input-effective technologies deliver the same lighting, mobility, or manufacturing service with far less primary energy transformed into waste heat.`,
+          svg: `w8_c4`
+        }
+      ],
+      9: [
+        {
+          title: `Distributed Energy Resources (DERs) & Microgrids`,
+          explorer: `Traditional power stations sit far away from cities, turning some electricity into warmth along long transmission wires. A Microgrid puts solar panels, small wind turbines, batteries, and Combined Heat & Power (CHP) right beside local homes and schools—connected when helpful, and self-sufficient in an emergency!`,
+          engineer: `The U.S. DOE defines a microgrid as interconnected loads and DERs within clear electrical boundaries acting as a single controllable entity capable of grid-connected and islanded modes. Local generation reduces T&D resistive thermal dissipation, while CHP (topping/bottoming cycles) captures inevitable engine heat for hot water.`,
+          formula: `T&D Efficiency ≈ 87% (13% thermal dissipation) → Local DERs bypass long-line thermal dissipation`,
+          conservation: `By co-locating CHP generation with heating demand, thermal energy normally rejected at a power-station condenser is put directly to work.`,
+          svg: `w9_c1`
+        },
+        {
+          title: `Smart Homes, Smart Meters & Standby Power`,
+          explorer: `Even when TVs, chargers, and computers look "off", standby mode still draws electricity—accounting for ~9% to 12% of household electricity! Smart meters and automated smart-home plugs detect idle devices, turn off vampire loads overnight, and run dishwashers when solar power is abundant.`,
+          engineer: `IEA and CLASP studies show standby power accounts for 9.4% of residential electricity in Japan, 11.6% in Australia, and 24%–36% of off-working-hour commercial consumption. Smart meters and networked power-management cut unnecessary standby energy conversion into low-grade room heat.`,
+          formula: `Standby Share: 9.4%–11.6% Residential · Up to 50% Server Network Savings Possible`,
+          conservation: `Standby circuits convert electrical energy continuously into low-grade thermal energy with zero useful output; smart isolation prevents that flow.`,
+          svg: `w9_c2`
+        },
+        {
+          title: `Electric Vehicles (EVs) & Vehicle-to-Grid (V2G)`,
+          explorer: `An electric car is basically a giant battery on wheels! Smart chargers soak up cheap, sunny midday solar electricity so your EV charges cleanly. During the busy 7 PM evening dinner rush, Vehicle-to-Grid (V2G) can send a small share back into the home or neighbourhood to flatten the peak!`,
+          engineer: `Bidirectional EV chargers turn mobile battery packs into distributed energy storage. Charging during midday PV surplus prevents solar curtailment, while evening V2G discharge performs peak shaving and load levelling, deferring expensive distribution transformer upgrades.`,
+          formula: `Peak Shaving + Load Levelling: Store Surplus Solar (13:00) → Supply Evening Peak (19:00)`,
+          conservation: `Chemical energy stored in lithium-ion cells bridges the time mismatch between midday solar irradiance and evening household demand.`,
+          svg: `w9_c3`
+        },
+        {
+          title: `Green Hydrogen & Fuel Cells`,
+          explorer: `When wind and solar make extra electricity, an electrolyser can use some of it to split water into hydrogen and oxygen. Hydrogen stores chemical energy; a fuel cell can later convert part of that energy back into electricity. Both conversion stages and storage auxiliaries cause losses.`,
+          engineer: `Electrolysis splits water via electric current into hydrogen and oxygen, storing energy chemically in H₂ bonds. A Fuel Cell is an electrochemical device with no moving parts that converts H₂ chemical energy and O₂ directly into DC electricity, heat, and water—avoiding Carnot heat-engine efficiency limits.`,
+          formula: `Electrolysis: 2H₂O + Electricity → 2H₂ + O₂ · Fuel Cell: 2H₂ + O₂ → Electricity + 2H₂O`,
+          conservation: `Hydrogen is an energy carrier, not a primary source: electrical energy is converted into chemical bond energy and reconverted directly on demand.`,
+          svg: `w9_c4`
+        }
+      ],
+      10: [
+        {
+          title: `Energy Auditing & The Conversion Cascade`,
+          explorer: `An Energy Audit acts like a detective checking every step from fuel to finish. In a classic coal-to-hot-water chain: 2% spills in coal handling, 72% leaves the power plant as warm exhaust and cooling water, 13% warms transmission wires, and 20% leaves the water heater—leaving just 19% useful hot water!`,
+          engineer: `Following the industrial cascade: 100% fuel → 98% post-handling → 28% station generation → 87% T&D → 80% end-use water heater yields 0.98 × 0.28 × 0.87 × 0.80 = 19.1% overall primary-to-useful efficiency. Audits target the steepest efficiency drops first.`,
+          formula: `η_total = 0.98 × 0.28 × 0.87 × 0.80 = 19.1% Primary-to-Useful Output`,
+          conservation: `All 100% of initial chemical energy is accounted for: ~19% performs useful heating while ~81% transfers as thermal energy to stack gases, cooling water, lines, and tank surroundings.`,
+          svg: `w10_c1`
+        },
+        {
+          title: `Energy Management Information Systems (EMIS)`,
+          explorer: `An EMIS is a smart dashboard that tracks electricity, gas, and water across every department in real time. But a screen alone never saves energy—it gives managers, engineers, and operators the clear facts they need to fix faults, negotiate better tariffs, and keep savings permanent!`,
+          engineer: `EMIS reduces operational variability and makes energy performance visible across organisational layers. However, an EMIS alone saves nothing without organisational accountability: structured maintenance, training, and action sustain long-term performance gains.`,
+          formula: `EMIS Value = Continuous Sub-Metering + Variance Alerts + Organisational Action`,
+          conservation: `Visibility prevents silent equipment drift (such as stuck dampers or uncalibrated motors) from converting extra fuel into unrecovered heat.`,
+          svg: `w10_c2`
+        },
+        {
+          title: `Simple Payback Period (SPP) & Return on Investment (ROI)`,
+          explorer: `Before a company buys a new boiler economiser or VFD, finance asks: "How many years until energy savings pay back the upfront price?" Simple Payback divides the Capex by Net Yearly Savings. ROI turns that into a yearly percentage return—though it ignores that ₹1 today is worth more than ₹1 five years from now.`,
+          engineer: `Simple Payback Period SPP = First Cost / (Yearly Benefits − Yearly O&M Costs). Example: a ₹60L continuous deodoriser with ₹1.5L/yr O&M saving ₹20L/yr steam gives SPP = 60 / 18.5 = 3.24 years. ROI = (Annual Net Cash Flow / Capital Cost) × 100%; it is a simple screening ratio and must not be compared directly with the cost of capital. Use IRR versus the hurdle rate and NPV to assess discounted cash flows.`,
+          formula: `SPP = Capex / (Annual Savings − Annual O&M) · ROI = (Net Annual Cash Flow / Capex) × 100%`,
+          conservation: `Every pound saved on fuel bills represents primary energy conserved across the facility's lifetime.`,
+          svg: `w10_c3`
+        },
+        {
+          title: `Net Present Value (NPV) & Internal Rate of Return (IRR)`,
+          explorer: `Money earned next year is worth slightly less than money in your hand today because today's money could earn interest. NPV converts all future energy savings into today's pounds using a discount rate. If NPV > 0, the project creates real value! IRR is the exact interest rate where NPV equals zero.`,
+          engineer: `Discounted cash flow accounts for the time value of money: PV = FV / (1 + i)ⁿ. Net Present Value sums discounted net cash inflows minus initial Capex: NPV = Σ [CF_t / (1 + i)^t] − C₀. Projects with NPV > 0 and IRR exceeding the corporate hurdle rate qualify for capital allocation.`,
+          formula: `NPV = Σ [CF_t / (1 + i)^t] − C₀ · IRR = Discount Rate i* where NPV = 0`,
+          conservation: `Accurate NPV/IRR appraisal ensures capital flows first to retrofits with the deepest, longest-lasting energy conservation per pound invested.`,
+          svg: `w10_c4`
+        }
+      ]
+    };
+
+    function getConceptSVG(key) {
+      if (key === `w6_c1`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">24-HOUR DEMAND PROFILE &amp; MDC PEAK SHAVING</text>
+          <line x1="45" y1="195" x2="310" y2="195" stroke="var(--outline)" stroke-width="1.5"/>
+          <line x1="45" y1="60" x2="45" y2="195" stroke="var(--outline)" stroke-width="1.5"/>
+          <line x1="45" y1="102" x2="310" y2="102" stroke="var(--error)" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <text x="220" y="96" fill="var(--error)" font-family="var(--font-label)" font-size="10">MAX DEMAND LIMIT</text>
+          <path d="M45 170 Q110 165 145 140 Q180 65 215 70 Q245 135 305 160" fill="none" stroke="var(--data-4)" stroke-width="2.5" stroke-dasharray="4 4"/>
+          <path d="M45 170 Q110 162 145 135 Q180 108 215 108 Q250 118 305 148" fill="none" stroke="var(--data-2)" stroke-width="3"/>
+          <text x="165" y="130" fill="var(--data-2)" font-family="var(--font-label)" font-size="10">SHAVED BY MDC</text>
+          <rect x="335" y="55" width="195" height="75" rx="8" fill="var(--surface-container)" stroke="var(--primary)"/>
+          <text x="350" y="78" fill="var(--primary)" font-family="var(--font-label)" font-size="11">MDC CONTROLLER</text>
+          <text x="350" y="98" fill="var(--on-surface)" font-size="12">Monitors 30-min peak</text>
+          <text x="350" y="116" fill="var(--on-surface-variant)" font-size="11">Sheds non-essential load</text>
+          <rect x="335" y="145" width="195" height="70" rx="8" fill="var(--surface-container)" stroke="var(--tertiary)"/>
+          <text x="350" y="168" fill="var(--tertiary)" font-family="var(--font-label)" font-size="11">APFC / IPFC BANK</text>
+          <text x="350" y="188" fill="var(--on-surface)" font-size="12">Capacitor steps: PF 0.96</text>
+          <text x="350" y="204" fill="var(--on-surface-variant)" font-size="11">Cuts cable I²R heat</text>
+        </svg>`;
+      }
+      if (key === `w6_c2`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">VFD AFFINITY LAW: POWER ∝ (SPEED)³</text>
+          <rect x="30" y="65" width="105" height="75" rx="8" fill="var(--primary-container)" stroke="var(--primary)"/>
+          <text x="45" y="95" fill="var(--on-primary-container)" font-family="var(--font-headline)" font-weight="600" font-size="14">VFD Drive</text>
+          <text x="45" y="116" fill="var(--primary)" font-family="var(--font-label)" font-size="11">40 Hz (80%)</text>
+          <line x1="135" y1="102" x2="190" y2="102" stroke="var(--primary)" stroke-width="3" class="flow-dash"/>
+          <circle cx="235" cy="102" r="38" fill="var(--surface-container)" stroke="var(--tertiary)" stroke-width="2.5"/>
+          <g class="spin-slow" style="transform-origin: 235px 102px;">
+            <line x1="235" y1="72" x2="235" y2="132" stroke="var(--tertiary)" stroke-width="3"/>
+            <line x1="205" y1="102" x2="265" y2="102" stroke="var(--tertiary)" stroke-width="3"/>
+          </g>
+          <text x="200" y="160" fill="var(--on-surface)" font-family="var(--font-label)" font-size="11">CENTRIFUGAL PUMP</text>
+          <rect x="315" y="55" width="215" height="155" rx="8" fill="var(--background)" stroke="var(--outline-variant)"/>
+          <text x="330" y="78" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="10">AT 80% SPEED:</text>
+          <text x="330" y="102" fill="var(--primary)" font-family="var(--font-label)" font-size="12">Flow: 80%</text>
+          <rect x="425" y="92" width="80" height="10" rx="3" fill="var(--primary)"/>
+          <text x="330" y="130" fill="var(--warning)" font-family="var(--font-label)" font-size="12">Head: 64%</text>
+          <rect x="425" y="120" width="64" height="10" rx="3" fill="var(--warning)"/>
+          <text x="330" y="158" fill="var(--tertiary)" font-family="var(--font-label)" font-size="12">Power: 51.2%</text>
+          <rect x="425" y="148" width="51" height="10" rx="3" fill="var(--tertiary)"/>
+          <text x="330" y="192" fill="var(--tertiary)" font-size="12" font-weight="600">48.8% Electrical Energy Conserved</text>
+        </svg>`;
+      }
+      if (key === `w6_c3`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">ECONOMISER GAME MODEL: 22°C DROP = 1% MODELED SAVING</text>
+          <rect x="32" y="110" width="115" height="95" rx="8" fill="var(--surface-container)" stroke="var(--data-4)" stroke-width="2"/>
+          <text x="56" y="152" fill="var(--on-surface)" font-weight="600" font-size="14">BOILER</text>
+          <text x="48" y="172" fill="var(--data-4)" font-family="var(--font-label)" font-size="11">Flue: 260°C</text>
+          <path d="M147 135 L215 135" stroke="var(--data-4)" stroke-width="5" class="flow-dash"/>
+          <rect x="215" y="85" width="115" height="100" rx="8" fill="var(--primary-container)" stroke="var(--primary)" stroke-width="2"/>
+          <text x="228" y="115" fill="var(--on-primary-container)" font-weight="600" font-size="13">ECONOMISER</text>
+          <text x="230" y="138" fill="var(--primary)" font-family="var(--font-label)" font-size="10">Heat Exchange</text>
+          <text x="230" y="158" fill="var(--tertiary)" font-family="var(--font-label)" font-size="10">Cools flue 88°C</text>
+          <text x="230" y="174" fill="var(--tertiary)" font-family="var(--font-label)" font-size="11">→ +4% Fuel Saved</text>
+          <path d="M330 135 L385 135 L385 65" fill="none" stroke="var(--warning)" stroke-width="4" class="flow-dash-slow"/>
+          <text x="355" y="55" fill="var(--warning)" font-family="var(--font-label)" font-size="11">Stack: 172°C</text>
+          <path d="M272 85 L272 58 L90 58 L90 110" fill="none" stroke="var(--primary)" stroke-width="3" class="flow-dash"/>
+          <text x="115" y="50" fill="var(--primary)" font-family="var(--font-label)" font-size="10">Preheated Feedwater (20°C → 95°C)</text>
+          <rect x="415" y="75" width="115" height="62" rx="6" fill="var(--background)" stroke="var(--outline-variant)"/>
+          <text x="427" y="98" fill="var(--on-surface)" font-size="12" font-weight="600">Heat Wheel</text>
+          <text x="427" y="118" fill="var(--on-surface-variant)" font-size="11">Rotary air recovery</text>
+          <rect x="415" y="150" width="115" height="62" rx="6" fill="var(--background)" stroke="var(--outline-variant)"/>
+          <text x="427" y="173" fill="var(--on-surface)" font-size="12" font-weight="600">Heat Pipe</text>
+          <text x="427" y="193" fill="var(--on-surface-variant)" font-size="11">Phase-change loop</text>
+        </svg>`;
+      }
+      if (key === `w6_c4`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">VAPOUR-COMPRESSION HEAT PUMP CYCLE</text>
+          <rect x="40" y="95" width="110" height="65" rx="8" fill="var(--background)" stroke="var(--primary)" stroke-width="2"/>
+          <text x="52" y="122" fill="var(--primary)" font-weight="600" font-size="12">Evaporator</text>
+          <text x="52" y="142" fill="var(--on-surface-variant)" font-size="11">Absorbs Q_L (Cold)</text>
+          <rect x="225" y="48" width="110" height="52" rx="8" fill="var(--surface-container)" stroke="var(--warning)" stroke-width="2"/>
+          <text x="239" y="72" fill="var(--warning)" font-weight="600" font-size="12">Compressor</text>
+          <text x="239" y="88" fill="var(--on-surface-variant)" font-size="11">Work Input W</text>
+          <rect x="410" y="95" width="110" height="65" rx="8" fill="var(--background)" stroke="var(--data-4)" stroke-width="2"/>
+          <text x="424" y="122" fill="var(--data-4)" font-weight="600" font-size="12">Condenser</text>
+          <text x="424" y="142" fill="var(--on-surface-variant)" font-size="11">Delivers Q_H (Warm)</text>
+          <rect x="225" y="168" width="110" height="50" rx="8" fill="var(--surface-container)" stroke="var(--tertiary)" stroke-width="2"/>
+          <text x="235" y="191" fill="var(--tertiary)" font-weight="600" font-size="12">Expansion Valve</text>
+          <text x="235" y="207" fill="var(--on-surface-variant)" font-size="11">Drops Pressure/Temp</text>
+          <path d="M95 95 L95 74 L225 74" fill="none" stroke="var(--primary)" stroke-width="2.5" class="flow-dash"/>
+          <path d="M335 74 L465 74 L465 95" fill="none" stroke="var(--data-4)" stroke-width="2.5" class="flow-dash"/>
+          <path d="M465 160 L465 193 L335 193" fill="none" stroke="var(--warning)" stroke-width="2.5" class="flow-dash"/>
+          <path d="M225 193 L95 193 L95 160" fill="none" stroke="var(--tertiary)" stroke-width="2.5" class="flow-dash"/>
+          <text x="218" y="134" fill="var(--tertiary)" font-family="var(--font-label)" font-size="11">3-Way Reversing Valve</text>
+        </svg>`;
+      }
+      if (key === `w7_c1`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">SYNCHRONOUS BUS BALANCE · TARGET 50.0 HZ</text>
+          <circle cx="95" cy="125" r="35" fill="var(--primary-container)" stroke="var(--primary)" stroke-width="2"/>
+          <text x="72" y="122" fill="var(--on-primary-container)" font-weight="600" font-size="12">Gen G1</text>
+          <text x="70" y="140" fill="var(--primary)" font-family="var(--font-label)" font-size="11">320 MW</text>
+          <line x1="130" y1="125" x2="220" y2="125" stroke="var(--primary)" stroke-width="3" class="flow-dash"/>
+          <line x1="220" y1="68" x2="220" y2="195" stroke="var(--on-surface)" stroke-width="5"/>
+          <text x="200" y="58" fill="var(--on-surface)" font-family="var(--font-label)" font-size="11">BUS 1</text>
+          <line x1="220" y1="95" x2="355" y2="95" stroke="var(--tertiary)" stroke-width="3" class="flow-dash"/>
+          <line x1="220" y1="165" x2="355" y2="165" stroke="var(--tertiary)" stroke-width="3" class="flow-dash"/>
+          <rect x="355" y="72" width="160" height="45" rx="6" fill="var(--background)" stroke="var(--tertiary)"/>
+          <text x="370" y="99" fill="var(--on-surface)" font-size="12">City Load A: 180 MW</text>
+          <rect x="355" y="142" width="160" height="45" rx="6" fill="var(--background)" stroke="var(--tertiary)"/>
+          <text x="370" y="169" fill="var(--on-surface)" font-size="12">Industry Load B: 140 MW</text>
+          <text x="155" y="218" fill="var(--tertiary)" font-family="var(--font-label)" font-size="12">Generation (320 MW) = Demand (320 MW) → 50.00 Hz Stable</text>
+        </svg>`;
+      }
+      if (key === `w7_c2`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">SELECTIVE SHORT-CIRCUIT PROTECTION</text>
+          <line x1="130" y1="60" x2="130" y2="205" stroke="var(--on-surface)" stroke-width="5"/>
+          <line x1="130" y1="95" x2="460" y2="95" stroke="var(--tertiary)" stroke-width="3" class="flow-dash"/>
+          <rect x="210" y="81" width="44" height="28" rx="4" fill="var(--sage-tint)" stroke="var(--tertiary)"/>
+          <text x="220" y="99" fill="var(--tertiary)" font-family="var(--font-label)" font-size="10">CB-1</text>
+          <text x="355" y="85" fill="var(--tertiary)" font-size="12" font-weight="600">Healthy Bus Stays Powered</text>
+          <line x1="130" y1="170" x2="210" y2="170" stroke="var(--error)" stroke-width="3"/>
+          <rect x="210" y="156" width="44" height="28" rx="4" fill="var(--error-tint)" stroke="var(--error)"/>
+          <text x="220" y="174" fill="var(--error)" font-family="var(--font-label)" font-size="10">OPEN</text>
+          <line x1="254" y1="170" x2="365" y2="170" stroke="var(--outline)" stroke-width="2" stroke-dasharray="4 4"/>
+          <circle cx="385" cy="170" r="18" fill="var(--error-tint)" stroke="var(--error)" stroke-width="2"/>
+          <text x="374" y="174" fill="var(--error)" font-family="var(--font-label)" font-size="10">GND</text>
+          <text x="320" y="210" fill="var(--error)" font-size="12">Fault Isolated in 60 ms</text>
+        </svg>`;
+      }
+      if (key === `w7_c3`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">PRIORITY LOAD SHEDDING TIERS</text>
+          <rect x="35" y="60" width="150" height="145" rx="8" fill="var(--sage-tint)" stroke="var(--tertiary)"/>
+          <text x="50" y="86" fill="var(--tertiary)" font-family="var(--font-label)" font-size="11">TIER 1 · PROTECTED</text>
+          <text x="50" y="116" fill="var(--on-surface)" font-size="13" font-weight="600">Hospital ICU</text>
+          <text x="50" y="142" fill="var(--on-surface)" font-size="13" font-weight="600">Water Pumping</text>
+          <text x="50" y="168" fill="var(--on-surface)" font-size="13" font-weight="600">Emergency Comms</text>
+          <rect x="205" y="60" width="150" height="145" rx="8" fill="var(--amber-tint)" stroke="var(--warning)"/>
+          <text x="220" y="86" fill="var(--warning)" font-family="var(--font-label)" font-size="11">TIER 2 · FLEXIBLE</text>
+          <text x="220" y="116" fill="var(--on-surface)" font-size="13">Cold Storage</text>
+          <text x="220" y="142" fill="var(--on-surface)" font-size="13">EV Fleet Charging</text>
+          <text x="220" y="168" fill="var(--on-surface)" font-size="13">Water Heaters</text>
+          <rect x="375" y="60" width="150" height="145" rx="8" fill="var(--error-tint)" stroke="var(--error)"/>
+          <text x="390" y="86" fill="var(--error)" font-family="var(--font-label)" font-size="11">TIER 3 · SHED FIRST</text>
+          <text x="390" y="116" fill="var(--on-surface)" font-size="13">Mall HVAC</text>
+          <text x="390" y="142" fill="var(--on-surface)" font-size="13">Stadium Lights</text>
+          <text x="390" y="168" fill="var(--on-surface)" font-size="13">Billboards</text>
+        </svg>`;
+      }
+      if (key === `w7_c4`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">MICROGRID ISLANDING &amp; ENERGY STORAGE BRIDGE</text>
+          <rect x="30" y="88" width="105" height="72" rx="8" fill="var(--error-tint)" stroke="var(--error)"/>
+          <text x="44" y="118" fill="var(--error)" font-weight="600" font-size="12">Main Grid</text>
+          <text x="44" y="138" fill="var(--on-surface-variant)" font-size="11">Disturbance</text>
+          <line x1="135" y1="124" x2="180" y2="124" stroke="var(--outline)" stroke-width="2"/>
+          <line x1="180" y1="124" x2="210" y2="104" stroke="var(--warning)" stroke-width="3"/>
+          <text x="166" y="152" fill="var(--warning)" font-family="var(--font-label)" font-size="10">PCC OPEN</text>
+          <rect x="235" y="55" width="290" height="155" rx="10" fill="var(--background)" stroke="var(--tertiary)" stroke-width="2"/>
+          <text x="252" y="80" fill="var(--tertiary)" font-family="var(--font-label)" font-size="11">ISLANDED ZONE · 50.0 HZ</text>
+          <rect x="255" y="100" width="115" height="44" rx="6" fill="var(--primary-container)" stroke="var(--primary)"/>
+          <text x="268" y="126" fill="var(--on-primary-container)" font-size="12" font-weight="600">BESS + Flywheel</text>
+          <rect x="395" y="100" width="110" height="44" rx="6" fill="var(--sage-tint)" stroke="var(--tertiary)"/>
+          <text x="408" y="126" fill="var(--on-surface)" font-size="12" font-weight="600">Hospital Bus</text>
+          <line x1="370" y1="122" x2="395" y2="122" stroke="var(--tertiary)" stroke-width="3" class="flow-dash"/>
+          <text x="255" y="182" fill="var(--on-surface-variant)" font-size="11">Instant inertia emulation &amp; black-start</text>
+        </svg>`;
+      }
+      if (key === `w8_c1`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">EARTH ENERGY BUDGET: 240 W/m² ABSORBED SOLAR POWER</text>
+          <circle cx="88" cy="95" r="28" fill="var(--amber-tint)" stroke="var(--warning)" stroke-width="2"/>
+          <text x="75" y="99" fill="var(--warning)" font-family="var(--font-label)" font-size="11">SUN</text>
+          <line x1="125" y1="100" x2="255" y2="135" stroke="var(--warning)" stroke-width="3" class="flow-dash"/>
+          <text x="135" y="95" fill="var(--warning)" font-family="var(--font-label)" font-size="11">240 W/m² In</text>
+          <ellipse cx="340" cy="175" rx="145" ry="42" fill="var(--primary-container)" stroke="var(--primary)"/>
+          <text x="288" y="182" fill="var(--on-primary-container)" font-weight="600" font-size="13">Earth Surface</text>
+          <path d="M210 135 Q340 85 470 135" fill="none" stroke="var(--data-4)" stroke-width="6" opacity="0.45"/>
+          <text x="260" y="102" fill="var(--data-4)" font-family="var(--font-label)" font-size="11">Excess CO₂ Traps Outgoing IR</text>
+          <line x1="365" y1="150" x2="405" y2="75" stroke="var(--data-4)" stroke-width="2.5" stroke-dasharray="4 4"/>
+          <text x="415" y="80" fill="var(--on-surface-variant)" font-size="11">~0.3°C / decade trend</text>
+        </svg>`;
+      }
+      if (key === `w8_c2`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">AIR POLLUTANTS &amp; TRANSBOUNDARY ACID RAIN</text>
+          <rect x="40" y="135" width="85" height="75" rx="4" fill="var(--surface-container)" stroke="var(--data-4)"/>
+          <rect x="92" y="85" width="22" height="50" fill="var(--surface-container-high)" stroke="var(--outline)"/>
+          <text x="50" y="175" fill="var(--on-surface)" font-size="12">Coal Plant</text>
+          <path d="M103 80 Q145 55 235 68" fill="none" stroke="var(--data-4)" stroke-width="3" class="flow-dash"/>
+          <text x="125" y="55" fill="var(--data-4)" font-family="var(--font-label)" font-size="10">SO₂ + NOₓ + Particulates + Hg</text>
+          <ellipse cx="320" cy="78" rx="85" ry="26" fill="var(--surface-container-high)" stroke="var(--outline)"/>
+          <text x="265" y="82" fill="var(--on-surface)" font-size="12">Cross-Border Clouds</text>
+          <line x1="280" y1="110" x2="270" y2="165" stroke="var(--warning)" stroke-width="2" class="flow-dash"/>
+          <line x1="320" y1="110" x2="310" y2="165" stroke="var(--warning)" stroke-width="2" class="flow-dash"/>
+          <line x1="360" y1="110" x2="350" y2="165" stroke="var(--warning)" stroke-width="2" class="flow-dash"/>
+          <text x="265" y="192" fill="var(--warning)" font-size="12" font-weight="600">Acid Rain Impacts Soil &amp; Water</text>
+          <rect x="425" y="125" width="105" height="75" rx="8" fill="var(--sage-tint)" stroke="var(--tertiary)"/>
+          <text x="438" y="152" fill="var(--tertiary)" font-weight="600" font-size="12">Clean Fix</text>
+          <text x="438" y="172" fill="var(--on-surface)" font-size="11">Scrubbers + EVs</text>
+        </svg>`;
+      }
+      if (key === `w8_c3`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">LANDFILL METHANE VENTING VS BIOGAS CAPTURE</text>
+          <rect x="35" y="65" width="225" height="145" rx="8" fill="var(--error-tint)" stroke="var(--error)"/>
+          <text x="52" y="92" fill="var(--error)" font-family="var(--font-label)" font-size="11">UNCAPTURED LANDFILL</text>
+          <text x="52" y="122" fill="var(--on-surface)" font-size="12">Anaerobic decay vents CH₄</text>
+          <text x="52" y="148" fill="var(--error)" font-family="var(--font-label)" font-size="12">High GWP Climate Hit</text>
+          <rect x="295" y="65" width="235" height="145" rx="8" fill="var(--sage-tint)" stroke="var(--tertiary)"/>
+          <text x="312" y="92" fill="var(--tertiary)" font-family="var(--font-label)" font-size="11">FIXED-DOME BIOGAS DIGESTER</text>
+          <text x="312" y="122" fill="var(--on-surface)" font-size="12">Captures 55–65% CH₄ gas</text>
+          <text x="312" y="148" fill="var(--tertiary)" font-family="var(--font-label)" font-size="12">Runs CHP Engine / Boiler</text>
+          <text x="312" y="178" fill="var(--on-surface-variant)" font-size="11">Net Greenhouse Gas Benefit</text>
+        </svg>`;
+      }
+      if (key === `w8_c4`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">SUSTAINABLE MIX &amp; ENERGY INTENSITY POLICY</text>
+          <rect x="38" y="75" width="145" height="125" rx="8" fill="var(--background)" stroke="var(--primary)"/>
+          <text x="52" y="102" fill="var(--primary)" font-family="var(--font-label)" font-size="11">POLICY LEVERS</text>
+          <text x="52" y="128" fill="var(--on-surface)" font-size="12">• Energy Star Labels</text>
+          <text x="52" y="150" fill="var(--on-surface)" font-size="12">• Top Runner Rules</text>
+          <text x="52" y="172" fill="var(--on-surface)" font-size="12">• Clean Tax Incentives</text>
+          <line x1="185" y1="138" x2="235" y2="138" stroke="var(--primary)" stroke-width="3" class="flow-dash"/>
+          <rect x="235" y="75" width="290" height="125" rx="8" fill="var(--background)" stroke="var(--tertiary)"/>
+          <text x="252" y="102" fill="var(--tertiary)" font-family="var(--font-label)" font-size="11">ENERGY INTENSITY = ENERGY / GDP</text>
+          <rect x="252" y="120" width="220" height="16" rx="4" fill="var(--data-4)"/>
+          <text x="252" y="116" fill="var(--on-surface-variant)" font-size="10">Old Heavy Industry</text>
+          <rect x="252" y="160" width="115" height="16" rx="4" fill="var(--tertiary)"/>
+          <text x="252" y="156" fill="var(--tertiary)" font-size="10">Input-Effective Sustainable Economy</text>
+        </svg>`;
+      }
+      if (key === `w9_c1`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">MICROGRID ELECTRICAL BOUNDARY (GRID-CONNECTED OR ISLANDED)</text>
+          <rect x="135" y="55" width="390" height="160" rx="12" fill="var(--background)" stroke="var(--primary)" stroke-dasharray="6 4" stroke-width="2"/>
+          <text x="152" y="78" fill="var(--primary)" font-family="var(--font-label)" font-size="11">LOCAL MICROGRID CONTROLLER</text>
+          <rect x="24" y="108" width="82" height="54" rx="6" fill="var(--surface-container)" stroke="var(--outline)"/>
+          <text x="34" y="139" fill="var(--on-surface)" font-size="12">Main Grid</text>
+          <line x1="106" y1="135" x2="158" y2="135" stroke="var(--warning)" stroke-width="3"/>
+          <rect x="160" y="98" width="105" height="44" rx="6" fill="var(--amber-tint)" stroke="var(--warning)"/>
+          <text x="174" y="124" fill="var(--on-surface)" font-size="12">Solar PV + Wind</text>
+          <rect x="160" y="154" width="105" height="44" rx="6" fill="var(--sage-tint)" stroke="var(--tertiary)"/>
+          <text x="174" y="180" fill="var(--on-surface)" font-size="12">CHP + BESS</text>
+          <rect x="345" y="122" width="150" height="54" rx="6" fill="var(--primary-container)" stroke="var(--primary)"/>
+          <text x="362" y="148" fill="var(--on-primary-container)" font-size="12" font-weight="600">Local Loads</text>
+          <text x="362" y="165" fill="var(--primary)" font-family="var(--font-label)" font-size="10">No long T&amp;D heat drop</text>
+          <line x1="265" y1="120" x2="345" y2="145" stroke="var(--primary)" stroke-width="2.5" class="flow-dash"/>
+          <line x1="265" y1="176" x2="345" y2="152" stroke="var(--tertiary)" stroke-width="2.5" class="flow-dash"/>
+        </svg>`;
+      }
+      if (key === `w9_c2`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">SMART METER &amp; STANDBY POWER ELIMINATION</text>
+          <rect x="35" y="70" width="225" height="140" rx="8" fill="var(--background)" stroke="var(--data-4)"/>
+          <text x="52" y="96" fill="var(--data-4)" font-family="var(--font-label)" font-size="11">ALWAYS-ON STANDBY</text>
+          <text x="52" y="124" fill="var(--on-surface)" font-size="12">9.4%–11.6% home electricity</text>
+          <text x="52" y="148" fill="var(--on-surface-variant)" font-size="12">24%–36% off-hours offices</text>
+          <text x="52" y="176" fill="var(--data-4)" font-size="11">Converted to idle room heat</text>
+          <rect x="295" y="70" width="235" height="140" rx="8" fill="var(--sage-tint)" stroke="var(--tertiary)"/>
+          <text x="312" y="96" fill="var(--tertiary)" font-family="var(--font-label)" font-size="11">SMART HOME CONTROLLER</text>
+          <text x="312" y="124" fill="var(--on-surface)" font-size="12">Auto-isolates idle outlets</text>
+          <text x="312" y="148" fill="var(--on-surface)" font-size="12">Shifts washers to solar noon</text>
+          <text x="312" y="176" fill="var(--tertiary)" font-size="11">Responds to live smart tariff</text>
+        </svg>`;
+      }
+      if (key === `w9_c3`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">EV BIDIRECTIONAL V2G: STORE AT NOON, SUPPORT AT PEAK</text>
+          <rect x="35" y="85" width="130" height="80" rx="8" fill="var(--amber-tint)" stroke="var(--warning)"/>
+          <text x="52" y="118" fill="var(--warning)" font-weight="600" font-size="13">13:00 Solar Peak</text>
+          <text x="52" y="140" fill="var(--on-surface)" font-size="11">Surplus PV charges EV</text>
+          <line x1="165" y1="125" x2="220" y2="125" stroke="var(--warning)" stroke-width="3" class="flow-dash"/>
+          <rect x="220" y="75" width="125" height="100" rx="10" fill="var(--primary-container)" stroke="var(--primary)" stroke-width="2"/>
+          <text x="246" y="115" fill="var(--on-primary-container)" font-weight="700" font-size="14">EV Battery</text>
+          <text x="242" y="138" fill="var(--primary)" font-family="var(--font-label)" font-size="11">60 kWh Mobile ESS</text>
+          <line x1="345" y1="125" x2="400" y2="125" stroke="var(--tertiary)" stroke-width="3" class="flow-dash"/>
+          <rect x="400" y="85" width="130" height="80" rx="8" fill="var(--sage-tint)" stroke="var(--tertiary)"/>
+          <text x="415" y="118" fill="var(--tertiary)" font-weight="600" font-size="13">19:00 Home Peak</text>
+          <text x="415" y="140" fill="var(--on-surface)" font-size="11">V2G shaves peak load</text>
+        </svg>`;
+      }
+      if (key === `w9_c4`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">GREEN HYDROGEN: ELECTROLYSIS → STORAGE → FUEL CELL</text>
+          <rect x="30" y="82" width="145" height="90" rx="8" fill="var(--background)" stroke="var(--primary)"/>
+          <text x="45" y="110" fill="var(--primary)" font-weight="600" font-size="13">Electrolyser</text>
+          <text x="45" y="132" fill="var(--on-surface)" font-size="11">Splits H₂O → H₂ + O₂</text>
+          <text x="45" y="152" fill="var(--on-surface-variant)" font-size="10">Uses surplus wind/solar</text>
+          <line x1="175" y1="127" x2="225" y2="127" stroke="var(--primary)" stroke-width="3" class="flow-dash"/>
+          <rect x="225" y="92" width="110" height="70" rx="20" fill="var(--surface-container)" stroke="var(--warning)"/>
+          <text x="245" y="124" fill="var(--warning)" font-weight="600" font-size="13">H₂ Tank</text>
+          <text x="245" y="144" fill="var(--on-surface-variant)" font-size="11">Chemical store</text>
+          <line x1="335" y1="127" x2="385" y2="127" stroke="var(--tertiary)" stroke-width="3" class="flow-dash"/>
+          <rect x="385" y="82" width="145" height="90" rx="8" fill="var(--sage-tint)" stroke="var(--tertiary)"/>
+          <text x="400" y="110" fill="var(--tertiary)" font-weight="600" font-size="13">Fuel Cell</text>
+          <text x="400" y="132" fill="var(--on-surface)" font-size="11">No moving parts</text>
+          <text x="400" y="152" fill="var(--on-surface-variant)" font-size="10">Output: Power + H₂O</text>
+        </svg>`;
+      }
+      if (key === `w10_c1`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">ENERGY AUDIT CASCADE: 100% INPUT → 19.1% USEFUL HOT WATER</text>
+          <rect x="30" y="65" width="90" height="120" rx="4" fill="var(--primary)"/>
+          <text x="42" y="128" fill="var(--on-primary)" font-family="var(--font-label)" font-weight="600" font-size="12">100% Coal</text>
+          <rect x="145" y="70" width="85" height="115" rx="4" fill="var(--data-3)"/>
+          <text x="155" y="130" fill="var(--on-primary)" font-family="var(--font-label)" font-weight="600" font-size="11">98% Handled</text>
+          <rect x="255" y="148" width="85" height="37" rx="4" fill="var(--data-4)"/>
+          <text x="262" y="170" fill="var(--on-primary)" font-family="var(--font-label)" font-weight="600" font-size="11">28% Plant</text>
+          <text x="255" y="128" fill="var(--on-surface-variant)" font-size="10">72% to condenser/flue</text>
+          <rect x="365" y="153" width="80" height="32" rx="4" fill="var(--primary)"/>
+          <text x="372" y="173" fill="var(--on-primary)" font-family="var(--font-label)" font-weight="600" font-size="11">24% Grid</text>
+          <rect x="468" y="160" width="68" height="25" rx="4" fill="var(--tertiary)"/>
+          <text x="475" y="177" fill="var(--on-primary)" font-family="var(--font-label)" font-weight="600" font-size="11">19% Out</text>
+          <text x="30" y="214" fill="var(--on-surface-variant)" font-size="11">100% energy conserved overall: 19% useful heating + 81% thermal dissipation to air/water</text>
+        </svg>`;
+      }
+      if (key === `w10_c2`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">EMIS HOLISTIC LOOP: DATA + PEOPLE = SUSTAINED SAVINGS</text>
+          <rect x="35" y="88" width="110" height="72" rx="8" fill="var(--background)" stroke="var(--primary)"/>
+          <text x="48" y="120" fill="var(--primary)" font-weight="600" font-size="12">Sub-Meters</text>
+          <text x="48" y="138" fill="var(--on-surface-variant)" font-size="11">kWh &amp; Steam</text>
+          <line x1="145" y1="124" x2="185" y2="124" stroke="var(--primary)" stroke-width="2.5" class="flow-dash"/>
+          <rect x="185" y="88" width="115" height="72" rx="8" fill="var(--primary-container)" stroke="var(--primary)"/>
+          <text x="198" y="120" fill="var(--on-primary-container)" font-weight="600" font-size="12">EMIS Screen</text>
+          <text x="198" y="138" fill="var(--primary)" font-size="11">Spots drift early</text>
+          <line x1="300" y1="124" x2="340" y2="124" stroke="var(--tertiary)" stroke-width="2.5" class="flow-dash"/>
+          <rect x="340" y="88" width="185" height="72" rx="8" fill="var(--sage-tint)" stroke="var(--tertiary)"/>
+          <text x="354" y="118" fill="var(--tertiary)" font-weight="600" font-size="12">Team Action &amp; Contracts</text>
+          <text x="354" y="138" fill="var(--on-surface)" font-size="11">Sustains 10–15% extra savings</text>
+        </svg>`;
+      }
+      if (key === `w10_c3`) {
+        return `<svg viewBox="0 0 560 250" aria-hidden="true">
+          <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+          <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">SIMPLE PAYBACK EXAMPLE (CONTINUOUS DEODORISER)</text>
+          <rect x="40" y="75" width="140" height="115" rx="8" fill="var(--error-tint)" stroke="var(--error)"/>
+          <text x="55" y="104" fill="var(--error)" font-family="var(--font-label)" font-size="11">FIRST COST</text>
+          <text x="55" y="134" fill="var(--on-surface)" font-family="var(--font-headline)" font-weight="700" font-size="22">₹60 lakh</text>
+          <text x="55" y="160" fill="var(--on-surface-variant)" font-size="11">Upfront Capex</text>
+          <rect x="205" y="75" width="145" height="115" rx="8" fill="var(--amber-tint)" stroke="var(--warning)"/>
+          <text x="220" y="104" fill="var(--warning)" font-family="var(--font-label)" font-size="11">NET BENEFIT / YR</text>
+          <text x="220" y="134" fill="var(--on-surface)" font-family="var(--font-headline)" font-weight="700" font-size="22">₹20L − ₹1.5L = ₹18.5L</text>
+          <text x="220" y="160" fill="var(--on-surface-variant)" font-size="11">Savings minus O&amp;M</text>
+          <rect x="375" y="75" width="150" height="115" rx="8" fill="var(--sage-tint)" stroke="var(--tertiary)"/>
+          <text x="390" y="104" fill="var(--tertiary)" font-family="var(--font-label)" font-size="11">PAYBACK &amp; ROI</text>
+          <text x="390" y="134" fill="var(--tertiary)" font-family="var(--font-headline)" font-weight="700" font-size="22">3.24 yrs</text>
+          <text x="390" y="160" fill="var(--on-surface)" font-family="var(--font-label)" font-size="12">ROI = 30.8%</text>
+        </svg>`;
+      }
+      return `<svg viewBox="0 0 560 250" aria-hidden="true">
+        <rect x="12" y="12" width="536" height="226" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)" />
+        <text x="28" y="36" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">DISCOUNTED CASH FLOWS: NPV &amp; IRR OVER 8 YEARS</text>
+        <line x1="45" y1="145" x2="520" y2="145" stroke="var(--outline-strong, var(--outline))" stroke-width="1.5"/>
+        <rect x="55" y="145" width="42" height="65" rx="2" fill="var(--error)"/>
+        <text x="58" y="226" fill="var(--error)" font-family="var(--font-label)" font-size="10">Y0 Capex</text>
+        <rect x="120" y="105" width="42" height="40" rx="2" fill="var(--primary)"/>
+        <rect x="180" y="109" width="42" height="36" rx="2" fill="var(--primary)"/>
+        <rect x="240" y="113" width="42" height="32" rx="2" fill="var(--primary)"/>
+        <rect x="300" y="117" width="42" height="28" rx="2" fill="var(--primary)"/>
+        <rect x="360" y="120" width="42" height="25" rx="2" fill="var(--tertiary)"/>
+        <rect x="420" y="123" width="42" height="22" rx="2" fill="var(--tertiary)"/>
+        <text x="120" y="92" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="10">Discounted PV = CF / (1+i)ⁿ</text>
+        <text x="315" y="72" fill="var(--tertiary)" font-family="var(--font-headline)" font-weight="600" font-size="14">NPV &gt; 0 &amp; IRR &gt; Hurdle Rate</text>
+      </svg>`;
+    }
+
+    // --- Persistence ---
+    async function saveState() {
+      try {
+        const localState = readPowerOnLocalState();
+        let sharedState = localState;
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+          try {
+            const hostState = await window.notebookAppApi.getAppState();
+            if (hostState && typeof hostState === 'object') sharedState = Object.assign({}, localState, hostState);
+          } catch (hostReadError) { /* local browser storage remains the fallback */ }
+        }
+        const nextState = Object.assign({}, sharedState, { powerOnV2Part2: appState });
+        const hubState = sharedState.powerOnV2Hub;
+        if (hubState && typeof hubState === 'object') {
+          const completed = Object.assign({}, hubState.completedWorlds || {});
+          const scores = Object.assign({}, hubState.worldScores || {});
+          [6, 7, 8, 9, 10].forEach(function (world) {
+            if (appState.completedWorlds.includes(world)) { completed[world] = true; scores[world] = 100; }
+            else { delete completed[world]; delete scores[world]; }
+          });
+          nextState.powerOnV2Hub = Object.assign({}, hubState, { completedWorlds: completed, worldScores: scores });
+        }
+        const localSaved = writePowerOnLocalState(nextState);
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+          await window.notebookAppApi.setAppState(nextState);
+        }
+        const status = document.getElementById('part2-state-status');
+        if (status) status.textContent = localSaved ? 'Progress saved on this device.' : 'Session active; browser storage unavailable.';
+      } catch (e) {
+        const status = document.getElementById('part2-state-status');
+        if (status) status.textContent = 'Progress could not be saved; it remains available while this page is open.';
+      }
+    }
+
+    async function loadState() {
+      try {
+        let savedRoot = readPowerOnLocalState();
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+          try {
+            const hostRoot = await window.notebookAppApi.getAppState();
+            if (hostRoot && typeof hostRoot === 'object') savedRoot = Object.assign({}, savedRoot, hostRoot);
+          } catch (hostReadError) { /* continue with local browser storage */ }
+        }
+        if (savedRoot && typeof savedRoot === 'object') {
+          const saved = savedRoot.powerOnV2Part2 || (savedRoot.activeWorld ? savedRoot : null);
+          if (saved) {
+            appState = {
+              ...cloneDefaults(),
+              ...saved,
+              conceptStep: { ...DEFAULT_STATE.conceptStep, ...(saved.conceptStep || {}) },
+              w6: { ...DEFAULT_STATE.w6, ...(saved.w6 || {}) },
+              w7: { ...DEFAULT_STATE.w7, ...(saved.w7 || {}) },
+              w8: { ...DEFAULT_STATE.w8, ...(saved.w8 || {}) },
+              w9: { ...DEFAULT_STATE.w9, ...(saved.w9 || {}) },
+              w10: { ...DEFAULT_STATE.w10, ...(saved.w10 || {}) }
+            };
+          }
+          const hubProgress = savedRoot.powerOnV2Hub && savedRoot.powerOnV2Hub.completedWorlds;
+          if (hubProgress && typeof hubProgress === 'object') {
+            [6, 7, 8, 9, 10].forEach(function (world) {
+              if (hubProgress[world] && !appState.completedWorlds.includes(world)) appState.completedWorlds.push(world);
+            });
+          }
+        }
+      } catch (e) {
+        stateLoadError = 'Saved progress could not be restored; a new local session has started.';
+        appState = cloneDefaults();
+      }
+    }
+
+    function syncReturnLink() {
+      const link = document.getElementById('return-to-hub');
+      if (link) {
+        link.href = HUB_STATE_PATH + '?tier=' + encodeURIComponent(appState.tier)
+          + '&world=' + encodeURIComponent(appState.activeWorld);
+      }
+    }
+
+    // --- Navigation & Tier Controls ---
+    function setTier(tier) {
+      appState.tier = tier === 'engineer' ? 'engineer' : 'explorer';
+      const expBtn = document.getElementById('tier-explorer');
+      const engBtn = document.getElementById('tier-engineer');
+      if (expBtn) expBtn.setAttribute('aria-pressed', appState.tier === 'explorer' ? 'true' : 'false');
+      if (engBtn) engBtn.setAttribute('aria-pressed', appState.tier === 'engineer' ? 'true' : 'false');
+      hideCoach();
+      renderWorkspace();
+      saveState();
+    }
+
+    function selectWorld(worldNum) {
+      appState.activeWorld = worldNum;
+      appState.activePhase = 'explain';
+      hideCoach();
+      renderNavigation();
+      renderWorkspace();
+      saveState();
+    }
+
+    function setPhase(phase) {
+      appState.activePhase = phase === 'play' ? 'play' : 'explain';
+      hideCoach();
+      renderPhaseUI();
+      saveState();
+    }
+
+    function selectConceptStep(stepIdx) {
+      appState.conceptStep[appState.activeWorld] = stepIdx;
+      renderExplainPhase();
+      saveState();
+    }
+
+    function handleReset(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = `Confirm Reset?`;
+        return;
+      }
+      btn.dataset.armed = 'false';
+      btn.textContent = `Reset`;
+      appState = cloneDefaults();
+      setTier('explorer');
+      renderNavigation();
+      renderWorkspace();
+      saveState();
+    }
+
+    function markWorldCertified(worldNum) {
+      if (!appState.completedWorlds.includes(worldNum)) {
+        appState.completedWorlds.push(worldNum);
+      }
+      renderNavigation();
+      saveState();
+    }
+
+    // --- Coach Popup ---
+    function showCoach(tone, title, causeText, effectText, nextHint) {
+      const box = document.getElementById('coach-popup');
+      const titleEl = document.getElementById('coach-title');
+      const bodyEl = document.getElementById('coach-body');
+      if (!box || !titleEl || !bodyEl) return;
+      box.className = `coach-popup visible ${tone}`;
+      titleEl.textContent = title;
+      bodyEl.innerHTML = `
+        <div class="coach-grid">
+          <div class="coach-cell"><strong>Cause (Your Action)</strong><span>${causeText}</span></div>
+          <div class="coach-cell"><strong>Effect (Physics &amp; System)</strong><span>${effectText}</span></div>
+          <div class="coach-cell"><strong>Next Engineering Step</strong><span>${nextHint}</span></div>
+        </div>
+      `;
+    }
+
+    function hideCoach() {
+      const box = document.getElementById('coach-popup');
+      if (box) box.classList.remove('visible');
+    }
+
+    function renderNavigation() {
+      const countEl = document.getElementById('mastery-readout');
+      if (countEl) {
+        countEl.textContent = `${appState.completedWorlds.length} / 5 worlds completed`;
+      }
+      [6, 7, 8, 9, 10].forEach((w) => {
+        const tab = document.getElementById(`tab-w${w}`);
+        const badge = document.getElementById(`badge-w${w}`);
+        if (tab) {
+          if (appState.activeWorld === w) tab.classList.add('active');
+          else tab.classList.remove('active');
+        }
+        if (badge) {
+          const done = appState.completedWorlds.includes(w);
+          badge.textContent = done ? `Completed` : `Ready`;
+          badge.className = done ? `status-dot done` : `status-dot`;
+        }
+      });
+      syncReturnLink();
+    }
+
+    function renderWorkspace() {
+      const w = appState.activeWorld;
+      const meta = WORLDS_META[w];
+      const kicker = document.getElementById('world-kicker');
+      const title = document.getElementById('world-title');
+      const sub = document.getElementById('world-subtitle');
+      if (kicker) kicker.textContent = `${meta.num} · Ages ${appState.tier === 'explorer' ? '10–14' : '15+'} · Learn the idea`;
+      if (title) title.textContent = meta.title;
+      if (sub) sub.textContent = appState.tier === 'explorer' ? meta.explorerSub : meta.engineerSub;
+
+      syncReturnLink();
+      renderPhaseUI();
+    }
+
+    function renderPhaseUI() {
+      const isExplain = appState.activePhase === 'explain';
+      const expBtn = document.getElementById('phase-explain');
+      const playBtn = document.getElementById('phase-play');
+      const expWrap = document.getElementById('explain-container');
+      const playWrap = document.getElementById('play-container');
+      if (expBtn) expBtn.classList.toggle('active', isExplain);
+      if (playBtn) playBtn.classList.toggle('active', !isExplain);
+      if (expWrap) expWrap.style.display = isExplain ? 'block' : 'none';
+      if (playWrap) playWrap.style.display = isExplain ? 'none' : 'block';
+
+      if (isExplain) renderExplainPhase();
+      else renderPlayPhase();
+    }
+
+    function renderExplainPhase() {
+      const w = appState.activeWorld;
+      const cards = CONCEPTS[w];
+      const step = Math.min(appState.conceptStep[w] || 0, cards.length - 1);
+      const card = cards[step];
+      const meta = WORLDS_META[w];
+
+      const stepperEl = document.getElementById('concept-stepper');
+      const svgEl = document.getElementById('concept-svg-stage');
+      const bridgeEl = document.getElementById('world-bridge');
+      const copyEl = document.getElementById('concept-copy');
+
+      if (stepperEl) {
+        stepperEl.innerHTML = cards.map((c, idx) =>
+          `<button type="button" class="step-pill ${idx === step ? 'active' : ''}" aria-label="Show idea: ${c.title}" title="${c.title}" onclick="selectConceptStep(${idx})">${idx === step ? '●' : '○'}</button>`
+        ).join('');
+      }
+      if (svgEl) {
+        svgEl.innerHTML = getConceptSVG(card.svg);
+      }
+      if (bridgeEl) {
+        bridgeEl.innerHTML = `<span class="bridge-tag">Link → ${meta.bridgeTo}</span><span>${meta.bridgeText}</span>`;
+      }
+      if (copyEl) {
+        const bodyText = appState.tier === 'explorer' ? card.explorer : card.engineer;
+        const isLast = step === cards.length - 1;
+        copyEl.innerHTML = `
+          <span class="data-label">${appState.tier === 'explorer' ? 'For ages 10–14' : 'For ages 15+'}</span>
+          <h3>${card.title}</h3>
+          <p>${bodyText}</p>
+          <div class="formula-box">${card.formula}</div>
+          <div class="conservation-note">
+            <span><strong>Energy Conservation Check:</strong> ${card.conservation}</span>
+          </div>
+          <div class="btn-row" style="margin-top: var(--space-sm);">
+            <button type="button" class="btn btn-secondary" ${step === 0 ? 'disabled' : ''} onclick="selectConceptStep(${Math.max(0, step - 1)})">← Previous idea</button>
+            ${isLast
+              ? `<button type="button" class="btn btn-primary" onclick="setPhase('play')">Try the simulation →</button>`
+              : `<button type="button" class="btn btn-primary" onclick="selectConceptStep(${step + 1})">Next idea →</button>`}
+          </div>
+        `;
+      }
+    }
+
+    // =========================================================================
+    // WORLD 06: SMART CITY SIMULATION
+    // =========================================================================
+    function computeW6() {
+      const s = appState.w6;
+      // Teaching scenario: fixed-load estimates, not a plant energy audit.
+      // The cubic affinity relation estimates ideal shaft-power fraction for a
+      // centrifugal pump/fan at fixed system assumptions; it is not a universal
+      // electrical-input prediction.
+      const baseMotorKw = 420;
+      const speedRatio = s.vfdSpeed / 100;
+      const motorShaftKw = Math.round(baseMotorKw * Math.pow(speedRatio, 3));
+      const lightingKw = s.ballast ? 78 : 120; // illustrative retrofit package incl. controls
+      const hvacKw = s.heatPump ? 95 : 290; // same useful-heat duty; illustrative COP ~3.05
+      const nonEssentialKw = s.mdc ? 110 : 250; // illustrative 30-min peak episode
+      const otherKw = 160;
+      const totalKw = motorShaftKw + lightingKw + hvacKw + nonEssentialKw + otherKw;
+      const pf = s.apfc ? 0.96 : 0.74;
+      const apparentKva = Math.round(totalKw / pf);
+      // This intentionally remains a game rule, not a boiler thermodynamic model.
+      const fuelSavedPct = Number((s.flueDrop / 22).toFixed(1));
+      const modeledFlueExitTempC = 220 - s.flueDrop;
+      const modeledAcidDewPointC = 120;
+      const acidDewRisk = modeledFlueExitTempC < modeledAcidDewPointC;
+      // Approximate feeder current at a fixed illustrative 0.4 kV, three-phase bus.
+      const feederCurrentA = Math.round((totalKw * 1000) / (Math.sqrt(3) * 400 * pf));
+      return { motorKw: motorShaftKw, lightingKw, hvacKw, nonEssentialKw, totalKw, pf, apparentKva, feederCurrentA, fuelSavedPct, acidDewRisk, modeledFlueExitTempC, modeledAcidDewPointC, flowPct: s.vfdSpeed };
+    }
+
+    function updateW6Slider(field, val) {
+      appState.w6[field] = Number(val);
+      renderPlayPhase();
+      saveState();
+    }
+
+    function toggleW6(field) {
+      appState.w6[field] = !appState.w6[field];
+      const d = computeW6();
+      if (field === 'mdc') {
+        showCoach(
+          appState.w6.mdc ? 'success' : 'warning',
+          `Maximum Demand Controller ${appState.w6.mdc ? 'Engaged' : 'Bypassed'}`,
+          appState.w6.mdc ? `Activated sequential load shedding for non-essential conveyors during the 30-minute tariff window.` : `Allowed all non-essential loads to run during the peak episode.`,
+          `Peak electrical demand ${appState.w6.mdc ? 'dropped by 140 kW' : 'rose by 140 kW'}, shifting apparent demand to ${d.apparentKva} kVA.`,
+          `Also tune the VFD pump slider and boiler economiser to hit all city targets.`
+        );
+      } else if (field === 'apfc') {
+        showCoach(
+          appState.w6.apfc ? 'success' : 'warning',
+          `APFC / IPFC Capacitor Bank ${appState.w6.apfc ? 'Online' : 'Offline'}`,
+          appState.w6.apfc ? `Switched matched capacitor steps into the plant bus.` : `Disconnected reactive power compensation.`,
+          `Power Factor moved to ${d.pf.toFixed(2)}. For the same real load, this reduces apparent power and feeder current; actual loss reduction depends on feeder resistance and operating conditions (${d.apparentKva} kVA, about ${d.feederCurrentA} A at 400 V three-phase).`,
+          `Combine power-factor correction with efficient lighting controls and heat pumps for deeper efficiency.`
+        );
+      } else if (field === 'ballast') {
+        showCoach(
+          appState.w6.ballast ? 'success' : 'warning',
+          `Electronic Ballasts & Occupancy/Daylight Controls ${appState.w6.ballast ? 'Installed' : 'Removed'}`,
+          appState.w6.ballast ? `Switched to electronic ballasts with occupancy and daylight controls.` : `Reverted to 50 Hz magnetic chokes.`,
+          `The electronic-ballast and occupancy/daylight-control package reduces the scenario lighting load to ${d.lightingKw} kW. The saving is an illustrative package assumption, not a universal 25 kHz effect.`,
+          `Next, upgrade electric resistance heating to a heat pump + heat wheel.`
+        );
+      } else if (field === 'heatPump') {
+        showCoach(
+          appState.w6.heatPump ? 'success' : 'warning',
+          `Vapour-Compression Heat Pump + Heat Wheel ${appState.w6.heatPump ? 'Active' : 'Off'}`,
+          appState.w6.heatPump ? `Moved existing outdoor thermal energy indoors via compressor work plus rotary exhaust heat recovery.` : `Switched back to direct electric resistance heaters.`,
+          `HVAC electricity demand shifted to ${d.hvacKw} kW (COP ~3.1), cutting total city demand to ${d.totalKw} kW.`,
+          `Click Check & Certify Mission once all four Smart City targets are met!`
+        );
+      }
+      renderPlayPhase();
+      saveState();
+    }
+
+    // =========================================================================
+    // WORLD 07: BLACKOUT RESCUE SIMULATION
+    // =========================================================================
+    function computeW7() {
+      const s = appState.w7;
+      const isDeficit = s.scenario === 'deficit';
+      // Scenario values are MW. This is a transparent frequency-response proxy,
+      // NOT a dynamic grid-stability or protection-relay simulation.
+      const genSupply = isDeficit ? 250 : 290;
+      const hospitalKw = s.shedHospital ? 0 : 120;
+      const waterKw = 60;
+      const mallKw = s.shedMall ? 0 : 85;
+      const lightsKw = s.shedLights ? 0 : 55;
+      const totalDemand = hospitalKw + waterKw + mallKw + lightsKw;
+      const essSupport = s.storageOn ? 80 : 0;
+      const faultActive = !isDeficit && !s.cbFaultOpen;
+      // Islanding transfers the 180 MW hospital/water critical block to a
+      // dedicated local microgrid in this scenario. Local generation is assumed
+      // to match that block; it is not an independently sized generator model.
+      const criticalIslanded = Boolean(s.islanded && !s.shedHospital);
+      const islandedCriticalMw = criticalIslanded ? 180 : 0;
+      const gridDemand = totalDemand - islandedCriticalMw;
+      const gridGeneration = genSupply - islandedCriticalMw;
+      const netBalance = gridGeneration + essSupport - gridDemand;
+      // Fault condition is an imposed emergency state. After isolation, a simple
+      // illustrative droop proxy maps net MW imbalance to frequency deviation.
+      let freq = faultActive ? 48.2 : 50.0 + (netBalance * 0.006);
+      freq = Math.max(47.5, Math.min(50.8, Number(freq.toFixed(2))));
+      const stable = !faultActive && freq >= 49.7 && freq <= 50.3 && !s.shedHospital;
+      return { isDeficit, genSupply, totalDemand, essSupport, faultActive, netBalance, freq, stable, criticalIslanded, islandedCriticalMw, gridDemand, gridGeneration };
+    }
+
+    function setW7Scenario(sc) {
+      appState.w7 = { scenario: sc, cbFaultOpen: false, shedMall: false, shedLights: false, shedHospital: false, storageOn: false, islanded: false };
+      hideCoach();
+      renderPlayPhase();
+      saveState();
+    }
+
+    function toggleW7(field) {
+      appState.w7[field] = !appState.w7[field];
+      const d = computeW7();
+      if (field === 'cbFaultOpen') {
+        showCoach(
+          appState.w7.cbFaultOpen ? 'success' : 'error',
+          appState.w7.cbFaultOpen ? `Short-Circuit Fault Isolated (CB-4 Opened)` : `Faulted Feeder Reclosed!`,
+          appState.w7.cbFaultOpen ? `Opened Breaker CB-4 on the storm-damaged line.` : `Reconnected a grounded conductor to Bus 2.`,
+          appState.w7.cbFaultOpen ? `The faulted feeder is marked isolated; this diagram does not calculate fault-current magnitude or protection selectivity.` : `The fault is represented as an emergency state in this learning model; fault current and relay coordination are not calculated.`,
+          `Now balance remaining generation and demand around 50.0 Hz without cutting the Hospital.`
+        );
+      } else if (field === 'shedHospital' && appState.w7.shedHospital) {
+        showCoach(
+          'error',
+          `Critical Infrastructure Offline!`,
+          `You opened the feeder supplying the City Hospital ICU.`,
+          `Priority Tier 1 services must never be shed during emergencies.`,
+          `Reclose the Hospital breaker and shed Tier 3 Mall HVAC or Stadium Lights instead.`
+        );
+      } else if (field === 'storageOn') {
+        showCoach(
+          appState.w7.storageOn ? 'success' : 'warning',
+          `Battery & Flywheel ESS ${appState.w7.storageOn ? 'Discharging (+80 MW)' : 'Standby'}`,
+          appState.w7.storageOn ? `Dispatched fast-response Energy Storage Systems.` : `Took storage offline.`,
+          `The scenario ESS adds 80 MW of active-power support. The displayed frequency is a simplified imbalance proxy (${d.freq} Hz), not a validated grid-dynamics result.`,
+          `Verify frequency sits between 49.7 and 50.3 Hz, then certify the rescue.`
+        );
+      }
+      renderPlayPhase();
+      saveState();
+    }
+
+    // =========================================================================
+    // WORLD 08: GREEN PLANET SIMULATION
+    // =========================================================================
+    function setW8Mix(changedKey, newVal) {
+      const val = Math.max(0, Math.min(100, Number(newVal)));
+      const s = appState.w8;
+      const keys = ['coal', 'gas', 'hydroGeo', 'windSolar', 'biogas'];
+      const others = keys.filter((k) => k !== changedKey);
+      const oldOtherSum = others.reduce((acc, k) => acc + s[k], 0);
+      const targetOtherSum = 100 - val;
+      s[changedKey] = val;
+      if (oldOtherSum === 0) {
+        const share = Math.floor(targetOtherSum / others.length);
+        others.forEach((k, idx) => {
+          s[k] = idx === 0 ? targetOtherSum - share * (others.length - 1) : share;
+        });
+      } else {
+        let running = 0;
+        others.forEach((k, idx) => {
+          if (idx === others.length - 1) {
+            s[k] = Math.max(0, targetOtherSum - running);
+          } else {
+            const v = Math.round((s[k] / oldOtherSum) * targetOtherSum);
+            s[k] = v;
+            running += v;
+          }
+        });
+      }
+      renderPlayPhase();
+      saveState();
+    }
+
+    function toggleW8(field) {
+      appState.w8[field] = !appState.w8[field];
+      const d = computeW8();
+      if (field === 'methaneCapture') {
+        showCoach(
+          appState.w8.methaneCapture ? 'success' : 'warning',
+          `Landfill Methane Capture ${appState.w8.methaneCapture ? 'Active' : 'Disabled'}`,
+          appState.w8.methaneCapture ? `Captured anaerobic CH₄ gas for clean biogas generation.` : `Allowed landfill methane to vent directly into the atmosphere.`,
+          `Because CH₄ has a much higher GWP than CO₂, capturing it prevents severe radiative forcing—bringing the illustrative scenario emissions index to ${d.emissionsIndex} points.`,
+          `Pair clean policy levers with a balanced renewable mix.`
+        );
+      }
+      renderPlayPhase();
+      saveState();
+    }
+
+    function computeW8() {
+      const s = appState.w8;
+      const demandFactor = s.labelling ? 0.88 : 1.0;
+      // Relative scenario weights only; not measured tonnes or a lifecycle inventory.
+      const rawRelativeIndex = (s.coal * 9.2 + s.gas * 4.4 + s.hydroGeo * 0.2 + s.windSolar * 0.3 + s.biogas * 0.4) * demandFactor;
+      // Mitigation points are a gameplay score, not a calculated methane mass or CO₂e credit.
+      const methaneMitigationPoints = s.methaneCapture ? 65 : 0;
+      const emissionsIndex = Math.max(15, Math.round(rawRelativeIndex - methaneMitigationPoints));
+      const baselineIndex = Math.round(45 * 9.2 + 25 * 4.4 + 12 * 0.2 + 13 * 0.3 + 5 * 0.4);
+      const cutPct = Math.round(((baselineIndex - emissionsIndex) / baselineIndex) * 100);
+      const rawAcid = (s.coal * 1.4 + s.gas * 0.25) * (s.scrubbers ? 0.35 : 1.0);
+      const acidIndex = Math.round(rawAcid);
+      const acidLabel = acidIndex <= 15 ? `Low` : acidIndex <= 38 ? `Moderate` : `High`;
+      // Firm dispatchable share: coal + gas + hydroGeo + biogas
+      const firmPct = s.coal + s.gas + s.hydroGeo + s.biogas;
+      const firmSharePct = Math.round(firmPct); // dispatchable share proxy only; not a utility reliability metric
+      const energyIntensityIndex = Number((10.0 * demandFactor * (1 - (s.hydroGeo + s.windSolar) * 0.002)).toFixed(2));
+      return { emissionsIndex, cutPct, acidIndex, acidLabel, firmSharePct, energyIntensityIndex };
+    }
+
+    // =========================================================================
+    // WORLD 09: FUTURE ENERGY MICROGRID SIMULATION
+    // =========================================================================
+    function getHourlyProfile(hour, s) {
+      // Solar bell curve around 13:00
+      const solarFactor = Math.max(0, Math.cos(((hour - 13) / 6.5) * (Math.PI / 2)));
+      const pvGen = Math.round(s.pvKw * solarFactor * 0.95);
+      // Base neighborhood demand (morning peak 08:00, evening peak 19:00)
+      let load = 18;
+      if (hour >= 7 && hour <= 9) load = 28;
+      else if (hour >= 10 && hour <= 16) load = 22;
+      else if (hour >= 17 && hour <= 21) load = 38;
+      else load = 14;
+      if (s.smartStandby) load = Math.round(load * 0.89); // eliminates ~11% standby draw
+      // EV charging/discharging is dispatched separately in computeW9 so that
+      // vehicle energy and power limits are respected rather than changing load for free.
+      return { pvGen, load };
+    }
+
+    function computeW9() {
+      const s = appState.w9;
+      const BATTERY_ROUND_TRIP_EFF = 0.87; // illustrative PV-coupled AC round-trip reference
+      const BATTERY_CHARGE_EFF = Math.sqrt(BATTERY_ROUND_TRIP_EFF);
+      const BATTERY_DISCHARGE_EFF = Math.sqrt(BATTERY_ROUND_TRIP_EFF);
+      const H2_ELECTROLYSER_EFF = 0.55; // illustrative LHV-based system efficiency
+      const H2_FUEL_CELL_EFF = 0.50; // illustrative LHV-based system efficiency
+      const H2_POWER_ELECTRONICS_EFF = 0.98; // each direction, illustrative
+      const H2_CHEMICAL_CAPACITY_KWH_LHV = 140;
+      let soc = s.storageKwh * 0.4;
+      // Illustrative fleet-aggregated EV model: 60 kWh usable pack, 50% initial SOC,
+      // 20% minimum mobility reserve, 7 kW charging and 9 kW V2G discharge per hour.
+      const EV_CAPACITY_KWH = 60;
+      const EV_INITIAL_SOC_KWH = 30;
+      const EV_RESERVE_KWH = 12;
+      const EV_CHARGE_LIMIT_KW = 7;
+      const EV_DISCHARGE_LIMIT_KW = 9;
+      const EV_CHARGE_EFF = 0.92;
+      const EV_DISCHARGE_EFF = 0.92;
+      let evSoc = s.v2g ? EV_INITIAL_SOC_KWH : 0;
+      // h2Kwh is stored hydrogen chemical energy on an LHV basis, not electric output.
+      let h2Kwh = s.h2System ? 35 : 0;
+      let unmetHours = 0;
+      let unmetKwh = 0;
+      let totalLoadKwh = 0;
+      let gridImportKwh = 0;
+      let curtailedKwh = 0;
+      const hourly = [];
+      for (let h = 0; h < 24; h++) {
+        const { pvGen, load } = getHourlyProfile(h, s);
+        totalLoadKwh += load;
+        let net = pvGen - load;
+        let battFlow = 0;
+        let h2Flow = 0;
+        let evFlow = 0;
+        let gridFlow = 0;
+        // Midday EV charging is limited to PV surplus and the fleet charger rating.
+        if (s.v2g && h >= 11 && h <= 15 && net > 0) {
+          const evRoom = Math.max(0, EV_CAPACITY_KWH - evSoc);
+          const evAcCharge = Math.min(net, EV_CHARGE_LIMIT_KW, evRoom / EV_CHARGE_EFF);
+          evSoc += evAcCharge * EV_CHARGE_EFF;
+          evFlow = -evAcCharge;
+          net -= evAcCharge;
+        }
+        if (net >= 0) {
+          const batteryRoom = Math.max(0, s.storageKwh - soc);
+          const batteryAcInput = Math.min(net, batteryRoom / BATTERY_CHARGE_EFF);
+          soc += batteryAcInput * BATTERY_CHARGE_EFF;
+          battFlow = -batteryAcInput;
+          net -= batteryAcInput;
+          if (net > 0 && s.h2System) {
+            const room = H2_CHEMICAL_CAPACITY_KWH_LHV - h2Kwh;
+            const maxAcInput = room / (H2_ELECTROLYSER_EFF * H2_POWER_ELECTRONICS_EFF);
+            const h2AcInput = Math.min(net, maxAcInput);
+            const h2ChemicalAdded = h2AcInput * H2_ELECTROLYSER_EFF * H2_POWER_ELECTRONICS_EFF;
+            h2Kwh += h2ChemicalAdded;
+            h2Flow = -h2AcInput;
+            net -= h2AcInput;
+          }
+          curtailedKwh += Math.max(0, net);
+        } else {
+          let deficit = -net;
+          const maxBatteryAcOutput = soc * BATTERY_DISCHARGE_EFF;
+          const batteryAcOutput = Math.min(deficit, maxBatteryAcOutput);
+          soc = Math.max(0, soc - batteryAcOutput / BATTERY_DISCHARGE_EFF);
+          battFlow = batteryAcOutput;
+          deficit -= batteryAcOutput;
+          // Evening V2G is limited by discharge rating and the EV mobility reserve.
+          if (s.v2g && h >= 18 && h <= 21 && deficit > 0) {
+            const evAvailable = Math.max(0, evSoc - EV_RESERVE_KWH) * EV_DISCHARGE_EFF;
+            const evAcOutput = Math.min(deficit, EV_DISCHARGE_LIMIT_KW, evAvailable);
+            evSoc = Math.max(EV_RESERVE_KWH, evSoc - evAcOutput / EV_DISCHARGE_EFF);
+            evFlow = evAcOutput;
+            deficit -= evAcOutput;
+          }
+          if (deficit > 0 && s.h2System) {
+            const maxAcOutput = h2Kwh * H2_FUEL_CELL_EFF * H2_POWER_ELECTRONICS_EFF;
+            const h2Electricity = Math.min(deficit, maxAcOutput);
+            const chemicalUsed = h2Electricity / (H2_FUEL_CELL_EFF * H2_POWER_ELECTRONICS_EFF);
+            h2Kwh = Math.max(0, h2Kwh - chemicalUsed);
+            h2Flow = h2Electricity;
+            deficit -= h2Electricity;
+          }
+          if (deficit > 0.5) {
+            if (s.islandMode) { unmetHours += 1; unmetKwh += deficit; }
+            else gridImportKwh += deficit;
+            gridFlow = deficit;
+          }
+        }
+        hourly.push({ h, pvGen, load, soc: Math.round(soc), evSoc: Math.round(evSoc * 10) / 10, h2Kwh: Math.round(h2Kwh * 10) / 10, battFlow, evFlow, h2Flow, gridFlow });
+      }
+      const cur = hourly[s.hour];
+      const localSelfSufficiencyPct = Math.max(0, Math.min(100, Math.round(100 * (1 - gridImportKwh / Math.max(1, totalLoadKwh)))));
+      const loadServedPct = Math.max(0, Math.min(100, Math.round(100 * (1 - unmetKwh / Math.max(1, totalLoadKwh)))));
+      const selfSuff = s.islandMode ? loadServedPct : localSelfSufficiencyPct;
+      return {
+        hourly, cur, unmetHours, unmetKwh: Number(unmetKwh.toFixed(1)), totalLoadKwh: Number(totalLoadKwh.toFixed(1)),
+        evModel: { capacityKwh: EV_CAPACITY_KWH, initialSocKwh: s.v2g ? EV_INITIAL_SOC_KWH : 0, finalSocKwh: Number(evSoc.toFixed(1)), reserveKwh: EV_RESERVE_KWH, chargeLimitKw: EV_CHARGE_LIMIT_KW, dischargeLimitKw: EV_DISCHARGE_LIMIT_KW, chargeEfficiencyPct: EV_CHARGE_EFF * 100, dischargeEfficiencyPct: EV_DISCHARGE_EFF * 100 },
+        gridImportKwh: Number(gridImportKwh.toFixed(1)), localSelfSufficiencyPct, loadServedPct,
+        curtailedKwh: Number(curtailedKwh.toFixed(1)), selfSuff,
+        storageModel: {
+          batteryRoundTripEfficiencyPct: BATTERY_ROUND_TRIP_EFF * 100,
+          batteryChargeEfficiencyPct: BATTERY_CHARGE_EFF * 100,
+          batteryDischargeEfficiencyPct: BATTERY_DISCHARGE_EFF * 100
+        },
+        hydrogenModel: {
+          electrolyserEfficiencyPct: H2_ELECTROLYSER_EFF * 100,
+          fuelCellEfficiencyPct: H2_FUEL_CELL_EFF * 100,
+          powerElectronicsEfficiencyPctEachDirection: H2_POWER_ELECTRONICS_EFF * 100,
+          modeledAcToAcRoundTripPct: H2_ELECTROLYSER_EFF * H2_FUEL_CELL_EFF * H2_POWER_ELECTRONICS_EFF * H2_POWER_ELECTRONICS_EFF * 100
+        }
+      };
+    }
+
+    function updateW9Slider(field, val) {
+      appState.w9[field] = Number(val);
+      renderPlayPhase();
+      saveState();
+    }
+
+    function toggleW9(field) {
+      appState.w9[field] = !appState.w9[field];
+      const d = computeW9();
+      if (field === 'h2System') {
+        showCoach(
+          appState.w9.h2System ? 'success' : 'warning',
+          `Green Hydrogen Electrolyser & Fuel Cell ${appState.w9.h2System ? 'Online' : 'Offline'}`,
+          appState.w9.h2System ? `Enabled electrolysis during midday solar surplus and fuel-cell generation overnight.` : `Disabled long-duration hydrogen storage.`,
+          `24-hour ${appState.w9.islandMode ? 'critical-load served share' : 'local self-sufficiency'} is ${d.selfSuff}%. Unserved energy in island mode: ${d.unmetKwh} kWh.`,
+          `Combine with EV V2G and Standby Cut-off to achieve 100% 24-hour resilience.`
+        );
+      }
+      renderPlayPhase();
+      saveState();
+    }
+
+    // =========================================================================
+    // WORLD 10: MASTER ENGINEER FINANCIAL APPRAISAL
+    // =========================================================================
+    const W10_PROJECTS = [
+      { key: 'ems', name: `EMIS Sub-Metering & Team Programme`, capex: 60000, savings: 12000, om: 6000, desc: `Boosts all active equipment savings by +12% and prevents drift` },
+      { key: 'econ', name: `Boiler Economiser (88°C Flue Recovery)`, capex: 90000, savings: 40000, om: 2000, desc: `4% fuel conservation across steam boilers` },
+      { key: 'vfd', name: `VFD Drives & High-Efficiency Motors`, capex: 120000, savings: 48000, om: 3000, desc: `Potential energy reduction on variable-flow centrifugal pumps; system-dependent` },
+      { key: 'led', name: `Electronic Ballasts & Occupancy/Daylight Controls`, capex: 70000, savings: 26000, om: 1000, desc: `Illustrative reduction in ballast losses and unnecessary lighting hours` },
+      { key: 'heatPump', name: `Vapour-Compression Heat Pump Plant`, capex: 180000, savings: 58000, om: 4000, desc: `Transfers low-grade ambient heat at COP 3.5` },
+      { key: 'solar', name: `Microgrid Rooftop Solar PV + BESS`, capex: 240000, savings: 62000, om: 6000, desc: `Clean local DER supply with peak shaving` }
+    ];
+
+    function computeW10() {
+      const s = appState.w10;
+      const selected = W10_PROJECTS.filter((p) => s[p.key]);
+      const totalCapex = selected.reduce((a, p) => a + p.capex, 0);
+      const equipSavings = selected.filter((p) => p.key !== 'ems').reduce((a, p) => a + p.savings, 0);
+      const emsBoost = s.ems ? Math.round(equipSavings * 0.12) : 0;
+      const totalSavings = selected.reduce((a, p) => a + p.savings, 0) + emsBoost;
+      const totalOm = selected.reduce((a, p) => a + p.om, 0);
+      const netAnnual = totalSavings - totalOm;
+      const spp = netAnnual > 0 && totalCapex > 0 ? Number((totalCapex / netAnnual).toFixed(2)) : 0;
+      const roi = totalCapex > 0 ? Number(((netAnnual / totalCapex) * 100).toFixed(1)) : 0;
+
+      const r = s.discountRate / 100;
+      const years = 8;
+      let pvSum = 0;
+      const yearlyCash = [];
+      let cumDiscounted = -totalCapex;
+      for (let y = 1; y <= years; y++) {
+        const pv = netAnnual / Math.pow(1 + r, y);
+        pvSum += pv;
+        cumDiscounted += pv;
+        yearlyCash.push({ y, pv: Math.round(pv), cum: Math.round(cumDiscounted) });
+      }
+      const npv = Math.round(pvSum - totalCapex);
+
+      // Numerical bisection IRR
+      let irr = 0;
+      if (totalCapex > 0 && netAnnual > 0) {
+        let low = -0.5;
+        let high = 2.0;
+        for (let iter = 0; iter < 50; iter++) {
+          const mid = (low + high) / 2;
+          let testNpv = -totalCapex;
+          for (let y = 1; y <= years; y++) testNpv += netAnnual / Math.pow(1 + mid, y);
+          if (testNpv > 0) low = mid;
+          else high = mid;
+        }
+        irr = Number((((low + high) / 2) * 100).toFixed(1));
+      }
+      return { selected, totalCapex, emsBoost, totalSavings, totalOm, netAnnual, spp, roi, npv, irr, yearlyCash };
+    }
+
+    function toggleW10(key) {
+      appState.w10[key] = !appState.w10[key];
+      const d = computeW10();
+      if (key === 'ems') {
+        showCoach(
+          appState.w10.ems ? 'success' : 'warning',
+          `EMIS Governance ${appState.w10.ems ? 'Added to Portfolio' : 'Removed'}`,
+          appState.w10.ems ? `Included EMIS sub-metering and operational accountability.` : `Removed EMIS monitoring from the capital plan.`,
+          `With EMIS visibility, staff prevent equipment drift and unlock an extra ₹${d.emsBoost.toLocaleString('en-IN')}/yr in sustained savings—raising IRR to ${d.irr}%.`,
+          `Balance high-return retrofits within the ₹500,000 illustrative budget.`
+        );
+      }
+      renderPlayPhase();
+      saveState();
+    }
+
+    function updateW10Rate(val) {
+      appState.w10.discountRate = Number(val);
+      renderPlayPhase();
+      saveState();
+    }
+
+    // =========================================================================
+    // RENDER PLAY SECOND FOR EACH WORLD
+    // =========================================================================
+    function renderPlayPhase() {
+      const w = appState.activeWorld;
+      const metricsEl = document.getElementById('sim-metrics');
+      const visualEl = document.getElementById('sim-visual');
+      const objEl = document.getElementById('sim-objectives');
+      const ctrlEl = document.getElementById('sim-controls');
+      if (!metricsEl || !visualEl || !objEl || !ctrlEl) return;
+
+      if (w === 6) {
+        const s = appState.w6;
+        const d = computeW6();
+        const peakTarget = appState.tier === 'explorer' ? 900 : 820;
+        const obj1 = d.totalKw <= peakTarget;
+        const obj2 = d.pf >= 0.95;
+        const obj3 = d.fuelSavedPct >= 4.0 && !d.acidDewRisk;
+        const obj4 = appState.tier === 'explorer' ? true : d.flowPct >= 75;
+
+        metricsEl.innerHTML = `
+          <div class="metric-tile"><span class="data-label">Peak Demand</span><span class="metric-value">${d.totalKw} kW</span><span class="metric-delta ${obj1 ? 'good' : 'bad'}">Target ≤ ${peakTarget} kW</span></div>
+          <div class="metric-tile"><span class="data-label">Power Factor</span><span class="metric-value">${d.pf.toFixed(2)}</span><span class="metric-delta ${obj2 ? 'good' : 'warn'}">${d.apparentKva} kVA apparent</span></div>
+          <div class="metric-tile"><span class="data-label">Boiler Fuel Saved</span><span class="metric-value">${d.fuelSavedPct}%</span><span class="metric-delta ${d.acidDewRisk ? 'bad' : (obj3 ? 'good' : 'warn')}">${d.acidDewRisk ? 'Modeled exit temperature below scenario dew point' : 'Illustrative game saving; boiler-specific in reality'}</span></div>
+          <div class="metric-tile"><span class="data-label">Process Flow</span><span class="metric-value">${d.flowPct}%</span><span class="metric-delta ${obj4 ? 'good' : 'bad'}">Idealized shaft-power estimate: ${d.motorKw} kW</span></div>
+        `;
+        visualEl.innerHTML = `
+          <span class="data-label">Live Smart City Energy &amp; Thermal Schematic</span>
+          <svg viewBox="0 0 540 280" aria-hidden="true">
+            <rect x="8" y="8" width="524" height="264" rx="8" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
+            <rect x="26" y="34" width="145" height="92" rx="8" fill="var(--background)" stroke="${d.totalKw <= peakTarget ? 'var(--tertiary)' : 'var(--error)'}" stroke-width="2"/>
+            <text x="40" y="60" fill="var(--on-surface)" font-weight="600" font-size="13">Pump &amp; VFD</text>
+            <text x="40" y="82" fill="var(--primary)" font-family="var(--font-label)" font-size="12">Speed: ${s.vfdSpeed}%</text>
+            <text x="40" y="102" fill="var(--tertiary)" font-family="var(--font-label)" font-size="12">Shaft-power estimate: ${d.motorKw} kW</text>
+
+            <rect x="196" y="34" width="150" height="92" rx="8" fill="var(--background)" stroke="${s.flueDrop >= 88 && !d.acidDewRisk ? 'var(--tertiary)' : 'var(--warning)'}" stroke-width="2"/>
+            <text x="210" y="60" fill="var(--on-surface)" font-weight="600" font-size="13">Boiler Economiser</text>
+            <text x="210" y="82" fill="var(--warning)" font-family="var(--font-label)" font-size="12">Flue Drop: ${s.flueDrop}°C</text>
+            <text x="210" y="102" fill="${d.acidDewRisk ? 'var(--error)' : 'var(--tertiary)'}" font-family="var(--font-label)" font-size="12">${d.acidDewRisk ? 'Dew Point Alert!' : `${d.fuelSavedPct}% Fuel Saved`}</text>
+
+            <rect x="370" y="34" width="144" height="92" rx="8" fill="var(--background)" stroke="${s.heatPump ? 'var(--tertiary)' : 'var(--outline)'}" stroke-width="2"/>
+            <text x="384" y="60" fill="var(--on-surface)" font-weight="600" font-size="13">Building HVAC</text>
+            <text x="384" y="82" fill="var(--primary)" font-family="var(--font-label)" font-size="12">${s.heatPump ? 'Heat Pump COP 3.1' : 'Electric Heater'}</text>
+            <text x="384" y="102" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="12">Draw: ${d.hvacKw} kW</text>
+
+            <rect x="26" y="152" width="488" height="96" rx="8" fill="var(--background)" stroke="var(--outline-variant)"/>
+            <text x="42" y="176" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">TOTAL DEMAND BAR (${d.totalKw} kW / 1,240 kW BASELINE)</text>
+            <rect x="42" y="192" width="456" height="22" rx="4" fill="var(--surface-container-high)"/>
+            <rect x="42" y="192" width="${Math.min(456, Math.round((d.totalKw / 1240) * 456))}" height="22" rx="4" fill="${obj1 ? 'var(--tertiary)' : 'var(--data-4)'}"/>
+            <line x1="${42 + Math.round((peakTarget / 1240) * 456)}" y1="184" x2="${42 + Math.round((peakTarget / 1240) * 456)}" y2="222" stroke="var(--primary)" stroke-width="2.5"/>
+            <text x="${48 + Math.round((peakTarget / 1240) * 456)}" y="236" fill="var(--primary)" font-family="var(--font-label)" font-size="10">TARGET ≤ ${peakTarget} kW</text>
+          </svg>
+        `;
+        objEl.innerHTML = `
+          <span class="data-label">Mission Objectives (${appState.tier === 'explorer' ? 'Explorer' : 'Engineer'})</span>
+          <ul class="obj-list">
+            <li class="obj-item ${obj1 ? 'met' : ''}">${obj1 ? '✓' : '○'} Reduce Peak Demand to ≤ ${peakTarget} kW</li>
+            <li class="obj-item ${obj2 ? 'met' : ''}">${obj2 ? '✓' : '○'} Raise Power Factor to ≥ 0.95 (cut reactive current)</li>
+            <li class="obj-item ${obj3 ? 'met' : ''}">${obj3 ? '✓' : '○'} Reach ≥ 4.0% modeled fuel saving while keeping modeled flue exit ≥ 120°C scenario dew point</li>
+            ${appState.tier === 'engineer' ? `<li class="obj-item ${obj4 ? 'met' : ''}">${obj4 ? '✓' : '○'} Maintain Pump Process Flow ≥ 75% (N ≥ 75%)</li>` : ''}
+          </ul>
+        `;
+        ctrlEl.innerHTML = `
+          <div class="control-item">
+            <div class="control-header">
+              <label for="w6-vfd">Pump VFD Speed (N%)</label>
+              <span class="control-readout">${s.vfdSpeed}% speed → ${d.motorKw} kW</span>
+            </div>
+            <input id="w6-vfd" type="range" min="50" max="100" step="5" value="${s.vfdSpeed}" oninput="updateW6Slider('vfdSpeed', this.value)">
+            <p class="control-hint">Ideal affinity-law estimate: shaft power scales approximately with (N/100)³ for a centrifugal pump/fan under suitable system assumptions; electrical input differs.</p>
+          </div>
+          <div class="control-item">
+            <div class="control-header">
+              <label for="w6-flue">Economiser Flue-Gas Cooling (ΔT °C)</label>
+              <span class="control-readout">${s.flueDrop}°C drop → ${d.fuelSavedPct}% modeled saving · exit ${d.modeledFlueExitTempC}°C</span>
+            </div>
+            <input id="w6-flue" type="range" min="0" max="132" step="22" value="${s.flueDrop}" oninput="updateW6Slider('flueDrop', this.value)">
+            <p class="control-hint">Game rule: 22°C drop = 1% modeled fuel saving. Scenario: baseline exit 220°C; keep modeled exit ≥ 120°C. Real dew point varies by fuel and system.</p>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Maximum Demand Controller (MDC)</strong><span>Sheds 140 kW non-essential load during 30-min peak</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.mdc}" onclick="toggleW6('mdc')">${s.mdc ? 'ON' : 'OFF'}</button>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>APFC / IPFC Capacitor Bank</strong><span>Lifts Power Factor from 0.74 to 0.96</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.apfc}" onclick="toggleW6('apfc')">${s.apfc ? 'ON' : 'OFF'}</button>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Electronic Ballasts &amp; Occupancy/Daylight Controls</strong><span>Illustrative lighting package saving (−42 kW)</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.ballast}" onclick="toggleW6('ballast')">${s.ballast ? 'ON' : 'OFF'}</button>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Heat Pump + Heat Wheel Recovery</strong><span>Replaces electric resistance heating (−195 kW)</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.heatPump}" onclick="toggleW6('heatPump')">${s.heatPump ? 'ON' : 'OFF'}</button>
+          </div>
+        `;
+      } else if (w === 7) {
+        const s = appState.w7;
+        const d = computeW7();
+        const obj1 = !d.faultActive;
+        const obj2 = !s.shedHospital;
+        const obj3 = d.freq >= 49.7 && d.freq <= 50.3;
+        const obj4 = appState.tier === 'explorer' ? true : (s.storageOn || s.islanded);
+
+        metricsEl.innerHTML = `
+          <div class="metric-tile"><span class="data-label">Illustrative Frequency Proxy</span><span class="metric-value">${d.freq.toFixed(2)} Hz</span><span class="metric-delta ${obj3 ? 'good' : 'bad'}">Teaching target: 49.7–50.3 Hz; not an operating limit</span></div>
+          <div class="metric-tile"><span class="data-label">Supply + Storage</span><span class="metric-value">${d.gridGeneration + d.essSupport + d.islandedCriticalMw} MW</span><span class="metric-delta">${d.gridGeneration} Grid Gen + ${d.essSupport} ESS + ${d.islandedCriticalMw} Local Microgrid</span></div>
+          <div class="metric-tile"><span class="data-label">Connected Load</span><span class="metric-value">${d.totalDemand} MW</span><span class="metric-delta ${d.netBalance >= -10 ? 'good' : 'warn'}">Balance: ${d.netBalance > 0 ? '+' : ''}${d.netBalance} MW</span></div>
+          <div class="metric-tile"><span class="data-label">Hospital Status</span><span class="metric-value">${s.shedHospital ? 'DARK' : 'ONLINE'}</span><span class="metric-delta ${s.shedHospital ? 'bad' : 'good'}">${d.criticalIslanded ? 'Local microgrid islanded (assumed 180 MW)' : 'Grid connected'}</span></div>
+        `;
+        visualEl.innerHTML = `
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:var(--space-sm);">
+            <span class="data-label">Interactive Grid Dispatch Schematic (Click Breakers!)</span>
+            <div class="segmented-track">
+              <button type="button" class="seg-btn" style="min-height:36px;" aria-pressed="${!d.isDeficit}" onclick="setW7Scenario('fault')">Scenario A: Line Fault</button>
+              <button type="button" class="seg-btn" style="min-height:36px;" aria-pressed="${d.isDeficit}" onclick="setW7Scenario('deficit')">Scenario B: Gen Deficit</button>
+            </div>
+          </div>
+          <svg viewBox="0 0 540 265" aria-label="Interactive Grid Substation Schematic">
+            <rect x="8" y="8" width="524" height="249" rx="8" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
+            <rect x="24" y="88" width="90" height="72" rx="8" fill="var(--primary-container)" stroke="var(--primary)"/>
+            <text x="36" y="118" fill="var(--on-primary-container)" font-weight="600" font-size="12">Main Gen</text>
+            <text x="36" y="138" fill="var(--primary)" font-family="var(--font-label)" font-size="12">${d.genSupply} MW</text>
+            <line x1="114" y1="124" x2="178" y2="124" stroke="var(--primary)" stroke-width="3" class="flow-dash"/>
+            <line x1="178" y1="36" x2="178" y2="232" stroke="var(--on-surface)" stroke-width="5"/>
+
+            <!-- Feeder 1: Hospital -->
+            <line x1="178" y1="54" x2="350" y2="54" stroke="${s.shedHospital ? 'var(--outline)' : 'var(--tertiary)'}" stroke-width="3"/>
+            <g class="clickable-svg-node" onclick="toggleW7('shedHospital')">
+              <rect x="225" y="40" width="68" height="28" rx="4" fill="${s.shedHospital ? 'var(--error-tint)' : 'var(--sage-tint)'}" stroke="${s.shedHospital ? 'var(--error)' : 'var(--tertiary)'}"/>
+              <text x="234" y="58" fill="var(--on-surface)" font-family="var(--font-label)" font-size="10">${s.shedHospital ? 'OPEN' : 'CB-1'}</text>
+            </g>
+            <rect x="350" y="34" width="164" height="40" rx="6" fill="var(--background)" stroke="${s.shedHospital ? 'var(--error)' : 'var(--tertiary)'}"/>
+            <text x="364" y="59" fill="var(--on-surface)" font-size="12">Hospital + Water (180 MW)</text>
+
+            <!-- Feeder 2: Mall HVAC -->
+            <line x1="178" y1="104" x2="350" y2="104" stroke="${s.shedMall ? 'var(--outline)' : 'var(--warning)'}" stroke-width="2.5"/>
+            <g class="clickable-svg-node" onclick="toggleW7('shedMall')">
+              <rect x="225" y="90" width="68" height="28" rx="4" fill="${s.shedMall ? 'var(--surface-container-high)' : 'var(--amber-tint)'}" stroke="var(--warning)"/>
+              <text x="234" y="108" fill="var(--on-surface)" font-family="var(--font-label)" font-size="10">${s.shedMall ? 'SHED' : 'CB-2'}</text>
+            </g>
+            <rect x="350" y="84" width="164" height="40" rx="6" fill="var(--background)" stroke="var(--outline-variant)"/>
+            <text x="364" y="109" fill="var(--on-surface)" font-size="12">Mall HVAC (85 MW)</text>
+
+            <!-- Feeder 3: Floodlights -->
+            <line x1="178" y1="154" x2="350" y2="154" stroke="${s.shedLights ? 'var(--outline)' : 'var(--warning)'}" stroke-width="2.5"/>
+            <g class="clickable-svg-node" onclick="toggleW7('shedLights')">
+              <rect x="225" y="140" width="68" height="28" rx="4" fill="${s.shedLights ? 'var(--surface-container-high)' : 'var(--amber-tint)'}" stroke="var(--warning)"/>
+              <text x="234" y="158" fill="var(--on-surface)" font-family="var(--font-label)" font-size="10">${s.shedLights ? 'SHED' : 'CB-3'}</text>
+            </g>
+            <rect x="350" y="134" width="164" height="40" rx="6" fill="var(--background)" stroke="var(--outline-variant)"/>
+            <text x="364" y="159" fill="var(--on-surface)" font-size="12">Stadium Lights (55 MW)</text>
+
+            <!-- Feeder 4: Faulted Line (in Scenario A) -->
+            <line x1="178" y1="208" x2="350" y2="208" stroke="${d.faultActive ? 'var(--error)' : 'var(--outline)'}" stroke-width="3"/>
+            ${!d.isDeficit ? `
+              <g class="clickable-svg-node" onclick="toggleW7('cbFaultOpen')">
+                <rect x="225" y="194" width="68" height="28" rx="4" fill="${s.cbFaultOpen ? 'var(--sage-tint)' : 'var(--error-tint)'}" stroke="${s.cbFaultOpen ? 'var(--tertiary)' : 'var(--error)'}"/>
+                <text x="234" y="212" fill="var(--on-surface)" font-family="var(--font-label)" font-size="10">${s.cbFaultOpen ? 'OPEN' : 'CB-4!'}</text>
+              </g>
+              <rect x="350" y="188" width="164" height="40" rx="6" fill="${d.faultActive ? 'var(--error-tint)' : 'var(--background)'}" stroke="${d.faultActive ? 'var(--error)' : 'var(--outline-variant)'}"/>
+              <text x="364" y="212" fill="${d.faultActive ? 'var(--error)' : 'var(--on-surface-variant)'}" font-size="12">${d.faultActive ? 'SHORT CIRCUIT FAULT!' : 'Fault Isolated Safely'}</text>
+            ` : `
+              <rect x="225" y="190" width="289" height="36" rx="6" fill="${s.storageOn ? 'var(--sage-tint)' : 'var(--background)'}" stroke="${s.storageOn ? 'var(--tertiary)' : 'var(--outline-variant)'}"/>
+              <text x="240" y="212" fill="var(--on-surface)" font-size="12">ESS Storage Support: ${s.storageOn ? '+80 MW Active' : 'Standby (0 MW)'}</text>
+            `}
+          </svg>
+        `;
+        objEl.innerHTML = `
+          <span class="data-label">Emergency Rescue Objectives</span>
+          <ul class="obj-list">
+            ${!d.isDeficit ? `<li class="obj-item ${obj1 ? 'met' : ''}">${obj1 ? '✓' : '○'} Isolate short-circuit fault on Feeder 4 (open CB-4)</li>` : ''}
+            <li class="obj-item ${obj2 ? 'met' : ''}">${obj2 ? '✓' : '○'} Keep Priority Tier 1 (Hospital &amp; Water) energised</li>
+            <li class="obj-item ${obj3 ? 'met' : ''}">${obj3 ? '✓' : '○'} Restore grid frequency within 49.7–50.3 Hz</li>
+            ${appState.tier === 'engineer' ? `<li class="obj-item ${obj4 ? 'met' : ''}">${obj4 ? '✓' : '○'} Engage ESS storage or microgrid islanding for reserve margin</li>` : ''}
+          </ul>
+        `;
+        ctrlEl.innerHTML = `
+          ${!d.isDeficit ? `
+            <div class="toggle-card">
+              <div class="toggle-meta"><strong>CB-4 Protection Breaker (Faulted Line)</strong><span>Isolates conductor-to-ground short circuit</span></div>
+              <button type="button" class="switch-btn" aria-pressed="${s.cbFaultOpen}" onclick="toggleW7('cbFaultOpen')">${s.cbFaultOpen ? 'OPENED' : 'CLOSED'}</button>
+            </div>
+          ` : ''}
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Shed Tier 3: Mall HVAC (−85 MW)</strong><span>Temporarily pauses commercial cooling</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.shedMall}" onclick="toggleW7('shedMall')">${s.shedMall ? 'SHED' : 'ONLINE'}</button>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Shed Tier 3: Stadium Floodlights (−55 MW)</strong><span>Defers non-essential evening lighting</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.shedLights}" onclick="toggleW7('shedLights')">${s.shedLights ? 'SHED' : 'ONLINE'}</button>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Dispatch Battery &amp; Flywheel ESS (+80 MW)</strong><span>Provides rapid frequency response</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.storageOn}" onclick="toggleW7('storageOn')">${s.storageOn ? 'ON' : 'OFF'}</button>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Hospital &amp; Water Microgrid Island Switch</strong><span>Separates the 180 MW critical block; assumes matched local generation in this teaching scenario</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.islanded}" onclick="toggleW7('islanded')">${s.islanded ? 'ISLAND' : 'GRID'}</button>
+          </div>
+        `;
+      } else if (w === 8) {
+        const s = appState.w8;
+        const d = computeW8();
+        const cutTarget = appState.tier === 'explorer' ? 60 : 70;
+        const obj1 = d.cutPct >= cutTarget;
+        const obj2 = d.acidLabel === `Low`;
+        const obj3 = d.firmSharePct >= 82;
+        const obj4 = appState.tier === 'explorer' ? true : s.methaneCapture;
+
+        metricsEl.innerHTML = `
+          <div class="metric-tile"><span class="data-label">Relative Emissions Index</span><span class="metric-value">${d.emissionsIndex} points</span><span class="metric-delta ${obj1 ? 'good' : 'warn'}">${d.cutPct}% index reduction (target ≥ ${cutTarget}%)</span></div>
+          <div class="metric-tile"><span class="data-label">Acid Rain Risk</span><span class="metric-value">${d.acidLabel}</span><span class="metric-delta ${obj2 ? 'good' : 'bad'}">SO₂/NOₓ index: ${d.acidIndex}</span></div>
+          <div class="metric-tile"><span class="data-label">Firm Generation Share (Game Proxy)</span><span class="metric-value">${d.firmSharePct}%</span><span class="metric-delta ${obj3 ? 'good' : 'bad'}">Game target ≥ 82%; not a grid reliability standard</span></div>
+          <div class="metric-tile"><span class="data-label">Energy Intensity</span><span class="metric-value">${d.energyIntensityIndex}</span><span class="metric-delta good">illustrative energy-intensity index</span></div>
+        `;
+        const wCoal = Math.round(s.coal * 4.6);
+        const wGas = Math.round(s.gas * 4.6);
+        const wHydro = Math.round(s.hydroGeo * 4.6);
+        const wWind = Math.round(s.windSolar * 4.6);
+        const wBio = Math.max(0, 460 - (wCoal + wGas + wHydro + wWind));
+        visualEl.innerHTML = `
+          <span class="data-label">Illustrative Energy-Mix Scenario (100 Units)</span><p class="control-hint">Relative emissions, pollutant and firm-share scores are gameplay indices—not tonnes of CO₂-equivalent, a national forecast or a utility reliability standard.</p>
+          <svg viewBox="0 0 540 250" aria-hidden="true">
+            <rect x="8" y="8" width="524" height="234" rx="8" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
+            <text x="26" y="38" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">GENERATION SHARE (100% TOTAL)</text>
+            <rect x="26" y="52" width="${wCoal}" height="32" fill="var(--data-4)"/>
+            <rect x="${26 + wCoal}" y="52" width="${wGas}" height="32" fill="var(--data-3)"/>
+            <rect x="${26 + wCoal + wGas}" y="52" width="${wHydro}" height="32" fill="var(--data-1)"/>
+            <rect x="${26 + wCoal + wGas + wHydro}" y="52" width="${wWind}" height="32" fill="var(--data-2)"/>
+            <rect x="${26 + wCoal + wGas + wHydro + wWind}" y="52" width="${wBio}" height="32" fill="var(--primary-container)"/>
+            <text x="26" y="106" fill="var(--data-4)" font-family="var(--font-label)" font-size="11">Coal ${s.coal}%</text>
+            <text x="112" y="106" fill="var(--data-3)" font-family="var(--font-label)" font-size="11">Gas ${s.gas}%</text>
+            <text x="196" y="106" fill="var(--data-1)" font-family="var(--font-label)" font-size="11">Hydro/Geo ${s.hydroGeo}%</text>
+            <text x="315" y="106" fill="var(--data-2)" font-family="var(--font-label)" font-size="11">Wind/PV ${s.windSolar}%</text>
+            <text x="435" y="106" fill="var(--on-surface)" font-family="var(--font-label)" font-size="11">Biogas ${s.biogas}%</text>
+
+            <rect x="26" y="132" width="460" height="86" rx="8" fill="var(--background)" stroke="var(--outline-variant)"/>
+            <text x="42" y="156" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="11">CLIMATE &amp; HEALTH OUTCOME</text>
+            <text x="42" y="182" fill="${obj1 ? 'var(--tertiary)' : 'var(--warning)'}" font-size="13" font-weight="600">Relative index reduction: ${d.cutPct}% · Acid Rain: ${d.acidLabel} · Firm-generation share proxy: ${d.firmSharePct}%</text>
+            <text x="42" y="204" fill="var(--on-surface-variant)" font-size="11">${s.methaneCapture ? 'GWP Bonus: Landfill CH₄ captured for clean biogas.' : 'Warning: Uncaptured landfill CH₄ carries high GWP!'}</text>
+          </svg>
+        `;
+        objEl.innerHTML = `
+          <span class="data-label">Sustainability Objectives</span>
+          <ul class="obj-list">
+            <li class="obj-item ${obj1 ? 'met' : ''}">${obj1 ? '✓' : '○'} Reduce the illustrative scenario emissions index by ≥ ${cutTarget}% (baseline: 532 points)</li>
+            <li class="obj-item ${obj2 ? 'met' : ''}">${obj2 ? '✓' : '○'} Achieve Low Acid Rain Risk (SO₂/NOₓ ≤ 15)</li>
+            <li class="obj-item ${obj3 ? 'met' : ''}">${obj3 ? '✓' : '○'} Maintain modeled firm-generation share ≥ 82% using Hydro/Geothermal/Biogas</li>
+            ${appState.tier === 'engineer' ? `<li class="obj-item ${obj4 ? 'met' : ''}">${obj4 ? '✓' : '○'} Capture high-GWP landfill methane as biogas</li>` : ''}
+          </ul>
+        `;
+        ctrlEl.innerHTML = `
+          <div class="control-item">
+            <div class="control-header"><label for="w8-coal">Coal &amp; Oil Share (%)</label><span class="control-readout">${s.coal}%</span></div>
+            <input id="w8-coal" type="range" min="0" max="70" value="${s.coal}" oninput="setW8Mix('coal', this.value)">
+          </div>
+          <div class="control-item">
+            <div class="control-header"><label for="w8-wind">Wind &amp; Solar PV Share (%)</label><span class="control-readout">${s.windSolar}%</span></div>
+            <input id="w8-wind" type="range" min="0" max="80" value="${s.windSolar}" oninput="setW8Mix('windSolar', this.value)">
+          </div>
+          <div class="control-item">
+            <div class="control-header"><label for="w8-hydro">Hydro &amp; Geothermal (Firm Renewables %)</label><span class="control-readout">${s.hydroGeo}%</span></div>
+            <input id="w8-hydro" type="range" min="0" max="50" value="${s.hydroGeo}" oninput="setW8Mix('hydroGeo', this.value)">
+          </div>
+          <div class="control-item">
+            <div class="control-header"><label for="w8-bio">Biomass / Biogas Share (%)</label><span class="control-readout">${s.biogas}%</span></div>
+            <input id="w8-bio" type="range" min="0" max="30" value="${s.biogas}" oninput="setW8Mix('biogas', this.value)">
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Energy Star &amp; Top Runner Standards</strong><span>Reduces the modeled scenario demand index by 12% (game assumption)</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.labelling}" onclick="toggleW8('labelling')">${s.labelling ? 'ON' : 'OFF'}</button>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Landfill Methane-to-Biogas Capture</strong><span>Prevents potent high-GWP CH₄ release</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.methaneCapture}" onclick="toggleW8('methaneCapture')">${s.methaneCapture ? 'ON' : 'OFF'}</button>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Flue-Gas Scrubbers &amp; Clean Transit</strong><span>Reduces the modeled SO₂/NOₓ pollutant index by 65% (game assumption)</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.scrubbers}" onclick="toggleW8('scrubbers')">${s.scrubbers ? 'ON' : 'OFF'}</button>
+          </div>
+        `;
+      } else if (w === 9) {
+        const s = appState.w9;
+        const d = computeW9();
+        const targetSuff = appState.tier === 'explorer' ? 95 : 100;
+        const obj1 = d.selfSuff >= targetSuff;
+        const obj2 = d.unmetHours === 0;
+        const obj3 = s.smartStandby && s.v2g;
+        const obj4 = appState.tier === 'explorer' ? true : s.h2System;
+
+        metricsEl.innerHTML = `
+          <div class="metric-tile"><span class="data-label">${appState.w9.islandMode ? 'Island Load Served' : 'Local Self-Sufficiency'}</span><span class="metric-value">${d.selfSuff}%</span><span class="metric-delta ${obj1 ? 'good' : 'warn'}">Target ≥ ${targetSuff}%</span></div>
+          <div class="metric-tile"><span class="data-label">Hour ${String(s.hour).padStart(2, '0')}:00 PV / Load</span><span class="metric-value">${d.cur.pvGen} / ${d.cur.load} kW</span><span class="metric-delta">Battery stored energy: ${d.cur.soc} kWh · modeled AC round-trip 87%</span></div>
+          <div class="metric-tile"><span class="data-label">EV Fleet Battery (modeled SOC)</span><span class="metric-value">${s.v2g ? `${d.cur.evSoc} / ${d.evModel.capacityKwh} kWh` : 'OFF'}</span><span class="metric-delta">${s.v2g ? `20% mobility reserve · ${d.evModel.chargeLimitKw} kW charge / ${d.evModel.dischargeLimitKw} kW V2G` : 'Enable V2G to dispatch the illustrative EV fleet'}</span></div>
+          <div class="metric-tile"><span class="data-label">Hydrogen Tank (chemical energy)</span><span class="metric-value">${s.h2System ? `${d.cur.h2Kwh} kWh-LHV` : 'OFF'}</span><span class="metric-delta ${s.h2System ? 'good' : 'warn'}">Modeled AC→AC return ≈${d.hydrogenModel.modeledAcToAcRoundTripPct.toFixed(1)}%; illustrative</span></div>
+          <div class="metric-tile"><span class="data-label">Unmet Island Hours</span><span class="metric-value">${d.unmetHours} hrs</span><span class="metric-delta ${obj2 ? 'good' : 'bad'}">Grid import: ${d.gridImportKwh} kWh</span></div>
+        `;
+
+        // Build 24h polyline for PV and Load
+        const pvPoints = d.hourly.map((pt, i) => `${36 + i * 20},${205 - Math.min(130, pt.pvGen * 1.4)}`).join(' ');
+        const loadPoints = d.hourly.map((pt, i) => `${36 + i * 20},${205 - Math.min(130, pt.load * 1.4)}`).join(' ');
+        const curX = 36 + s.hour * 20;
+
+        visualEl.innerHTML = `
+          <span class="data-label">24-Hour Neighbourhood Microgrid Profile (Hour ${String(s.hour).padStart(2, '0')}:00)</span><p class="control-hint">Demand curve is before battery, EV and hydrogen dispatch. Storage flows are accounted for separately in the hourly balance.</p>
+          <svg viewBox="0 0 540 245" aria-hidden="true">
+            <rect x="8" y="8" width="524" height="229" rx="8" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
+            <line x1="36" y1="205" x2="500" y2="205" stroke="var(--outline)" stroke-width="1.5"/>
+            <line x1="${curX}" y1="45" x2="${curX}" y2="205" stroke="var(--primary)" stroke-width="2" stroke-dasharray="4 4"/>
+            <polyline points="${pvPoints}" fill="none" stroke="var(--data-3)" stroke-width="2.5"/>
+            <polyline points="${loadPoints}" fill="none" stroke="var(--data-1)" stroke-width="2.5"/>
+            <text x="36" y="34" fill="var(--data-3)" font-family="var(--font-label)" font-size="11">● Solar PV Generation (kW)</text>
+            <text x="235" y="34" fill="var(--data-1)" font-family="var(--font-label)" font-size="11">● Neighbourhood Demand (kW)</text>
+            <text x="36" y="224" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="10">00:00</text>
+            <text x="242" y="224" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="10">12:00</text>
+            <text x="466" y="224" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="10">23:00</text>
+          </svg>
+        `;
+        objEl.innerHTML = `
+          <span class="data-label">Future Energy Objectives</span>
+          <ul class="obj-list">
+            <li class="obj-item ${obj1 ? 'met' : ''}">${obj1 ? '✓' : '○'} Reach ≥ ${targetSuff}% 24-hour microgrid self-sufficiency</li>
+            <li class="obj-item ${obj2 ? 'met' : ''}">${obj2 ? '✓' : '○'} Achieve 0 unmet hours even when Islanded</li>
+            <li class="obj-item ${obj3 ? 'met' : ''}">${obj3 ? '✓' : '○'} Enable Smart Standby Cut-off and EV V2G peak shaving</li>
+            ${appState.tier === 'engineer' ? `<li class="obj-item ${obj4 ? 'met' : ''}">${obj4 ? '✓' : '○'} Integrate Green Hydrogen Electrolysis + Fuel Cell storage</li>` : ''}
+          </ul>
+        `;
+        ctrlEl.innerHTML = `
+          <div class="control-item">
+            <div class="control-header"><label for="w9-hour">Inspect Time of Day</label><span class="control-readout">${String(s.hour).padStart(2, '0')}:00</span></div>
+            <input id="w9-hour" type="range" min="0" max="23" value="${s.hour}" oninput="updateW9Slider('hour', this.value)">
+          </div>
+          <div class="control-item">
+            <div class="control-header"><label for="w9-pv">Rooftop Solar PV Capacity (kW)</label><span class="control-readout">${s.pvKw} kW</span></div>
+            <input id="w9-pv" type="range" min="20" max="100" step="5" value="${s.pvKw}" oninput="updateW9Slider('pvKw', this.value)">
+          </div>
+          <div class="control-item">
+            <div class="control-header"><label for="w9-batt">Community Battery Storage (kWh)</label><span class="control-readout">${s.storageKwh} kWh</span></div>
+            <input id="w9-batt" type="range" min="20" max="200" step="10" value="${s.storageKwh}" oninput="updateW9Slider('storageKwh', this.value)">
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Smart Meter Standby Cut-off (−11% Load)</strong><span>Isolates idle appliances &amp; shifts loads</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.smartStandby}" onclick="toggleW9('smartStandby')">${s.smartStandby ? 'ON' : 'OFF'}</button>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>EV Smart Charging + V2G Peak Shaving</strong><span>Illustrative 60 kWh EV fleet: PV-surplus charging, 7 kW charge / 9 kW discharge limits, 20% mobility reserve</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.v2g}" onclick="toggleW9('v2g')">${s.v2g ? 'ON' : 'OFF'}</button>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Green Hydrogen Electrolyser &amp; Fuel Cell</strong><span>Stores surplus PV as H₂ for night electricity</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.h2System}" onclick="toggleW9('h2System')">${s.h2System ? 'ON' : 'OFF'}</button>
+          </div>
+          <div class="toggle-card">
+            <div class="toggle-meta"><strong>Test Islanded Mode (Disconnect Main Grid)</strong><span>Checks modeled critical-load coverage and unserved energy</span></div>
+            <button type="button" class="switch-btn" aria-pressed="${s.islandMode}" onclick="toggleW9('islandMode')">${s.islandMode ? 'ISLANDED' : 'GRID'}</button>
+          </div>
+        `;
+      } else if (w === 10) {
+        const s = appState.w10;
+        const d = computeW10();
+        const budgetOk = d.totalCapex > 0 && d.totalCapex <= 500000;
+        const npvTarget = appState.tier === 'explorer' ? 100000 : 160000;
+        const irrTarget = appState.tier === 'explorer' ? 16 : 20;
+        const obj1 = budgetOk;
+        const obj2 = d.npv >= npvTarget && d.irr >= irrTarget;
+        const obj3 = d.spp > 0 && d.spp <= 3.3;
+        const obj4 = s.ems;
+
+        metricsEl.innerHTML = `
+          <div class="metric-tile"><span class="data-label">Capex Used (illustrative ₹)</span><span class="metric-value">₹${(d.totalCapex / 1000).toFixed(0)}k</span><span class="metric-delta ${budgetOk ? 'good' : 'bad'}">Budget limit: ₹500k</span></div>
+          <div class="metric-tile"><span class="data-label">Simple Payback</span><span class="metric-value">${d.spp} yrs</span><span class="metric-delta ${obj3 ? 'good' : 'warn'}">Simple annual return: ${d.roi}%</span></div>
+          <div class="metric-tile"><span class="data-label">8-Yr NPV (@ ${s.discountRate}%)</span><span class="metric-value">₹${(d.npv / 1000).toFixed(0)}k</span><span class="metric-delta ${d.npv >= npvTarget ? 'good' : 'warn'}">Target ≥ ₹${npvTarget / 1000}k</span></div>
+          <div class="metric-tile"><span class="data-label">Portfolio IRR</span><span class="metric-value">${d.irr}%</span><span class="metric-delta ${d.irr >= irrTarget ? 'good' : 'warn'}">Hurdle: ${s.discountRate}% (Target ≥ ${irrTarget}%)</span></div>
+        `;
+
+        const maxAbs = Math.max(100000, d.totalCapex, Math.abs(d.yearlyCash[7] ? d.yearlyCash[7].cum : 0));
+        const zeroY = 135;
+        const bars = d.yearlyCash.map((c, idx) => {
+          const h = Math.round((Math.abs(c.cum) / maxAbs) * 95);
+          const y = c.cum >= 0 ? zeroY - h : zeroY;
+          const x = 90 + idx * 52;
+          return `<rect x="${x}" y="${y}" width="32" height="${Math.max(4, h)}" rx="2" fill="${c.cum >= 0 ? 'var(--tertiary)' : 'var(--data-4)'}"/>
+                  <text x="${x + 6}" y="226" fill="var(--on-surface-variant)" font-family="var(--font-label)" font-size="10">Y${c.y}</text>`;
+        }).join('');
+
+        visualEl.innerHTML = `
+          <span class="data-label">Cumulative Discounted Cash Flow (8-Year Appraisal)</span>
+          <svg viewBox="0 0 540 245" aria-hidden="true">
+            <rect x="8" y="8" width="524" height="229" rx="8" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
+            <line x1="34" y1="${zeroY}" x2="510" y2="${zeroY}" stroke="var(--outline)" stroke-width="1.5"/>
+            <rect x="38" y="${zeroY}" width="32" height="${Math.min(85, Math.round((d.totalCapex / maxAbs) * 95))}" rx="2" fill="var(--error)"/>
+            <text x="42" y="226" fill="var(--error)" font-family="var(--font-label)" font-size="10">Y0</text>
+            ${bars}
+            <text x="34" y="32" fill="var(--on-surface)" font-family="var(--font-label)" font-size="11">Net Annual Benefit: ₹${d.netAnnual.toLocaleString('en-IN')}/yr ${s.ems ? `(includes +₹${d.emsBoost.toLocaleString('en-IN')} EMIS boost)` : ''}</text>
+          </svg>
+          <p class="model-note">Teaching scenario: annual net cash flow is held constant for 8 years. The model excludes inflation, tax, financing, asset replacement, degradation, residual value and changing tariffs. ROI is a simple annual ratio; use NPV and IRR—not ROI alone—to assess the time value of money.</p>
+          <table>
+            <thead><tr><th>Metric</th><th class="num">Value</th><th class="num">Appraisal Rule</th></tr></thead>
+            <tbody>
+              <tr><td>Simple Payback (SPP)</td><td class="num">${d.spp} yrs</td><td class="num">Shorter = faster recovery</td></tr>
+              <tr><td>Return on Investment (ROI)</td><td class="num">${d.roi}%</td><td class="num">Screening ratio; not directly comparable to discount rate</td></tr>
+              <tr><td>Net Present Value (NPV)</td><td class="num">₹${d.npv.toLocaleString('en-IN')}</td><td class="num">&gt; ₹0 creates value</td></tr>
+              <tr><td>Internal Rate of Return (IRR)</td><td class="num">${d.irr}%</td><td class="num">Compare with the project's risk-adjusted hurdle rate</td></tr>
+            </tbody>
+          </table>
+        `;
+        objEl.innerHTML = `
+          <span class="data-label">Boardroom Capital Appraisal Objectives</span>
+          <ul class="obj-list">
+            <li class="obj-item ${obj1 ? 'met' : ''}">${obj1 ? '✓' : '○'} Stay within ₹500,000 illustrative Capex budget</li>
+            <li class="obj-item ${obj2 ? 'met' : ''}">${obj2 ? '✓' : '○'} Achieve NPV ≥ ₹${(npvTarget / 1000).toFixed(0)}k and IRR ≥ ${irrTarget}%</li>
+            <li class="obj-item ${obj3 ? 'met' : ''}">${obj3 ? '✓' : '○'} Keep Simple Payback ≤ 3.3 years</li>
+            <li class="obj-item ${obj4 ? 'met' : ''}">${obj4 ? '✓' : '○'} Include EMIS (+12% sustained operational savings)</li>
+          </ul>
+        `;
+        const rateSlider = appState.tier === 'engineer' ? `
+          <div class="control-item">
+            <div class="control-header"><label for="w10-rate">Corporate Discount / Hurdle Rate (i%)</label><span class="control-readout">${s.discountRate}%</span></div>
+            <input id="w10-rate" type="range" min="6" max="15" value="${s.discountRate}" oninput="updateW10Rate(this.value)">
+          </div>
+        ` : '';
+        ctrlEl.innerHTML = rateSlider + W10_PROJECTS.map((p) => `
+          <div class="toggle-card">
+            <div class="toggle-meta">
+              <strong>${p.name} (₹${(p.capex / 1000).toFixed(0)}k)</strong>
+              <span>Saves ₹${(p.savings / 1000).toFixed(0)}k/yr · O&amp;M ₹${(p.om / 1000).toFixed(0)}k/yr · ${p.desc}</span>
+            </div>
+            <button type="button" class="switch-btn" aria-pressed="${s[p.key]}" onclick="toggleW10('${p.key}')">${s[p.key] ? 'PICKED' : 'ADD'}</button>
+          </div>
+        `).join('');
+      }
+    }
+
+    // =========================================================================
+    // MISSION EVALUATION & COACH POPUPS
+    // =========================================================================
+    function evaluateCurrentWorld() {
+      const w = appState.activeWorld;
+      if (w === 6) {
+        const d = computeW6();
+        const peakTarget = appState.tier === 'explorer' ? 900 : 820;
+        const ok = d.totalKw <= peakTarget && d.pf >= 0.95 && d.fuelSavedPct >= 4.0 && !d.acidDewRisk && (appState.tier === 'explorer' || d.flowPct >= 75);
+        if (ok) {
+          markWorldCertified(6);
+          showCoach('success', `World 06 complete: Your city is using energy more wisely!`,
+            `You combined VFD speed control, MDC peak shaving, APFC capacitors, lighting controls, and an ${appState.w6.flueDrop}°C economiser scenario.`,
+            `Peak demand fell to ${d.totalKw} kW (PF ${d.pf.toFixed(2)}) and boiler fuel fell by ${d.fuelSavedPct}% without acid condensation.`,
+            `Advance to World 07 (Blackout Rescue) — lower city peaks directly prevent grid overloads!`);
+        } else {
+          showCoach('warning', `Not complete yet — review the city goals`,
+            `Current state: ${d.totalKw} kW demand, PF ${d.pf.toFixed(2)}, ${d.fuelSavedPct}% fuel saved${d.acidDewRisk ? ' (acid dew point risk!)' : ''}.`,
+            `The game uses an illustrative 22°C-to-1% economiser rule and a 220°C baseline / 120°C dew-point scenario; real boiler limits depend on fuel and design. VFD affinity-law savings also depend on the system curve.`,
+            `Adjust your VFD, Economiser (88°C drop; modeled exit 132°C), MDC, and APFC until all checklist items turn green.`);
+        }
+      } else if (w === 7) {
+        const d = computeW7();
+        const ok = !d.faultActive && !appState.w7.shedHospital && d.freq >= 49.7 && d.freq <= 50.3 && (appState.tier === 'explorer' || appState.w7.storageOn || appState.w7.islanded);
+        if (ok) {
+          markWorldCertified(7);
+          showCoach('success', `World 07 complete: Power is stable at ${d.freq.toFixed(2)} Hz!`,
+            `You isolated faults selectively, protected Priority Tier 1 (Hospital & Water), shed flexible loads, and used ESS storage.`,
+            `The simplified scenario balance entered the target band while critical services remained connected. Real grids require dynamic frequency, voltage, inertia, protection and reserve studies.`,
+            `Advance to World 08 (Green Planet) to replace dirty emergency generation with clean power!`);
+        } else {
+          showCoach('error', `Grid Still Unstable (${d.freq.toFixed(2)} Hz)`,
+            `${d.faultActive ? 'Short-circuit fault on CB-4 is still drawing destructive current.' : appState.w7.shedHospital ? 'Hospital ICU was disconnected!' : 'Generation and load remain unbalanced.'}`,
+            `The game maps the net MW balance to an illustrative frequency response. Real frequency depends on inertia, governor response, controls, network conditions and time.`,
+            `Open CB-4 in the fault scenario, keep Hospital online, and use the 80 MW ESS in the scenario. Avoid unnecessary load shedding if the balance already enters the target band.`);
+        }
+      } else if (w === 8) {
+        const d = computeW8();
+        const cutTarget = appState.tier === 'explorer' ? 60 : 70;
+        const ok = d.cutPct >= cutTarget && d.acidLabel === `Low` && d.firmSharePct >= 82 && (appState.tier === 'explorer' || appState.w8.methaneCapture);
+        if (ok) {
+          markWorldCertified(8);
+          showCoach('success', `World 08 complete: Your energy mix is cleaner!`,
+            `You cut coal, deployed firm renewables (Hydro/Geothermal/Biogas), captured high-GWP methane, and enforced efficiency standards.`,
+            `Relative emissions index dropped ${d.cutPct}% to ${d.emissionsIndex} points with Low acid-pollutant index and a firm-generation share proxy of ${d.firmSharePct}%.`,
+            `Advance to World 09 (Future Energy) to see how microgrids and hydrogen store renewable surplus!`);
+        } else {
+          showCoach('warning', `Climate or Reliability Target Missed`,
+            `Emissions cut: ${d.cutPct}% (need ≥ ${cutTarget}%), Acid Rain: ${d.acidLabel}, Firm-generation share proxy: ${d.firmSharePct}%.`,
+            `Heavy coal drives CO₂ and SO₂/NOₓ acid rain, while pure intermittent wind/solar without firm hydro/biogas reduces the modeled firm-generation share.`,
+            `Lower coal, raise firm Hydro/Geothermal/Biogas, and turn on Labelling, Scrubbers, and Methane Capture.`);
+        }
+      } else if (w === 9) {
+        const d = computeW9();
+        const targetSuff = appState.tier === 'explorer' ? 95 : 100;
+        const ok = d.selfSuff >= targetSuff && d.unmetHours === 0 && appState.w9.smartStandby && appState.w9.v2g && (appState.tier === 'explorer' || appState.w9.h2System);
+        if (ok) {
+          markWorldCertified(9);
+          showCoach('success', `World 09 complete: Your microgrid can meet demand all day!`,
+            `You paired rooftop solar PV with battery storage, standby elimination, EV V2G peak shaving, and green hydrogen.`,
+            `Midday solar surplus was stored chemically in batteries and H₂, supplying 100% of evening and night loads even when islanded.`,
+            `Advance to World 10 (Master Engineer) to prove your upgrades make financial sense!`);
+        } else {
+          showCoach('warning', `Microgrid Needs More Resilience`,
+            `Self-sufficiency is ${d.selfSuff}% with ${d.unmetHours} unmet hours.`,
+            `Evening peaks (19:00) and overnight demand exceed solar alone unless stored via EV V2G, batteries, and hydrogen fuel cells.`,
+            `Increase PV/Storage, enable Standby Cut-off, EV V2G, and Green Hydrogen, and test Islanded Mode.`);
+        }
+      } else if (w === 10) {
+        const d = computeW10();
+        const npvTarget = appState.tier === 'explorer' ? 100000 : 160000;
+        const irrTarget = appState.tier === 'explorer' ? 16 : 20;
+        const ok = d.totalCapex > 0 && d.totalCapex <= 500000 && d.npv >= npvTarget && d.irr >= irrTarget && d.spp > 0 && d.spp <= 3.3 && appState.w10.ems;
+        if (ok) {
+          markWorldCertified(10);
+          showCoach('success', `World 10 complete: Your energy plan is ready!`,
+            `You built an audit-backed portfolio (₹${(d.totalCapex / 1000).toFixed(0)}k Capex) anchored by EMIS governance.`,
+            `Your plan achieves ${d.spp} yr Simple Payback, ₹${d.npv.toLocaleString('en-IN')} NPV, and ${d.irr}% IRR—well above the ${appState.w10.discountRate}% hurdle rate!`,
+            `Congratulations! You have completed all five city and future worlds.`);
+        } else {
+          showCoach('warning', `Your plan needs a few changes`,
+            `Capex: ₹${(d.totalCapex / 1000).toFixed(0)}k, SPP: ${d.spp} yrs, NPV: ₹${d.npv.toLocaleString('en-IN')}, IRR: ${d.irr}%.`,
+            `High-Capex projects with slower payback dilute IRR unless paired with rapid-payback retrofits (Economiser, VFDs, Ballasts) and EMIS.`,
+            `Stay ≤ ₹500k Capex, enable EMIS, and prioritise fast-payback industrial & lighting retrofits.`);
+        }
+      }
+    }
+
+    // --- Boot ---
+    async function initApp() {
+      await loadState();
+      const params = new URLSearchParams(window.location.search);
+      const requestedTier = params.get('tier');
+      const requestedWorld = Number(params.get('world'));
+      if (requestedTier === 'explorer' || requestedTier === 'engineer') {
+        appState.tier = requestedTier;
+      }
+      if (Number.isInteger(requestedWorld) && requestedWorld >= 6 && requestedWorld <= 10) {
+        appState.activeWorld = requestedWorld;
+      }
+      const stateStatus = document.getElementById('part2-state-status');
+      if (stateStatus && stateLoadError) stateStatus.textContent = stateLoadError;
+      setTier(appState.tier);
+      renderNavigation();
+      renderWorkspace();
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', initApp);
+  </script>
+
+  <script src="../bhava-bridge.js"></script>
+  <script src="../bhava-session.js"></script>
+  <script src="../bhava-game-nav.js"></script>
+  <script src="../bhava-responsive.js"></script>
+</body>
+</html>

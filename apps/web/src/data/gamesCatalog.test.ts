@@ -82,6 +82,24 @@ describe('game catalog parity', () => {
     }
   });
 
+  it('registers Power On for learners aged 10 and older', () => {
+    const staticGamesRoot = resolve(process.cwd(), 'public/games-static');
+    const seededGame = seededRows.find((game) => game.slug === 'power-on');
+
+    expect(seededGame?.entryPath).toBe(
+      'power-on/Power_On_v2_—_Unified_Mission_Hub___Integration_Shell.html',
+    );
+    expect(seededGame?.isFreeTier).toBe(false);
+    expect(GAME_ENTRY_PATHS['power-on']).toBe(seededGame?.entryPath);
+    expect(existsSync(resolve(staticGamesRoot, GAME_ENTRY_PATHS['power-on']))).toBe(true);
+    expect(GAMES_CATALOG['power-on']).toMatchObject({
+      title: 'Power On',
+      domain: 'stem-engineering',
+      ageMin: 10,
+      ageMax: 99,
+    });
+  });
+
   it('publishes all Daily English learning paths under its new title', () => {
     const staticGamesRoot = resolve(process.cwd(), 'public/games-static');
     const dailyEnglishRoot = resolve(staticGamesRoot, 'daily-english');

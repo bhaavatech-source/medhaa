@@ -143,6 +143,7 @@ if (!school) {
 { slug: 'number-bazaar', title: 'Number Bazaar', domain: 'cognitive-math', isFreeTier: false, entryPath: 'number-bazaar.html' },
 { slug: 'little-scientist', title: 'Little Scientist', domain: 'stem-engineering', isFreeTier: false, entryPath: 'little-scientist.html' },
 { slug: 'junior-brain-check', title: 'Junior Brain Check', domain: 'cognitive-assessment', isFreeTier: false, entryPath: 'junior-brain-check.html' },
+{ slug: 'power-on', title: 'Power On', domain: 'stem-engineering', isFreeTier: false, entryPath: 'power-on/Power_On_v2_—_Unified_Mission_Hub___Integration_Shell.html' },
   ];
 
   const ACTIVITY_SLUGS = new Set([

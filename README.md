@@ -23,7 +23,7 @@ The platform is being developed progressively, with an emphasis on useful conten
 
 Medhā's activities are developed and reviewed through a structured process that considers learning objectives, content accuracy, usability, and quality.
 
-For technical contributors, the [Game Development Agent Handbook](docs/game-development-agent-notes.md) describes the development workflow, design standards, integration requirements, and validation practices.
+For technical contributors, the [Game Development Agent Handbook](docs/game-development-agent-notes.md) describes architecture, knowledge coverage planning, game design standards, integration contracts, known failure patterns, and validation checklists.
 
 ## About Bhāva Tech
 

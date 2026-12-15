@@ -1,0 +1,1089 @@
+{
+  "schema_version": "2.0.0",
+  "bundle_id": "power_on_v2_bundle_03_missions",
+  "description": "Updated 2-tier (10-14, 15+) guided missions with Energy-Chain Builder, Dissipation Inspector, and natural mission connections.",
+  "age_tiers": [
+    "ages_10_14",
+    "ages_15_plus"
+  ],
+  "missions": [
+    {
+      "schema_version": "1.0.0",
+      "mission_id": "mission_01_energy_explorer",
+      "mission_number": 1,
+      "title": "01. Energy Explorer",
+      "learning_focus": "Discover energy and power.",
+      "unlock_prerequisites": [],
+      "linked_domains": [
+        "domain_01_energy_and_power_basics"
+      ],
+      "linked_simulations": [
+        "sim_e_household_consumption",
+        "watts_energy_lab"
+      ],
+      "linked_what_if_rules": [
+        "more_appliances_on"
+      ],
+      "skills_demonstrated": [
+        "Identifying different energy sources",
+        "Distinguishing energy (kWh/J) from power (W/hp)",
+        "Tracing energy conservation across transformations"
+      ],
+      "recommended_next_mission": "mission_02_power_generator",
+      "loop_stages": {
+        "learn": {
+          "title": "What Is Energy & Power?",
+          "interactive_diagrams": [
+            "potential_vs_kinetic_sorter",
+            "primary_vs_secondary_energy_map",
+            "car_acceleration_power_vs_energy_slider"
+          ],
+          "concept_modules": [
+            "d01_m01_what_is_energy",
+            "d01_m02_energy_vs_power",
+            "d01_m03_resource_classifications",
+            "d01_m04_energy_conversion_and_dissipation"
+          ]
+        },
+        "experiment": {
+          "title": "Toy & Household Energy Lab",
+          "task": "Inspect familiar devices (flashlight, wind-up car, drinking bird, jumping disc, toaster) and trace their energy inputs, transformations, and waste heat.",
+          "parameters_to_tweak": [
+            "device_power_w",
+            "usage_hours_per_day",
+            "usage_days"
+          ]
+        },
+        "build": {
+          "title": "Energy Chain & Unit Converter",
+          "task": "Assemble a complete Sun-to-Toast energy chain and solve power-to-energy calculations in the embedded Watts & Energy Calculation Lab.",
+          "interactive_chain_builder": {
+            "mechanic": "energy_chain_builder",
+            "chains": [
+              "chain_sun_to_toast",
+              "chain_coal_to_hot_water",
+              "chain_automobile"
+            ],
+            "goal": "Snap Starting Energy -> Device -> Useful Output + Dissipated Energy and compare direct vs. multistage efficiency."
+          }
+        },
+        "manage": {
+          "title": "Classifying the Community's Resources",
+          "task": "Sort the town's energy supplies into renewable vs. non-renewable, primary vs. secondary, and commercial vs. non-commercial."
+        },
+        "reflect": {
+          "checkpoint_id": "checkpoint_m01",
+          "reflection_prompt": "Why do we say 'we buy power, but we pay for energy'?",
+          "report_skill_tags": [
+            "scientific_understanding",
+            "energy_management"
+          ]
+        }
+      },
+      "age_tier_overrides": {
+        "ages_10_14": {},
+        "ages_15_plus": {
+          "objective": "Apply First & Second Law energy balances, dimensional analysis (J, hp, BTU, kWh, quad), and kinetic/potential calculations.",
+          "mechanics": [
+            "thermodynamic_balance_solver",
+            "dimensional_analysis_drill",
+            "car_acceleration_power_lab"
+          ],
+          "win_condition": "Solve multi-unit conversion problems (hp to kW, kWh to MJ) and explain why heat cannot be 100% converted back to work."
+        }
+      },
+      "mission_connections": {
+        "prerequisites": [],
+        "next_mission": "mission_02_power_generator",
+        "linked_domains": [
+          "domain_01_energy_and_power_basics"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "mission_id": "mission_02_power_generator",
+      "mission_number": 2,
+      "title": "02. Power Generator",
+      "learning_focus": "Generate electricity.",
+      "unlock_prerequisites": [
+        "mission_01_energy_explorer"
+      ],
+      "linked_domains": [
+        "domain_02_electricity_generation"
+      ],
+      "linked_simulations": [
+        "sim_a_power_station_builder",
+        "sim_b_generation_lab"
+      ],
+      "linked_what_if_rules": [
+        "solar_intensity_decreases",
+        "wind_speed_changes",
+        "water_flow_decreases"
+      ],
+      "skills_demonstrated": [
+        "Understanding electricity generation",
+        "Comparing renewable and thermal conversion chains",
+        "Sizing generation capacity against weather and budget"
+      ],
+      "recommended_next_mission": "mission_03_energy_vault",
+      "loop_stages": {
+        "learn": {
+          "title": "How Power Stations Make Electricity",
+          "interactive_diagrams": [
+            "direct_vs_multistage_conversion_matrix",
+            "pv_cell_module_array_inverter",
+            "turbine_generator_cutaway"
+          ],
+          "concept_modules": [
+            "d02_m01_conversion_modes",
+            "d02_m02_solar_pv_and_cstp",
+            "d02_m03_wind_hydro_biomass_otec",
+            "d02_m04_solar_thermal_geothermal_nuclear"
+          ]
+        },
+        "experiment": {
+          "title": "Electricity Generation Laboratory (Simulation B)",
+          "task": "Select and run each of the four simplified visual experiments (Solar PV, Hydro, Wind and Thermal). Adjust the scenario inputs and observe how modeled electrical output changes. The controls are teaching models, not full plant-design simulators.",
+          "parameters_to_tweak": [
+            "solar_irradiance_wm2",
+            "water_flow_rate",
+            "wind_speed_ms",
+            "thermal_fuel_input"
+          ],
+          "solar_thermal_and_nuclear_lab": [
+            "Flat Plate Collector vs. Salinity Gradient Solar Pond",
+            "Geothermal Flash/Binary vs. Nuclear Fission Steam Cycle"
+          ]
+        },
+        "build": {
+          "title": "Build Your Own Power Station (Simulation A)",
+          "task": "Configure a simplified power-station scenario by selecting a generation technology and adjusting its site/weather/fuel inputs. Compare the modeled output and scenario emissions. Full free-placement, land-selection and wiring mechanics are not part of this release."
+        },
+        "manage": {
+          "title": "Surviving Clouds & Nightfall",
+          "task": "Keep modeled generation as steady as possible when sunlight falls or wind/water conditions change. Compare complementary sources and consider storage as a separate system."
+        },
+        "reflect": {
+          "checkpoint_id": "checkpoint_m02",
+          "reflection_prompt": "Why does a thermal plant need 4 conversion steps while a solar PV panel converts light directly into electricity?",
+          "report_skill_tags": [
+            "scientific_understanding",
+            "problem_solving"
+          ]
+        }
+      },
+      "age_tier_overrides": {
+        "ages_10_14": {},
+        "ages_15_plus": {
+          "objective": "Optimize conversion efficiency η, evaluate PV I-V/P-V curves (Voc, Isc, FF), wind cut-in/rated/cut-out curves, and biomass/OTEC/HRES trade-offs.",
+          "mechanics": [
+            "iv_pv_curve_analyzer",
+            "betz_limit_wind_sizer",
+            "lcoe_and_emissions_tradeoff"
+          ],
+          "win_condition": "Serve at least 85% of modeled hourly demand across the 24-hour weather scenario while keeping scenario emissions and levelized cost of energy below their configured targets. Report unserved energy and the model assumptions; this is not a utility reliability standard."
+        }
+      },
+      "mission_connections": {
+        "prerequisites": [
+          "mission_01_energy_explorer"
+        ],
+        "next_mission": "mission_03_energy_vault",
+        "linked_domains": [
+          "domain_02_electricity_generation"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "mission_id": "mission_03_energy_vault",
+      "mission_number": 3,
+      "title": "03. Energy Vault",
+      "learning_focus": "Store and release energy.",
+      "unlock_prerequisites": [
+        "mission_02_power_generator"
+      ],
+      "linked_domains": [
+        "domain_03_energy_storage_and_grid_stability"
+      ],
+      "linked_simulations": [
+        "sim_c_power_storage_challenge"
+      ],
+      "linked_what_if_rules": [
+        "battery_empty",
+        "demand_exceeds_supply"
+      ],
+      "skills_demonstrated": [
+        "Balancing supply and demand over time",
+        "Managing battery charging and discharging losses",
+        "Selecting storage technologies by power vs. energy duration"
+      ],
+      "recommended_next_mission": "mission_04_power_network",
+      "loop_stages": {
+        "learn": {
+          "title": "Why Grid Electricity Must Be Stored in Other Forms",
+          "interactive_diagrams": [
+            "battery_charge_discharge_chemistry",
+            "pumped_hydro_elevation_cycle",
+            "flywheel_vs_caes_vs_supercapacitor"
+          ],
+          "concept_modules": [
+            "d03_m01_why_store_energy",
+            "d03_m02_storage_technologies",
+            "d03_m03_grid_services"
+          ]
+        },
+        "experiment": {
+          "title": "Storage Technology Lab",
+          "task": "Compare the selected storage technologies using energy capacity (kWh), discharge power (kW), event duration (h), and round-trip efficiency. The scenario values are illustrative; real performance depends on design and operating conditions.",
+          "parameters_to_tweak": [
+            "storage_capacity_kwh",
+            "charge_rate_kw",
+            "round_trip_efficiency_pct"
+          ]
+        },
+        "build": {
+          "title": "The Power Storage Challenge (Simulation C)",
+          "task": "A city generates 500 kW during the day but needs 700 kW in the evening. Reduce demand and size storage to cover the remaining power gap (kW) for the selected duration (hours), while accounting for round-trip losses and storage power limits."
+        },
+        "manage": {
+          "title": "Prevent Overcharging & Deep Discharge",
+          "task": "Keep the modeled state of charge within the scenario capacity and reserve limits while minimizing renewable curtailment. Battery protection limits vary by chemistry and product; this game does not provide real battery-safety settings."
+        },
+        "reflect": {
+          "checkpoint_id": "checkpoint_m03",
+          "reflection_prompt": "Why can't AC electricity on the grid be stored directly as AC, and what happens to energy during round-trip conversion?",
+          "report_skill_tags": [
+            "energy_management",
+            "problem_solving"
+          ]
+        }
+      },
+      "age_tier_overrides": {
+        "ages_10_14": {},
+        "ages_15_plus": {
+          "objective": "Deploy hybrid ESS (high-power flywheel/supercapacitor + high-energy Li-Ion/pumped hydro) for curtailment minimization, peak shaving, and frequency/inertia ancillary support.",
+          "mechanics": [
+            "hybrid_ess_dispatch",
+            "ancillary_frequency_regulator",
+            "cycle_life_cost_optimizer"
+          ],
+          "win_condition": "Eliminate renewable curtailment and maintain grid frequency within ±0.2 Hz across a variable wind/solar day."
+        }
+      },
+      "mission_connections": {
+        "prerequisites": [
+          "mission_02_power_generator"
+        ],
+        "next_mission": "mission_04_power_network",
+        "linked_domains": [
+          "domain_03_energy_storage_and_grid_stability"
+        ]
+      }
+    },
+    {
+      "schema_version": "2.0.0",
+      "mission_id": "mission_04_power_network",
+      "mission_number": 4,
+      "title": "04. Power Network",
+      "learning_focus": "Transform and transmit.",
+      "unlock_prerequisites": [
+        "mission_03_energy_vault"
+      ],
+      "linked_domains": [
+        "domain_04_transmission_and_distribution"
+      ],
+      "linked_simulations": [
+        "sim_d_transform_and_transmit"
+      ],
+      "linked_what_if_rules": [
+        "voltage_increases_same_power",
+        "transmission_resistance_increases",
+        "voltage_drops_by_load_type"
+      ],
+      "skills_demonstrated": [
+        "Connecting generation, transformers, and distribution",
+        "Reducing I²R resistive losses via high-voltage transmission",
+        "Identifying supply-demand chain efficiency losses"
+      ],
+      "recommended_next_mission": "mission_05_watt_detective",
+      "loop_stages": {
+        "learn": {
+          "title": "From Power Station to Wall Socket",
+          "interactive_diagrams": [
+            "step_up_step_down_transformer_coils",
+            "i2r_line_loss_visualizer",
+            "four_stage_supply_chain_sankey"
+          ],
+          "concept_modules": [
+            "d04_m01_transformers_and_ac",
+            "d04_m02_i2r_line_losses",
+            "d04_m03_supply_chain_losses"
+          ]
+        },
+        "experiment": {
+          "title": "High-Voltage Transmission Lab (Simulation D)",
+          "task": "Transmit fixed power across long lines at 120 kV vs. 765 kV and watch current I and resistive loss I²R drop dramatically.",
+          "parameters_to_tweak": [
+            "transmission_voltage_kv",
+            "line_resistance_ohm",
+            "transformer_core_type"
+          ]
+        },
+        "build": {
+          "title": "Wire the Regional Grid",
+          "task": "Connect Power Station → Step-Up Transformer → High-Voltage Transmission Lines → Substation → Step-Down Transformer → Distribution Network → Home. Identify where voltage changes and where local distribution begins."
+        },
+        "manage": {
+          "title": "Upgrade the 19.1% Efficiency Chain",
+          "task": "Compare transformer core-loss options. The amorphous-core percentage applies to modeled core loss only, not total grid losses; assess the complete chain using the stated scenario assumptions."
+        },
+        "reflect": {
+          "checkpoint_id": "checkpoint_m04",
+          "reflection_prompt": "Why do grids step voltage UP to hundreds of thousands of volts for long-distance travel, then step it DOWN before entering homes?",
+          "report_skill_tags": [
+            "scientific_understanding",
+            "energy_management"
+          ]
+        }
+      },
+      "age_tier_overrides": {
+        "ages_10_14": {},
+        "ages_15_plus": {
+          "objective": "Analyze transformer turns ratios (Vp/Vs = Np/Ns), amorphous core losses (98.5% at 35% load), 4-bus active/reactive power flow (S = P + jQ), and load-type responses to voltage sags.",
+          "mechanics": [
+            "turns_ratio_calculator",
+            "four_bus_power_flow_sim",
+            "load_type_voltage_sag_test"
+          ],
+          "win_condition": "Keep all 4 grid buses within voltage limits and lift end-to-end chain efficiency from 19.1% to ≥ 24.3%."
+        }
+      },
+      "mission_connections": {
+        "prerequisites": [
+          "mission_03_energy_vault"
+        ],
+        "next_mission": "mission_05_watt_detective",
+        "linked_domains": [
+          "domain_04_transmission_and_distribution"
+        ]
+      }
+    },
+    {
+      "schema_version": "2.0.0",
+      "mission_id": "mission_05_watt_detective",
+      "mission_number": 5,
+      "title": "05. Watt Detective",
+      "learning_focus": "Measure consumption.",
+      "unlock_prerequisites": [
+        "mission_04_power_network"
+      ],
+      "linked_domains": [
+        "domain_05_consumption_and_standby"
+      ],
+      "linked_simulations": [
+        "sim_e_household_consumption",
+        "watts_energy_lab"
+      ],
+      "linked_what_if_rules": [
+        "more_appliances_on",
+        "voltage_drops_by_load_type"
+      ],
+      "skills_demonstrated": [
+        "Calculating power consumption and electricity bills",
+        "Managing a modeled household load cap and understanding a modeled household load threshold",
+        "Eliminating hidden standby ('leaking') power"
+      ],
+      "recommended_next_mission": "mission_06_smart_city",
+      "loop_stages": {
+        "learn": {
+          "title": "Inside Your Home's Electricity Meter",
+          "interactive_diagrams": [
+            "household_end_use_pie_chart",
+            "active_vs_standby_vs_unplugged_meter",
+            "circuit_breaker_trip_mechanism"
+          ],
+          "concept_modules": [
+            "d05_m01_household_energy_breakdown",
+            "d05_m02_standby_leaking_electricity"
+          ]
+        },
+        "experiment": {
+          "title": "Virtual House Overload Challenge (Simulation E)",
+          "task": "Toggle appliances (AC 1,500 W, Iron 1,000 W, Fridge 150 W, TV 100 W, Fan 75 W, LED 9 W) inside a 3,000 W virtual-house simulation cap and trigger/reset the simulated overload event.",
+          "parameters_to_tweak": [
+            "appliance_states",
+            "standby_mode_toggle",
+            "usage_hours"
+          ]
+        },
+        "build": {
+          "title": "Hunt Down Vampire Loads",
+          "task": "Inspect home and office devices (PC, monitor, laser printer, set-top box, rice cooker) in Standby vs. Off vs. Unplugged modes to cut standby power dissipation (often called 'leaking electricity')."
+        },
+        "manage": {
+          "title": "Balance Comfort, Modeled Load & Monthly Bill",
+          "task": "Reorganize appliance schedules so total modeled instantaneous demand stays below the 3,000 W virtual-house game cap and estimated energy cost meets the chosen scenario budget. This cap is not a real breaker rating or electrical safety recommendation."
+        },
+        "reflect": {
+          "checkpoint_id": "checkpoint_m05",
+          "reflection_prompt": "How can a device that looks switched off still consume electricity, and how would you measure and estimate its cost?",
+          "report_skill_tags": [
+            "energy_management",
+            "problem_solving"
+          ]
+        }
+      },
+      "age_tier_overrides": {
+        "ages_10_14": {},
+        "ages_15_plus": {
+          "objective": "Audit On-Off vs. Standby vs. Networked product classes, compare 1-Watt / 0.3 W switching power supply retrofits, and test resistive vs. inductive vs. electronic loads under voltage drops.",
+          "mechanics": [
+            "product_class_audit",
+            "switching_psu_retrofit_sim",
+            "tariff_cost_analysis"
+          ],
+          "win_condition": "Cut household + home-office standby waste by ≥ 80% and document why fixed charges/taxes/slabs are excluded from the simple bill model."
+        }
+      },
+      "mission_connections": {
+        "prerequisites": [
+          "mission_04_power_network"
+        ],
+        "next_mission": "mission_06_smart_city",
+        "linked_domains": [
+          "domain_05_consumption_and_standby"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "mission_id": "mission_06_smart_city",
+      "mission_number": 6,
+      "title": "06. Smart City",
+      "learning_focus": "Manage electricity demand.",
+      "unlock_prerequisites": [
+        "mission_05_watt_detective"
+      ],
+      "linked_domains": [
+        "domain_06_demand_and_industrial_management"
+      ],
+      "linked_simulations": [
+        "sim_c_power_storage_challenge"
+      ],
+      "linked_what_if_rules": [
+        "demand_exceeds_supply",
+        "more_appliances_on"
+      ],
+      "skills_demonstrated": [
+        "Managing peak and off-peak electricity demand",
+        "Applying Demand-Side Management (DSM) and load shifting",
+        "Optimizing industrial motors, power factor, and lighting controls"
+      ],
+      "recommended_next_mission": "mission_07_blackout_rescue",
+      "loop_stages": {
+        "learn": {
+          "title": "Flattening the Peak Curve",
+          "interactive_diagrams": [
+            "dsm_peak_lopping_and_load_shifting",
+            "maximum_demand_controller_30min_window",
+            "vsd_affinity_laws_cube_curve"
+          ],
+          "concept_modules": [
+            "d06_m01_dsm_vs_efficiency",
+            "d06_m02_industrial_controllers",
+            "d06_m03_motors_soft_starters_vsds",
+            "d06_m04_boilers_furnaces_waste_heat"
+          ]
+        },
+        "experiment": {
+          "title": "Peak Demand & Motor Efficiency Lab",
+          "task": "Test Direct-On-Line (+600% inrush) vs. Soft Starter, throttle a pump with a valve vs. a Variable Speed Drive (VSD), and tune an APFC dead band.",
+          "parameters_to_tweak": [
+            "vsd_speed_pct",
+            "apfc_target_pf",
+            "mdc_demand_limit_kw"
+          ]
+        },
+        "build": {
+          "title": "Upgrade the City's Commercial & Industrial Grid",
+          "task": "Install Maximum Demand Controllers, IPFC capacitor banks, high-efficiency motors, electronic ballasts (25 kHz), and occupancy/daylight sensors."
+        },
+        "manage": {
+          "title": "24-Hour Smart City Dispatch",
+          "task": "Use ripple control, load shifting, and VSDs to keep peak demand below the utility's penalty threshold.",
+          "waste_heat_recovery_action": "Install boiler economizer (-22°C flue gas = 1% fuel saved) and heat-wheel recovery."
+        },
+        "reflect": {
+          "checkpoint_id": "checkpoint_m06",
+          "reflection_prompt": "Why does slowing a centrifugal pump or fan to 50% speed with a VSD cut its power draw so dramatically?",
+          "report_skill_tags": [
+            "energy_management",
+            "scientific_understanding"
+          ]
+        }
+      },
+      "age_tier_overrides": {
+        "ages_10_14": {},
+        "ages_15_plus": {
+          "objective": "Configure 30-min Maximum Demand Controllers, IPFC capacitor steps (FIFO/FILO, dead band, under-current blocking), Soft Starters, and VSD Affinity Laws (P ∝ N³).",
+          "mechanics": [
+            "ht_billing_demand_simulator",
+            "ipfc_kvar_tuner",
+            "motor_loss_and_vsd_optimizer"
+          ],
+          "win_condition": "Eliminate HT maximum demand penalties, hold Power Factor ≥ 0.95 without hunting, and cut centrifugal load energy by ≥ 50%."
+        }
+      },
+      "mission_connections": {
+        "prerequisites": [
+          "mission_05_watt_detective"
+        ],
+        "next_mission": "mission_07_blackout_rescue",
+        "linked_domains": [
+          "domain_06_demand_and_industrial_management"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "mission_id": "mission_07_blackout_rescue",
+      "mission_number": 7,
+      "title": "07. Blackout Rescue",
+      "learning_focus": "Solve power emergencies.",
+      "unlock_prerequisites": [
+        "mission_06_smart_city"
+      ],
+      "linked_domains": [
+        "domain_07_grid_emergencies_and_resilience"
+      ],
+      "linked_simulations": [
+        "sim_c_power_storage_challenge"
+      ],
+      "linked_what_if_rules": [
+        "demand_exceeds_supply",
+        "battery_empty"
+      ],
+      "skills_demonstrated": [
+        "Prioritizing critical infrastructure during shortages",
+        "Coordinating emergency battery black-start and local solar",
+        "Isolating grid faults to prevent cascading blackouts"
+      ],
+      "recommended_next_mission": "mission_08_green_planet",
+      "loop_stages": {
+        "learn": {
+          "title": "Anatomy of a Blackout & Grid Resilience",
+          "interactive_diagrams": [
+            "city_priority_pyramid",
+            "fault_isolation_circuit_breaker_map",
+            "black_start_microgrid_islanding"
+          ],
+          "concept_modules": [
+            "d07_m01_blackout_rescue",
+            "d07_m02_grid_protection_and_islanding"
+          ]
+        },
+        "experiment": {
+          "title": "Fault Isolation & Black-Start Drill",
+          "task": "Trigger a short-circuit fault on a feeder line and practice isolating the faulted section before cascading collapse occurs.",
+          "parameters_to_tweak": [
+            "battery_discharge_kw",
+            "factory_curtailment_pct",
+            "feeder_breaker_states"
+          ]
+        },
+        "build": {
+          "title": "Emergency Dispatch Plan",
+          "task": "Connect local rooftop solar and grid batteries to form an islanded emergency supply for the city's critical loads."
+        },
+        "manage": {
+          "title": "Blackout Rescue Mission (City Simulator)",
+          "task": "The main power station fails! Manage 100 homes, 2 hospitals, 3 schools, 1 water pumping station, 2 factories, streetlights, and public transport until power is restored."
+        },
+        "reflect": {
+          "checkpoint_id": "checkpoint_m07",
+          "reflection_prompt": "There isn't one single 'perfect' choice—what trade-offs did you make between hospitals, homes, and factories?",
+          "report_skill_tags": [
+            "problem_solving",
+            "energy_management"
+          ]
+        }
+      },
+      "age_tier_overrides": {
+        "ages_10_14": {},
+        "ages_15_plus": {
+          "objective": "Execute fault isolation, battery black-start energizing, microgrid islanding, and dynamic load-shedding under shifting solar/demand curves.",
+          "mechanics": [
+            "multi_feeder_protection_sim",
+            "black_start_sequencer",
+            "resilience_scorecard"
+          ],
+          "win_condition": "Isolate fault within response window, keep critical loads at 100%, and maximize total city uptime score."
+        }
+      },
+      "mission_connections": {
+        "prerequisites": [
+          "mission_06_smart_city"
+        ],
+        "next_mission": "mission_08_green_planet",
+        "linked_domains": [
+          "domain_07_grid_emergencies_and_resilience"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "mission_id": "mission_08_green_planet",
+      "mission_number": 8,
+      "title": "08. Green Planet",
+      "learning_focus": "Understand environmental impact.",
+      "unlock_prerequisites": [
+        "mission_07_blackout_rescue"
+      ],
+      "linked_domains": [
+        "domain_08_environment_and_policy"
+      ],
+      "linked_simulations": [
+        "sim_a_power_station_builder"
+      ],
+      "linked_what_if_rules": [
+        "solar_intensity_decreases",
+        "wind_speed_changes"
+      ],
+      "skills_demonstrated": [
+        "Interpreting relative emissions and air-pollutant indices",
+        "Comparing fossil-fuel and renewable environmental trade-offs",
+        "Explaining GWP100 metrics, source categories and system boundaries",
+        "Applying efficiency standards and sustainable resource rules"
+      ],
+      "recommended_next_mission": "mission_09_future_energy",
+      "loop_stages": {
+        "learn": {
+          "title": "Energy, Air, Climate & Sustainable Policy",
+          "interactive_diagrams": [
+            "acid_rain_and_smog_pathways",
+            "greenhouse_gwp_multiplier_bars",
+            "stratospheric_ozone_catalytic_cycle"
+          ],
+          "concept_modules": [
+            "d08_m01_air_pollutants_and_acid_rain",
+            "d08_m02_climate_change_and_gwp",
+            "d08_m03_policy_and_sustainability"
+          ]
+        },
+        "experiment": {
+          "title": "Relative Emissions & GWP Explorer",
+          "task": "Compare the game’s relative emissions and air-pollutant indices across coal, oil, natural gas and renewable energy mixes. The index is a gameplay score, not measured tonnes of CO₂-equivalent. In the learning panel, explain GWP100 using the corrected IPCC AR6 WGI 2025 errata values (CO₂=1; fossil CH₄=28.1; non-fossil CH₄=25.3; N₂O=267). Distinguish these physical metrics from the separate WGIII Annex II inventory convention and explain why real inventories need measured activity data, emission factors, a time horizon and a system boundary.",
+          "parameters_to_tweak": [
+            "coal_share_pct",
+            "gas_share_pct",
+            "renewable_share_pct",
+            "appliance_star_rating"
+          ],
+          "mechanics": [
+            "energy_mix_relative_index",
+            "methane_capture_policy_toggle",
+            "air_pollution_control_toggles"
+          ]
+        },
+        "build": {
+          "title": "Decarbonize the Grid",
+          "task": "Replace aging coal units with renewables, fuel-switching, and Energy Star / Top Runner / BEE-labeled efficient equipment."
+        },
+        "manage": {
+          "title": "Meet Kyoto / Sustainable Development Targets",
+          "task": "Keep the modeled city affordable and maintain a high firm-generation share while reducing the relative scenario emissions and pollutant indices. Explain why these game scores are not a real-world emissions inventory or grid reliability standard."
+        },
+        "reflect": {
+          "checkpoint_id": "checkpoint_m08",
+          "reflection_prompt": "Why does energy efficiency often cut pollution faster and cheaper than building new power plants alone?",
+          "report_skill_tags": [
+            "scientific_understanding",
+            "energy_management"
+          ]
+        }
+      },
+      "age_tier_overrides": {
+        "ages_10_14": {},
+        "ages_15_plus": {
+          "objective": "Interpret corrected IPCC AR6 WGI 2025 GWP100 values (CO₂=1; fossil CH₄=28.1; non-fossil CH₄=25.3; N₂O=267), distinguish the separate WGIII Annex II inventory convention, and explain the activity data, time horizon and system boundary required for a real CO₂-equivalent inventory.",
+          "mechanics": [
+            "gwp100_source_and_horizon_explainer",
+            "energy_mix_relative_index",
+            "methane_capture_policy_toggle",
+            "air_pollution_control_toggles"
+          ],
+          "win_condition": "Reduce the illustrative scenario emissions index by the configured target, keep the modeled air-pollutant index low, maintain firm-generation share ≥82%, and correctly explain the limits of the index; do not treat it as measured CO₂-equivalent emissions."
+        }
+      },
+      "mission_connections": {
+        "prerequisites": [
+          "mission_07_blackout_rescue"
+        ],
+        "next_mission": "mission_09_future_energy",
+        "linked_domains": [
+          "domain_08_environment_and_policy"
+        ]
+      }
+    },
+    {
+      "schema_version": "1.0.0",
+      "mission_id": "mission_09_future_energy",
+      "mission_number": 9,
+      "title": "09. Future Energy",
+      "learning_focus": "Explore new technologies.",
+      "unlock_prerequisites": [
+        "mission_08_green_planet"
+      ],
+      "linked_domains": [
+        "domain_09_future_energy_technologies"
+      ],
+      "linked_simulations": [
+        "sim_a_power_station_builder",
+        "sim_c_power_storage_challenge",
+        "sim_e_household_consumption"
+      ],
+      "linked_what_if_rules": [
+        "solar_intensity_decreases",
+        "demand_exceeds_supply"
+      ],
+      "skills_demonstrated": [
+        "Designing island-capable microgrids and DERs",
+        "Integrating smart meters, EVs, and networked sleep states",
+        "Understanding green hydrogen electrolysis"
+      ],
+      "recommended_next_mission": "mission_10_master_engineer",
+      "loop_stages": {
+        "learn": {
+          "title": "Smart Grids, Microgrids & Clean Fuels",
+          "interactive_diagrams": [
+            "microgrid_grid_connected_vs_islanded",
+            "smart_home_server_and_ev_charging",
+            "water_electrolysis_hydrogen_cycle"
+          ],
+          "concept_modules": [
+            "d09_m01_microgrids_and_ders",
+            "d09_m02_smart_homes_evs_hydrogen"
+          ]
+        },
+        "experiment": {
+          "title": "Microgrid Islanding & Smart Home Lab",
+          "task": "Disconnect a campus microgrid from the main utility grid and test how flexible loads, smart meters, and DERs keep it stable.",
+          "parameters_to_tweak": [
+            "microgrid_island_mode",
+            "ev_smart_charging_schedule",
+            "electrolyzer_surplus_mw"
+          ]
+        },
+        "build": {
+          "title": "Build a Net-Metered Smart Neighborhood",
+          "task": "Equip homes with rooftop PV, smart meters, networked sleep-state controllers (80 W → 5 W), EV chargers, and an electrolyzer for surplus solar."
+        },
+        "manage": {
+          "title": "Coordinate Two-Way Power Flows",
+          "task": "Export surplus solar under Net Metering at noon, charge EVs off-peak, and produce green hydrogen from excess renewables."
+        },
+        "reflect": {
+          "checkpoint_id": "checkpoint_m09",
+          "reflection_prompt": "What three conditions must a local energy network meet to be a true microgrid rather than just a collection of solar panels?",
+          "report_skill_tags": [
+            "scientific_understanding",
+            "problem_solving"
+          ]
+        }
+      },
+      "age_tier_overrides": {
+        "ages_10_14": {},
+        "ages_15_plus": {
+          "objective": "Verify the DOE microgrid definition (clearly defined electrical boundaries, interconnected loads and DERs, and operation as a single controllable entity in grid-connected and islanded modes), applicable interconnection requirements, and PEM/alkaline hydrogen storage. Do not treat generation capacity exceeding peak load as a universal DOE definition criterion.",
+          "mechanics": [
+            "doe_microgrid_compliance_check",
+            "der_two_way_power_flow",
+            "electrolysis_efficiency_model"
+          ],
+          "win_condition": "Pass interconnection + DOE microgrid checks, maintain zero unserved energy in islanded mode, and convert ≥ 80% of solar surplus into H₂."
+        }
+      },
+      "mission_connections": {
+        "prerequisites": [
+          "mission_08_green_planet"
+        ],
+        "next_mission": "mission_10_master_engineer",
+        "linked_domains": [
+          "domain_09_future_energy_technologies"
+        ]
+      }
+    },
+    {
+      "schema_version": "2.0.0",
+      "mission_id": "mission_10_master_engineer",
+      "mission_number": 10,
+      "title": "10. Master Engineer",
+      "learning_focus": "Design your own energy system.",
+      "unlock_prerequisites": [
+        "mission_09_future_energy"
+      ],
+      "linked_domains": [
+        "domain_10_auditing_emis_and_economics",
+        "domain_01_energy_and_power_basics",
+        "domain_02_electricity_generation",
+        "domain_03_energy_storage_and_grid_stability",
+        "domain_04_transmission_and_distribution",
+        "domain_05_consumption_and_standby",
+        "domain_06_demand_and_industrial_management",
+        "domain_07_grid_emergencies_and_resilience",
+        "domain_08_environment_and_policy",
+        "domain_09_future_energy_technologies"
+      ],
+      "linked_simulations": [
+        "sim_a_power_station_builder",
+        "sim_c_power_storage_challenge",
+        "sim_d_transform_and_transmit",
+        "sim_e_household_consumption",
+        "watts_energy_lab"
+      ],
+      "linked_what_if_rules": [
+        "solar_intensity_decreases",
+        "wind_speed_changes",
+        "water_flow_decreases",
+        "battery_empty",
+        "more_appliances_on",
+        "voltage_increases_same_power",
+        "transmission_resistance_increases",
+        "demand_exceeds_supply",
+        "voltage_drops_by_load_type"
+      ],
+      "skills_demonstrated": [
+        "Designing an end-to-end generation, storage, transmission, and demand system",
+        "Conducting an energy audit and tracking EMIS metrics",
+        "Optimizing cost, efficiency, reliability, and environmental impact"
+      ],
+      "recommended_next_mission": null,
+      "loop_stages": {
+        "learn": {
+          "title": "Energy Audits, EMIS & Engineering Economics",
+          "interactive_diagrams": [
+            "ten_step_detailed_energy_audit",
+            "emis_five_layer_architecture",
+            "payback_npv_irr_decision_tree"
+          ],
+          "concept_modules": [
+            "d10_m01_energy_auditing",
+            "d10_m02_emis",
+            "d10_m03_financial_appraisal"
+          ]
+        },
+        "experiment": {
+          "title": "Full-System Sandbox & Audit Lab",
+          "task": "Run a facility energy audit using portable instruments, build an energy/material balance, and test EMIS alerts against production variability.",
+          "parameters_to_tweak": [
+            "generation_mix",
+            "storage_portfolio",
+            "transmission_kv",
+            "dsm_upgrades",
+            "discount_rate_pct"
+          ]
+        },
+        "build": {
+          "title": "Architect Your City's Complete Energy System",
+          "task": "Design generation, storage, step-up/step-down transmission, smart-home demand management, and microgrid resilience within a capital budget."
+        },
+        "manage": {
+          "title": "24-Hour Stress Test & Financial Appraisal",
+          "task": "Survive a cloud storm + evening peak + feeder fault while keeping Simple Payback, NPV, IRR, and Priority Grades (A–D) within investor targets.",
+          "model_boundaries": [
+            "The 24-hour grid stress test is an educational scenario, not a validated grid power-flow, transient-stability or protection-coordination study.",
+            "Financial results use illustrative rupee-denominated assumptions and constant annual cash flows; actual project appraisal requires measured baselines and project-specific costs."
+          ]
+        },
+        "reflect": {
+          "checkpoint_id": "checkpoint_m10",
+          "reflection_prompt": "Review your final Energy Engineer Report: how did your pre-assessment and post-assessment scores change across all 10 domains?",
+          "report_skill_tags": [
+            "energy_management",
+            "scientific_understanding",
+            "problem_solving"
+          ]
+        }
+      },
+      "age_tier_overrides": {
+        "ages_10_14": {
+          "objective": "Design a balanced community energy plan by matching generation to demand, choosing suitable storage, keeping essential services supplied during a disruption, and explaining the cost and environmental trade-offs.",
+          "mechanics": [
+            "guided_energy_audit",
+            "generation_and_storage_selection",
+            "24_hour_supply_demand_stress_test",
+            "simple_budget_and_payback_comparison",
+            "guided_energy_engineer_report"
+          ],
+          "win_condition": "Meet the essential-load target during the stated scenario, stay within the illustrative budget, and explain at least two trade-offs in the Energy Engineer Report.",
+          "financial_scope_note": "Use guided budget and simple payback comparisons. NPV, IRR, LCOE and ESCO contracting are extension concepts, not required mastery for this age tier."
+        },
+        "ages_15_plus": {
+          "objective": "Execute a 10-step energy audit, deploy a 5-layer EMIS, and appraise capital upgrades using Simple Payback, ROI, NPV, IRR, LCOE, and ESCO performance contracting.",
+          "mechanics": [
+            "ten_step_audit_workflow",
+            "npv_irr_lcoe_calculator",
+            "full_grid_stress_test"
+          ],
+          "win_condition": "Achieve positive NPV, IRR > hurdle rate, zero critical outages during stress test, and ≥ 85% overall Energy Engineer Report score.",
+          "financial_model_boundaries": [
+            "The current portfolio calculator assumes a constant annual net cash flow over an 8-year appraisal period.",
+            "It excludes inflation, taxes, financing structure, escalation, equipment degradation, replacement capex, salvage value and residual value.",
+            "Simple ROI is a screening ratio and must not be treated as interchangeable with IRR or compared directly with a discount rate.",
+            "Positive NPV and IRR above the selected hurdle rate are scenario decision rules, not guarantees of real-world project viability."
+          ]
+        }
+      },
+      "mission_connections": {
+        "prerequisites": [
+          "mission_09_future_energy"
+        ],
+        "next_mission": null,
+        "linked_domains": [
+          "domain_10_auditing_emis_and_economics",
+          "domain_01_energy_and_power_basics",
+          "domain_02_electricity_generation",
+          "domain_03_energy_storage_and_grid_stability",
+          "domain_04_transmission_and_distribution",
+          "domain_05_consumption_and_standby",
+          "domain_06_demand_and_industrial_management",
+          "domain_07_grid_emergencies_and_resilience",
+          "domain_08_environment_and_policy",
+          "domain_09_future_energy_technologies"
+        ]
+      }
+    }
+  ],
+  "release_metadata": {
+    "release_candidate": "2.1.0",
+    "last_scientific_review": "2026-12-14",
+    "review_status": "corrected_against_listed_authoritative_references; full subject-matter-expert sign-off still required",
+    "scope": {
+      "supported_age_tiers": [
+        "ages_10_14",
+        "ages_15_plus"
+      ],
+      "not_in_this_release": [
+        "ages_5_9",
+        "ages_10_13",
+        "ages_14_17 as separate selectable tiers"
+      ],
+      "note": "The playable hub exposes two tiers: Explorer (10–14) and Engineer (15+). The legacy three-tier copy is not an active selectable curriculum."
+    },
+    "safety_note": "Educational simulation only. Not a wiring, electrical installation, battery handling, high-voltage, or emergency-response instruction."
+  },
+  "scientific_reference_register": [
+    {
+      "id": "NASA_TSI_2024",
+      "organization": "NASA Goddard Space Flight Center",
+      "title": "Solar Irradiance Science",
+      "url": "https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science",
+      "supports": [
+        "Total solar irradiance reference near 1361 W/m²; varies over time."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGI_CH7",
+      "organization": "IPCC",
+      "title": "Climate Change 2021: The Physical Science Basis, Chapter 7",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "supports": [
+        "Original AR6 WGI Chapter 7 background; for corrected GWP table values use the official 7 October 2025 errata (IPCC_AR6_WGI_ERRATA_2025)."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGIII_ANNEX_II",
+      "organization": "IPCC",
+      "title": "AR6 WGIII Annex II: Definitions, Units and Conventions",
+      "url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-II.pdf",
+      "supports": [
+        "Published WGIII Annex II inventory-accounting convention that distinguishes methane source categories (27 for biogenic/fossil combustion and 29.8 for fossil fugitive/process); keep this reporting convention distinct from the corrected WGI physical GWP table in the 2025 errata."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "NREL_H2_ROUNDTRIP",
+      "organization": "National Renewable Energy Laboratory",
+      "title": "ARIES / Flatirons Facility – Hydrogen energy storage, NREL/TP-5700-79747 (2021)",
+      "url": "https://www.nrel.gov/docs/fy21osti/79747.pdf",
+      "supports": [
+        "Demonstrated 55% electrolyser system efficiency, 50% fuel-cell system efficiency and approximately 27% net AC-to-AC round-trip energy-storage efficiency for the documented PEM system."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "BEE_LABELS",
+      "organization": "Bureau of Energy Efficiency, Government of India",
+      "title": "Standards and Labelling Programme",
+      "url": "https://beeindia.gov.in/show_content.php?level=1&lid=322&ls_id=372",
+      "supports": [
+        "Appliance energy performance should use applicable product-specific label period and test protocol, not generic wattage assumptions."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "INDIA_SUPPLY_VOLTAGE",
+      "organization": "Punjab State Power Corporation Limited / Supply Code reference",
+      "title": "System of Supply and Supply Voltage",
+      "url": "https://pspcl.in/pdfs/twenty-seventeen/07/SupplyCode20242507.pdf",
+      "supports": [
+        "Example Indian low-voltage supply values: 230 V single phase and 400 V three phase; verify applicable local regulations and current utility code."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "THREE_PHASE_POWER",
+      "organization": "Bharat Skills, Directorate General of Training, Government of India",
+      "title": "Electrician (Power Distribution), Theory, 1st Year",
+      "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/64/English/TT/Electrician%20%28PD%29%20-%201st%20Year%20-%20TT%20%282022%29.pdf",
+      "supports": [
+        "Balanced three-phase real power formula P = √3 V_L I_L PF."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "FRAUNHOFER_PV_2025",
+      "organization": "Fraunhofer Institute for Solar Energy Systems ISE",
+      "title": "Photovoltaics Report (2025 edition; commercial module efficiency data through Q4 2024)",
+      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf",
+      "supports": [
+        "Commercial crystalline-silicon PV module efficiency range and shipment-weighted average for Q4 2024."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "NREL_ATB_BATTERY_2024",
+      "organization": "National Renewable Energy Laboratory",
+      "title": "Annual Technology Baseline 2024 – Utility-Scale PV-Plus-Battery",
+      "url": "https://atb.nlr.gov/electricity/2024/2023/utility-scale_pv-plus-battery",
+      "supports": [
+        "Illustrative AC round-trip efficiency assumptions of 85% for grid-charged and 87% for PV-coupled battery storage."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "EIA_BATTERY_RTE",
+      "organization": "U.S. Energy Information Administration",
+      "title": "Utility-scale batteries and pumped storage return about 80% of the electricity they store",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=46756",
+      "supports": [
+        "Observed fleet-average round-trip efficiency context; efficiency depends on system and measurement boundary."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGI_ERRATA_2025",
+      "organization": "Intergovernmental Panel on Climate Change (IPCC)",
+      "title": "AR6 WGI Errata, Version 7 October 2025 – corrected Chapter 7 GWP tables",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Errata.pdf",
+      "supports": [
+        "Corrected WGI GWP100 values following a calculation error: methane fossil 28.1, methane non-fossil 25.3, nitrous oxide 267; CO2=1. The errata supersedes the original 2021 Chapter 7 table for these values."
+      ],
+      "accessed": "2026-12-14"
+    }
+  ]
+}

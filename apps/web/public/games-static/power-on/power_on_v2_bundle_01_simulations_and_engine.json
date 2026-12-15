@@ -1,0 +1,2462 @@
+{
+  "schema_version": "2.0.0",
+  "bundle_id": "power_on_v2_bundle_01_simulations_and_engine",
+  "description": "Updated 2-tier (10-14, 15+) simulations, complete 11-form Energy Taxonomy, 18-device Conversion Matrix with dissipation profiles, interactive Energy Chains, and What-If Engine.",
+  "age_tiers": [
+    "ages_10_14",
+    "ages_15_plus"
+  ],
+  "energy_taxonomy": {
+    "description": "Complete, non-overlapping classification of 11 Energy Forms (Stores & Dynamic Forms) and 4 Energy Transfer Pathways.",
+    "conservation_principle": {
+      "ages_10_14": "Energy is never created or destroyed. When a device changes energy from one form to another, the total amount stays the same—some becomes useful output and the rest spreads out (dissipates) into the surroundings, usually as heat or sound.",
+      "ages_15_plus": "First Law of Thermodynamics: ΔE_system = Q - W. Second Law: Entropy increases in real processes; energy dissipates into lower-grade thermal energy (T·ΔS), reducing availability (exergy) for useful work while total energy remains strictly conserved."
+    },
+    "energy_forms": [
+      {
+        "id": "chemical",
+        "name": "Chemical Energy",
+        "classification": "potential_store",
+        "color_hex": "#76FF03",
+        "icon": "flask",
+        "ages_10_14": "Energy stored in the chemical bonds of food, batteries, wood, coal, oil, gas, and hydrogen.",
+        "ages_15_plus": "Internal molecular bond enthalpy released or absorbed during chemical reactions (combustion, electrochemical oxidation in batteries/fuel cells)."
+      },
+      {
+        "id": "gravitational_potential",
+        "name": "Gravitational Potential Energy",
+        "classification": "potential_store",
+        "color_hex": "#40C4FF",
+        "icon": "dam_height",
+        "formula": "PE = m * g * h",
+        "ages_10_14": "Energy stored because an object is lifted high above the ground, like water behind a hydro dam.",
+        "ages_15_plus": "Macroscopic position energy in a gravitational field (PE = m·g·Z); harnessed in hydroelectric reservoirs and pumped-storage hydropower."
+      },
+      {
+        "id": "elastic_mechanical",
+        "name": "Elastic / Mechanical Potential Energy",
+        "classification": "potential_store",
+        "color_hex": "#B388FF",
+        "icon": "spring",
+        "formula": "PE_elastic = 0.5 * k * x^2",
+        "ages_10_14": "Energy stored when you stretch, compress, or twist something like a rubber band, bowstring, or spring.",
+        "ages_15_plus": "Reversible strain energy stored in deformed elastic solids or compressed gases (e.g., springs, flywheels' mechanical coupling, CAES pressure vessels)."
+      },
+      {
+        "id": "nuclear",
+        "name": "Nuclear Energy",
+        "classification": "potential_store",
+        "color_hex": "#FF4081",
+        "icon": "atom",
+        "formula": "E = delta_m * c^2",
+        "ages_10_14": "Huge energy locked inside the center (nucleus) of atoms, released by splitting heavy atoms (fission) or joining light atoms (fusion in the Sun).",
+        "ages_15_plus": "Nuclear binding energy governed by mass-energy equivalence (E = mc²); fission of U-235 (1 t U ≈ 3.5 Mt coal) and fusion of hydrogen nuclei."
+      },
+      {
+        "id": "magnetic_field",
+        "name": "Magnetic-Field Energy",
+        "classification": "potential_store",
+        "color_hex": "#18FFFF",
+        "icon": "magnet",
+        "formula": "E_mag = 0.5 * L * I^2",
+        "ages_10_14": "Energy stored in the invisible magnetic field around a magnet or a coil carrying electric current—essential inside generators, transformers, and superconducting coils.",
+        "ages_15_plus": "Energy stored in magnetic flux density B (u_B = B²/(2μ₀)) and inductive coils (0.5·L·I²); directly utilized in SMES (Superconducting Magnetic Energy Storage), transformers, and induction machines."
+      },
+      {
+        "id": "electrostatic",
+        "name": "Electrostatic Energy",
+        "classification": "potential_store",
+        "color_hex": "#E040FB",
+        "icon": "capacitor",
+        "formula": "E_elec = 0.5 * C * V^2",
+        "ages_10_14": "Energy stored when positive and negative electric charges are separated and held apart—like static charge on a balloon or energy inside a supercapacitor.",
+        "ages_15_plus": "Energy stored in an electric field between separated charges (0.5·C·V², energy density u_E = 0.5·ε·E²); utilized in capacitors, supercapacitors, and triboelectric nanogenerators (TENGs)."
+      },
+      {
+        "id": "kinetic_motion",
+        "name": "Kinetic (Motion) Energy",
+        "classification": "dynamic_form",
+        "color_hex": "#00E676",
+        "icon": "wind_turbine",
+        "formula": "KE = 0.5 * m * v^2 (linear), 0.5 * I * omega^2 (rotational)",
+        "ages_10_14": "Energy of anything moving—like wind, flowing river water, a spinning turbine, or a moving car.",
+        "ages_15_plus": "Macroscopic translational (0.5·m·v²) and rotational (0.5·I·ω²) kinetic energy; governs wind turbines (P ∝ v³), hydro runners, and flywheel storage."
+      },
+      {
+        "id": "electrical",
+        "name": "Electrical Energy",
+        "classification": "dynamic_form",
+        "color_hex": "#00E5FF",
+        "icon": "bolt",
+        "formula": "E = V * I * t = P * t",
+        "ages_10_14": "Energy carried by electric charges (electrons) pushed through wires by voltage to power lights, motors, and electronics.",
+        "ages_15_plus": "Ordered electromagnetic energy transport via electric current under potential difference (P = V·I·cosφ in AC); a high-grade secondary energy carrier."
+      },
+      {
+        "id": "thermal_internal",
+        "name": "Thermal / Internal Energy",
+        "classification": "dynamic_form",
+        "color_hex": "#FF6D00",
+        "icon": "flame",
+        "ages_10_14": "Energy from the jiggling and vibration of tiny atoms and molecules inside matter. Faster jiggling means higher temperature!",
+        "ages_15_plus": "Microscopic internal energy (U) of random molecular translation, vibration, rotation, and intermolecular forces; distinct from Temperature (average molecular KE) and Heat Q (thermal energy in transit)."
+      },
+      {
+        "id": "radiant_em",
+        "name": "Radiant (Electromagnetic) Energy",
+        "classification": "dynamic_form",
+        "color_hex": "#FFD600",
+        "icon": "sun",
+        "formula": "E_photon = h * f",
+        "ages_10_14": "Energy that travels in invisible or visible waves—sunlight, X-rays, radio waves, and microwaves—even through empty space.",
+        "ages_15_plus": "Electromagnetic wave energy propagating at c (visible light, IR, UV, microwaves). Total solar irradiance outside Earth’s atmosphere near 1 AU is approximately 1,361 W/m² and varies slightly; actual ground-level irradiance depends on atmosphere, solar angle and weather. PV STC is 1,000 W/m² at 25 °C cell temperature and AM1.5 spectrum.",
+        "source_refs": [
+          "NASA_TSI_2024"
+        ]
+      },
+      {
+        "id": "sound_acoustic",
+        "name": "Sound (Acoustic) Energy",
+        "classification": "dynamic_form",
+        "color_hex": "#FFAB00",
+        "icon": "speaker",
+        "ages_10_14": "Energy carried by vibrations moving through air, water, or solids as compression waves. It cannot travel through empty space!",
+        "ages_15_plus": "Longitudinal mechanical compression waves propagating through a material medium; often a minor dissipation pathway in transformers, motors, and combustion."
+      }
+    ],
+    "transfer_pathways": [
+      {
+        "id": "work",
+        "name": "Mechanical Work (W)",
+        "definition": "Ordered energy transfer when a force moves an object through a distance (W = F·d)."
+      },
+      {
+        "id": "heat",
+        "name": "Heat (Q)",
+        "definition": "Thermal energy transferred across a boundary solely due to a temperature difference (conduction, convection, radiation)."
+      },
+      {
+        "id": "radiation_flux",
+        "name": "Electromagnetic Radiation",
+        "definition": "Energy emitted and absorbed as photons across space without requiring a medium."
+      },
+      {
+        "id": "electrical_work",
+        "name": "Electrical Work",
+        "definition": "Ordered transfer of energy by driving electric charge across a potential difference (W_e = V·I·t)."
+      }
+    ]
+  },
+  "energy_conversion_matrix": {
+    "description": "Source-grounded Energy Conversion Matrix (Unit-1.pdf Table 1.1 & all 16 sources) detailing possible changes, conversion processes, efficiencies, and exact energy dissipation.",
+    "master_equation": "E_input = E_useful (eta * E_input) + E_dissipated ((1 - eta) * E_input)",
+    "conversions": [
+      {
+        "id": "conv_radiant_to_electrical_pv",
+        "from_energy": "radiant_em",
+        "to_energy": "electrical",
+        "device": "Solar Photovoltaic (PV) Cell",
+        "mode": "direct",
+        "process_steps": [
+          "Photons strike silicon p-n junction",
+          "Electron-hole pairs separate across built-in electric field",
+          "Direct current (DC) flows to external load"
+        ],
+        "typical_efficiency_pct": [
+          12,
+          22
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal",
+            "radiant_em"
+          ],
+          "mechanism": "Unabsorbed sub-bandgap photons, reflection, thermalization of high-energy photons, and series-resistance (I²R) heating in the cell.",
+          "intrinsic_vs_avoidable": "Shockley-Queisser limit (~32% single-junction) is intrinsic; reflection and shading are reducible."
+        },
+        "animation_cue": "solar_photons_to_electrons"
+      },
+      {
+        "id": "conv_radiant_to_thermal_collector",
+        "from_energy": "radiant_em",
+        "to_energy": "thermal_internal",
+        "device": "Solar Thermal Collector (Flat-Plate / Evacuated Tube / CSTP)",
+        "mode": "direct",
+        "process_steps": [
+          "Sunlight passes through glazing or reflects off mirrors",
+          "Blackened absorber coating absorbs photons",
+          "Heat conducts into circulating water, air, or molten salt"
+        ],
+        "typical_efficiency_pct": [
+          30,
+          80
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal",
+            "radiant_em"
+          ],
+          "mechanism": "Convection and long-wave infrared re-radiation to ambient air; conduction through casing walls.",
+          "intrinsic_vs_avoidable": "Minimized via selective absorber coatings, vacuum tubes, and back-side insulation."
+        },
+        "animation_cue": "sun_to_hot_fluid"
+      },
+      {
+        "id": "conv_radiant_to_chemical_photosynthesis",
+        "from_energy": "radiant_em",
+        "to_energy": "chemical",
+        "device": "Plant Photosynthesis",
+        "mode": "direct",
+        "process_steps": [
+          "Chlorophyll absorbs sunlight",
+          "Water and CO₂ react to synthesize glucose/biomass"
+        ],
+        "typical_efficiency_pct": [
+          1,
+          3
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal",
+            "radiant_em"
+          ],
+          "mechanism": "Reflected green light, leaf transpiration, and metabolic respiration heat.",
+          "intrinsic_vs_avoidable": "Biological biochemical limit."
+        },
+        "animation_cue": "sun_to_leaf_bonds"
+      },
+      {
+        "id": "conv_chemical_to_thermal_combustion",
+        "from_energy": "chemical",
+        "to_energy": "thermal_internal",
+        "device": "Boiler / Furnace / Fire",
+        "mode": "direct",
+        "process_steps": [
+          "Fuel mixes with oxygen",
+          "Combustion breaks chemical bonds and releases thermal energy to flue gas/steam"
+        ],
+        "typical_efficiency_pct": [
+          65,
+          88
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal",
+            "radiant_em"
+          ],
+          "mechanism": "Dry flue gas exhaust, moisture/H₂ latent steam in stack, unburnt carbon in ash, and shell radiation/convection.",
+          "intrinsic_vs_avoidable": "Stack dew-point limit is intrinsic; excess air, scale/soot, and poor insulation are avoidable."
+        },
+        "animation_cue": "fuel_flame_to_steam"
+      },
+      {
+        "id": "conv_chemical_to_electrical_fuelcell",
+        "from_energy": "chemical",
+        "to_energy": "electrical",
+        "device": "Fuel Cell / Battery Discharge",
+        "mode": "direct",
+        "process_steps": [
+          "Electrochemical oxidation at anode releases electrons",
+          "Electrons travel through external circuit; ions cross electrolyte"
+        ],
+        "typical_efficiency_pct": [
+          45,
+          85
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal"
+          ],
+          "mechanism": "Internal electrolyte resistance, activation overpotential, and ohmic heating.",
+          "intrinsic_vs_avoidable": "Thermodynamic reaction entropy is intrinsic; internal resistance is reducible."
+        },
+        "animation_cue": "ions_and_electrons_flow"
+      },
+      {
+        "id": "conv_chemical_to_kinetic_muscle",
+        "from_energy": "chemical",
+        "to_energy": "kinetic_motion",
+        "device": "Human Muscle / Internal Combustion Engine",
+        "mode": "multistage",
+        "process_steps": [
+          "Chemical fuel (food/gasoline) releases energy",
+          "Force drives mechanical motion (limbs/pistons)"
+        ],
+        "typical_efficiency_pct": [
+          20,
+          35
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal",
+            "sound_acoustic"
+          ],
+          "mechanism": "Body heat / exhaust gas heat, cooling-system heat, and mechanical friction.",
+          "intrinsic_vs_avoidable": "Heat engine Carnot limit (~40% thermal × 50% mechanical = 20% overall for auto)."
+        },
+        "animation_cue": "piston_motion_and_heat"
+      },
+      {
+        "id": "conv_thermal_to_mechanical_turbine",
+        "from_energy": "thermal_internal",
+        "to_energy": "kinetic_motion",
+        "device": "Steam Turbine / Gas Turbine (Heat Engine)",
+        "mode": "direct",
+        "process_steps": [
+          "High-pressure hot steam/gas expands through turbine nozzles",
+          "Fluid pushes rotor blades to produce shaft torque"
+        ],
+        "typical_efficiency_pct": [
+          30,
+          48
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal",
+            "sound_acoustic"
+          ],
+          "mechanism": "Condenser waste heat rejection to cooling water (required by Second Law) plus blade friction.",
+          "intrinsic_vs_avoidable": "Carnot limit (T_H - T_L)/T_H is intrinsic; combined-cycle recovery reduces waste."
+        },
+        "animation_cue": "steam_spins_turbine"
+      },
+      {
+        "id": "conv_thermal_to_electrical_teg",
+        "from_energy": "thermal_internal",
+        "to_energy": "electrical",
+        "device": "Thermoelectric Generator (TEG / Thermocouple)",
+        "mode": "direct",
+        "process_steps": [
+          "Temperature difference ΔT across n-type and p-type semiconductors",
+          "Charge carriers diffuse from hot to cold end creating Seebeck voltage"
+        ],
+        "typical_efficiency_pct": [
+          5,
+          12
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal"
+          ],
+          "mechanism": "Thermal conduction across the semiconductor legs and Joule (I²R) heating.",
+          "intrinsic_vs_avoidable": "Limited by Carnot efficiency and material figure of merit ZT."
+        },
+        "animation_cue": "hot_cold_seebeck_electrons"
+      },
+      {
+        "id": "conv_kinetic_to_electrical_generator",
+        "from_energy": "kinetic_motion",
+        "to_energy": "electrical",
+        "device": "Electric Generator / Dynamo (Wind, Hydro, Thermal)",
+        "mode": "direct",
+        "process_steps": [
+          "Rotating shaft spins rotor magnetic field inside stator copper coils",
+          "Electromagnetic induction drives AC/DC current"
+        ],
+        "typical_efficiency_pct": [
+          90,
+          98
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal",
+            "sound_acoustic"
+          ],
+          "mechanism": "Stator/rotor I²R copper heating, iron core hysteresis & eddy currents, bearing friction, and windage.",
+          "intrinsic_vs_avoidable": "Core lamination and larger copper cross-sections reduce losses."
+        },
+        "animation_cue": "magnet_spins_in_coil"
+      },
+      {
+        "id": "conv_kinetic_to_electrical_piezo",
+        "from_energy": "kinetic_motion",
+        "to_energy": "electrical",
+        "device": "Piezoelectric & Triboelectric (TENG) Harvesters",
+        "mode": "direct",
+        "process_steps": [
+          "Mechanical vibration/stress or contact-separation deforms crystal or dielectric",
+          "Surface polarization/charge separation drives current"
+        ],
+        "typical_efficiency_pct": [
+          10,
+          40
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal",
+            "sound_acoustic"
+          ],
+          "mechanism": "Mechanical damping and dielectric leakage.",
+          "intrinsic_vs_avoidable": "Impedance matching optimizes power extraction."
+        },
+        "animation_cue": "vibration_to_spark"
+      },
+      {
+        "id": "conv_electrical_to_kinetic_motor",
+        "from_energy": "electrical",
+        "to_energy": "kinetic_motion",
+        "device": "Electric Motor (with/without VFD)",
+        "mode": "direct",
+        "process_steps": [
+          "Stator current creates rotating magnetic field",
+          "Magnetic interaction applies torque to rotor shaft"
+        ],
+        "typical_efficiency_pct": [
+          80,
+          96
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal",
+            "sound_acoustic"
+          ],
+          "mechanism": "5 motor watt-loss areas: Iron core, Stator I²R, Rotor I²R, Friction & Windage, Stray Load Loss.",
+          "intrinsic_vs_avoidable": "Energy-efficient motors, Soft Starters, and VFDs dramatically reduce waste."
+        },
+        "animation_cue": "electric_to_spinning_shaft"
+      },
+      {
+        "id": "conv_electrical_to_thermal_heater",
+        "from_energy": "electrical",
+        "to_energy": "thermal_internal",
+        "device": "Resistive Water Heater / Iron / Toaster",
+        "mode": "direct",
+        "process_steps": [
+          "Current passes through high-resistance element (P = I²R)",
+          "Electron collisions heat the element and transfer heat to water/air"
+        ],
+        "typical_efficiency_pct": [
+          80,
+          100
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal"
+          ],
+          "mechanism": "100% of electricity becomes heat, but ~20% of tank/pipe heat dissipates into the room rather than hot water.",
+          "intrinsic_vs_avoidable": "Insulating tank and pipes cuts avoidable ambient heat dissipation."
+        },
+        "animation_cue": "resistor_glows_red"
+      },
+      {
+        "id": "conv_electrical_to_radiant_led",
+        "from_energy": "electrical",
+        "to_energy": "radiant_em",
+        "device": "LED Lamp vs. Incandescent Bulb",
+        "mode": "direct",
+        "process_steps": [
+          "Electrons cross semiconductor junction and emit visible photons (electroluminescence)"
+        ],
+        "typical_efficiency_pct": [
+          35,
+          55
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal"
+          ],
+          "mechanism": "LEDs dissipate ~45-65% as heat in driver/chip (vs. >90% infrared heat in incandescent bulbs).",
+          "intrinsic_vs_avoidable": "Replacing incandescent with LED saves ~80-90% electricity for equal lumens."
+        },
+        "animation_cue": "electrons_emit_photons"
+      },
+      {
+        "id": "conv_electrical_to_chemical_electrolysis",
+        "from_energy": "electrical",
+        "to_energy": "chemical",
+        "device": "Battery Charging / Water Electrolyzer (Hydrogen)",
+        "mode": "direct",
+        "process_steps": [
+          "External voltage drives non-spontaneous chemical reaction",
+          "Stores energy in battery bonds or H₂ + O₂ gas"
+        ],
+        "typical_efficiency_pct": [
+          65,
+          90
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal"
+          ],
+          "mechanism": "Overpotential and ohmic heating in electrolyte.",
+          "intrinsic_vs_avoidable": "Catalysts and thermal management improve round-trip efficiency."
+        },
+        "animation_cue": "bubbles_h2_o2"
+      },
+      {
+        "id": "conv_electrical_to_magnetic_smes_tx",
+        "from_energy": "electrical",
+        "to_energy": "magnetic_field",
+        "device": "Transformer Core / Inductor / SMES Coil",
+        "mode": "direct",
+        "process_steps": [
+          "Current magnetizes core or circulates in superconducting coil",
+          "Magnetic flux stores energy or transfers it to secondary winding"
+        ],
+        "typical_efficiency_pct": [
+          95,
+          99.5
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal",
+            "sound_acoustic"
+          ],
+          "mechanism": "Core hysteresis, eddy currents, winding I²R heat, and 50/60 Hz magnetostriction hum (or cryo-cooling in SMES).",
+          "intrinsic_vs_avoidable": "Amorphous metallic-glass cores cut core dissipation by ~70%."
+        },
+        "animation_cue": "magnetic_flux_loops"
+      },
+      {
+        "id": "conv_electrical_to_electrostatic_cap",
+        "from_energy": "electrical",
+        "to_energy": "electrostatic",
+        "device": "Capacitor / Supercapacitor",
+        "mode": "direct",
+        "process_steps": [
+          "Voltage pushes opposite charges onto two separated plates/electrodes",
+          "Energy is stored in the electric field"
+        ],
+        "typical_efficiency_pct": [
+          90,
+          98
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal"
+          ],
+          "mechanism": "Equivalent series resistance (ESR) heating during rapid charge/discharge and tiny dielectric leakage.",
+          "intrinsic_vs_avoidable": "High round-trip efficiency (~95%) and >100,000 cycles."
+        },
+        "animation_cue": "charge_plates_separate"
+      },
+      {
+        "id": "conv_nuclear_to_thermal_reactor",
+        "from_energy": "nuclear",
+        "to_energy": "thermal_internal",
+        "device": "Nuclear Fission Reactor",
+        "mode": "direct",
+        "process_steps": [
+          "Neutrons split U-235 nuclei in chain reaction",
+          "Fission fragments collide with fuel/coolant, generating intense heat"
+        ],
+        "typical_efficiency_pct": [
+          32,
+          36
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal"
+          ],
+          "mechanism": "Steam Rankine cycle rejects ~65-68% thermal energy to cooling towers/water per Second Law.",
+          "intrinsic_vs_avoidable": "Carnot temperature limit of steam cycle."
+        },
+        "animation_cue": "uranium_split_heats_water"
+      },
+      {
+        "id": "conv_kinetic_to_thermal_brakes",
+        "from_energy": "kinetic_motion",
+        "to_energy": "thermal_internal",
+        "device": "Friction Brakes / Mechanical Damping",
+        "mode": "direct",
+        "process_steps": [
+          "Brake pads press against moving rotor",
+          "Friction slows vehicle and converts ordered motion into random molecular heat"
+        ],
+        "typical_efficiency_pct": [
+          0,
+          0
+        ],
+        "dissipation_profile": {
+          "dissipated_into": [
+            "thermal_internal",
+            "sound_acoustic"
+          ],
+          "mechanism": "100% of kinetic energy dissipates as unrecovered brake heat (unless captured via regenerative braking).",
+          "intrinsic_vs_avoidable": "EV regenerative braking converts kinetic -> electrical -> chemical instead!"
+        },
+        "animation_cue": "brake_heat_dissipation"
+      }
+    ]
+  },
+  "energy_chains": {
+    "description": "Interactive multi-stage energy transformation chains for the Energy-Chain Builder mini-game and Sankey dissipation visualizer.",
+    "chains": [
+      {
+        "chain_id": "chain_coal_to_hot_water",
+        "title": "Coal to Laundry Hot Water (4-Stage Supply-Demand Chain)",
+        "source_ref": "Module12_0.pdf",
+        "steps": [
+          {
+            "step": 1,
+            "from": "chemical",
+            "device": "Coal Mining & Handling",
+            "to": "chemical",
+            "useful_pct": 98.0,
+            "dissipated_pct": 2.0,
+            "dissipated_into": "Spillage & transport fuel"
+          },
+          {
+            "step": 2,
+            "from": "chemical",
+            "device": "Coal Power Station (Boiler -> Turbine -> Generator)",
+            "to": "electrical",
+            "useful_pct": 28.0,
+            "dissipated_pct": 72.0,
+            "dissipated_into": "Flue gas heat & condenser cooling water"
+          },
+          {
+            "step": 3,
+            "from": "electrical",
+            "device": "Transformers & T&D Power Lines",
+            "to": "electrical",
+            "useful_pct": 87.0,
+            "dissipated_pct": 13.0,
+            "dissipated_into": "I²R wire heat & transformer core loss"
+          },
+          {
+            "step": 4,
+            "from": "electrical",
+            "device": "Electric Water Heater",
+            "to": "thermal_internal",
+            "useful_pct": 80.0,
+            "dissipated_pct": 20.0,
+            "dissipated_into": "Tank & pipe heat to room"
+          }
+        ],
+        "cumulative_useful_pct": 19.1,
+        "cumulative_dissipated_pct": 80.9,
+        "improved_cumulative_useful_pct": 24.3
+      },
+      {
+        "chain_id": "chain_sun_to_toast",
+        "title": "Sun to Toast (Natural + Grid Chain)",
+        "source_ref": "what_is_energy.pdf",
+        "steps": [
+          {
+            "step": 1,
+            "from": "nuclear",
+            "device": "Sun Core Fusion",
+            "to": "radiant_em",
+            "useful_pct": 100.0,
+            "dissipated_pct": 0.0,
+            "dissipated_into": "Space radiation"
+          },
+          {
+            "step": 2,
+            "from": "radiant_em",
+            "device": "Water Cycle + Hydro Dam",
+            "to": "gravitational_potential",
+            "useful_pct": 85.0,
+            "dissipated_pct": 15.0,
+            "dissipated_into": "Evaporation & friction"
+          },
+          {
+            "step": 3,
+            "from": "gravitational_potential",
+            "device": "Hydro Turbine + Generator",
+            "to": "electrical",
+            "useful_pct": 90.0,
+            "dissipated_pct": 10.0,
+            "dissipated_into": "Water turbulence & generator heat"
+          },
+          {
+            "step": 4,
+            "from": "electrical",
+            "device": "Toaster Heating Coil",
+            "to": "thermal_internal",
+            "useful_pct": 75.0,
+            "dissipated_pct": 25.0,
+            "dissipated_into": "Warm air escaping toaster"
+          }
+        ]
+      },
+      {
+        "chain_id": "chain_automobile",
+        "title": "Gasoline Automobile (2-Stage Summary)",
+        "source_ref": "Unit-1.pdf",
+        "steps": [
+          {
+            "step": 1,
+            "from": "chemical",
+            "device": "Engine Combustion",
+            "to": "thermal_internal",
+            "useful_pct": 40.0,
+            "dissipated_pct": 60.0,
+            "dissipated_into": "Exhaust gas & radiator cooling heat"
+          },
+          {
+            "step": 2,
+            "from": "thermal_internal",
+            "device": "Pistons, Crankshaft, Differential & Wheels",
+            "to": "kinetic_motion",
+            "useful_pct": 50.0,
+            "dissipated_pct": 50.0,
+            "dissipated_into": "Gear friction, tire rolling resistance & air drag"
+          }
+        ],
+        "cumulative_useful_pct": 20.0,
+        "cumulative_dissipated_pct": 80.0
+      },
+      {
+        "chain_id": "chain_solar_pv_led",
+        "title": "Sunlight to Home LED Light",
+        "source_ref": "Fundamentals of Renewable Energy.docx",
+        "steps": [
+          {
+            "step": 1,
+            "from": "radiant_em",
+            "device": "Monocrystalline Solar PV Panel",
+            "to": "electrical",
+            "useful_pct": 18.0,
+            "dissipated_pct": 82.0,
+            "dissipated_into": "Unabsorbed light & panel heating"
+          },
+          {
+            "step": 2,
+            "from": "electrical",
+            "device": "Inverter & Home Wiring",
+            "to": "electrical",
+            "useful_pct": 95.0,
+            "dissipated_pct": 5.0,
+            "dissipated_into": "Switching & wire I²R heat"
+          },
+          {
+            "step": 3,
+            "from": "electrical",
+            "device": "LED Bulb",
+            "to": "radiant_em",
+            "useful_pct": 45.0,
+            "dissipated_pct": 55.0,
+            "dissipated_into": "LED heat sink warmth"
+          }
+        ]
+      },
+      {
+        "chain_id": "chain_wind_to_battery",
+        "title": "Wind to Stored Chemical Energy",
+        "source_ref": "Fundamentals of Renewable Energy.docx",
+        "steps": [
+          {
+            "step": 1,
+            "from": "kinetic_motion",
+            "device": "Wind Turbine Rotor (Betz max 59.3%)",
+            "to": "kinetic_motion",
+            "useful_pct": 45.0,
+            "dissipated_pct": 55.0,
+            "dissipated_into": "Air wake turbulence"
+          },
+          {
+            "step": 2,
+            "from": "kinetic_motion",
+            "device": "Gearbox & Generator",
+            "to": "electrical",
+            "useful_pct": 92.0,
+            "dissipated_pct": 8.0,
+            "dissipated_into": "Friction & copper/iron heat"
+          },
+          {
+            "step": 3,
+            "from": "electrical",
+            "device": "Li-Ion Battery Charger",
+            "to": "chemical",
+            "useful_pct": 90.0,
+            "dissipated_pct": 10.0,
+            "dissipated_into": "Battery internal warmth"
+          }
+        ]
+      }
+    ]
+  },
+  "solar_thermal_and_heat_recovery_sim": {
+    "description": "Simulation parameters for Solar Thermal Collectors, Solar Ponds, Solar Water Pumping, Boilers, and Waste Heat Recovery.",
+    "solar_collectors": [
+      {
+        "id": "flat_plate",
+        "name": "Flat Plate Collector",
+        "efficiency_pct": [
+          30,
+          60
+        ],
+        "temp_c": [
+          40,
+          85
+        ],
+        "circulation": [
+          "natural_thermosyphon",
+          "forced_pump"
+        ]
+      },
+      {
+        "id": "evacuated_tube",
+        "name": "Evacuated Tube Collector",
+        "efficiency_pct": [
+          50,
+          80
+        ],
+        "temp_c": [
+          60,
+          120
+        ],
+        "benefit": "Vacuum jacket cuts convection heat dissipation"
+      },
+      {
+        "id": "salinity_solar_pond",
+        "name": "Salinity Gradient Solar Pond",
+        "useful_heat_pct": 14,
+        "atmosphere_dissipation_pct": 84,
+        "ground_dissipation_pct": 2,
+        "bottom_temp_c": 90
+      }
+    ],
+    "solar_pv_water_pumping": {
+      "reference_pump_w": 900,
+      "daily_water_litres": 50000,
+      "head_feet": 30,
+      "irrigation_acres": [
+        1,
+        2
+      ]
+    },
+    "waste_heat_recovery": {
+      "economizer_rule": "Every 22°C drop in flue gas temperature (or 6°C rise in feedwater, or 20°C rise in combustion air) saves ~1% boiler fuel.",
+      "excess_air_rule": "Every 1% reduction in excess air raises boiler efficiency by ~0.6%.",
+      "heat_pipe_recovery_pct": [
+        60,
+        80
+      ],
+      "heat_wheel_sensible_efficiency_pct": 85,
+      "gchp_cop_typical": [
+        3.0,
+        5.0
+      ]
+    }
+  },
+  "power_plants": {
+    "schema_version": "2.0.0",
+    "module": "simulations/power_plants",
+    "description": "Source-grounded power generation stations, renewable/non-renewable parameters, hybrid systems, and emerging harvesters for Power On.",
+    "standard_test_conditions": {
+      "solar_stc": {
+        "irradiance_w_per_m2": 1000,
+        "cell_temperature_c": 25,
+        "air_mass": "AM1.5",
+        "solar_constant_am0_w_per_m2": 1361.0,
+        "solar_constant_reference_note": "Approximate total solar irradiance at 1 AU; it varies with solar activity and Earth-Sun distance. It is not the irradiance at the panel surface. PV STC irradiance remains 1000 W/m² at 25 °C cell temperature and AM1.5 spectrum.",
+        "solar_constant_source_ref": "NASA_TSI_2024",
+        "source_refs": [
+          "NASA_TSI_2024",
+          "FRAUNHOFER_PV_2025"
+        ]
+      },
+      "wind_air_density_kg_per_m3": 1.225,
+      "betz_limit_cp_max": 0.593
+    },
+    "power_plants": [
+      {
+        "id": "solar_pv_mono",
+        "name": "Monocrystalline Silicon Solar PV",
+        "category": "renewable",
+        "energy_conversion_chain": [
+          "Light energy (Radiant)",
+          "Electrical energy (DC)",
+          "Electrical energy (AC via Inverter)"
+        ],
+        "efficiency_range_pct": [
+          18.9,
+          24.8
+        ],
+        "lab_record_efficiency_pct": 26.0,
+        "theoretical_single_junction_max_pct": 32.0,
+        "fill_factor_typical": [
+          0.8,
+          0.9
+        ],
+        "single_cell_output": {
+          "size_cm": "10x10",
+          "voltage_v": 0.5,
+          "power_w": 1.0,
+          "irradiance_w_per_m2": 1000
+        },
+        "weather_dependency": {
+          "solar_irradiance": true,
+          "cloud_impact": "Proportional drop in short-circuit current (Isc)",
+          "night_output_pct": 0
+        },
+        "inverter_required": true,
+        "emissions_co2_direct": 0,
+        "age_tiers": [
+          "beginner",
+          "intermediate",
+          "expert"
+        ],
+        "expert_model": {
+          "equation": "I = I_ph - I_s * (exp((q*(V + I*R_s))/(n*k*T)) - 1) - (V + I*R_s)/R_sh",
+          "incidence_angle_eq": "theta_i = acos(sin(alpha)*cos(beta) + cos(alpha)*sin(beta)*cos(gamma_s - gamma_PV))"
+        },
+        "efficiency_range_scope": "Commercial crystalline-silicon module range reported for the top manufacturers in the Fraunhofer ISE Q4-2024 data set; shipment-weighted average was 22.7%. Product datasheets govern actual values.",
+        "lab_record_efficiency_note": "Confirmed non-concentrating terrestrial module result in the cited 2025 efficiency-table source; this is a record result, not a typical installed module.",
+        "source_refs": [
+          "FRAUNHOFER_PV_2025"
+        ]
+      },
+      {
+        "id": "solar_pv_poly",
+        "name": "Polycrystalline Silicon Solar PV",
+        "category": "renewable",
+        "energy_conversion_chain": [
+          "Light energy (Radiant)",
+          "Electrical energy (DC)",
+          "Electrical energy (AC via Inverter)"
+        ],
+        "lab_record_efficiency_pct": 23.0,
+        "cost_tier": "medium",
+        "weather_dependency": {
+          "solar_irradiance": true,
+          "night_output_pct": 0
+        },
+        "inverter_required": true,
+        "emissions_co2_direct": 0,
+        "age_tiers": [
+          "intermediate",
+          "expert"
+        ],
+        "market_status_note": "Legacy technology with very limited current market share in many markets. Do not present the old 12–14% range as a current market average; use the exact module datasheet in any comparison.",
+        "source_refs": [
+          "FRAUNHOFER_PV_2025"
+        ]
+      },
+      {
+        "id": "solar_pv_thin_film",
+        "name": "Thin-Film (Amorphous Silicon / CdTe / CIGS) Solar PV",
+        "category": "renewable",
+        "energy_conversion_chain": [
+          "Light energy (Radiant)",
+          "Electrical energy (DC)",
+          "Electrical energy (AC via Inverter)"
+        ],
+        "cost_tier": "low",
+        "physical_trait": "Flexible substrate, absorbs diffuse radiation well, 50-100x thinner semiconductor layer",
+        "weather_dependency": {
+          "solar_irradiance": true,
+          "night_output_pct": 0
+        },
+        "inverter_required": true,
+        "emissions_co2_direct": 0,
+        "age_tiers": [
+          "intermediate",
+          "expert"
+        ],
+        "subtype_efficiency_reference_note": "Thin-film performance varies strongly by absorber technology (for example CdTe, CIGS and amorphous silicon). Do not show one combined efficiency range; use a subtype-specific current module datasheet.",
+        "source_refs": [
+          "FRAUNHOFER_PV_2025"
+        ]
+      },
+      {
+        "id": "solar_cstp",
+        "name": "Concentrating Solar Thermal Power (CSTP)",
+        "category": "renewable",
+        "subtypes": [
+          "Parabolic Trough",
+          "Power Tower",
+          "Dish Stirling"
+        ],
+        "energy_conversion_chain": [
+          "Radiant solar energy",
+          "Thermal energy (heat transfer fluid)",
+          "Kinetic energy (steam)",
+          "Mechanical energy (turbine)",
+          "Electrical energy"
+        ],
+        "parabolic_trough_temp_c": [
+          100,
+          300
+        ],
+        "typical_trough_unit_mw": 80,
+        "cloud_immunity": "High when paired with integrated thermal energy storage",
+        "land_requirement": "High (cannot be mounted on standard rooftops)",
+        "emissions_co2_direct": 0,
+        "age_tiers": [
+          "expert"
+        ]
+      },
+      {
+        "id": "wind_hawt_utility",
+        "name": "Horizontal-Axis Wind Turbine (Utility)",
+        "category": "renewable",
+        "energy_conversion_chain": [
+          "Kinetic energy (wind)",
+          "Mechanical energy (rotor shaft)",
+          "Electrical energy (generator)"
+        ],
+        "rated_power_kw": 2000,
+        "rotor_diameter_m": 100,
+        "power_coefficient_cp": 0.48,
+        "cut_in_wind_speed_ms": 3.0,
+        "rated_wind_speed_ms": 9.533,
+        "cut_out_wind_speed_ms": 25.0,
+        "blade_tip_speed_ratio_note": "Modern blade tip velocity ~6x wind speed",
+        "power_formula": "P_turbine = 0.5 * Cp * rho * A * v^3",
+        "control_systems": [
+          "Pitch Control",
+          "Generator Torque Control",
+          "Yaw Control",
+          "Active Power Control",
+          "Reactive Power Control"
+        ],
+        "site_potential_kwh_m2_yr": {
+          "offshore_coast": 2400,
+          "mountains": 1600,
+          "plains": 750
+        },
+        "emissions_co2_direct": 0,
+        "age_tiers": [
+          "beginner",
+          "intermediate",
+          "expert"
+        ]
+      },
+      {
+        "id": "wind_savonius_vawt",
+        "name": "Savonius Vertical-Axis Wind Turbine",
+        "category": "renewable",
+        "energy_conversion_chain": [
+          "Kinetic energy (wind)",
+          "Mechanical energy (vertical shaft)",
+          "Electrical energy / Water pumping"
+        ],
+        "cut_in_wind_speed_kmh": 8.0,
+        "agricultural_useful_min_kmh": 10.0,
+        "directional_sensitivity": "Omnidirectional (no yaw mechanism needed)",
+        "applications": [
+          "Battery charging",
+          "Water pumping",
+          "Grain winnowing"
+        ],
+        "emissions_co2_direct": 0,
+        "age_tiers": [
+          "intermediate",
+          "expert"
+        ]
+      },
+      {
+        "id": "hydro_reservoir",
+        "name": "Hydroelectric Dam & Reservoir",
+        "category": "renewable",
+        "energy_conversion_chain": [
+          "Gravitational potential energy",
+          "Kinetic energy (falling water)",
+          "Mechanical energy (hydraulic turbine)",
+          "Electrical energy"
+        ],
+        "global_electricity_share_pct": 16,
+        "lifespan_years": [
+          50,
+          100
+        ],
+        "water_flow_dependency": true,
+        "tradeoffs": [
+          "High upfront cost",
+          "Ecosystem disruption",
+          "Drought vulnerability"
+        ],
+        "emissions_co2_direct": 0,
+        "age_tiers": [
+          "beginner",
+          "intermediate",
+          "expert"
+        ]
+      },
+      {
+        "id": "thermal_coal",
+        "name": "Coal-Fired Thermal Power Station",
+        "category": "non_renewable",
+        "energy_conversion_chain": [
+          "Chemical energy (coal)",
+          "Thermal energy (boiler)",
+          "Kinetic energy (steam)",
+          "Mechanical energy (turbine)",
+          "Electrical energy"
+        ],
+        "baseline_plant_efficiency_pct": 28,
+        "improved_plant_efficiency_pct": 32,
+        "material_handling_loss_pct": 2.0,
+        "fuel_gcv_kcal_per_kg": 4000,
+        "steam_evaporation_ratio_kg_per_kg_coal": 6,
+        "pollutants": [
+          "CO2",
+          "SO2",
+          "NOx",
+          "PM10",
+          "PM2.5",
+          "Fly ash"
+        ],
+        "dispatchable": true,
+        "age_tiers": [
+          "beginner",
+          "intermediate",
+          "expert"
+        ]
+      },
+      {
+        "id": "biomass_gasifier",
+        "name": "Biomass & Biogas Power Plant",
+        "category": "renewable",
+        "conversion_processes": [
+          "Combustion",
+          "Pyrolysis (500-800 C)",
+          "Gasification (550-1600 C)",
+          "Anaerobic Digestion (Biogas)"
+        ],
+        "hhv_mj_per_kg": {
+          "pyrolysis": [
+            16,
+            19
+          ],
+          "gasification": [
+            5,
+            20
+          ]
+        },
+        "biogas_plant_lifespan_years": 25,
+        "cogeneration_note": "Used in sugar mills (bagasse) to export surplus power to grid",
+        "age_tiers": [
+          "intermediate",
+          "expert"
+        ]
+      },
+      {
+        "id": "otec_closed_cycle",
+        "name": "Ocean Thermal Energy Conversion (OTEC - Closed Cycle)",
+        "category": "renewable",
+        "working_fluids": [
+          "Propane",
+          "Ammonia",
+          "Freon"
+        ],
+        "mechanism": "Warm surface ocean water boils working fluid in Heat Exchanger 1 -> drives turbine -> cold deep ocean water condenses vapour in Heat Exchanger 2",
+        "age_tiers": [
+          "expert"
+        ]
+      },
+      {
+        "id": "geothermal_power_plant",
+        "name": "Geothermal Power Plant (Flash / Dry Steam / Binary ORC)",
+        "category": "renewable",
+        "baseload_capable": true,
+        "energy_conversion_chain": [
+          "Thermal energy (Earth's crust/mantle)",
+          "Kinetic energy (Steam or Organic Vapor)",
+          "Mechanical energy (Turbine)",
+          "Electrical energy (Generator)"
+        ],
+        "plant_technologies": {
+          "dry_steam_c": [
+            150,
+            300
+          ],
+          "flash_steam_c": [
+            150,
+            300
+          ],
+          "flash_steam_max_unit_mw": 110,
+          "binary_orc_c": [
+            70,
+            170
+          ]
+        },
+        "efficiency_avg_pct": 12.0,
+        "efficiency_max_reported_pct": 21.0,
+        "land_footprint_m2_per_gwh": 404,
+        "weather_dependency": "none",
+        "environmental_notes": "Closed-loop plants emit near-zero operational GHGs (4x lower lifecycle emissions than solar PV, 6-20x lower than natural gas); open-loop systems require proper reinjection/disposal of mineral-rich brine and sludge."
+      },
+      {
+        "id": "nuclear_fission",
+        "name": "Nuclear Fission Power Plant (Uranium-235)",
+        "category": "non_renewable",
+        "baseload_capable": true,
+        "fuel": "Uranium-235",
+        "energy_conversion_chain": [
+          "Nuclear energy (U-235 fission)",
+          "Thermal energy (Steam)",
+          "Kinetic energy (Steam)",
+          "Mechanical energy (Turbine)",
+          "Electrical energy (Generator)"
+        ],
+        "efficiency_pct": 32.0,
+        "lcoe_benchmark_usd_per_mwh": 100,
+        "fuel_energy_equivalence": "1 tonne Uranium ≈ 3.5 million tonnes coal or 12 million tonnes oil",
+        "weather_dependency": "none",
+        "operational_ghg_emissions": "Zero CO2, SO2, and NOx during operation",
+        "environmental_notes": "Produces long-lived hazardous radioactive waste and carries severe accident/meltdown risk if improperly controlled."
+      }
+    ],
+    "hybrid_systems": [
+      {
+        "id": "hybrid_pv_wind",
+        "name": "PV-Wind Hybrid System",
+        "design_continuous_power_kw": 1.5,
+        "components": [
+          "Solar PV Array",
+          "MPPT Controller",
+          "Wind Turbine + AC/DC Rectifier",
+          "Charge Controller",
+          "Lead-Acid Battery Bank",
+          "Inverter (230V 50Hz AC)",
+          "Dummy Load (overspeed protection)"
+        ]
+      },
+      {
+        "id": "hybrid_pv_hydro",
+        "name": "PV-Hydro Hybrid System",
+        "components": [
+          "Solar PV Array",
+          "Upper & Lower Water Reservoirs",
+          "Pump",
+          "Hydro Turbine-Generator",
+          "Battery Bank",
+          "Controller"
+        ]
+      },
+      {
+        "id": "hybrid_pv_diesel",
+        "name": "PV-Diesel Hybrid System",
+        "components": [
+          "Solar PV Array",
+          "Solar Controller",
+          "DC Bus",
+          "Bidirectional Inverter/Charger",
+          "Battery Bank",
+          "AC Bus",
+          "Diesel Genset",
+          "HPC Control Unit"
+        ]
+      }
+    ],
+    "emerging_harvesters": [
+      {
+        "id": "piezoelectric",
+        "principle": "Mechanical deformation generates electric charge (33-mode, 31-mode)",
+        "power_range": "nW to W",
+        "configs": [
+          "Cantilever beam",
+          "Circular diaphragm",
+          "Cymbal",
+          "Stack"
+        ]
+      },
+      {
+        "id": "thermoelectric_teg",
+        "principle": "Seebeck effect across temperature gradient in n-type/p-type semiconductors",
+        "example_zt": 0.98,
+        "example_efficiency_pct": 6.0
+      },
+      {
+        "id": "triboelectric_teng",
+        "principle": "Contact-electrification and electrostatic induction",
+        "modes": [
+          "Vertical contact-separation",
+          "Contact-sliding",
+          "Freestanding"
+        ],
+        "power_density_max_w_per_m": 1200
+      }
+    ]
+  },
+  "storage_systems": {
+    "schema_version": "1.0.0",
+    "module": "simulations/storage_systems",
+    "description": "Grid and off-grid energy storage technologies, efficiencies, cycle life, and grid services.",
+    "technologies": [
+      {
+        "id": "battery_lead_acid",
+        "name": "Lead-Acid Battery",
+        "storage_form": "Electrochemical",
+        "power_range_kw": [
+          1,
+          10000
+        ],
+        "cost_tier": "low",
+        "energy_density": "low",
+        "typical_use": [
+          "UPS",
+          "Off-grid PV-Wind hybrid repeaters"
+        ],
+        "age_tiers": [
+          "beginner",
+          "intermediate",
+          "expert"
+        ]
+      },
+      {
+        "id": "battery_li_ion",
+        "name": "Lithium-Ion Battery",
+        "storage_form": "Electrochemical",
+        "power_range_kw": [
+          1,
+          1000
+        ],
+        "energy_density": "high",
+        "risk_note": "Internal resistance can cause overheating; metallic lithium reacts with water",
+        "typical_use": [
+          "Grid storage",
+          "EVs",
+          "Home solar storage"
+        ],
+        "age_tiers": [
+          "beginner",
+          "intermediate",
+          "expert"
+        ]
+      },
+      {
+        "id": "battery_nimh_nicd",
+        "name": "NiMH / NiCd Battery",
+        "storage_form": "Electrochemical",
+        "power_range_kw": [
+          1,
+          1000
+        ],
+        "drawbacks": {
+          "nicd": "Toxic cadmium recycling",
+          "nimh": "High self-discharge rate"
+        },
+        "age_tiers": [
+          "expert"
+        ]
+      },
+      {
+        "id": "battery_nas",
+        "name": "Sodium-Sulfur (NaS) Battery",
+        "storage_form": "Electrochemical",
+        "power_range_kw": [
+          800,
+          10000
+        ],
+        "age_tiers": [
+          "expert"
+        ]
+      },
+      {
+        "id": "supercapacitor",
+        "name": "Supercapacitor Storage System (SSS)",
+        "storage_form": "Electrostatic / Electrochemical",
+        "key_advantage": "Very rapid charge/discharge (high power rating) due to low internal resistance",
+        "age_tiers": [
+          "expert"
+        ]
+      },
+      {
+        "id": "flywheel",
+        "name": "Flywheel Energy Storage",
+        "storage_form": "Kinetic (rotating mass)",
+        "capacity_kwh": [
+          0.5,
+          10
+        ],
+        "round_trip_efficiency_pct": [
+          70,
+          85
+        ],
+        "cycle_life": 100000,
+        "power_density_vs_battery": "10x",
+        "age_tiers": [
+          "intermediate",
+          "expert"
+        ],
+        "efficiency_note": "Illustrative range; depends on standby losses, duration, power electronics and system design."
+      },
+      {
+        "id": "pumped_hydro",
+        "name": "Pumped Hydro Storage",
+        "storage_form": "Gravitational potential energy (elevated water reservoir)",
+        "round_trip_efficiency_pct_max": 80,
+        "operation": "Pumps water uphill during surplus power; releases through hydro turbine during peak demand",
+        "age_tiers": [
+          "beginner",
+          "intermediate",
+          "expert"
+        ],
+        "round_trip_efficiency_pct_range": [
+          70,
+          85
+        ],
+        "efficiency_note": "Broad illustrative range; project performance depends on pump/turbine, head, hydraulic losses and auxiliaries. Use project-specific data for engineering design.",
+        "round_trip_efficiency_note": "Indicative range only; system and operating conditions determine actual AC-to-AC efficiency. This game uses 80% as an illustrative scenario value where a single value is needed."
+      },
+      {
+        "id": "caes",
+        "name": "Compressed Air Energy Storage (CAES)",
+        "storage_form": "Mechanical / Thermal (compressed air in underground reservoir)",
+        "reference_installations_mw": [
+          {
+            "location": "Germany",
+            "capacity_mw": 290
+          },
+          {
+            "location": "Alabama, USA",
+            "capacity_mw": 60
+          }
+        ],
+        "age_tiers": [
+          "expert"
+        ]
+      },
+      {
+        "id": "smes",
+        "name": "Superconducting Magnetic Energy Storage (SMES)",
+        "storage_form": "Magnetic (DC current in superconducting coil cooled by liquid He/N2)",
+        "components": [
+          "Current source system",
+          "Superconducting coil",
+          "Cryogenic refrigerator system"
+        ],
+        "age_tiers": [
+          "expert"
+        ]
+      }
+    ],
+    "grid_services": [
+      {
+        "id": "energy_arbitrage",
+        "category": "conventional",
+        "goal": "Buy/charge at low off-peak prices, sell/discharge at high peak prices"
+      },
+      {
+        "id": "peak_shaving",
+        "category": "conventional",
+        "goal": "Discharge during peak load to avoid starting extra peaking generators"
+      },
+      {
+        "id": "load_leveling",
+        "category": "conventional",
+        "goal": "Flatten demand fluctuations across the day"
+      },
+      {
+        "id": "generator_bridging",
+        "category": "conventional",
+        "goal": "Supply power while transitioning between generators"
+      },
+      {
+        "id": "generator_ramping",
+        "category": "conventional",
+        "goal": "Respond faster than thermal generators to rapid load swings"
+      },
+      {
+        "id": "transmission_deferral",
+        "category": "conventional",
+        "goal": "Supply local peak load to postpone costly transmission line upgrades"
+      },
+      {
+        "id": "black_start",
+        "category": "conventional",
+        "goal": "Energize critical loads during a blackout before main generators restart"
+      },
+      {
+        "id": "curtailment_minimization",
+        "category": "renewable",
+        "goal": "Absorb surplus solar/wind that would otherwise be wasted"
+      },
+      {
+        "id": "ancillary_services",
+        "category": "renewable",
+        "goal": "Inertia emulation, rapid frequency response, and voltage control"
+      }
+    ],
+    "hydrogen_storage_model": {
+      "model_id": "hydrogen_electricity_to_electricity_reference_case",
+      "electrolyser_efficiency_lhv_pct": 55,
+      "fuel_cell_electric_efficiency_lhv_pct": 50,
+      "balance_of_plant_and_power_electronics_efficiency_each_direction_pct": 98,
+      "modeled_ac_to_ac_round_trip_efficiency_pct": 26.41,
+      "basis": "Illustrative system model using LHV-based stage efficiencies. Actual system efficiency varies with technology, load, temperature, pressure, compression, storage duration, auxiliaries and power electronics.",
+      "energy_accounting": "Surplus AC electricity -> electrolyser -> hydrogen chemical energy (kWh-LHV) -> storage/compression -> fuel cell -> AC electricity. The fuel cell returns only a fraction of the stored chemical energy as electricity.",
+      "source_refs": [
+        "NREL_H2_ROUNDTRIP"
+      ],
+      "implementation_rule": "Do not treat 1 kWh of hydrogen chemical energy as 1 kWh of electricity output. Apply the fuel-cell and balance-of-plant efficiencies when discharging."
+    },
+    "battery_reference_model": {
+      "model_id": "pv_coupled_lithium_ion_ac_round_trip_reference",
+      "round_trip_efficiency_pct": 87,
+      "charge_efficiency_fraction": 0.9327379053088815,
+      "discharge_efficiency_fraction": 0.9327379053088815,
+      "measurement_boundary": "AC energy at the system connection point; illustrative PV-coupled utility-scale reference assumption.",
+      "note": "This is a teaching scenario parameter, not a universal battery specification. Grid-charged AC round-trip assumptions can differ (the cited NREL ATB uses 85% for grid charging and 87% for coupled PV charging). Real values depend on chemistry, temperature, C-rate, state of charge, inverter, auxiliary loads, degradation and measurement boundary.",
+      "source_refs": [
+        "NREL_ATB_BATTERY_2024",
+        "EIA_BATTERY_RTE"
+      ]
+    }
+  },
+  "grid_network": {
+    "schema_version": "1.0.0",
+    "module": "simulations/grid_network",
+    "description": "Transmission, distribution, transformers, supply-chain losses, and 4-bus power flow parameters.",
+    "voltage_tiers_kv": {
+      "generation": {
+        "max_kv": 20,
+        "reason": "Economic and efficient generator insulation/operation"
+      },
+      "transmission": [
+        132,
+        230,
+        345,
+        500,
+        765
+      ],
+      "residential_distribution_v": {
+        "india_reference_single_phase_line_to_neutral": 230,
+        "india_reference_three_phase_line_to_line": 400,
+        "note": "Illustrative nominal low-voltage values commonly used in Indian supply codes; actual supply and permissible limits depend on the applicable current State/utility regulations. Do not mix with North American 120/240 V examples.",
+        "source_refs": [
+          "INDIA_SUPPLY_VOLTAGE"
+        ]
+      }
+    },
+    "core_equations": {
+      "power_dc_or_unity_pf": "P = V * I",
+      "line_loss": "P_loss = I^2 * R_line",
+      "transformer_turns_ratio": "V_primary / V_secondary = N_primary / N_secondary",
+      "ac_real_power": "P = V * I * cos(theta)",
+      "ac_reactive_power": "Q = V * I * sin(theta)",
+      "ac_apparent_power": "S = P + jQ",
+      "balanced_three_phase_real_power": "P = sqrt(3) * V_line_to_line * I_line * power_factor",
+      "balanced_three_phase_apparent_power": "S = sqrt(3) * V_line_to_line * I_line",
+      "three_phase_line_resistive_loss": "P_loss = 3 * I_line^2 * R_phase (balanced 3-phase; R_phase is per-phase resistance for the modeled line section)",
+      "dc_or_unity_pf": "P = V * I"
+    },
+    "benchmark_transmission_example": {
+      "power_transmitted_mw": 5.0,
+      "line_length_km": 1480,
+      "case_low_voltage_120kv": {
+        "voltage_kv": 120,
+        "current_a": 41.67,
+        "loss_mw": 1.05208,
+        "efficiency_pct": 78.96,
+        "loss_w": 1052084.3,
+        "loss_kw": 1052.08,
+        "loss_definition": "Three-phase I²R copper loss, using the stated per-phase resistance."
+      },
+      "case_high_voltage_765kv": {
+        "voltage_kv": 765,
+        "current_a": 6.54,
+        "loss_kw": 25.89,
+        "efficiency_pct": 99.48,
+        "loss_w": 25887.5,
+        "loss_mw": 0.02589,
+        "loss_definition": "Three-phase I²R copper loss, using the stated per-phase resistance."
+      },
+      "model_type": "illustrative_balanced_three_phase_ac",
+      "power_definition": "5 MW real power delivered at the receiving end is not assumed; for this simplified comparison, 5 MW is the real power sent at the sending end before modeled line loss.",
+      "power_factor": 0.57735,
+      "power_factor_note": "Chosen to make the illustrative current values consistent with P = sqrt(3) * V_LL * I_line * PF. It is a scenario parameter, not a recommended operating power factor.",
+      "per_phase_line_resistance_ohm": 202.0,
+      "resistance_note": "Equivalent per-phase resistance for this simplified 1,480 km example. It is intentionally an abstract teaching model, not a design value for a real transmission line.",
+      "calculation_note": "For each case: I = P/(sqrt(3)*V_LL*PF); total three-phase copper loss = 3*I^2*R_phase; efficiency = (P_sent - P_loss)/P_sent. Reactive power, shunt capacitance, voltage regulation, corona, skin effect, temperature, and network constraints are omitted.",
+      "source_refs": [
+        "THREE_PHASE_POWER"
+      ]
+    },
+    "transformers": [
+      {
+        "id": "conventional_silicon_steel",
+        "name": "Conventional Grain-Oriented Silicon Iron Core Transformer",
+        "loss_profile": "Higher no-load core hysteresis and eddy current losses"
+      },
+      {
+        "id": "amorphous_core",
+        "name": "Amorphous Metal Core Transformer",
+        "core_loss_reduction_pct": 70,
+        "efficiency_at_35_pct_load_pct": 98.5,
+        "max_rating_kva": 1600
+      }
+    ],
+    "supply_demand_chain_losses": {
+      "scenario": "Coal-based electricity for laundry hot water",
+      "baseline_chain": [
+        {
+          "step": "Primary resource handling (coal)",
+          "loss_pct": 2.0,
+          "step_efficiency_pct": 98.0
+        },
+        {
+          "step": "Coal power station",
+          "loss_pct": 72.0,
+          "step_efficiency_pct": 28.0
+        },
+        {
+          "step": "Transmission and distribution",
+          "loss_pct": 13.0,
+          "step_efficiency_pct": 87.0
+        },
+        {
+          "step": "Electric water heater",
+          "loss_pct": 20.0,
+          "step_efficiency_pct": 80.0
+        }
+      ],
+      "baseline_overall_efficiency_pct": 19.1,
+      "improved_chain": [
+        {
+          "step": "Primary resource handling (coal)",
+          "loss_pct": 0.8,
+          "step_efficiency_pct": 99.2
+        },
+        {
+          "step": "Coal power station (maintenance)",
+          "loss_pct": 68.0,
+          "step_efficiency_pct": 32.0
+        },
+        {
+          "step": "T&D (upgraded transformers)",
+          "loss_pct": 10.0,
+          "step_efficiency_pct": 90.0
+        },
+        {
+          "step": "Water heater (insulation)",
+          "loss_pct": 15.0,
+          "step_efficiency_pct": 85.0
+        }
+      ],
+      "improved_overall_efficiency_pct": 24.28,
+      "output_gain_pct": 27.1,
+      "scenario_scope": "Illustrative coal-to-electric-water-heating teaching case only. These stage efficiencies are assumptions for this scenario, not universal values for all power stations, grids, or water heaters.",
+      "system_boundary": "Chemical energy in coal at the scenario input to useful hot-water energy at the appliance output.",
+      "caution": "The 80%/85% water-heater stage values are illustrative useful-heat delivery assumptions. Real electric resistance water heaters can have high point-of-use conversion efficiency; upstream generation and system-boundary choices dominate primary-to-useful efficiency."
+    },
+    "expert_four_bus_system": {
+      "lines_pu": [
+        {
+          "from_bus": 1,
+          "to_bus": 2,
+          "R": 0.05,
+          "X": 0.15
+        },
+        {
+          "from_bus": 1,
+          "to_bus": 3,
+          "R": 0.1,
+          "X": 0.3
+        },
+        {
+          "from_bus": 2,
+          "to_bus": 3,
+          "R": 0.15,
+          "X": 0.45
+        },
+        {
+          "from_bus": 2,
+          "to_bus": 4,
+          "R": 0.1,
+          "X": 0.3
+        },
+        {
+          "from_bus": 3,
+          "to_bus": 4,
+          "R": 0.05,
+          "X": 0.15
+        }
+      ]
+    }
+  },
+  "appliances": {
+    "schema_version": "1.0.0",
+    "module": "simulations/appliances",
+    "description": "Virtual house & office appliance catalog with Active, Standby, Suspend, Off wattages and load_type physics.",
+    "virtual_house_limits": {
+      "overload_example_base_w": 2825,
+      "overload_example_trip_w": 3325,
+      "household_share_of_final_energy_pct": 29,
+      "appliances_share_of_household_energy_pct": 21,
+      "standby_share_of_household_electricity_pct": {
+        "japan": 9.4,
+        "australia": 11.6,
+        "uk": 8.0,
+        "california_avg": 9.0
+      },
+      "simulation_load_cap_w": 3000,
+      "simulation_load_cap_note": "A simplified gameplay demand cap for the virtual-house scenario only. It is NOT a real circuit-breaker rating or electrical safety rule. Real protection depends on circuit design, rated current, voltage, conductor size, installation conditions, protective-device curve, and applicable standards.",
+      "example_appliance_sum_w": 2825,
+      "example_after_added_load_w": 3325,
+      "safety_disclaimer": "Never use the game threshold to size wiring, select a breaker, or decide whether a real electrical circuit is safe."
+    },
+    "appliances": [
+      {
+        "id": "led_bulb",
+        "name": "LED Bulb",
+        "category": "lighting",
+        "active_w": 9,
+        "standby_w": 0,
+        "off_w": 0,
+        "control_type": "on_off",
+        "load_type": "regulated_electronic"
+      },
+      {
+        "id": "ceiling_fan",
+        "name": "Ceiling Fan",
+        "category": "cooling",
+        "active_w": 75,
+        "standby_w": 0,
+        "off_w": 0,
+        "control_type": "on_off",
+        "load_type": "inductive_motor"
+      },
+      {
+        "id": "tv_set",
+        "name": "Television",
+        "category": "entertainment",
+        "active_w": 100,
+        "standby_w": 9.6,
+        "standby_range_w": [
+          1.89,
+          21.1
+        ],
+        "off_w": 0,
+        "control_type": "standby",
+        "load_type": "regulated_electronic"
+      },
+      {
+        "id": "set_top_box",
+        "name": "Cable / Set-Top Box",
+        "category": "entertainment",
+        "active_w": 20,
+        "standby_w": 6.4,
+        "off_w": 6.4,
+        "control_type": "networked",
+        "load_type": "regulated_electronic"
+      },
+      {
+        "id": "refrigerator",
+        "name": "Refrigerator",
+        "category": "kitchen",
+        "active_w": 150,
+        "standby_w": 0,
+        "off_w": 0,
+        "annual_kwh_large": 800,
+        "control_type": "on_off",
+        "load_type": "inductive_motor"
+      },
+      {
+        "id": "rice_cooker",
+        "name": "Rice Cooker",
+        "category": "kitchen",
+        "active_w": 500,
+        "standby_w": 1.89,
+        "off_w": 0,
+        "control_type": "standby",
+        "load_type": "resistive"
+      },
+      {
+        "id": "electric_iron",
+        "name": "Electric Iron",
+        "category": "housework",
+        "active_w": 1000,
+        "standby_w": 0,
+        "off_w": 0,
+        "control_type": "on_off",
+        "load_type": "resistive"
+      },
+      {
+        "id": "laptop",
+        "name": "Laptop Computer",
+        "category": "office",
+        "active_w": 65,
+        "standby_w": 2.0,
+        "off_w": 0.5,
+        "control_type": "networked",
+        "load_type": "regulated_electronic"
+      },
+      {
+        "id": "desktop_pc",
+        "name": "Personal Computer (without monitor)",
+        "category": "office",
+        "active_w": 36,
+        "standby_w": 27,
+        "off_w": 0,
+        "idle_time_pct": 53,
+        "control_type": "networked",
+        "load_type": "regulated_electronic"
+      },
+      {
+        "id": "pc_monitor",
+        "name": "PC Monitor",
+        "category": "office",
+        "active_w": 66,
+        "standby_w": 15,
+        "off_w": 0,
+        "control_type": "standby",
+        "load_type": "regulated_electronic"
+      },
+      {
+        "id": "laser_printer",
+        "name": "Laser Printer",
+        "category": "office",
+        "active_w": 400,
+        "standby_w": 64,
+        "suspend_w": 21,
+        "idle_time_pct": 98,
+        "control_type": "standby",
+        "load_type": "resistive_and_motor"
+      },
+      {
+        "id": "copier",
+        "name": "Office Copier",
+        "category": "office",
+        "active_w": 1000,
+        "standby_w": 206,
+        "suspend_w": 162,
+        "off_w": 18,
+        "idle_time_pct": 94,
+        "control_type": "standby",
+        "load_type": "resistive_and_motor"
+      },
+      {
+        "id": "air_conditioner",
+        "name": "Air Conditioner",
+        "category": "cooling",
+        "active_w": 1500,
+        "standby_w": 2.61,
+        "off_w": 0,
+        "control_type": "standby",
+        "load_type": "inductive_motor"
+      },
+      {
+        "id": "hair_dryer",
+        "name": "Hair Dryer",
+        "category": "personal_care",
+        "active_w": 1600,
+        "standby_w": 0,
+        "off_w": 0,
+        "control_type": "on_off",
+        "load_type": "resistive"
+      }
+    ],
+    "standby_reduction_benchmarks": {
+      "one_watt_target_w": 1.0,
+      "new_switching_power_supply_no_load_w": [
+        0.1,
+        0.3
+      ],
+      "new_power_supply_efficiency_pct": [
+        70,
+        80
+      ],
+      "old_linear_supply_efficiency_pct": [
+        40,
+        45
+      ]
+    }
+  },
+  "city_scenarios": {
+    "schema_version": "1.0.0",
+    "module": "simulations/city_scenarios",
+    "description": "City entities, storage shortfall challenge, blackout rescue priorities, and industrial/DSM upgrades.",
+    "storage_challenge_scenario": {
+      "daytime_generation_kw": 500,
+      "evening_demand_kw": 700,
+      "evening_shortfall_kw": 200
+    },
+    "blackout_rescue_city": {
+      "entities": [
+        {
+          "id": "hospitals",
+          "name": "Hospitals",
+          "count": 2,
+          "priority": 1,
+          "critical": true,
+          "sheddable": false
+        },
+        {
+          "id": "water_pumping",
+          "name": "Water Pumping Station",
+          "count": 1,
+          "priority": 1,
+          "critical": true,
+          "sheddable": false
+        },
+        {
+          "id": "homes",
+          "name": "Residential Homes",
+          "count": 100,
+          "priority": 2,
+          "critical": false,
+          "sheddable": "partial"
+        },
+        {
+          "id": "schools",
+          "name": "Schools",
+          "count": 3,
+          "priority": 2,
+          "critical": false,
+          "sheddable": "time_shifted"
+        },
+        {
+          "id": "public_transport",
+          "name": "Public Transport",
+          "count": 1,
+          "priority": 2,
+          "critical": false,
+          "sheddable": "partial"
+        },
+        {
+          "id": "streetlights",
+          "name": "Streetlights",
+          "count": 1,
+          "priority": 3,
+          "critical": false,
+          "sheddable": "dimmable"
+        },
+        {
+          "id": "factories",
+          "name": "Factories",
+          "count": 2,
+          "priority": 4,
+          "critical": false,
+          "sheddable": true
+        }
+      ],
+      "emergency_actions": [
+        "Prioritize hospitals and water pumping",
+        "Discharge grid battery storage (black-start / bridging)",
+        "Dispatch rooftop/local solar PV",
+        "Curtail factory non-essential loads"
+      ]
+    },
+    "dsm_and_industrial_upgrades": [
+      {
+        "id": "max_demand_controller",
+        "name": "Maximum Demand Controller",
+        "mechanism": "Monitors 30-min peak demand window; alarms and sheds non-essential loads in preset sequence"
+      },
+      {
+        "id": "ipfc",
+        "name": "Intelligent Power Factor Controller (IPFC)",
+        "mechanism": "Switches capacitor banks to correct lagging power factor without hunting"
+      },
+      {
+        "id": "soft_starter",
+        "name": "Soft Starter",
+        "mechanism": "Eliminates +600% DOL inrush current and mechanical torque surges"
+      },
+      {
+        "id": "vsd_vfd",
+        "name": "Variable Speed Drive (VSD/VFD)",
+        "mechanism": "A VFD varies motor speed by changing supply frequency. For geometrically similar centrifugal fan/pump operation near the affinity-law assumptions, flow is approximately proportional to speed, head to speed², and shaft power to speed³. At 50% speed the ideal shaft-power ratio is 12.5%; actual electrical input and energy savings depend on the system curve, static head, motor/drive efficiency, minimum speed and control strategy.",
+        "full_load_efficiency_pct": 95,
+        "affinity_law_example": {
+          "speed_ratio": 0.5,
+          "ideal_flow_ratio": 0.5,
+          "ideal_head_ratio": 0.25,
+          "ideal_shaft_power_ratio": 0.125,
+          "ideal_shaft_power_pct": 12.5,
+          "caution": "Not a guaranteed real-world electrical energy saving."
+        }
+      },
+      {
+        "id": "ripple_control",
+        "name": "Ripple Control",
+        "mechanism": "Superimposes frequency pulse on grid to temporarily switch off water heaters during peak demand"
+      }
+    ],
+    "boiler_economiser_model": {
+      "model_id": "illustrative_flue_gas_heat_recovery",
+      "baseline_flue_gas_exit_temperature_c": 220,
+      "modeled_acid_dewpoint_threshold_c": 120,
+      "fuel_saving_rule_pct_per_22c_drop": 1.0,
+      "scope": "Simplified gameplay relationship only; not a universal boiler performance rule.",
+      "safety_and_engineering_note": "Acid dew point depends on fuel sulfur content, moisture, excess air, combustion conditions and materials. The game compares modeled exit temperature with a scenario threshold; actual economiser design requires boiler/fuel data, corrosion analysis, condensate management and qualified engineering review."
+    },
+    "green_planet_index_model": {
+      "model_id": "illustrative_relative_energy_mix_scores",
+      "initial_mix_pct": {
+        "coal": 45,
+        "gas": 25,
+        "hydro_geothermal": 12,
+        "wind_solar": 13,
+        "biogas": 5
+      },
+      "relative_emissions_weights": {
+        "coal": 9.2,
+        "gas": 4.4,
+        "hydro_geothermal": 0.2,
+        "wind_solar": 0.3,
+        "biogas": 0.4
+      },
+      "baseline_relative_emissions_index_points": 532,
+      "methane_capture_mitigation_points": 65,
+      "firm_generation_share_proxy_target_pct": 82,
+      "note": "All weights and mitigation points are gameplay scoring parameters, not measured emissions factors or CO2-equivalent tonnes. Firm generation share is a dispatchable-mix proxy, not a formal grid reliability metric. The model does not represent dispatch, weather, reserve margins, network constraints or lifecycle emissions."
+    },
+    "microgrid_hourly_model": {
+      "model_id": "24_hour_neighbourhood_energy_balance",
+      "time_step_hours": 1,
+      "pv_conversion_factor": 0.95,
+      "battery_ac_round_trip_efficiency_pct": 87,
+      "hydrogen_ac_round_trip_efficiency_pct": 26.4,
+      "v2g_note": "The V2G control shifts the modeled load profile; it does not model an EV battery state-of-charge, charger power limit, battery degradation or driver mobility requirement.",
+      "self_sufficiency_definition": "Local self-sufficiency = 1 - grid import / total demand when grid connected. In island mode, load-served share = 1 - unmet energy / total demand. These are scenario metrics, not grid reliability indices."
+    }
+  },
+  "what_if_rules": {
+    "schema_version": "2.0.0",
+    "module": "engine/what_if_rules",
+    "rules": [
+      {
+        "id": "solar_intensity_decreases",
+        "parameter": "solar_irradiance_w_m2",
+        "direction": "decrease",
+        "observed_effect": "Solar PV output decreases proportionally",
+        "explanations": {
+          "ages_10_14": "Less sunlight hits the panels, so fewer solar energy packets push electricity out. Short-circuit current (Isc) drops in direct proportion to sunlight intensity, lowering total watts.",
+          "ages_15_plus": "Photocurrent I_ph scales linearly with irradiance (STC = 1000 W/m2); reduced I_ph lowers P_max = V_mp * I_mp."
+        }
+      },
+      {
+        "id": "wind_speed_changes",
+        "parameter": "wind_speed_ms",
+        "direction": "change",
+        "observed_effect": "Wind turbine output changes sharply (cubic relationship between cut-in and rated speed)",
+        "explanations": {
+          "ages_10_14": "Faster wind spins the blades faster and makes much more electricity; too slow or storm-fast stops it. Below 3 m/s (cut-in) output is 0; above 25 m/s (cut-out) it shuts down for safety.",
+          "ages_15_plus": "P_turbine = 0.5 * Cp * rho * A * v^3 up to rated speed (9.533 m/s for 2 MW reference); pitch control caps output at Prated."
+        }
+      },
+      {
+        "id": "water_flow_decreases",
+        "parameter": "hydro_flow_rate",
+        "direction": "decrease",
+        "observed_effect": "Hydroelectric generation decreases",
+        "explanations": {
+          "ages_10_14": "Less flowing water pushes the turbine slower, making less electricity. Reduced water flow lowers the kinetic energy transferred to the hydraulic turbine.",
+          "ages_15_plus": "Hydro power depends on head and volumetric flow rate; drought or low reservoir levels directly cut shaft mechanical power."
+        }
+      },
+      {
+        "id": "battery_empty",
+        "parameter": "battery_soc_pct",
+        "direction": "reaches_zero",
+        "observed_effect": "Stored energy is unavailable; backup or load shedding is needed",
+        "explanations": {
+          "ages_10_14": "The energy tank is empty, so stored electricity cannot keep the lights on. With 0% state of charge, the system must rely on active generators or cut non-essential loads.",
+          "ages_15_plus": "Battery discharge halts at minimum safe depth-of-discharge to prevent damage; without bridging generation or DSM, frequency/voltage collapse occurs."
+        }
+      },
+      {
+        "id": "more_appliances_on",
+        "parameter": "active_appliances_count",
+        "direction": "increase",
+        "observed_effect": "Total demand increases; exceeding the 3,000 W virtual-house simulation load cap triggers a game overload event.",
+        "explanations": {
+          "ages_10_14": "Each new device adds to the total watts. In this game, going above the 3,000 W virtual-house load cap triggers a simulated overload. This cap is a learning scenario, not a real breaker rating.",
+          "ages_15_plus": "The virtual-house scenario compares aggregate modeled load with a 3,000 W gameplay cap. Real overcurrent protection is based on rated current, voltage, circuit topology, conductor ampacity, protective-device characteristics and installation conditions—not a universal 3,000 W threshold."
+        }
+      },
+      {
+        "id": "voltage_increases_same_power",
+        "parameter": "transmission_voltage_kv",
+        "direction": "increase",
+        "observed_effect": "Line current decreases and resistive losses drop dramatically",
+        "explanations": {
+          "ages_10_14": "Sending power at higher voltage lets electricity travel with less wasted heat. Since Power = Voltage x Current, raising voltage from 120 kV to 765 kV cuts current and slashes line losses.",
+          "ages_15_plus": "For a balanced three-phase AC line at fixed real power and power factor, I = P/(sqrt(3) * V_LL * PF). If resistance is unchanged, three-phase copper loss is 3 * I² * R_phase. Higher transmission voltage therefore lowers current and resistive loss in this simplified comparison."
+        }
+      },
+      {
+        "id": "transmission_resistance_increases",
+        "parameter": "line_resistance_ohm",
+        "direction": "increase",
+        "observed_effect": "Resistive heat losses increase along the wire",
+        "explanations": {
+          "ages_10_14": "Thinner or longer wires push back harder against electricity and waste more energy as heat. Higher resistance increases I^2 * R losses, so less electricity reaches the city.",
+          "ages_15_plus": "P_loss = I^2 * R_line; high-conductivity copper/aluminum (ACSR/ACCC) is used to minimize R_line."
+        }
+      },
+      {
+        "id": "demand_exceeds_supply",
+        "parameter": "net_supply_margin_kw",
+        "direction": "negative",
+        "observed_effect": "A power shortage develops, risking voltage/frequency instability or blackout",
+        "explanations": {
+          "ages_10_14": "The city wants more electricity than the power plants can make, so some places lose power. When demand (e.g., 700 kW) exceeds supply (500 kW), you must discharge storage or turn off non-essential loads.",
+          "ages_15_plus": "Generation-load imbalance causes frequency and voltage deviations beyond allowable limits, requiring spinning reserve, ESS, or load shedding."
+        }
+      },
+      {
+        "id": "voltage_drops_by_load_type",
+        "parameter": "supply_voltage_v",
+        "direction": "decrease",
+        "observed_effect": "Behavior depends on appliance load_type (resistive vs. induction motor vs. regulated electronic)",
+        "explanations": {
+          "ages_10_14": "Different appliances react differently when supply voltage falls. A simple fixed-resistance heater draws less power (P = V²/R), while an induction motor may draw more current, lose torque and overheat. Many regulated electronic devices try to maintain power over a specified input-voltage range, so their current may rise. The exact response depends on the appliance.",
+          "ages_15_plus": "For a fixed-resistance load, P = V²/R. Induction-motor torque capability falls with voltage and the motor may draw increased current/slip under load, risking overheating. A regulated constant-power electronic load may draw increased input current over its specified operating range. Model the load type and control limits explicitly; do not generalize one response to every device."
+        }
+      }
+    ]
+  },
+  "simulation_registry": [
+    {
+      "simulation_id": "sim_a_power_station_builder",
+      "title": "Power Station Builder",
+      "hub_world": "02",
+      "data_refs": [
+        "power_plants",
+        "solar_thermal_and_heat_recovery_sim"
+      ]
+    },
+    {
+      "simulation_id": "sim_b_generation_lab",
+      "title": "Generation Lab",
+      "hub_world": "02",
+      "data_refs": [
+        "power_plants",
+        "solar_thermal_and_heat_recovery_sim"
+      ]
+    },
+    {
+      "simulation_id": "sim_c_power_storage_challenge",
+      "title": "Energy Storage Challenge",
+      "hub_world": "03",
+      "data_refs": [
+        "storage_systems",
+        "city_scenarios.storage_challenge_scenario"
+      ]
+    },
+    {
+      "simulation_id": "sim_d_transform_and_transmit",
+      "title": "Transform & Transmit",
+      "hub_world": "04",
+      "data_refs": [
+        "grid_network"
+      ]
+    },
+    {
+      "simulation_id": "sim_e_household_consumption",
+      "title": "Household Energy Lab",
+      "hub_world": "05",
+      "data_refs": [
+        "appliances"
+      ]
+    },
+    {
+      "simulation_id": "watts_energy_lab",
+      "title": "Watts & Energy Calculation Lab",
+      "hub_world": "05",
+      "data_refs": [
+        "appliances"
+      ],
+      "config_data_ref": "economy_tariffs.watts_energy_lab"
+    }
+  ],
+  "release_metadata": {
+    "release_candidate": "2.1.0",
+    "last_scientific_review": "2026-12-14",
+    "review_status": "corrected_against_listed_authoritative_references; full subject-matter-expert sign-off still required",
+    "scope": {
+      "supported_age_tiers": [
+        "ages_10_14",
+        "ages_15_plus"
+      ],
+      "not_in_this_release": [
+        "ages_5_9",
+        "ages_10_13",
+        "ages_14_17 as separate selectable tiers"
+      ],
+      "note": "The playable hub exposes two tiers: Explorer (10–14) and Engineer (15+). The legacy three-tier copy is not an active selectable curriculum."
+    },
+    "safety_note": "Educational simulation only. Not a wiring, electrical installation, battery handling, high-voltage, or emergency-response instruction."
+  },
+  "scientific_reference_register": [
+    {
+      "id": "NASA_TSI_2024",
+      "organization": "NASA Goddard Space Flight Center",
+      "title": "Solar Irradiance Science",
+      "url": "https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science",
+      "supports": [
+        "Total solar irradiance reference near 1361 W/m²; varies over time."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGI_CH7",
+      "organization": "IPCC",
+      "title": "Climate Change 2021: The Physical Science Basis, Chapter 7",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "supports": [
+        "Original AR6 WGI Chapter 7 background; for corrected GWP table values use the official 7 October 2025 errata (IPCC_AR6_WGI_ERRATA_2025)."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGIII_ANNEX_II",
+      "organization": "IPCC",
+      "title": "AR6 WGIII Annex II: Definitions, Units and Conventions",
+      "url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-II.pdf",
+      "supports": [
+        "Published WGIII Annex II inventory-accounting convention that distinguishes methane source categories (27 for biogenic/fossil combustion and 29.8 for fossil fugitive/process); keep this reporting convention distinct from the corrected WGI physical GWP table in the 2025 errata."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "NREL_H2_ROUNDTRIP",
+      "organization": "National Renewable Energy Laboratory",
+      "title": "ARIES / Flatirons Facility – Hydrogen energy storage, NREL/TP-5700-79747 (2021)",
+      "url": "https://www.nrel.gov/docs/fy21osti/79747.pdf",
+      "supports": [
+        "Demonstrated 55% electrolyser system efficiency, 50% fuel-cell system efficiency and approximately 27% net AC-to-AC round-trip energy-storage efficiency for the documented PEM system."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "BEE_LABELS",
+      "organization": "Bureau of Energy Efficiency, Government of India",
+      "title": "Standards and Labelling Programme",
+      "url": "https://beeindia.gov.in/show_content.php?level=1&lid=322&ls_id=372",
+      "supports": [
+        "Appliance energy performance should use applicable product-specific label period and test protocol, not generic wattage assumptions."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "INDIA_SUPPLY_VOLTAGE",
+      "organization": "Punjab State Power Corporation Limited / Supply Code reference",
+      "title": "System of Supply and Supply Voltage",
+      "url": "https://pspcl.in/pdfs/twenty-seventeen/07/SupplyCode20242507.pdf",
+      "supports": [
+        "Example Indian low-voltage supply values: 230 V single phase and 400 V three phase; verify applicable local regulations and current utility code."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "THREE_PHASE_POWER",
+      "organization": "Bharat Skills, Directorate General of Training, Government of India",
+      "title": "Electrician (Power Distribution), Theory, 1st Year",
+      "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/64/English/TT/Electrician%20%28PD%29%20-%201st%20Year%20-%20TT%20%282022%29.pdf",
+      "supports": [
+        "Balanced three-phase real power formula P = √3 V_L I_L PF."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "FRAUNHOFER_PV_2025",
+      "organization": "Fraunhofer Institute for Solar Energy Systems ISE",
+      "title": "Photovoltaics Report (2025 edition; commercial module efficiency data through Q4 2024)",
+      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf",
+      "supports": [
+        "Commercial crystalline-silicon PV module efficiency range and shipment-weighted average for Q4 2024."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "NREL_ATB_BATTERY_2024",
+      "organization": "National Renewable Energy Laboratory",
+      "title": "Annual Technology Baseline 2024 – Utility-Scale PV-Plus-Battery",
+      "url": "https://atb.nlr.gov/electricity/2024/2023/utility-scale_pv-plus-battery",
+      "supports": [
+        "Illustrative AC round-trip efficiency assumptions of 85% for grid-charged and 87% for PV-coupled battery storage."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "EIA_BATTERY_RTE",
+      "organization": "U.S. Energy Information Administration",
+      "title": "Utility-scale batteries and pumped storage return about 80% of the electricity they store",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=46756",
+      "supports": [
+        "Observed fleet-average round-trip efficiency context; efficiency depends on system and measurement boundary."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGI_ERRATA_2025",
+      "organization": "Intergovernmental Panel on Climate Change (IPCC)",
+      "title": "AR6 WGI Errata, Version 7 October 2025 – corrected Chapter 7 GWP tables",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Errata.pdf",
+      "supports": [
+        "Corrected WGI GWP100 values following a calculation error: methane fossil 28.1, methane non-fossil 25.3, nitrous oxide 267; CO2=1. The errata supersedes the original 2021 Chapter 7 table for these values."
+      ],
+      "accessed": "2026-12-14"
+    }
+  ],
+  "model_assumptions": {
+    "hydrogen": {
+      "model_id": "hydrogen_electricity_to_electricity_reference_case",
+      "electrolyser_efficiency_lhv_pct": 55,
+      "fuel_cell_electric_efficiency_lhv_pct": 50,
+      "balance_of_plant_and_power_electronics_efficiency_each_direction_pct": 98,
+      "modeled_ac_to_ac_round_trip_efficiency_pct": 26.41,
+      "basis": "Illustrative system model using LHV-based stage efficiencies. Actual system efficiency varies with technology, load, temperature, pressure, compression, storage duration, auxiliaries and power electronics.",
+      "energy_accounting": "Surplus AC electricity -> electrolyser -> hydrogen chemical energy (kWh-LHV) -> storage/compression -> fuel cell -> AC electricity. The fuel cell returns only a fraction of the stored chemical energy as electricity.",
+      "source_refs": [
+        "NREL_H2_ROUNDTRIP"
+      ],
+      "implementation_rule": "Do not treat 1 kWh of hydrogen chemical energy as 1 kWh of electricity output. Apply the fuel-cell and balance-of-plant efficiencies when discharging."
+    },
+    "transmission_benchmark": {
+      "power_transmitted_mw": 5.0,
+      "line_length_km": 1480,
+      "case_low_voltage_120kv": {
+        "voltage_kv": 120,
+        "current_a": 41.67,
+        "loss_mw": 1.05208,
+        "efficiency_pct": 78.96,
+        "loss_w": 1052084.3,
+        "loss_kw": 1052.08,
+        "loss_definition": "Three-phase I²R copper loss, using the stated per-phase resistance."
+      },
+      "case_high_voltage_765kv": {
+        "voltage_kv": 765,
+        "current_a": 6.54,
+        "loss_kw": 25.89,
+        "efficiency_pct": 99.48,
+        "loss_w": 25887.5,
+        "loss_mw": 0.02589,
+        "loss_definition": "Three-phase I²R copper loss, using the stated per-phase resistance."
+      },
+      "model_type": "illustrative_balanced_three_phase_ac",
+      "power_definition": "5 MW real power delivered at the receiving end is not assumed; for this simplified comparison, 5 MW is the real power sent at the sending end before modeled line loss.",
+      "power_factor": 0.57735,
+      "power_factor_note": "Chosen to make the illustrative current values consistent with P = sqrt(3) * V_LL * I_line * PF. It is a scenario parameter, not a recommended operating power factor.",
+      "per_phase_line_resistance_ohm": 202.0,
+      "resistance_note": "Equivalent per-phase resistance for this simplified 1,480 km example. It is intentionally an abstract teaching model, not a design value for a real transmission line.",
+      "calculation_note": "For each case: I = P/(sqrt(3)*V_LL*PF); total three-phase copper loss = 3*I^2*R_phase; efficiency = (P_sent - P_loss)/P_sent. Reactive power, shunt capacitance, voltage regulation, corona, skin effect, temperature, and network constraints are omitted."
+    },
+    "household_load_cap": {
+      "overload_example_base_w": 2825,
+      "overload_example_trip_w": 3325,
+      "household_share_of_final_energy_pct": 29,
+      "appliances_share_of_household_energy_pct": 21,
+      "standby_share_of_household_electricity_pct": {
+        "japan": 9.4,
+        "australia": 11.6,
+        "uk": 8.0,
+        "california_avg": 9.0
+      },
+      "simulation_load_cap_w": 3000,
+      "simulation_load_cap_note": "A simplified gameplay demand cap for the virtual-house scenario only. It is NOT a real circuit-breaker rating or electrical safety rule. Real protection depends on circuit design, rated current, voltage, conductor size, installation conditions, protective-device curve, and applicable standards.",
+      "example_appliance_sum_w": 2825,
+      "example_after_added_load_w": 3325,
+      "safety_disclaimer": "Never use the game threshold to size wiring, select a breaker, or decide whether a real electrical circuit is safe."
+    },
+    "supply_chain_case": {
+      "scenario": "Coal-based electricity for laundry hot water",
+      "baseline_chain": [
+        {
+          "step": "Primary resource handling (coal)",
+          "loss_pct": 2.0,
+          "step_efficiency_pct": 98.0
+        },
+        {
+          "step": "Coal power station",
+          "loss_pct": 72.0,
+          "step_efficiency_pct": 28.0
+        },
+        {
+          "step": "Transmission and distribution",
+          "loss_pct": 13.0,
+          "step_efficiency_pct": 87.0
+        },
+        {
+          "step": "Electric water heater",
+          "loss_pct": 20.0,
+          "step_efficiency_pct": 80.0
+        }
+      ],
+      "baseline_overall_efficiency_pct": 19.1,
+      "improved_chain": [
+        {
+          "step": "Primary resource handling (coal)",
+          "loss_pct": 0.8,
+          "step_efficiency_pct": 99.2
+        },
+        {
+          "step": "Coal power station (maintenance)",
+          "loss_pct": 68.0,
+          "step_efficiency_pct": 32.0
+        },
+        {
+          "step": "T&D (upgraded transformers)",
+          "loss_pct": 10.0,
+          "step_efficiency_pct": 90.0
+        },
+        {
+          "step": "Water heater (insulation)",
+          "loss_pct": 15.0,
+          "step_efficiency_pct": 85.0
+        }
+      ],
+      "improved_overall_efficiency_pct": 24.28,
+      "output_gain_pct": 27.1,
+      "scenario_scope": "Illustrative coal-to-electric-water-heating teaching case only. These stage efficiencies are assumptions for this scenario, not universal values for all power stations, grids, or water heaters.",
+      "system_boundary": "Chemical energy in coal at the scenario input to useful hot-water energy at the appliance output.",
+      "caution": "The 80%/85% water-heater stage values are illustrative useful-heat delivery assumptions. Real electric resistance water heaters can have high point-of-use conversion efficiency; upstream generation and system-boundary choices dominate primary-to-useful efficiency."
+    },
+    "solar_reference": {
+      "irradiance_w_per_m2": 1000,
+      "cell_temperature_c": 25,
+      "air_mass": "AM1.5",
+      "solar_constant_am0_w_per_m2": 1361.0,
+      "solar_constant_reference_note": "Approximate total solar irradiance at 1 AU; it varies with solar activity and Earth-Sun distance. It is not the irradiance at the panel surface. PV STC irradiance remains 1000 W/m² at 25 °C cell temperature and AM1.5 spectrum.",
+      "solar_constant_source_ref": "NASA_TSI_2024"
+    },
+    "vfd_affinity_law": {
+      "speed_ratio": 0.5,
+      "ideal_flow_ratio": 0.5,
+      "ideal_head_ratio": 0.25,
+      "ideal_shaft_power_ratio": 0.125,
+      "ideal_shaft_power_pct": 12.5,
+      "caution": "Not a guaranteed real-world electrical energy saving."
+    },
+    "battery": {
+      "model_id": "pv_coupled_lithium_ion_ac_round_trip_reference",
+      "round_trip_efficiency_pct": 87,
+      "charge_efficiency_fraction": 0.9327379053088815,
+      "discharge_efficiency_fraction": 0.9327379053088815,
+      "measurement_boundary": "AC energy at the system connection point; illustrative PV-coupled utility-scale reference assumption.",
+      "note": "This is a teaching scenario parameter, not a universal battery specification. Grid-charged AC round-trip assumptions can differ (the cited NREL ATB uses 85% for grid charging and 87% for coupled PV charging). Real values depend on chemistry, temperature, C-rate, state of charge, inverter, auxiliary loads, degradation and measurement boundary.",
+      "source_refs": [
+        "NREL_ATB_BATTERY_2024",
+        "EIA_BATTERY_RTE"
+      ]
+    },
+    "green_planet_index_model": {
+      "model_id": "illustrative_relative_energy_mix_scores",
+      "initial_mix_pct": {
+        "coal": 45,
+        "gas": 25,
+        "hydro_geothermal": 12,
+        "wind_solar": 13,
+        "biogas": 5
+      },
+      "relative_emissions_weights": {
+        "coal": 9.2,
+        "gas": 4.4,
+        "hydro_geothermal": 0.2,
+        "wind_solar": 0.3,
+        "biogas": 0.4
+      },
+      "baseline_relative_emissions_index_points": 532,
+      "methane_capture_mitigation_points": 65,
+      "firm_generation_share_proxy_target_pct": 82,
+      "note": "All weights and mitigation points are gameplay scoring parameters, not measured emissions factors or CO2-equivalent tonnes. Firm generation share is a dispatchable-mix proxy, not a formal grid reliability metric. The model does not represent dispatch, weather, reserve margins, network constraints or lifecycle emissions."
+    },
+    "microgrid_hourly_model": {
+      "model_id": "24_hour_neighbourhood_energy_balance",
+      "time_step_hours": 1,
+      "pv_conversion_factor": 0.95,
+      "battery_ac_round_trip_efficiency_pct": 87,
+      "hydrogen_ac_round_trip_efficiency_pct": 26.4,
+      "v2g_note": "The V2G control shifts the modeled load profile; it does not model an EV battery state-of-charge, charger power limit, battery degradation or driver mobility requirement.",
+      "self_sufficiency_definition": "Local self-sufficiency = 1 - grid import / total demand when grid connected. In island mode, load-served share = 1 - unmet energy / total demand. These are scenario metrics, not grid reliability indices."
+    },
+    "boiler_economiser_model": {
+      "model_id": "illustrative_flue_gas_heat_recovery",
+      "baseline_flue_gas_exit_temperature_c": 220,
+      "modeled_acid_dewpoint_threshold_c": 120,
+      "fuel_saving_rule_pct_per_22c_drop": 1.0,
+      "scope": "Simplified gameplay relationship only; not a universal boiler performance rule.",
+      "safety_and_engineering_note": "Acid dew point depends on fuel sulfur content, moisture, excess air, combustion conditions and materials. The game compares modeled exit temperature with a scenario threshold; actual economiser design requires boiler/fuel data, corrosion analysis, condensate management and qualified engineering review."
+    }
+  }
+}

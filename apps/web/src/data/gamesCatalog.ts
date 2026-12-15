@@ -117,6 +117,13 @@ export const GAMES_CATALOG: Record<string, CatalogEntry> = {
   },
 
   // ───────────────────────── PHASE 2: STEM & ENGINEERING ─────────────────────────
+  'power-on': {
+    slug: 'power-on', title: 'Power On',
+    tagline: 'Explore, build and manage the power grid',
+    description: 'Explore energy through ten interactive activities: discover energy sources, build and balance power systems, support a community, and plan a sustainable future.',
+    secondary: 'Energy Engineering', skillsBuilt: ['Energy Literacy', 'Systems Thinking', 'Problem-Solving'],
+    ageMin: 10, ageMax: 99, color: '#0f766e', domain: 'stem-engineering', emoji: '⚡',
+  },
   'bhava-build-device-engineer': {
     slug: 'bhava-build-device-engineer', title: 'Device Engineer',
     tagline: 'Build a phone from scratch',

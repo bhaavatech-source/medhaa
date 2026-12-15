@@ -529,6 +529,9 @@ export function SubscribePage({ apiUrl }: { apiUrl: string }) {
             selectedPlan={selectedInstitutionalPlan || schoolRecommendation}
           />
         )}
+
+        <SampleReports />
+        <SchoolsAndTeachers />
       </div>
 
 
@@ -730,6 +733,150 @@ function SelectTile({ selected, label, onClick }: { selected: boolean; label: st
     >
       {selected ? '✓ ' : ''}{label}
     </button>
+  );
+}
+
+
+/* The three preview routes already in the app (/parent/preview, /teacher/preview
+   and /school-report) are public and built entirely from fictional data, each
+   carrying its own "Demonstration only" notice. Linking them here lets someone
+   see what they would actually receive before paying for it.
+   They open in a new tab so a half-finished plan choice is not lost. */
+const SAMPLE_REPORTS: { href: string; icon: string; title: string; blurb: string }[] = [
+  {
+    href: '/my-medhaa/preview',
+    icon: '✦',
+    title: 'My Medhā over a year',
+    blurb: 'How one child\u2019s skills moved across five check-ins.',
+  },
+  {
+    href: '/parent/preview',
+    icon: '👨‍👩‍👧',
+    title: 'Parent report',
+    blurb: 'What you would see about your own child, month by month.',
+  },
+  {
+    href: '/teacher/preview',
+    icon: '👩‍🏫',
+    title: 'Class report',
+    blurb: 'What a teacher sees across a whole class at once.',
+  },
+  {
+    href: '/school-report',
+    icon: '🏫',
+    title: 'School report',
+    blurb: 'What a school gets across year groups and subjects.',
+  },
+];
+
+function SampleReports() {
+  return (
+    <section
+      aria-labelledby="sample-reports-heading"
+      style={{ marginTop: 28, background: '#f8fafc', border: '1px solid #e4e7ef', borderRadius: 22, padding: 20 }}
+    >
+      <h3 id="sample-reports-heading" style={{ margin: 0, fontSize: 18, color: '#334155' }}>
+        See a sample report
+      </h3>
+      <p style={{ margin: '6px 0 16px', color: '#64748b', fontSize: 13.5, lineHeight: 1.5 }}>
+        Have a look before you decide. These are the real layouts, filled with made-up names and
+        scores. Nothing to sign in for.
+      </p>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(200px,1fr))', gap: 12 }}>
+        {SAMPLE_REPORTS.map((report) => (
+          <a
+            key={report.href}
+            href={report.href}
+            target="_blank"
+            rel="noreferrer"
+            style={{
+              display: 'block',
+              background: '#fff',
+              border: '1px solid #e5e7eb',
+              borderRadius: 18,
+              padding: 16,
+              textDecoration: 'none',
+              color: 'inherit',
+              boxShadow: '0 6px 22px rgba(15,23,42,.04)',
+            }}
+          >
+            <div style={{ fontSize: 23 }} aria-hidden="true">{report.icon}</div>
+            <strong style={{ display: 'block', marginTop: 8, color: '#6366f1' }}>{report.title}</strong>
+            <p style={{ margin: '5px 0 0', color: '#64748b', fontSize: 12.5, lineHeight: 1.45 }}>
+              {report.blurb}
+            </p>
+            <span style={{ display: 'inline-block', marginTop: 10, color: '#4338ca', fontWeight: 800, fontSize: 12.5 }}>
+              Open sample →
+            </span>
+          </a>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+
+/* Schools and teachers do not buy from a pricing table, so this points them at
+   a person instead. The contact details are the ones already published on the
+   home page and in the privacy policy. */
+const SUPPORT_EMAIL = 'support@medhaa.net';
+const SUPPORT_PHONE = '+919573057516';
+const SUPPORT_WHATSAPP = 'https://wa.me/919573057516';
+
+const SCHOOL_POINTS = [
+  'Every game open to every child, so a lesson never stops at a locked screen.',
+  'Nothing to install \u2014 they run in the browser you already have in the lab.',
+  'Class and school reports you can take to a parents\u2019 meeting.',
+  'A pilot term with a couple of sections first, before you commit to anything.',
+];
+
+function SchoolsAndTeachers() {
+  const linkStyle: React.CSSProperties = {
+    display: 'inline-flex',
+    alignItems: 'center',
+    gap: 8,
+    padding: '11px 18px',
+    borderRadius: 999,
+    border: '1px solid #c7d2fe',
+    background: '#fff',
+    color: '#4338ca',
+    fontWeight: 800,
+    fontSize: 14,
+    textDecoration: 'none',
+  };
+  return (
+    <section
+      aria-labelledby="schools-heading"
+      style={{ marginTop: 18, background: '#eef2ff', border: '1px solid #c7d2fe', borderRadius: 22, padding: 20 }}
+    >
+      <h3 id="schools-heading" style={{ margin: 0, fontSize: 18, color: '#3730a3' }}>
+        Schools and teachers
+      </h3>
+      <p style={{ margin: '6px 0 14px', color: '#4338ca', fontSize: 13.5, lineHeight: 1.6 }}>
+        No two schools are the same, so we do not put a fixed price on this page. Tell us how many
+        children you have and how you would like to use Medhā, and we will work out a price that
+        suits your numbers.
+      </p>
+      <ul style={{ margin: '0 0 16px', paddingLeft: 20, color: '#4338ca', fontSize: 13.5, lineHeight: 1.8 }}>
+        {SCHOOL_POINTS.map((point) => (
+          <li key={point}>{point}</li>
+        ))}
+      </ul>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+        <a href={`mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent('Medh\u0101 for our school')}`} style={linkStyle}>
+          ✉️ Email us
+        </a>
+        <a href={SUPPORT_WHATSAPP} target="_blank" rel="noreferrer" style={linkStyle}>
+          💬 WhatsApp
+        </a>
+        <a href={`tel:${SUPPORT_PHONE}`} style={linkStyle}>
+          📞 Call us
+        </a>
+      </div>
+      <p style={{ margin: '12px 0 0', color: '#6366f1', fontSize: 12.5 }}>
+        {SUPPORT_EMAIL} · {SUPPORT_PHONE}
+      </p>
+    </section>
   );
 }
 

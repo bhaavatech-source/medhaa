@@ -1,0 +1,1889 @@
+{
+  "schema_version": "2.0.0",
+  "bundle_id": "power_on_v2_bundle_04_assessments",
+  "description": "Updated 2-tier (10-14, 15+) assessments covering Pre-Test, all 10 Mission Checkpoints, Post-Test, plus new items on Magnetic/Electrostatic forms, Energy Conversion Matrix, Dissipation, Solar Ponds, Carnot, and Economizers.",
+  "age_tiers": [
+    "ages_10_14",
+    "ages_15_plus"
+  ],
+  "tiers": {
+    "ages_10_14": {
+      "label": "Explorer & Builder (Ages 10–14)",
+      "pre_assessment": [
+        {
+          "id": "i_pre_01",
+          "domain_ref": "domain_01_energy_and_power_basics",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "Which statement best describes the difference between power and energy?",
+          "options": [
+            "Power is how quickly energy is transferred or used; energy is the amount transferred or used.",
+            "Power and energy are the same quantity.",
+            "Energy is measured only in watts.",
+            "Power is measured only in kilowatt-hours."
+          ],
+          "correct_index": 0,
+          "explanation": "Power is a rate measured in watts; energy is an amount measured in joules or kilowatt-hours."
+        },
+        {
+          "id": "i_pre_02",
+          "domain_ref": "domain_02_electricity_generation",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "What energy change happens in a solar photovoltaic panel?",
+          "options": [
+            "Light energy is converted directly into electrical energy.",
+            "Heat is converted into nuclear energy.",
+            "Sound is converted into chemical energy.",
+            "Electricity is converted into sunlight."
+          ],
+          "correct_index": 0,
+          "explanation": "A photovoltaic cell converts incident light into electrical energy."
+        },
+        {
+          "id": "i_pre_03",
+          "domain_ref": "domain_03_energy_storage_and_grid_stability",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "What does a battery store for later use?",
+          "options": [
+            "Energy in chemical form, which can be converted to electrical energy.",
+            "Electricity as a permanent flow inside the battery.",
+            "Only heat.",
+            "Only magnetic energy."
+          ],
+          "correct_index": 0,
+          "explanation": "A battery stores energy electrochemically and delivers electrical energy when connected to a suitable circuit."
+        },
+        {
+          "id": "i_pre_04",
+          "domain_ref": "domain_04_transmission_and_distribution",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "Why is electricity transmitted at high voltage for a given power and power factor?",
+          "options": [
+            "It reduces current and therefore reduces resistive line losses.",
+            "It makes the electricity travel faster than light.",
+            "It removes all resistance from wires.",
+            "It means homes receive transmission voltage directly."
+          ],
+          "correct_index": 0,
+          "explanation": "For a given power and power factor, higher voltage means lower current; I²R losses therefore fall if line resistance is unchanged."
+        },
+        {
+          "id": "i_pre_05",
+          "domain_ref": "domain_05_consumption_and_standby",
+          "skill_tag": "quantitative_reasoning",
+          "type": "calculation",
+          "prompt": "A 100 W device runs for 5 hours. How much electrical energy does it use?",
+          "input_unit": "kWh",
+          "correct_value": 0.5,
+          "tolerance": 0.01,
+          "formula": "100 * 5 / 1000",
+          "explanation": "Energy = power × time. 100 W × 5 h = 500 Wh = 0.5 kWh."
+        }
+      ],
+      "mission_checkpoints": [
+        {
+          "mission_id": "mission_01_energy_explorer",
+          "checkpoint_id": "checkpoint_m01",
+          "questions": [
+            {
+              "id": "e_m01_chain",
+              "skill_tag": "systems_thinking",
+              "type": "order",
+              "prompt": "Put this energy chain in order — start with where the energy comes from, and finish with where you use it.",
+              "items": [
+                {
+                  "id": "sun",
+                  "label": "Sunlight",
+                  "emoji": "☀️"
+                },
+                {
+                  "id": "panel",
+                  "label": "Solar panel",
+                  "emoji": "🔆"
+                },
+                {
+                  "id": "cable",
+                  "label": "Cable",
+                  "emoji": "🔌"
+                },
+                {
+                  "id": "lamp",
+                  "label": "Lamp",
+                  "emoji": "💡"
+                }
+              ],
+              "correct_order": [
+                "sun",
+                "panel",
+                "cable",
+                "lamp"
+              ],
+              "explanation": "Every chain runs the same way: a source nature gives us, a converter that changes its form, a carrier that moves it, and the thing that finally uses it."
+            },
+            {
+              "id": "e_m01_slope",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "A toy car rolls down a slope and speeds up. What happened to the energy it had at the top?",
+              "options": [
+                "It changed into movement energy",
+                "It was used up by the slope",
+                "It was destroyed by the wheels",
+                "It stayed behind at the top"
+              ],
+              "correct_index": 0,
+              "explanation": "Energy is never used up or destroyed. The height energy the car had at the top turns into movement energy on the way down, with a little becoming heat in the wheels."
+            },
+            {
+              "id": "e_m01_primary",
+              "skill_tag": "systems_thinking",
+              "type": "bucket",
+              "prompt": "Some energy sources we dig up or catch just as nature made them. Others we have to make. Put each one in the right box.",
+              "buckets": [
+                {
+                  "id": "nature",
+                  "label": "Found in nature",
+                  "emoji": "🌍"
+                },
+                {
+                  "id": "made",
+                  "label": "We make it",
+                  "emoji": "⚡"
+                }
+              ],
+              "items": [
+                {
+                  "id": "sun",
+                  "label": "Sunlight",
+                  "emoji": "☀️",
+                  "bucket": "nature"
+                },
+                {
+                  "id": "wind",
+                  "label": "Wind",
+                  "emoji": "🌬️",
+                  "bucket": "nature"
+                },
+                {
+                  "id": "coal",
+                  "label": "Coal",
+                  "emoji": "⛏️",
+                  "bucket": "nature"
+                },
+                {
+                  "id": "elec",
+                  "label": "Electricity",
+                  "emoji": "🔋",
+                  "bucket": "made"
+                },
+                {
+                  "id": "petrol",
+                  "label": "Petrol",
+                  "emoji": "⛽",
+                  "bucket": "made"
+                }
+              ],
+              "explanation": "Sunlight, wind and coal are primary sources — they arrive ready-made. Electricity and petrol are secondary: we have to convert something else to get them."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_02_power_generator",
+          "checkpoint_id": "checkpoint_m02",
+          "questions": [
+            {
+              "id": "e_m02_direct",
+              "skill_tag": "scientific_understanding",
+              "type": "pick",
+              "prompt": "Three of these spin something round to make electricity. Which one makes it straight from sunlight, with nothing spinning at all?",
+              "options": [
+                {
+                  "emoji": "♨️",
+                  "label": "Steam turbine"
+                },
+                {
+                  "emoji": "🔆",
+                  "label": "Solar panel"
+                },
+                {
+                  "emoji": "🌬️",
+                  "label": "Wind turbine"
+                },
+                {
+                  "emoji": "💧",
+                  "label": "Water turbine"
+                }
+              ],
+              "correct_index": 1,
+              "explanation": "A solar cell makes a current the moment light lands on it. The other three all turn a shaft inside a generator, which is a different way of getting there."
+            },
+            {
+              "id": "e_m02_cube",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "While a wind turbine is operating below its rated speed, the wind speed doubles. If air density and rotor area stay the same, how does the available wind power change?",
+              "options": [
+                "About the same as before",
+                "About eight times as much",
+                "About twice as much",
+                "About four times as much"
+              ],
+              "correct_index": 1,
+              "explanation": "Available wind power is proportional to wind speed cubed (P ∝ v³). Doubling wind speed gives 2³ = 8 times the available wind power, provided the turbine remains below rated output and within its operating limits."
+            },
+            {
+              "id": "e_m02_coal",
+              "skill_tag": "systems_thinking",
+              "type": "order",
+              "prompt": "A coal power station turns coal into electricity in four steps. Put them in order.",
+              "items": [
+                {
+                  "id": "burn",
+                  "label": "Coal burns",
+                  "emoji": "🔥"
+                },
+                {
+                  "id": "steam",
+                  "label": "Water boils to steam",
+                  "emoji": "♨️"
+                },
+                {
+                  "id": "turbine",
+                  "label": "Steam spins turbine",
+                  "emoji": "🌀"
+                },
+                {
+                  "id": "gen",
+                  "label": "Generator makes power",
+                  "emoji": "⚡"
+                }
+              ],
+              "correct_order": [
+                "burn",
+                "steam",
+                "turbine",
+                "gen"
+              ],
+              "explanation": "Chemical energy in the coal becomes heat, the heat becomes movement in the turbine, and the movement becomes electricity. Some energy is lost as waste heat at every step."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_03_energy_vault",
+          "checkpoint_id": "checkpoint_m03",
+          "questions": [
+            {
+              "id": "e_m03_gap",
+              "skill_tag": "quantitative_reasoning",
+              "type": "slider",
+              "prompt": "A town makes 500 kW of electricity on a sunny afternoon, but in the evening it needs 700 kW. How many kW must come out of storage?",
+              "min": 0,
+              "max": 500,
+              "step": 10,
+              "correct_value": 200,
+              "tolerance": 0,
+              "input_unit": "kW",
+              "explanation": "700 kW needed minus 500 kW made is a 200 kW shortfall. Storage charged during the afternoon surplus is what covers it."
+            },
+            {
+              "id": "e_m03_tank",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Why do grid operators use batteries or pumped-hydro systems to save surplus electricity for later?",
+              "options": [
+                "The AC grid must stay balanced, so storage converts electrical energy into another form and converts it back later",
+                "Power stations only run at night",
+                "Tanks are too expensive to build",
+                "Electricity turns to water in tanks"
+              ],
+              "correct_index": 1,
+              "explanation": "A grid must balance supply and demand continuously. Storage systems convert electricity into another form—such as chemical energy in a battery or gravitational potential energy in pumped water—and convert it back when needed."
+            },
+            {
+              "id": "e_m03_speed",
+              "skill_tag": "systems_thinking",
+              "type": "bucket",
+              "prompt": "Some stores give a huge burst for a few seconds. Others trickle out for hours. Sort them.",
+              "buckets": [
+                {
+                  "id": "fast",
+                  "label": "Seconds — quick burst",
+                  "emoji": "⚡"
+                },
+                {
+                  "id": "slow",
+                  "label": "Hours — long supply",
+                  "emoji": "🔋"
+                }
+              ],
+              "items": [
+                {
+                  "id": "supercap",
+                  "label": "Supercapacitor",
+                  "emoji": "⚡",
+                  "bucket": "fast"
+                },
+                {
+                  "id": "flywheel",
+                  "label": "Flywheel",
+                  "emoji": "🌀",
+                  "bucket": "fast"
+                },
+                {
+                  "id": "lithium",
+                  "label": "Lithium battery",
+                  "emoji": "🔋",
+                  "bucket": "slow"
+                },
+                {
+                  "id": "hydro",
+                  "label": "Pumped hydro",
+                  "emoji": "🏔️",
+                  "bucket": "slow"
+                }
+              ],
+              "explanation": "Supercapacitors and flywheels release their energy very fast but hold little of it. Batteries and pumped hydro hold far more and let it out slowly — which is what an evening needs."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_04_power_network",
+          "checkpoint_id": "checkpoint_m04",
+          "questions": [
+            {
+              "id": "e_m04_voltage",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "The thick wires hanging from pylons carry electricity at a very high voltage. Why is that worth doing?",
+              "options": [
+                "Appliances need the high voltage",
+                "It makes electricity travel faster",
+                "Less current means less heat lost",
+                "High voltage makes wires lighter"
+              ],
+              "correct_index": 2,
+              "explanation": "For the same amount of power, raising the voltage lowers the current. Wires heat up according to the current, so less current means far less energy wasted on the way."
+            },
+            {
+              "id": "e_m04_journey",
+              "skill_tag": "systems_thinking",
+              "type": "order",
+              "prompt": "Put the electricity journey in order, from the power station to a lamp in your room.",
+              "items": [
+                {
+                  "id": "station",
+                  "label": "Power station",
+                  "emoji": "🏭"
+                },
+                {
+                  "id": "up",
+                  "label": "Step-up transformer",
+                  "emoji": "⬆️"
+                },
+                {
+                  "id": "lines",
+                  "label": "High-voltage transmission lines",
+                  "emoji": "🗼"
+                },
+                {
+                  "id": "substation",
+                  "label": "Substation / step-down transformer",
+                  "emoji": "⬇️"
+                },
+                {
+                  "id": "distribution",
+                  "label": "Local distribution network",
+                  "emoji": "🏘️"
+                },
+                {
+                  "id": "home",
+                  "label": "Your home and lamp",
+                  "emoji": "🏠"
+                }
+              ],
+              "correct_order": [
+                "station",
+                "up",
+                "lines",
+                "substation",
+                "distribution",
+                "home"
+              ],
+              "explanation": "A step-up transformer raises voltage for transmission. At a substation, voltage is reduced for distribution; local networks then deliver electricity to homes. The exact network arrangement varies by location."
+            },
+            {
+              "id": "e_m04_device",
+              "skill_tag": "scientific_understanding",
+              "type": "pick",
+              "prompt": "Which of these changes the voltage of electricity up or down?",
+              "options": [
+                {
+                  "emoji": "🔄",
+                  "label": "Transformer"
+                },
+                {
+                  "emoji": "🔋",
+                  "label": "Battery"
+                },
+                {
+                  "emoji": "🎛️",
+                  "label": "Switch"
+                },
+                {
+                  "emoji": "🧯",
+                  "label": "Fuse"
+                }
+              ],
+              "correct_index": 0,
+              "explanation": "A transformer raises or lowers voltage. A switch only breaks the circuit, a fuse protects it, and a battery supplies a fixed voltage of its own."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_05_watt_detective",
+          "checkpoint_id": "checkpoint_m05",
+          "questions": [
+            {
+              "id": "e_m05_dryer",
+              "skill_tag": "quantitative_reasoning",
+              "type": "slider",
+              "prompt": "A 1,600 W hair dryer is used for 15 minutes. How many units of electricity (kWh) does that use?",
+              "min": 0,
+              "max": 2,
+              "step": 0.05,
+              "correct_value": 0.4,
+              "tolerance": 0.03,
+              "input_unit": "kWh",
+              "explanation": "15 minutes is a quarter of an hour. 1,600 W × 0.25 h = 400 Wh, and 400 Wh is 0.4 kWh."
+            },
+            {
+              "id": "e_m05_biggest",
+              "skill_tag": "scientific_understanding",
+              "type": "pick",
+              "prompt": "All four of these are switched on. Which one is drawing the most electricity right now?",
+              "options": [
+                {
+                  "emoji": "💡",
+                  "label": "LED bulb"
+                },
+                {
+                  "emoji": "🔌",
+                  "label": "Phone charger"
+                },
+                {
+                  "emoji": "🫖",
+                  "label": "Electric kettle"
+                },
+                {
+                  "emoji": "💻",
+                  "label": "Laptop"
+                }
+              ],
+              "correct_index": 2,
+              "explanation": "A kettle draws around 2,000 W because it heats water. A laptop takes about 65 W, an LED bulb about 9 W and a phone charger about 5 W. Anything that heats is the heavy one."
+            },
+            {
+              "id": "e_m05_standby",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "A television is switched off with the remote but left plugged in at the wall. What is it doing?",
+              "options": [
+                "Storing up power for later",
+                "Sending power back to the grid",
+                "Using a little power all day",
+                "Using no power at all now"
+              ],
+              "correct_index": 2,
+              "explanation": "Some televisions use a small amount of electricity in standby to power functions such as remote-control reception or clocks. Actual standby power varies by model; measuring watts and multiplying by hours gives an energy estimate."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_06_smart_city",
+          "checkpoint_id": "checkpoint_m06",
+          "questions": [
+            {
+              "id": "e_m06_eff",
+              "skill_tag": "systems_thinking",
+              "type": "bucket",
+              "prompt": "One way to save energy is to buy better equipment. The other is to change what you do. Sort these.",
+              "buckets": [
+                {
+                  "id": "tech",
+                  "label": "Better equipment",
+                  "emoji": "🔧"
+                },
+                {
+                  "id": "habit",
+                  "label": "Better habit",
+                  "emoji": "🙋"
+                }
+              ],
+              "items": [
+                {
+                  "id": "led",
+                  "label": "Fitting LED bulbs",
+                  "emoji": "💡",
+                  "bucket": "tech"
+                },
+                {
+                  "id": "motor",
+                  "label": "A more efficient motor",
+                  "emoji": "⚙️",
+                  "bucket": "tech"
+                },
+                {
+                  "id": "off",
+                  "label": "Switching lights off",
+                  "emoji": "🌑",
+                  "bucket": "habit"
+                },
+                {
+                  "id": "fridge",
+                  "label": "Shutting the fridge quickly",
+                  "emoji": "🧊",
+                  "bucket": "habit"
+                }
+              ],
+              "explanation": "Efficiency means getting the same result from less energy because the kit is better. Conservation means choosing to use less. A city needs both, and the habits are free."
+            },
+            {
+              "id": "e_m06_peak",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Cities try to move some electricity use away from the early evening. Why that time of day?",
+              "options": [
+                "Electricity is free late at night",
+                "Meters cannot read during peaks",
+                "Appliances work better at dawn",
+                "The grid is most stretched then"
+              ],
+              "correct_index": 3,
+              "explanation": "Everyone cooks, lights and heats at about the same time, so demand spikes. Spreading that peak means fewer stations have to be fired up just for an hour or two."
+            },
+            {
+              "id": "e_m06_meter",
+              "skill_tag": "scientific_understanding",
+              "type": "pick",
+              "prompt": "A smart meter shows you something an old spinning meter never could. What is it?",
+              "options": [
+                {
+                  "emoji": "🌡️",
+                  "label": "How hot the wires are"
+                },
+                {
+                  "emoji": "🏭",
+                  "label": "Who made your power"
+                },
+                {
+                  "emoji": "📏",
+                  "label": "How long the cable is"
+                },
+                {
+                  "emoji": "⏱️",
+                  "label": "When you use power"
+                }
+              ],
+              "correct_index": 3,
+              "explanation": "An old meter gave one number per quarter. A smart meter records use through the day, so you can see which hours cost the most and shift what you can."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_07_blackout_rescue",
+          "checkpoint_id": "checkpoint_m07",
+          "questions": [
+            {
+              "id": "e_m07_priority",
+              "skill_tag": "systems_thinking",
+              "type": "order",
+              "prompt": "There is not enough power for everyone. Put these in the order they should be kept running, most important first.",
+              "items": [
+                {
+                  "id": "hospital",
+                  "label": "Hospital",
+                  "emoji": "🏥"
+                },
+                {
+                  "id": "water",
+                  "label": "Water pumps",
+                  "emoji": "🚰"
+                },
+                {
+                  "id": "school",
+                  "label": "School",
+                  "emoji": "🏫"
+                },
+                {
+                  "id": "mall",
+                  "label": "Shopping mall",
+                  "emoji": "🛍️"
+                }
+              ],
+              "correct_order": [
+                "hospital",
+                "water",
+                "school",
+                "mall"
+              ],
+              "explanation": "Life comes first: hospitals keep people alive and water pumps keep drinking water safe. Schools matter but can close for a day. Shops can wait longest of all."
+            },
+            {
+              "id": "e_m07_solar",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "A house with solar panels on the roof usually goes dark in a blackout too. Why?",
+              "options": [
+                "Its inverter shuts off for safety",
+                "Its panels stop making power",
+                "The grid pulls its power away",
+                "Its wiring is cut by the fault"
+              ],
+              "correct_index": 0,
+              "explanation": "The panels are still working. The inverter disconnects on purpose, so that it cannot push electricity into lines an engineer may be repairing. A battery and the right inverter change this."
+            },
+            {
+              "id": "e_m07_first",
+              "skill_tag": "scientific_understanding",
+              "type": "pick",
+              "prompt": "The power is rationed. Which of these must be kept on first?",
+              "options": [
+                {
+                  "emoji": "🎬",
+                  "label": "Cinema"
+                },
+                {
+                  "emoji": "🅿️",
+                  "label": "Car park"
+                },
+                {
+                  "emoji": "⛲",
+                  "label": "Fountain"
+                },
+                {
+                  "emoji": "🏥",
+                  "label": "Hospital"
+                }
+              ],
+              "correct_index": 3,
+              "explanation": "Hospitals run ventilators, incubators and operating theatres. The other three are comforts, and a city can live without them for a day."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_08_green_planet",
+          "checkpoint_id": "checkpoint_m08",
+          "questions": [
+            {
+              "id": "e_m08_renew",
+              "skill_tag": "systems_thinking",
+              "type": "bucket",
+              "prompt": "Some energy sources will still be there in a thousand years. Others will run out. Sort them.",
+              "buckets": [
+                {
+                  "id": "renew",
+                  "label": "Keeps coming back",
+                  "emoji": "♻️"
+                },
+                {
+                  "id": "finite",
+                  "label": "Runs out one day",
+                  "emoji": "⛏️"
+                }
+              ],
+              "items": [
+                {
+                  "id": "wind",
+                  "label": "Wind",
+                  "emoji": "🌬️",
+                  "bucket": "renew"
+                },
+                {
+                  "id": "sun",
+                  "label": "Sunlight",
+                  "emoji": "☀️",
+                  "bucket": "renew"
+                },
+                {
+                  "id": "water",
+                  "label": "Flowing water",
+                  "emoji": "💧",
+                  "bucket": "renew"
+                },
+                {
+                  "id": "coal",
+                  "label": "Coal",
+                  "emoji": "⛏️",
+                  "bucket": "finite"
+                },
+                {
+                  "id": "petrol",
+                  "label": "Petrol",
+                  "emoji": "⛽",
+                  "bucket": "finite"
+                }
+              ],
+              "explanation": "Wind, sunlight and rivers are refilled by the weather every day. Coal and oil took millions of years to form and we are using them far faster than that."
+            },
+            {
+              "id": "e_m08_co2",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Which gas released by burning coal and petrol adds most to the warming of the planet?",
+              "options": [
+                "Carbon dioxide",
+                "Nitrogen gas",
+                "Oxygen gas",
+                "Water vapour"
+              ],
+              "correct_index": 0,
+              "explanation": "Water vapour does trap heat, but burning fuel is not what changes how much of it the air holds. The extra carbon dioxide we add is what tips the balance, and it lingers for centuries."
+            },
+            {
+              "id": "e_m08_travel",
+              "skill_tag": "scientific_understanding",
+              "type": "pick",
+              "prompt": "Four people each travel ten kilometres. Whose journey releases the least carbon?",
+              "options": [
+                {
+                  "emoji": "🚗",
+                  "label": "By car"
+                },
+                {
+                  "emoji": "✈️",
+                  "label": "By plane"
+                },
+                {
+                  "emoji": "🚲",
+                  "label": "By bicycle"
+                },
+                {
+                  "emoji": "🚌",
+                  "label": "By bus"
+                }
+              ],
+              "correct_index": 2,
+              "explanation": "A bicycle burns only the rider’s breakfast. A bus splits its fuel between many passengers, a car between one or two, and a plane burns the most of all per person."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_09_future_energy",
+          "checkpoint_id": "checkpoint_m09",
+          "questions": [
+            {
+              "id": "e_m09_hydrogen",
+              "skill_tag": "systems_thinking",
+              "type": "order",
+              "prompt": "Green hydrogen stores electricity as a gas. Put its journey in order.",
+              "items": [
+                {
+                  "id": "wind",
+                  "label": "Wind makes power",
+                  "emoji": "🌬️"
+                },
+                {
+                  "id": "split",
+                  "label": "Power splits water",
+                  "emoji": "💧"
+                },
+                {
+                  "id": "store",
+                  "label": "Hydrogen is stored",
+                  "emoji": "🧪"
+                },
+                {
+                  "id": "cell",
+                  "label": "Fuel cell gives it back",
+                  "emoji": "⚡"
+                }
+              ],
+              "correct_order": [
+                "wind",
+                "split",
+                "store",
+                "cell"
+              ],
+              "explanation": "Spare renewable electricity splits water into hydrogen and oxygen. The hydrogen keeps for months, and a fuel cell turns it back into electricity whenever it is needed."
+            },
+            {
+              "id": "e_m09_green",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "What makes green hydrogen green?",
+              "options": [
+                "The gas is green in colour",
+                "It gives off no energy at all",
+                "Renewable power splits the water",
+                "It is made from natural gas"
+              ],
+              "correct_index": 2,
+              "explanation": "Hydrogen is a colourless gas whatever its source. The colour words describe where the electricity came from: green means renewable, while grey hydrogen is made from natural gas."
+            },
+            {
+              "id": "e_m09_biogas",
+              "skill_tag": "scientific_understanding",
+              "type": "pick",
+              "prompt": "Which of these turns food scraps and farm waste into a fuel you can burn?",
+              "options": [
+                {
+                  "emoji": "🔆",
+                  "label": "Solar panel"
+                },
+                {
+                  "emoji": "🔋",
+                  "label": "Battery"
+                },
+                {
+                  "emoji": "🛢️",
+                  "label": "Biogas digester"
+                },
+                {
+                  "emoji": "🌬️",
+                  "label": "Wind turbine"
+                }
+              ],
+              "correct_index": 2,
+              "explanation": "Bacteria break the waste down without air and give off a methane-rich gas. The leftover solids go back on the fields as fertiliser, so very little is wasted."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_10_master_engineer",
+          "checkpoint_id": "checkpoint_m10",
+          "questions": [
+            {
+              "id": "e_m10_cost",
+              "skill_tag": "systems_thinking",
+              "type": "bucket",
+              "prompt": "Some ways of saving energy cost nothing at all. Others need money spent first. Sort them.",
+              "buckets": [
+                {
+                  "id": "free",
+                  "label": "Costs nothing",
+                  "emoji": "🆓"
+                },
+                {
+                  "id": "paid",
+                  "label": "Costs money",
+                  "emoji": "💰"
+                }
+              ],
+              "items": [
+                {
+                  "id": "standby",
+                  "label": "Switching off standby",
+                  "emoji": "🔌",
+                  "bucket": "free"
+                },
+                {
+                  "id": "window",
+                  "label": "Closing windows when heating",
+                  "emoji": "🪟",
+                  "bucket": "free"
+                },
+                {
+                  "id": "led",
+                  "label": "Fitting LED bulbs",
+                  "emoji": "💡",
+                  "bucket": "paid"
+                },
+                {
+                  "id": "solar",
+                  "label": "Installing solar panels",
+                  "emoji": "🔆",
+                  "bucket": "paid"
+                }
+              ],
+              "explanation": "Every energy plan starts with the free changes, because they pay back immediately. Only once the waste is gone is it worth sizing and buying new equipment."
+            },
+            {
+              "id": "e_m10_first",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "You are designing an energy system for a home. What should you do first?",
+              "options": [
+                "Replace every appliance now",
+                "Find out where power is wasted",
+                "Buy the biggest battery made",
+                "Fit as many panels as will fit"
+              ],
+              "correct_index": 1,
+              "explanation": "Measure before you buy. A house that wastes a third of its electricity needs a third more of everything, so cutting the waste makes all the rest smaller and cheaper."
+            },
+            {
+              "id": "e_m10_plan",
+              "skill_tag": "systems_thinking",
+              "type": "order",
+              "prompt": "Put the steps of an energy makeover in a sensible order.",
+              "items": [
+                {
+                  "id": "measure",
+                  "label": "Measure what you use",
+                  "emoji": "📊"
+                },
+                {
+                  "id": "waste",
+                  "label": "Stop the waste",
+                  "emoji": "🔌"
+                },
+                {
+                  "id": "better",
+                  "label": "Fit better equipment",
+                  "emoji": "💡"
+                },
+                {
+                  "id": "generate",
+                  "label": "Add clean generation",
+                  "emoji": "🔆"
+                },
+                {
+                  "id": "store",
+                  "label": "Store what is spare",
+                  "emoji": "🔋"
+                }
+              ],
+              "correct_order": [
+                "measure",
+                "waste",
+                "better",
+                "generate",
+                "store"
+              ],
+              "explanation": "Each step shrinks the one after it. Measuring tells you where to aim, stopping waste is free, better equipment cuts the demand again, and only then do you size generation and storage."
+            }
+          ]
+        }
+      ],
+      "starter_warmup_items": [
+        {
+          "id": "b_pre_01",
+          "domain_ref": "domain_01",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "What is energy?",
+          "options": [
+            "A heavy box you carry",
+            "The ability to do work or make things move and change",
+            "Only something inside batteries",
+            "A type of metal wire"
+          ],
+          "correct_index": 1,
+          "explanation": "Energy is the ability to do work and make things move, light up, or warm up."
+        },
+        {
+          "id": "b_pre_02",
+          "domain_ref": "domain_02",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "Which of these is a renewable energy source that will not run out?",
+          "options": [
+            "Coal",
+            "Sunlight",
+            "Natural gas",
+            "Oil"
+          ],
+          "correct_index": 1,
+          "explanation": "Sunlight is renewable because the sun keeps shining day after day, unlike coal, oil, or gas."
+        },
+        {
+          "id": "b_pre_03",
+          "domain_ref": "domain_03",
+          "skill_tag": "energy_management",
+          "type": "multiple_choice",
+          "prompt": "Why do solar panels need a battery?",
+          "options": [
+            "To make the panels heavier",
+            "To save daytime electricity for use at night",
+            "To block the sun",
+            "To cool down the wires"
+          ],
+          "correct_index": 1,
+          "explanation": "Solar panels stop making electricity when it is dark, so batteries store extra daytime energy for nighttime."
+        },
+        {
+          "id": "b_pre_04",
+          "domain_ref": "domain_05",
+          "skill_tag": "energy_management",
+          "type": "multiple_choice",
+          "prompt": "Which home device usually uses the MOST power when turned on?",
+          "options": [
+            "LED light bulb",
+            "Ceiling fan",
+            "Air conditioner",
+            "Laptop"
+          ],
+          "correct_index": 2,
+          "explanation": "An air conditioner uses around 1,500 W, which is much more than an LED bulb (9 W) or a fan (75 W)."
+        },
+        {
+          "id": "b_pre_05",
+          "domain_ref": "domain_07",
+          "skill_tag": "problem_solving",
+          "type": "multiple_choice",
+          "prompt": "During a power shortage in a city, which building should stay powered FIRST?",
+          "options": [
+            "Hospital",
+            "Toy factory",
+            "Bright billboard",
+            "Empty stadium"
+          ],
+          "correct_index": 0,
+          "explanation": "Hospitals and water pumping stations are critical services that keep people safe and healthy."
+        }
+      ],
+      "post_assessment": [
+        {
+          "id": "i_post_01",
+          "domain_ref": "domain_01_energy_and_power_basics",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "A device uses 2 kWh in one hour. What does the 2 kW rating describe?",
+          "options": [
+            "Its average power during that hour.",
+            "Its total energy capacity for all time.",
+            "Its voltage.",
+            "Its resistance."
+          ],
+          "correct_index": 0,
+          "explanation": "2 kWh used in 1 hour corresponds to an average power of 2 kW."
+        },
+        {
+          "id": "i_post_02",
+          "domain_ref": "domain_02_electricity_generation",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "A wind turbine has no useful output below its cut-in wind speed. What does cut-in mean?",
+          "options": [
+            "The minimum wind speed at which the turbine begins generating useful power.",
+            "The maximum wind speed it can survive.",
+            "The speed at which the generator is disconnected permanently.",
+            "The wind speed at which solar panels work best."
+          ],
+          "correct_index": 0,
+          "explanation": "Cut-in is the minimum wind speed at which the turbine begins producing useful power; actual thresholds depend on the model."
+        },
+        {
+          "id": "i_post_03",
+          "domain_ref": "domain_03_energy_storage_and_grid_stability",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "A battery is rated at 10 kWh usable energy. What does this rating describe?",
+          "options": [
+            "An amount of energy available for discharge under specified conditions.",
+            "The maximum power in kilowatts.",
+            "The battery voltage only.",
+            "The charging current only."
+          ],
+          "correct_index": 0,
+          "explanation": "kWh measures energy capacity; kW measures the rate at which power can be delivered or absorbed."
+        },
+        {
+          "id": "i_post_04",
+          "domain_ref": "domain_04_transmission_and_distribution",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "If line current is halved while resistance stays the same, what happens to I²R loss?",
+          "options": [
+            "It falls to one-quarter.",
+            "It falls to one-half.",
+            "It doubles.",
+            "It stays the same."
+          ],
+          "correct_index": 0,
+          "explanation": "Loss is proportional to current squared: (0.5)² = 0.25."
+        },
+        {
+          "id": "i_post_05",
+          "domain_ref": "domain_05_consumption_and_standby",
+          "skill_tag": "quantitative_reasoning",
+          "type": "calculation",
+          "prompt": "A 200 W appliance runs for 3 hours each day for 10 days. How much energy does it use?",
+          "input_unit": "kWh",
+          "correct_value": 6,
+          "tolerance": 0.05,
+          "formula": "200 * 3 * 10 / 1000",
+          "explanation": "200 W × 30 h = 6,000 Wh = 6 kWh."
+        }
+      ],
+      "assessment_blueprint": {
+        "matched_pre_post": true,
+        "matched_competencies": [
+          "energy_and_power_basics",
+          "electricity_generation",
+          "energy_storage",
+          "transmission_and_distribution",
+          "consumption_and_standby"
+        ],
+        "interpretation": "Pre/post scores are comparable at the competency level, but individual questions are not identical. Report learning change with caution; small 5-item tests are formative, not validated psychometric instruments."
+      }
+    },
+    "ages_15_plus": {
+      "label": "High School & College Engineer (Ages 15+)",
+      "pre_assessment": [
+        {
+          "id": "e_pre_01",
+          "domain_ref": "domain_01_energy_and_power_basics",
+          "skill_tag": "quantitative_reasoning",
+          "type": "calculation",
+          "prompt": "A 1.5 kW pump runs for 4 hours. Calculate the electrical energy consumed.",
+          "input_unit": "kWh",
+          "correct_value": 6,
+          "tolerance": 0.05,
+          "formula": "1.5 * 4",
+          "explanation": "Energy = power × time = 6 kWh."
+        },
+        {
+          "id": "e_pre_02",
+          "domain_ref": "domain_02_electricity_generation",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "Which statement about the Betz limit is correct?",
+          "options": [
+            "An ideal wind turbine cannot extract more than about 59.3% of the kinetic power in an unbounded wind stream.",
+            "A real turbine converts 100% of wind power.",
+            "The Betz limit is the efficiency of every solar panel.",
+            "The Betz limit is a battery charging limit."
+          ],
+          "correct_index": 0,
+          "explanation": "The Betz limit is 16/27 ≈ 0.593 and applies to ideal extraction from the wind stream under its assumptions."
+        },
+        {
+          "id": "e_pre_03",
+          "domain_ref": "domain_03_energy_storage_and_grid_stability",
+          "skill_tag": "quantitative_reasoning",
+          "type": "calculation",
+          "prompt": "A storage system receives 100 kWh of electricity and later returns 85 kWh at its AC terminals. Calculate its round-trip efficiency.",
+          "input_unit": "%",
+          "correct_value": 85,
+          "tolerance": 0.5,
+          "formula": "85 / 100 * 100",
+          "explanation": "Round-trip efficiency = energy returned ÷ energy supplied × 100 = 85%. The measurement boundary must be stated."
+        },
+        {
+          "id": "e_pre_04",
+          "domain_ref": "domain_04_transmission_and_distribution",
+          "skill_tag": "quantitative_reasoning",
+          "type": "multiple_choice",
+          "prompt": "For a balanced three-phase AC load, which expression gives real power using line-to-line voltage and line current?",
+          "options": [
+            "P = √3 × VLL × Iline × power factor",
+            "P = VLL × Iline²",
+            "P = √3 × VLL / Iline",
+            "P = VLL × Iline × resistance"
+          ],
+          "correct_index": 0,
+          "explanation": "For a balanced three-phase system, P = √3 VLL Iline cosφ."
+        },
+        {
+          "id": "e_pre_05",
+          "domain_ref": "domain_05_consumption_and_standby",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "A regulated constant-power electronic load remains within its specified input-voltage range. If voltage falls, what may happen to input current?",
+          "options": [
+            "It may increase to maintain approximately constant power.",
+            "It must become zero.",
+            "It always falls in direct proportion to voltage.",
+            "It becomes reactive power only."
+          ],
+          "correct_index": 0,
+          "explanation": "For a regulated constant-power load, current may rise as voltage falls, subject to the device operating limits."
+        }
+      ],
+      "mission_checkpoints": [
+        {
+          "mission_id": "mission_01_energy_explorer",
+          "checkpoint_id": "checkpoint_m01",
+          "questions": [
+            {
+              "id": "x_m01_pendulum",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "A pendulum swings. At the lowest point of its arc its kinetic energy is greatest. What is its potential energy there?",
+              "options": [
+                "Equal to the kinetic energy",
+                "Twice the kinetic energy",
+                "At its lowest value",
+                "At its highest value"
+              ],
+              "correct_index": 2,
+              "explanation": "Mechanical energy is the sum of potential and kinetic energy. With that total fixed, the point of greatest kinetic energy is the point of least potential energy."
+            },
+            {
+              "id": "x_m01_secondary",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Which of these is a secondary energy source — one we obtain only by converting something else?",
+              "options": [
+                "Electricity",
+                "Crude oil",
+                "Sunlight",
+                "Natural gas"
+              ],
+              "correct_index": 0,
+              "explanation": "Crude oil, sunlight and natural gas are all primary: they exist before we do anything to them. Electricity has to be generated from one of those."
+            },
+            {
+              "id": "x_m01_mj",
+              "skill_tag": "quantitative_reasoning",
+              "type": "slider",
+              "prompt": "One kilowatt-hour is the same amount of energy as how many megajoules?",
+              "min": 0,
+              "max": 10,
+              "step": 0.1,
+              "correct_value": 3.6,
+              "tolerance": 0.05,
+              "input_unit": "MJ",
+              "explanation": "1 kW is 1,000 joules every second, and an hour is 3,600 seconds. 1,000 × 3,600 = 3,600,000 J, which is 3.6 MJ."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_02_power_generator",
+          "checkpoint_id": "checkpoint_m02",
+          "questions": [
+            {
+              "id": "x_m02_betz",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "What is the greatest share of the wind’s kinetic energy that any turbine can capture?",
+              "options": [
+                "About 80%",
+                "Exactly 100%",
+                "About 59%",
+                "About 35%"
+              ],
+              "correct_index": 2,
+              "explanation": "The Betz limit is 16/27, or roughly 59.3%. Capturing everything would mean the air stopped dead behind the blades, and then no more could flow through."
+            },
+            {
+              "id": "x_m02_stc",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Solar panels are rated under Standard Test Conditions. What are those conditions?",
+              "options": [
+                "About 1,361 W/m² at 1 AU outside the atmosphere (AM0); not PV module STC",
+                "500 W/m², 40 °C, AM2.0",
+                "100 W/m², 25 °C, AM1.0",
+                "1,000 W/m², 25 °C, AM1.5"
+              ],
+              "correct_index": 3,
+              "explanation": "PV Standard Test Conditions use 1,000 W/m² irradiance, 25 °C cell temperature and AM1.5 spectrum. The approximately 1,361 W/m² total solar irradiance is a top-of-atmosphere reference near 1 AU and varies slightly."
+            },
+            {
+              "id": "x_m02_rankine",
+              "skill_tag": "quantitative_reasoning",
+              "type": "slider",
+              "prompt": "A geothermal cycle takes in 167.5 kJ/kg of heat. The turbine gives 20.5 kJ/kg of work and the pump consumes 3.74 kJ/kg. What is the thermal efficiency, as a percentage?",
+              "min": 0,
+              "max": 40,
+              "step": 0.5,
+              "correct_value": 10,
+              "tolerance": 0.6,
+              "input_unit": "%",
+              "explanation": "Net work is 20.5 − 3.74 = 16.76 kJ/kg. Divide by the heat in: 16.76 / 167.5 = 0.10, so about 10%."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_03_energy_vault",
+          "checkpoint_id": "checkpoint_m03",
+          "questions": [
+            {
+              "id": "x_m03_roundtrip",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "A pumped-hydro scheme returns 80 kWh for every 100 kWh used to pump the water up. What is this figure called?",
+              "options": [
+                "State of charge",
+                "Round-trip efficiency",
+                "Capacity factor",
+                "Depth of discharge"
+              ],
+              "correct_index": 1,
+              "explanation": "Round-trip efficiency is energy out divided by energy in. Capacity factor is output against rated output over time; the other two describe how full a battery is."
+            },
+            {
+              "id": "x_m03_soc",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Why does a battery management system enforce a manufacturer-specified state-of-charge operating window?",
+              "options": [
+                "To keep every battery permanently at 100%",
+                "To make the battery deliver unlimited power",
+                "To reduce degradation risk and keep operation within the product’s specified limits",
+                "To eliminate all round-trip energy losses"
+              ],
+              "correct_index": 2,
+              "explanation": "The usable state-of-charge window depends on battery chemistry and product design. Avoiding extreme states of charge can reduce degradation and help keep operation within manufacturer-specified limits; there is no single universal 20–80% rule."
+            },
+            {
+              "id": "x_m03_mwh",
+              "skill_tag": "quantitative_reasoning",
+              "type": "slider",
+              "prompt": "A 2 MW battery discharges at full output for 4 hours. How many MWh does it deliver?",
+              "min": 0,
+              "max": 20,
+              "step": 0.5,
+              "correct_value": 8,
+              "tolerance": 0,
+              "input_unit": "MWh",
+              "explanation": "Energy is power multiplied by time: 2 MW × 4 h = 8 MWh. Power says how fast, energy says how much."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_04_power_network",
+          "checkpoint_id": "checkpoint_m04",
+          "questions": [
+            {
+              "id": "x_m04_losses",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Transmission voltage is raised fourfold while the real power carried stays the same. Line I²R losses become:",
+              "options": [
+                "One sixteenth of before",
+                "One quarter of before",
+                "Four times as large",
+                "Unchanged from before"
+              ],
+              "correct_index": 0,
+              "explanation": "Four times the voltage means a quarter of the current. Losses go as the square of current, so they fall to (1/4)² = 1/16."
+            },
+            {
+              "id": "x_m04_chain",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "A coal-to-hot-water chain runs at 98% handling, 28% plant, 87% transmission and 80% heater. What share of the coal’s energy ends up in the hot water?",
+              "options": [
+                "About 73%",
+                "About 91%",
+                "About 19%",
+                "About 48%"
+              ],
+              "correct_index": 2,
+              "explanation": "Efficiencies multiply rather than average: 0.98 × 0.28 × 0.87 × 0.80 = 0.191. The plant stage is what dominates the loss."
+            },
+            {
+              "id": "x_m04_i2r",
+              "skill_tag": "quantitative_reasoning",
+              "type": "slider",
+              "prompt": "A line carries 100 A and has a resistance of 2 Ω. How much power is lost as heat, in kW?",
+              "min": 0,
+              "max": 60,
+              "step": 1,
+              "correct_value": 20,
+              "tolerance": 0,
+              "input_unit": "kW",
+              "explanation": "I²R = 100² × 2 = 20,000 W, which is 20 kW. Halving the current would cut this to 5 kW."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_05_watt_detective",
+          "checkpoint_id": "checkpoint_m05",
+          "questions": [
+            {
+              "id": "x_m05_power",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Which statement correctly relates power and energy?",
+              "options": [
+                "Power is measured in kilowatt-hours",
+                "Power is energy per unit time",
+                "Energy is power per unit time",
+                "They are the same quantity"
+              ],
+              "correct_index": 1,
+              "explanation": "One watt is one joule per second. Energy is the total delivered, measured in joules or kWh; power is the rate at which it flows."
+            },
+            {
+              "id": "x_m05_kwh",
+              "skill_tag": "quantitative_reasoning",
+              "type": "slider",
+              "prompt": "An appliance rated 1,500 W runs continuously for 4 hours. How much energy does it consume, in kWh?",
+              "min": 0,
+              "max": 12,
+              "step": 0.5,
+              "correct_value": 6,
+              "tolerance": 0,
+              "input_unit": "kWh",
+              "explanation": "1,500 W × 4 h = 6,000 Wh = 6.0 kWh. Divide watt-hours by 1,000 to get kilowatt-hours."
+            },
+            {
+              "id": "x_m05_share",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Roughly what share of residential electricity is drawn by standby loads in many countries?",
+              "options": [
+                "Around 25–30%",
+                "Around 45–50%",
+                "Almost none at all",
+                "Around 5–12%"
+              ],
+              "correct_index": 3,
+              "explanation": "Measured surveys put always-on loads in the 5% to 11.6% range. It is small per device and large per household, which is why it is worth switching off at the wall."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_06_smart_city",
+          "checkpoint_id": "checkpoint_m06",
+          "questions": [
+            {
+              "id": "x_m06_vsd",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "A variable speed drive on a pump saves far more energy than throttling a valve. What explains the size of that saving?",
+              "options": [
+                "It removes the motor resistance",
+                "It raises the supply voltage",
+                "Power rises with the cube of speed",
+                "Power rises linearly with speed"
+              ],
+              "correct_index": 2,
+              "explanation": "The affinity laws give head proportional to speed squared and power to speed cubed. Running at 80% speed needs only about half the power."
+            },
+            {
+              "id": "x_m06_eeec",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "What distinguishes energy efficiency from energy conservation?",
+              "options": [
+                "Conservation changes equipment",
+                "Both mean switching things off",
+                "Both apply only to factories",
+                "Efficiency changes the equipment"
+              ],
+              "correct_index": 3,
+              "explanation": "Efficiency delivers the same service from less input through better technology. Conservation reduces the service demanded through behaviour. They are measured and funded differently."
+            },
+            {
+              "id": "x_m06_cube",
+              "skill_tag": "quantitative_reasoning",
+              "type": "slider",
+              "prompt": "A pump is slowed to 80% of full speed. Its power draw falls to what percentage of full power?",
+              "min": 0,
+              "max": 100,
+              "step": 1,
+              "correct_value": 51,
+              "tolerance": 2,
+              "input_unit": "%",
+              "explanation": "Power varies with the cube of speed: 0.8³ = 0.512, so about 51%. A 20% cut in speed gives nearly a 50% cut in power."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_07_blackout_rescue",
+          "checkpoint_id": "checkpoint_m07",
+          "questions": [
+            {
+              "id": "x_m07_shedding",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Why is controlled load shedding preferred to letting the grid trip on its own?",
+              "options": [
+                "It holds frequency within limits",
+                "It raises the line voltage",
+                "It removes transformer losses",
+                "It doubles generator output"
+              ],
+              "correct_index": 0,
+              "explanation": "Generation must match demand continuously or frequency drifts. Shedding chosen blocks keeps that balance and protects priority loads; an uncontrolled trip can cascade."
+            },
+            {
+              "id": "x_m07_islanding",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Grid-tied inverters disconnect during an outage. The main reason is:",
+              "options": [
+                "To protect the solar panels",
+                "To save the inverter fan",
+                "To reset the utility meter",
+                "To protect the line workers"
+              ],
+              "correct_index": 3,
+              "explanation": "This is anti-islanding protection. A live feed into supposedly dead lines could kill someone working on them, so the inverter stands down by default."
+            },
+            {
+              "id": "x_m07_shed",
+              "skill_tag": "quantitative_reasoning",
+              "type": "slider",
+              "prompt": "Generation available is 820 MW and demand is 900 MW. How many MW must be shed to balance the system?",
+              "min": 0,
+              "max": 200,
+              "step": 5,
+              "correct_value": 80,
+              "tolerance": 0,
+              "input_unit": "MW",
+              "explanation": "900 − 820 = 80 MW. Shed it in planned blocks, starting with the lowest-priority feeders, and frequency holds."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_08_green_planet",
+          "checkpoint_id": "checkpoint_m08",
+          "questions": [
+            {
+              "id": "x_m08_acid",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Which two combustion gases combine with atmospheric water to form acid rain?",
+              "options": [
+                "Sulphur and nitrogen oxides",
+                "Oxygen and nitrogen gas",
+                "Carbon dioxide and water",
+                "Methane and water vapour"
+              ],
+              "correct_index": 0,
+              "explanation": "SO₂ and NOₓ dissolve to form sulphuric and nitric acids. Carbon dioxide does acidify rain very slightly, but not to the degree that damages forests and stonework."
+            },
+            {
+              "id": "x_m08_share",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "In 2020, roughly what share of world primary energy consumption came from fossil fuels?",
+              "options": [
+                "About 62%",
+                "About 19%",
+                "About 83%",
+                "About 45%"
+              ],
+              "correct_index": 2,
+              "explanation": "Oil was about 31%, coal 27% and natural gas 25%, which together come to roughly 83%. The scale of that share is why the transition is a decades-long job."
+            },
+            {
+              "id": "x_m08_ev",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "A country’s grid is 40% coal. Why does an electric car still cut emissions per kilometre there?",
+              "options": [
+                "Coal plants release no carbon",
+                "Electric cars weigh far less",
+                "Large plants burn fuel efficiently",
+                "Electric motors create energy"
+              ],
+              "correct_index": 2,
+              "explanation": "A power station reaches efficiencies a small engine cannot, and the electric drivetrain wastes much less again. The saving shrinks as the grid gets dirtier but rarely disappears."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_09_future_energy",
+          "checkpoint_id": "checkpoint_m09",
+          "questions": [
+            {
+              "id": "x_m09_cop",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "A heat pump with a coefficient of performance of 4 delivers 4 kWh of heat for every 1 kWh of electricity. How is that possible?",
+              "options": [
+                "It burns a small amount of gas",
+                "It runs above 100% efficiency",
+                "It moves heat from the outside air",
+                "It creates energy out of nothing"
+              ],
+              "correct_index": 2,
+              "explanation": "The electricity does not become the heat; it drives a cycle that carries existing heat indoors. Conservation of energy is untouched, because most of the heat was already outside."
+            },
+            {
+              "id": "x_m09_biogas",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Anaerobic digestion of organic waste produces a gas that is mostly:",
+              "options": [
+                "Butane",
+                "Methane",
+                "Hydrogen",
+                "Propane"
+              ],
+              "correct_index": 1,
+              "explanation": "Biogas runs around 55% to 65% methane, giving 18.8 to 26.4 MJ per cubic metre. It can be burned directly or upgraded to pipeline quality."
+            },
+            {
+              "id": "x_m09_microgrid",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "Why must a microgrid be able to disconnect from the main grid?",
+              "options": [
+                "So it keeps running during a fault",
+                "So it can sell power at a premium",
+                "So its meters can be read by hand",
+                "So it avoids transmission charges"
+              ],
+              "correct_index": 0,
+              "explanation": "Islanding is the whole point: when the wider grid fails, the microgrid separates and keeps its own generation and loads balanced on their own."
+            }
+          ]
+        },
+        {
+          "mission_id": "mission_10_master_engineer",
+          "checkpoint_id": "checkpoint_m10",
+          "questions": [
+            {
+              "id": "x_m10_npv",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "A grid battery costs ₹10 crore and returns ₹1.6 crore net each year, so the simple ROI is 16%. Why also calculate NPV?",
+              "options": [
+                "NPV accounts for the timing of cash",
+                "NPV always gives a larger figure",
+                "ROI cannot be used for batteries",
+                "ROI already includes a discount"
+              ],
+              "correct_index": 0,
+              "explanation": "Simple ROI treats a pound in year ten as equal to a pound today. NPV discounts each year’s cash flow, which matters over an asset life of fifteen years or more."
+            },
+            {
+              "id": "x_m10_roi",
+              "skill_tag": "quantitative_reasoning",
+              "type": "slider",
+              "prompt": "A battery project costs ₹10 crore and returns ₹1.6 crore net each year. What is the simple annual ROI, as a percentage?",
+              "min": 0,
+              "max": 50,
+              "step": 1,
+              "correct_value": 16,
+              "tolerance": 0,
+              "input_unit": "%",
+              "explanation": "ROI = annual net cash flow ÷ capital cost × 100 = 1.6 / 10 × 100 = 16%. Payback is the reciprocal: about 6.25 years."
+            },
+            {
+              "id": "x_m10_audit",
+              "skill_tag": "scientific_understanding",
+              "type": "multiple_choice",
+              "prompt": "In a structured energy audit, which step comes first?",
+              "options": [
+                "Order replacement equipment",
+                "Apply for a capital grant",
+                "Resize the main transformer",
+                "Measure the current consumption"
+              ],
+              "correct_index": 3,
+              "explanation": "Without a baseline you cannot size anything or prove a saving afterwards. Metering and a load profile come before any purchase decision."
+            }
+          ]
+        }
+      ],
+      "post_assessment": [
+        {
+          "id": "e_post_01",
+          "domain_ref": "domain_01_energy_and_power_basics",
+          "skill_tag": "quantitative_reasoning",
+          "type": "calculation",
+          "prompt": "A 2.4 kW heater operates for 2.5 hours. Calculate the energy consumed.",
+          "input_unit": "kWh",
+          "correct_value": 6,
+          "tolerance": 0.05,
+          "formula": "2.4 * 2.5",
+          "explanation": "Energy = 2.4 kW × 2.5 h = 6 kWh."
+        },
+        {
+          "id": "e_post_02",
+          "domain_ref": "domain_02_electricity_generation",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "At a fixed wind-turbine operating point below rated power, which relationship is used in the ideal aerodynamic power model?",
+          "options": [
+            "Available wind power is proportional to air density, swept area and wind speed cubed.",
+            "Available wind power is proportional only to blade colour.",
+            "Power is independent of wind speed.",
+            "Power always rises linearly with wind speed."
+          ],
+          "correct_index": 0,
+          "explanation": "The ideal wind power expression is 0.5 ρ A v³; turbine output is further limited by Cp and controls."
+        },
+        {
+          "id": "e_post_03",
+          "domain_ref": "domain_03_energy_storage_and_grid_stability",
+          "skill_tag": "quantitative_reasoning",
+          "type": "multiple_choice",
+          "prompt": "A storage system receives 100 kWh and later returns 82 kWh at its AC terminals. What is its round-trip efficiency for this test?",
+          "options": [
+            "82%",
+            "18%",
+            "100%",
+            "122%"
+          ],
+          "correct_index": 0,
+          "explanation": "Round-trip efficiency = 82/100 × 100 = 82%; the system boundary and test conditions must be stated."
+        },
+        {
+          "id": "e_post_04",
+          "domain_ref": "domain_04_transmission_and_distribution",
+          "skill_tag": "quantitative_reasoning",
+          "type": "multiple_choice",
+          "prompt": "In a balanced three-phase line, current falls from 40 A to 20 A while per-phase resistance is unchanged. What is the ratio of the new to old I²R loss?",
+          "options": [
+            "0.25",
+            "0.50",
+            "2.0",
+            "4.0"
+          ],
+          "correct_index": 0,
+          "explanation": "Three-phase copper loss is 3I²R. Halving current reduces loss to one-quarter."
+        },
+        {
+          "id": "e_post_05",
+          "domain_ref": "domain_05_consumption_and_standby",
+          "skill_tag": "scientific_understanding",
+          "type": "multiple_choice",
+          "prompt": "A device draws 5 W continuously in standby. Approximately how much energy does it use in 30 days?",
+          "options": [
+            "3.6 kWh",
+            "0.15 kWh",
+            "36 kWh",
+            "150 kWh"
+          ],
+          "correct_index": 0,
+          "explanation": "5 W × 24 h/day × 30 days = 3,600 Wh = 3.6 kWh."
+        }
+      ],
+      "assessment_blueprint": {
+        "matched_pre_post": true,
+        "matched_competencies": [
+          "energy_and_power_basics",
+          "electricity_generation",
+          "energy_storage",
+          "transmission_and_distribution",
+          "consumption_and_standby"
+        ],
+        "interpretation": "Pre/post scores are comparable at the competency level, but individual questions are not identical. Report learning change with caution; small 5-item tests are formative, not validated psychometric instruments."
+      }
+    }
+  },
+  "release_metadata": {
+    "release_candidate": "2.1.0",
+    "last_scientific_review": "2026-12-14",
+    "review_status": "corrected_against_listed_authoritative_references; full subject-matter-expert sign-off still required",
+    "scope": {
+      "supported_age_tiers": [
+        "ages_10_14",
+        "ages_15_plus"
+      ],
+      "not_in_this_release": [
+        "ages_5_9",
+        "ages_10_13",
+        "ages_14_17 as separate selectable tiers"
+      ],
+      "note": "The playable hub exposes two tiers: Explorer (10–14) and Engineer (15+). The legacy three-tier copy is not an active selectable curriculum."
+    },
+    "safety_note": "Educational simulation only. Not a wiring, electrical installation, battery handling, high-voltage, or emergency-response instruction."
+  },
+  "scientific_reference_register": [
+    {
+      "id": "NASA_TSI_2024",
+      "organization": "NASA Goddard Space Flight Center",
+      "title": "Solar Irradiance Science",
+      "url": "https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science",
+      "supports": [
+        "Total solar irradiance reference near 1361 W/m²; varies over time."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGI_CH7",
+      "organization": "IPCC",
+      "title": "Climate Change 2021: The Physical Science Basis, Chapter 7",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "supports": [
+        "Original AR6 WGI Chapter 7 background; for corrected GWP table values use the official 7 October 2025 errata (IPCC_AR6_WGI_ERRATA_2025)."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGIII_ANNEX_II",
+      "organization": "IPCC",
+      "title": "AR6 WGIII Annex II: Definitions, Units and Conventions",
+      "url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-II.pdf",
+      "supports": [
+        "Published WGIII Annex II inventory-accounting convention that distinguishes methane source categories (27 for biogenic/fossil combustion and 29.8 for fossil fugitive/process); keep this reporting convention distinct from the corrected WGI physical GWP table in the 2025 errata."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "NREL_H2_ROUNDTRIP",
+      "organization": "National Renewable Energy Laboratory",
+      "title": "ARIES / Flatirons Facility – Hydrogen energy storage, NREL/TP-5700-79747 (2021)",
+      "url": "https://www.nrel.gov/docs/fy21osti/79747.pdf",
+      "supports": [
+        "Demonstrated 55% electrolyser system efficiency, 50% fuel-cell system efficiency and approximately 27% net AC-to-AC round-trip energy-storage efficiency for the documented PEM system."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "BEE_LABELS",
+      "organization": "Bureau of Energy Efficiency, Government of India",
+      "title": "Standards and Labelling Programme",
+      "url": "https://beeindia.gov.in/show_content.php?level=1&lid=322&ls_id=372",
+      "supports": [
+        "Appliance energy performance should use applicable product-specific label period and test protocol, not generic wattage assumptions."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "INDIA_SUPPLY_VOLTAGE",
+      "organization": "Punjab State Power Corporation Limited / Supply Code reference",
+      "title": "System of Supply and Supply Voltage",
+      "url": "https://pspcl.in/pdfs/twenty-seventeen/07/SupplyCode20242507.pdf",
+      "supports": [
+        "Example Indian low-voltage supply values: 230 V single phase and 400 V three phase; verify applicable local regulations and current utility code."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "THREE_PHASE_POWER",
+      "organization": "Bharat Skills, Directorate General of Training, Government of India",
+      "title": "Electrician (Power Distribution), Theory, 1st Year",
+      "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/64/English/TT/Electrician%20%28PD%29%20-%201st%20Year%20-%20TT%20%282022%29.pdf",
+      "supports": [
+        "Balanced three-phase real power formula P = √3 V_L I_L PF."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "FRAUNHOFER_PV_2025",
+      "organization": "Fraunhofer Institute for Solar Energy Systems ISE",
+      "title": "Photovoltaics Report (2025 edition; commercial module efficiency data through Q4 2024)",
+      "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf",
+      "supports": [
+        "Commercial crystalline-silicon PV module efficiency range and shipment-weighted average for Q4 2024."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "NREL_ATB_BATTERY_2024",
+      "organization": "National Renewable Energy Laboratory",
+      "title": "Annual Technology Baseline 2024 – Utility-Scale PV-Plus-Battery",
+      "url": "https://atb.nlr.gov/electricity/2024/2023/utility-scale_pv-plus-battery",
+      "supports": [
+        "Illustrative AC round-trip efficiency assumptions of 85% for grid-charged and 87% for PV-coupled battery storage."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "EIA_BATTERY_RTE",
+      "organization": "U.S. Energy Information Administration",
+      "title": "Utility-scale batteries and pumped storage return about 80% of the electricity they store",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=46756",
+      "supports": [
+        "Observed fleet-average round-trip efficiency context; efficiency depends on system and measurement boundary."
+      ],
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "IPCC_AR6_WGI_ERRATA_2025",
+      "organization": "Intergovernmental Panel on Climate Change (IPCC)",
+      "title": "AR6 WGI Errata, Version 7 October 2025 – corrected Chapter 7 GWP tables",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Errata.pdf",
+      "supports": [
+        "Corrected WGI GWP100 values following a calculation error: methane fossil 28.1, methane non-fossil 25.3, nitrous oxide 267; CO2=1. The errata supersedes the original 2021 Chapter 7 table for these values."
+      ],
+      "accessed": "2026-12-14"
+    }
+  ],
+  "assessment_method_note": "Pre- and post-assessments use matched competency blueprints and comparable, not identical, questions. Five items per assessment are formative only; do not interpret small score changes as a validated psychometric measure."
+}

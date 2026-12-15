@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#6c5ce7">
-<title>Medhā Reading Quest · Read Deeply, Recall Confidently</title>
+<title>Medhā Reading Quest</title>
 <meta name="description" content="Practice focused reading with guided exercises for understanding and remembering what you read.">
 <style>
 :root{
@@ -35,7 +35,7 @@ h1{font-size:clamp(1.55rem,4vw,2.25rem);line-height:1.15;text-align:center;margi
 
 .hero{padding:16px 8px 5px}.hero-badges{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:13px 0 18px}.pill{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:6px 11px;font-size:.77rem;font-weight:800;background:#edeaff;color:var(--purple-dark)}.pill.teal{background:#ddf9f4;color:#007963}.pill.yellow{background:#fff3d6;color:#9b6610}.pill.pink{background:#ffe5ed;color:#b42660}
 
-.grid{display:grid;gap:12px}.levels{grid-template-columns:repeat(3,1fr)}.home-tools{grid-template-columns:repeat(4,1fr);margin-top:13px}.card{background:var(--card);border:1px solid var(--line);box-shadow:0 5px 14px rgba(32,37,58,.06);border-radius:var(--radius);padding:16px}.level-card{border:3px solid transparent;text-align:left;transition:.18s transform,.18s box-shadow,.18s border-color;min-height:162px}.level-card:hover{transform:translateY(-4px);border-color:var(--purple);box-shadow:var(--shadow)}.level-icon{font-size:2.2rem;margin-bottom:9px}.level-card p{margin:0;color:var(--muted);font-size:.87rem;line-height:1.45}.tool-card{border:none;background:linear-gradient(145deg,#fff,#f6f5ff);text-align:center;padding:13px 8px;border-radius:16px;box-shadow:0 4px 12px rgba(32,37,58,.07);font-weight:800;color:var(--dark);transition:.15s}.tool-card:hover{transform:translateY(-2px);background:#eeeaff}.tool-card span{display:block;font-size:1.45rem;margin-bottom:4px}.tool-card small{font-weight:700;color:var(--muted)}
+.grid{display:grid;gap:12px}.levels{grid-template-columns:repeat(3,1fr)}.home-tools{grid-template-columns:repeat(auto-fit,minmax(142px,1fr));margin-top:13px}.card{background:var(--card);border:1px solid var(--line);box-shadow:0 5px 14px rgba(32,37,58,.06);border-radius:var(--radius);padding:16px}.level-card{border:3px solid transparent;text-align:left;transition:.18s transform,.18s box-shadow,.18s border-color;min-height:162px}.level-card:hover{transform:translateY(-4px);border-color:var(--purple);box-shadow:var(--shadow)}.level-icon{font-size:2.2rem;margin-bottom:9px}.level-card p{margin:0;color:var(--muted);font-size:.87rem;line-height:1.45}.tool-card{border:none;background:linear-gradient(145deg,#fff,#f6f5ff);text-align:center;padding:13px 8px;border-radius:16px;box-shadow:0 4px 12px rgba(32,37,58,.07);font-weight:800;color:var(--dark);transition:.15s}.tool-card:hover{transform:translateY(-2px);background:#eeeaff}.tool-card span{display:block;font-size:1.45rem;margin-bottom:4px}.tool-card small{display:block;margin-top:4px;font-size:.76rem;font-weight:700;color:var(--muted);line-height:1.3}
 
 .btn{border:0;border-radius:14px;padding:11px 16px;background:var(--purple);color:#fff;font-weight:800;box-shadow:0 4px 0 var(--purple-dark);transition:.1s transform,.1s box-shadow}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--purple-dark)}.btn.green{background:var(--green);box-shadow:0 4px 0 #00775c}.btn.teal{background:var(--teal-2);box-shadow:0 4px 0 #009f9a}.btn.yellow{background:var(--yellow);color:#523e10;box-shadow:0 4px 0 #dda837}.btn.pink{background:var(--pink);box-shadow:0 4px 0 #d34f7c}.btn.ghost{background:#fff;border:2px solid var(--purple);color:var(--purple);box-shadow:none}.btn.small-btn{font-size:.82rem;padding:8px 12px;border-radius:11px;box-shadow:0 3px 0 rgba(32,37,58,.18)}.btn.audio{background:var(--teal-2);box-shadow:0 3px 0 #009a96;padding:7px 10px;font-size:.8rem}.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:13px}.row.left{justify-content:flex-start}
 
@@ -46,7 +46,7 @@ input[type=text],textarea,select{width:100%;border:2px solid var(--line);border-
 .chapter-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:9px;max-height:340px;overflow:auto;padding:3px}.chapter{background:#fff;border:2px dashed var(--purple);border-radius:14px;padding:11px;min-height:70px;font-weight:800;font-size:.84rem;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:.15s}.chapter:hover{background:#f5f2ff}.chapter.tested{background:#e7fbf4;border-color:var(--green);border-style:solid}.chapter.tested::before{content:'✓ ';color:var(--green)}
 .coverage{background:#f3f1ff;border-radius:13px;padding:10px;font-size:.84rem;font-weight:700;color:var(--purple-dark);text-align:center;margin:11px 0}.progress-outer{height:13px;border-radius:20px;background:#e6e8ef;overflow:hidden;margin:9px 0}.progress-inner{height:100%;width:0;background:linear-gradient(90deg,var(--teal-2),var(--green));border-radius:20px;transition:width .7s ease}
 
-.activity-banner{background:linear-gradient(135deg,#eeeaff,#e6fcf7);border:1px solid #d9d4ff;border-radius:17px;padding:13px;margin:0 0 13px}.activity-banner strong{color:var(--purple-dark)}.activity-banner p{margin:4px 0 0;font-size:.88rem;color:var(--muted)}.activity-stats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px}.stat{padding:5px 8px;border-radius:999px;background:#fff;font-size:.74rem;font-weight:800;color:var(--purple-dark)}
+.pdf-panel{background:linear-gradient(135deg,#e9fcf7,#eef6ff);border:1px solid #cfe7e2;border-radius:17px;padding:13px;margin:0 0 13px}.pdf-panel strong{color:var(--purple-dark)}.pdf-panel>p{margin:4px 0 0;font-size:.88rem;color:var(--muted);line-height:1.5}.pdf-privacy{display:inline-block;margin-top:7px;font-size:.78rem;font-weight:800;color:#0a7a5f;background:#d9f7ee;border-radius:999px;padding:4px 10px}.hand-box{padding:20px 20px 24px}.hl-wrap{position:relative;max-width:620px}.hl-line{font-size:1rem;line-height:1.5;padding:7px 0;color:var(--dark);position:relative;z-index:1}.hl-guide{position:absolute;pointer-events:none;z-index:2}.hl-guide.bar{background:var(--purple);border-radius:3px;box-shadow:0 0 0 1px rgba(107,79,216,.25)}.hl-guide.loop{border:3px solid var(--purple);border-radius:999px;background:rgba(107,79,216,.07)}.hl-card{position:absolute;left:-10px;right:-10px;top:0;height:0;background:#eceaf6;border-bottom:3px solid var(--purple);border-radius:6px;z-index:3;display:none}.hand-help{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin:9px 0 4px}.hand-art{flex:0 0 auto;line-height:0}.hand-help strong{color:var(--purple-dark);font-size:.92rem}.hand-help p{margin:4px 0 0;font-size:.85rem;line-height:1.5;color:var(--muted)}.hand-why{color:#7a5a12!important}.drill-box{background:#fff;border:2px solid var(--line);border-radius:15px;padding:17px 18px;margin:11px 0 8px;min-height:150px}.drill-text{font-size:1rem;line-height:2.05;color:#9aa0b4}.drill-text .dw{transition:none}.drill-text .dw.lit{background:#efe9ff;color:var(--dark);box-shadow:0 0 0 3px #efe9ff;border-radius:3px}.drill-group{display:flex;align-items:center;justify-content:center;min-height:116px;font-size:1.8rem;font-weight:800;color:var(--purple-dark);text-align:center}.drill-log{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:7px}.drill-log th,.drill-log td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line)}.drill-log th{font-size:.73rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}.ch-stage{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px}.stage-label{font-size:.71rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--purple);margin-bottom:5px}.stage-after{color:#0a7a5f}.ch-len{font-weight:700;font-size:.74rem;color:var(--muted);margin-left:8px;white-space:nowrap}.ch-num .ch-pages{margin-left:8px}.vocab{margin:9px 0 2px}.vocab-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}.vchip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-size:.8rem;font-weight:700;color:var(--muted);cursor:pointer;transition:.12s}.vchip:hover{border-color:var(--purple)}.vchip.unknown{border-color:var(--yellow);background:#fff6e0;color:#7a5a12}.vocab-out{margin:2px 0 0!important;color:#7a5a12}.survey{background:linear-gradient(135deg,#fff6e0,#f3f0ff);border:1px solid #efe2bf;border-radius:17px;padding:13px;margin:0 0 13px}.survey strong{color:var(--purple-dark)}.survey>p{margin:4px 0 0;font-size:.88rem;color:var(--muted);line-height:1.5}.survey-list{list-style:none;padding:0;margin:9px 0 4px}.survey-list li{display:flex;align-items:flex-start;gap:9px;padding:5px 0;font-size:.86rem;line-height:1.45}.survey-list input{width:17px;height:17px;flex:0 0 auto;margin:2px 0 0;accent-color:var(--purple)}.survey-timer{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:9px}.survey-clock{font-weight:800;font-size:1.3rem;color:var(--purple-dark);font-variant-numeric:tabular-nums;min-width:68px}.survey-clock.done{color:#a33431}.read-panel{margin:3px 0 9px;border:1px solid var(--line);border-radius:12px;background:#fbfaff;overflow:hidden}.read-panel>summary{cursor:pointer;padding:9px 11px;font-weight:800;font-size:.84rem;color:var(--purple-dark);display:flex;align-items:center;gap:8px;list-style:none}.read-panel>summary::-webkit-details-marker{display:none}.read-panel>summary::before{content:'\25b8';display:inline-block;transition:transform .15s}.read-panel[open]>summary::before{transform:rotate(90deg)}.rp-pages{margin-left:auto;font-weight:700;font-size:.74rem;color:var(--muted);white-space:nowrap}.read-body{max-height:340px;overflow-y:auto;padding:6px 13px 13px;border-top:1px solid var(--line);background:#fff}.rb-h{margin:14px 0 5px;font-size:.92rem;color:var(--purple-dark);line-height:1.35}.rb-h:first-child{margin-top:4px}.rb-h-big{font-size:1.02rem}.rb-p{margin:0 0 9px;font-size:.87rem;line-height:1.62;color:var(--dark)}.rb-p b{color:var(--purple-dark)}.rb-page{margin:15px 0 9px;font-size:.69rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}.rb-page:first-child{margin-top:2px;border-top:none;padding-top:0}.rb-empty{font-size:.86rem;color:var(--muted);margin:8px 0}.pdf-range{margin-top:10px;font-size:.84rem;color:var(--muted);display:flex;align-items:center;gap:7px;flex-wrap:wrap}.pdf-range input{width:88px;margin:0;padding:7px 9px;font-size:.86rem;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--dark)}.pdf-picker{margin-top:11px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px}.pick-list{max-height:270px;overflow-y:auto;margin:9px 0;border:1px solid var(--line);border-radius:11px}.pick-row{display:flex;align-items:center;gap:9px;padding:8px 10px;border-bottom:1px solid #f1eff8;cursor:pointer;font-size:.86rem;text-align:left}.pick-row:last-child{border-bottom:none}.pick-row:hover{background:#faf9ff}.pick-row.sub{padding-left:32px;font-size:.8rem;color:var(--muted)}.pick-row input{width:17px;height:17px;flex:0 0 auto;margin:0;accent-color:var(--purple)}.pick-title{flex:1 1 auto}.pick-pages{flex:0 0 auto;font-weight:700;font-size:.74rem;color:var(--muted);white-space:nowrap}.pick-count{font-weight:800;color:var(--purple-dark);font-size:.84rem}.pdf-ok{background:#d9f7ee;border-left:4px solid var(--green);color:#0a5c48;padding:10px 12px;border-radius:10px;font-size:.86rem;line-height:1.5}.ch-hint{margin:-2px 0 7px!important;font-style:italic}.ch-pages{font-weight:700;font-size:.75rem;color:var(--muted);margin-left:8px}.chapter-row{background:#fff;border:2px solid var(--line);border-radius:15px;padding:11px 12px;margin:0 0 10px}.chapter-row .ch-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.chapter-row .ch-num{font-weight:800;font-size:.84rem;color:var(--purple-dark)}.chapter-row .ch-del{border:none;background:#ffe8e7;color:#8d2824;font-weight:800;border-radius:9px;padding:4px 10px;font-size:.76rem;cursor:pointer}.chapter-row input,.chapter-row textarea{margin:3px 0 7px;font-family:inherit;font-size:.9rem}.chapter-row textarea{min-height:82px}.chapter-row .input-label{margin-top:6px}.adv-paste{margin:4px 0 12px;border:1px solid var(--line);border-radius:13px;padding:10px 12px;background:#faf9ff}.adv-paste summary{cursor:pointer;font-weight:800;font-size:.85rem;color:var(--purple-dark)}.adv-paste code{font-size:.8rem}.activity-banner{background:linear-gradient(135deg,#eeeaff,#e6fcf7);border:1px solid #d9d4ff;border-radius:17px;padding:13px;margin:0 0 13px}.activity-banner strong{color:var(--purple-dark)}.activity-banner p{margin:4px 0 0;font-size:.88rem;color:var(--muted)}.activity-stats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px}.stat{padding:5px 8px;border-radius:999px;background:#fff;font-size:.74rem;font-weight:800;color:var(--purple-dark)}
 
 .tile{background:#fff;border:2px dashed var(--purple);border-radius:14px;padding:11px;margin:7px 0;cursor:grab;font-weight:750;color:var(--dark);user-select:none;font-size:.89rem;touch-action:none}.tile.dragging{opacity:.35}.tile.placed{border-style:solid;background:#f0edff}.drag-ghost{position:fixed;z-index:200;pointer-events:none;background:#fff;border:2px solid var(--purple);border-radius:14px;padding:11px;font-weight:800;box-shadow:0 10px 22px rgba(0,0,0,.25);transform:translate(-50%,-50%);max-width:min(80vw,500px)}.dropzone{min-height:50px;border:2px dashed #b5bac8;border-radius:14px;padding:6px;margin:7px 0;background:#fbfbfe}.dropzone.dragover{background:#f1eeff;border-color:var(--purple)}.drag-hint{font-size:.82rem;color:var(--muted);margin:6px 0}.alt-move{font-size:.78rem;margin-left:7px;border:1px solid var(--purple);background:#f2efff;color:var(--purple-dark);border-radius:9px;padding:4px 6px;font-weight:800}.tile .alt-move{float:right}.choice{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:13px;padding:12px 13px;margin:8px 0;cursor:pointer;font-weight:650;line-height:1.45}.choice:hover{border-color:var(--purple);background:#faf9ff}.choice.correct{background:#dff8ec;border-color:var(--green);color:#006e50}.choice.wrong{background:#ffe7e5;border-color:var(--red);color:#982c28}
 
@@ -85,22 +85,31 @@ input[type=text],textarea,select{width:100%;border:2px solid var(--line);border-
       <div class="hero">
         <h1>Read with purpose.<br>Recall with confidence.</h1>
         <p class="sub">Build a map of any book, practise active recall, and revise through a meaningful Medhā learning journey.</p>
-        <div class="hero-badges"><span class="pill">🧠 Active Recall</span><span class="pill teal">📖 Book Mapping</span><span class="pill yellow">📅 Spaced Review</span><span class="pill pink">🎯 Deep Learning</span></div>
+        <div class="hero-badges"><span class="pill teal">📖 Map the book</span><span class="pill">🧠 Test yourself</span><span class="pill yellow">📅 Review later</span><span class="pill pink">🎯 Understand deeply</span></div>
       </div>
 
-      <div class="section-title"><h2>Choose your reading mission</h2><span class="small muted">Start with any level</span></div>
+      <div class="section-title"><h2>Choose your reading mission</h2></div>
+      <p class="helper" style="margin:-2px 0 11px">Pick the one closest to what you are reading. Any level is fine to start with.</p>
       <div class="grid levels">
-        <button class="card level-card clickable" onclick="selectLevel(1)"><div class="level-icon">🚀</div><div><h3>50-Page Explorer</h3><p>For one lesson, article, short book, or a first focused reading quest.</p><p class="small"><b>10 chapters · 5 points each</b></p></div></button>
-        <button class="card level-card clickable" onclick="selectLevel(2)"><div class="level-icon">⛰️</div><div><h3>150-Page Voyager</h3><p>For a unit, textbook section, biography, or medium-sized book.</p><p class="small"><b>12 chapters · 12 points each</b></p></div></button>
-        <button class="card level-card clickable" onclick="selectLevel(3)"><div class="level-icon">🏰</div><div><h3>300-Page Master</h3><p>For a substantial book that needs a structured, long-term revision plan.</p><p class="small"><b>28 chapters · 11 points each</b></p></div></button>
+        <button class="card level-card clickable" onclick="selectLevel(1)"><div class="level-icon">🚀</div><div><h3>Up to 199 pages · Explorer</h3><p>For one lesson, a long article, or a book you can finish in a few sittings.</p><p class="small"><b>3–12 chapters · about 6 key points each</b></p><p class="small muted" style="margin-top:4px">⏱ About 1–2 hours</p></div></button>
+        <button class="card level-card clickable" onclick="selectLevel(2)"><div class="level-icon">⛰️</div><div><h3>200–299 pages · Voyager</h3><p>For a unit, a textbook section, a biography, or a medium-sized book.</p><p class="small"><b>8–18 chapters · about 8 key points each</b></p><p class="small muted" style="margin-top:4px">⏱ About 2–3 hours</p></div></button>
+        <button class="card level-card clickable" onclick="selectLevel(3)"><div class="level-icon">🏰</div><div><h3>300+ pages · Master</h3><p>For a long book that needs a structured, long-term revision plan.</p><p class="small"><b>12–28 chapters · about 10 key points each</b></p><p class="small muted" style="margin-top:4px">⏱ About 3–4 hours</p></div></button>
       </div>
 
-      <div class="section-title"><h2>Learning tools</h2><span class="small muted">Choose a focused activity</span></div>
+      <div class="card hidden" id="savedBookCard" style="margin-top:14px;border:2px solid #00b894">
+        <h3>📚 Continue your saved book</h3>
+        <p class="small muted" id="savedBookInfo" style="margin:4px 0 10px">Your previous book map is saved on this device.</p>
+        <div class="row left" style="margin-top:0"><button class="btn green" onclick="continueSavedBook()">Continue Reading Quest →</button><button class="btn ghost small-btn" onclick="removeSavedBook()">Remove saved book</button></div>
+      </div>
+
+      <div class="section-title"><h2>Learning tools</h2></div>
+      <p class="helper" style="margin:-2px 0 11px">Extra practice to use alongside your reading mission.</p>
       <div class="grid home-tools">
         <button class="tool-card" onclick="openCalendar()"><span>📅</span>30-Day Path<small>Daily recall</small></button>
-        <button class="tool-card" onclick="openTips()"><span>💡</span>Study Tips<small>100 practical ideas</small></button>
+        <button class="tool-card" onclick="openTips()"><span>💡</span>Study Tips<small>Ideas you can use today</small></button>
         <button class="tool-card" onclick="renderProgress();goTo('screen-progress')"><span>📊</span>My Growth<small>See patterns</small></button>
-        <button class="tool-card" onclick="goTo('screen-formula-setup')"><span>🧮</span>Formula Lab<small>Understand & retain</small></button>
+        <button class="tool-card" onclick="renderFormulaDue();goTo('screen-formula-setup')"><span>🧮</span>Formula Lab<small>Understand & retain</small></button>
+        <button class="tool-card" onclick="openDrills()"><span>⏱</span>Reading Drills<small>Speed vs understanding</small></button>
       </div>
 
       <div class="card" style="margin-top:16px;background:linear-gradient(135deg,#f0edff,#e9fcf7)">
@@ -111,22 +120,75 @@ input[type=text],textarea,select{width:100%;border:2px solid var(--line);border-
 
     <!-- SETUP -->
     <section class="screen" id="screen-setup">
-      <div class="stepper" aria-label="Book setup progress"><div class="step active"><div class="step-dot">1</div>Map</div><div class="step-line"></div><div class="step"><div class="step-dot">2</div>Explore</div><div class="step-line"></div><div class="step"><div class="step-dot">3</div>Recall</div><div class="step-line"></div><div class="step"><div class="step-dot">4</div>Review</div></div>
+      <div class="stepper" aria-label="Book setup progress"><div class="step active"><div class="step-dot">1</div>Map</div><div class="step-line"></div><div class="step"><div class="step-dot">2</div>Study</div><div class="step-line"></div><div class="step"><div class="step-dot">3</div>Recall</div><div class="step-line"></div><div class="step"><div class="step-dot">4</div>Review</div></div>
       <span class="pill" id="setupLevelTag">Level 1</span>
       <h2 style="margin-top:10px">Build your book map</h2>
-      <p class="sub left-sub">A book map turns passive reading into visible structure. Enter a chapter title, a few important points, and one core message for each chapter.</p>
-      <div class="activity-banner"><strong>Simple format</strong><p><code>Chapter title :: idea 1;idea 2;idea 3 :: one-sentence core idea</code></p></div>
+      <p class="sub left-sub">A book map turns passive reading into visible structure. Fill in one box at a time: the chapter title, its key points, and the one thing it is mainly about. You need 3 chapters to start.</p>
+      <div class="survey">
+        <strong>⏱ Survey the book first</strong>
+        <p>Ten minutes skimming before you read properly is the habit that makes the rest of this work. You are building a rough map in your head, not learning anything yet.</p>
+        <ul class="survey-list">
+          <li><input type="checkbox" id="sv1"><label for="sv1">Read the contents page and the chapter titles.</label></li>
+          <li><input type="checkbox" id="sv2"><label for="sv2">Skim every heading, in order, without stopping to understand them.</label></li>
+          <li><input type="checkbox" id="sv3"><label for="sv3">Read the first and last page of the book, and any summary.</label></li>
+          <li><input type="checkbox" id="sv4"><label for="sv4">Look at the pictures, tables and diagrams.</label></li>
+        </ul>
+        <div class="survey-timer"><span class="survey-clock" id="svClock">10:00</span><button class="btn yellow" id="svBtn" onclick="toggleSurveyTimer()" style="width:auto">Start the 10 minutes</button><button class="btn ghost" onclick="resetSurveyTimer()" style="width:auto">Reset</button></div>
+        <label class="input-label" style="margin-top:12px" for="bookPurpose">Why are you reading this book?</label>
+        <input type="text" id="bookPurpose" placeholder="What do you want to be able to do or answer afterwards?">
+        <p class="helper">Reading with a question in mind is what separates studying from skimming.</p>
+      </div>
+      <div class="pdf-panel">
+        <strong>📄 Have the book as a PDF?</strong>
+        <p>Choose it and the chapter titles will be filled in for you. You still write the key points and the one-sentence idea yourself — that part is the learning.</p>
+        <span class="pdf-privacy">🔒 The file stays on this device. Nothing is uploaded.</span>
+        <div class="pdf-range">Read only pages <input type="number" id="pdfFrom" min="1" placeholder="start"> to <input type="number" id="pdfTo" min="1" placeholder="end"> <span>— leave both empty for the whole book</span></div>
+        <div class="row left" style="margin-top:10px"><button class="btn teal" onclick="choosePdf()">Choose a PDF</button></div>
+        <input type="file" id="pdfFile" accept="application/pdf,.pdf" style="display:none" onchange="onPdfChosen(this)">
+        <div id="pdfProgress" class="hidden" style="margin-top:10px"><div class="progress-outer"><div class="progress-inner" id="pdfBar" style="width:0%"></div></div><p class="helper" id="pdfMsg" style="margin-top:5px"></p></div>
+        <div id="pdfResult"></div>
+        <div id="pdfPicker" class="pdf-picker hidden"></div>
+      </div>
       <label class="input-label" for="bookTitle">Book or topic title</label><input type="text" id="bookTitle" placeholder="Example: Motion and Force · Class 9 Science">
-      <label class="input-label" for="bulkInput">Chapters and ideas</label><textarea id="bulkInput" placeholder="Chapter 1: Speed :: distance;time;motion :: Speed tells us how much distance is covered in a given time."></textarea>
-      <p class="helper">Tip: Begin with 3–6 chapters for a short lesson. You can use the demo to understand the format.</p>
+      <label class="input-label" style="margin-top:14px">Your chapters</label>
+      <p class="helper">Each chapter needs all three boxes filled in.</p>
+      <div id="chapterList"></div>
+      <div class="row left"><button class="btn ghost" onclick="addChapterRow()">+ Add another chapter</button></div>
+      <details class="adv-paste"><summary>Prefer to type everything at once?</summary>
+        <p class="helper" style="margin-top:8px">Put one chapter on each line, in this form:<br><code>Chapter title :: point; point; point :: one-sentence main idea</code></p>
+        <textarea id="bulkInput" placeholder="Chapter 1: Speed :: distance; time; motion :: Speed tells us how much distance is covered in a given time."></textarea>
+        <div class="row left"><button class="btn ghost" onclick="importBulkToRows()">Fill the boxes from this text</button></div>
+      </details>
       <div id="setupErr"></div>
-      <div class="row left"><button class="btn yellow" onclick="fillDemoStructure()">🪄 Load Demo Book</button><button class="btn ghost" onclick="loadMiniLesson()">⚡ Try a 3-Chapter Lesson</button></div>
-      <div class="row"><button class="btn green" onclick="buildBookFromBulk()">Build My Reading Quest →</button><button class="btn ghost" onclick="goTo('screen-home')">Back</button></div>
+      <div class="row"><button class="btn green" onclick="buildBookFromRows()">Build My Reading Quest →</button><button class="btn ghost" onclick="goTo('screen-home')">Back</button></div>
+    </section>
+
+    <!-- READING DRILLS -->
+    <section class="screen" id="screen-drills">
+      <span class="pill yellow">Reading drills</span>
+      <h2 style="margin-top:10px">Speed reading, and what it costs</h2>
+      <p class="sub left-sub">These are the exercises speed-reading courses sell, hand aids included. Try one on a short passage, then answer questions on what you just read.</p>
+      <div class="activity-banner"><strong>Read this before you start</strong><p>Reviews of the research find a trade-off between speed and understanding: the less time you spend on a text, the less of it you take in. Skilled readers already manage 200 to 400 words a minute, and eye movement is only about a tenth of the time reading takes, so there is not much there to win. These drills are here so you can measure that trade-off on yourself rather than take anyone’s word for it — your own score is the answer.</p></div>
+      <label class="input-label">Which drill?</label>
+      <div class="row left" id="drillPick"></div>
+      <div id="handOpts" class="hidden">
+        <label class="input-label" style="margin-top:12px">Which hand motion?</label>
+        <div class="row left" id="handPick"></div>
+        <div id="handHelp"></div>
+        <p class="helper">On paper you would use your own finger. Here, follow the guide on the screen with it.</p>
+      </div>
+      <label class="input-label" style="margin-top:12px">How fast?</label>
+      <div class="row left" id="drillSpeed"></div>
+      <p class="helper">A comfortable reading pace is about 250 words a minute.</p>
+      <div class="row"><button class="btn green" onclick="startDrill()">Start the drill</button><button class="btn ghost" onclick="stopDrill();goTo(\'screen-home\')">Back</button></div>
+      <div id="drillStage"></div>
+      <div id="drillResult"></div>
+      <div id="drillLog"></div>
     </section>
 
     <!-- EXPLORE -->
     <section class="screen" id="screen-explore">
-      <div class="stepper"><div class="step done"><div class="step-dot">✓</div>Map</div><div class="step-line done"></div><div class="step active"><div class="step-dot">2</div>Explore</div><div class="step-line"></div><div class="step"><div class="step-dot">3</div>Recall</div><div class="step-line"></div><div class="step"><div class="step-dot">4</div>Review</div></div>
+      <div class="stepper"><div class="step done"><div class="step-dot">✓</div>Map</div><div class="step-line done"></div><div class="step active"><div class="step-dot">2</div>Study</div><div class="step-line"></div><div class="step"><div class="step-dot">3</div>Recall</div><div class="step-line"></div><div class="step"><div class="step-dot">4</div>Review</div></div>
       <h2 id="exploreTitle">Your Book Map</h2>
       <p class="sub left-sub">Tap a chapter to preview its points and listen to its core idea. Then start a recall round when you are ready.</p>
       <div class="coverage" id="exploreCoverage"></div><div class="progress-outer"><div class="progress-inner" id="coverageBar"></div></div>
@@ -177,10 +239,10 @@ input[type=text],textarea,select{width:100%;border:2px solid var(--line);border-
     <section class="screen" id="screen-calendar"><h2>📅 30-Day Mastery Path</h2><p class="sub left-sub">Use this as a gentle revision guide. Days 3, 7, 14, and 30 are cumulative checkpoints; rest days invite light exploration.</p><div class="streak"><b><span id="streakCount">0</span>-day streak 🔥</b><div class="small muted" id="todayThemeLabel"></div></div><div class="cal-grid" id="calGrid"></div><div class="row"><button class="btn green" onclick="startTodayChallenge()">Start Today's Challenge</button><button class="btn ghost" onclick="goTo('screen-home')">Back Home</button></div></section>
 
     <!-- TIPS -->
-    <section class="screen" id="screen-tips"><h2>💡 100 Reading & Memory Tips</h2><p class="sub" id="tipCount"></p><div class="tip-tabs" id="tipTabs"></div><div class="tip-list" id="tipList"></div><div class="row"><button class="btn ghost" onclick="goTo('screen-home')">Back Home</button></div></section>
+    <section class="screen" id="screen-tips"><h2>💡 Reading &amp; Memory Tips</h2><p class="sub" id="tipCount"></p><div class="tip-tabs" id="tipTabs"></div><div class="tip-list" id="tipList"></div><div class="row"><button class="btn ghost" onclick="goTo('screen-home')">Back Home</button></div></section>
 
     <!-- FORMULA SETUP -->
-    <section class="screen" id="screen-formula-setup"><span class="pill">Formula Lab</span><h2 style="margin-top:10px">Understand before memorising</h2><p class="sub left-sub">Build a formula map: symbols, meaning, reasoning, example, and self-review.</p><label class="input-label" for="fName">Formula or theory name</label><input id="fName" type="text" placeholder="Example: Speed"><label class="input-label" for="fExpr">Formula</label><input id="fExpr" type="text" placeholder="Example: v = d / t"><label class="input-label" for="fSymbols">Symbols and meaning</label><textarea id="fSymbols" style="min-height:65px" placeholder="v = velocity&#10;d = distance&#10;t = time"></textarea><label class="input-label" for="fSteps">Reasoning steps</label><textarea id="fSteps" style="min-height:65px" placeholder="Distance covered depends on speed and time&#10;Speed is distance divided by time&#10;v = d / t"></textarea><label class="input-label" for="fExample">Worked example</label><textarea id="fExample" style="min-height:55px" placeholder="A car covers 100 km in 2 hours, so v = 100 / 2 = 50 km/h."></textarea><div id="formulaErr"></div><div class="row"><button class="btn green" onclick="buildFormulaFromInputs()">Start Formula Quest</button><button class="btn yellow" onclick="loadFormulaDemo()">Load Demo</button><button class="btn ghost" onclick="goTo('screen-home')">Back</button></div></section>
+    <section class="screen" id="screen-formula-setup"><span class="pill">Formula Lab</span><h2 style="margin-top:10px">Understand before memorising</h2><p class="sub left-sub">Build a formula map: symbols, meaning, reasoning, example, and self-review.</p><label class="input-label" for="fName">Formula or theory name</label><input id="fName" type="text" placeholder="Example: Speed"><label class="input-label" for="fExpr">Formula</label><input id="fExpr" type="text" placeholder="Example: v = d / t"><label class="input-label" for="fSymbols">Symbols and meaning</label><textarea id="fSymbols" style="min-height:65px" placeholder="v = velocity&#10;d = distance&#10;t = time"></textarea><label class="input-label" for="fSteps">Reasoning steps</label><textarea id="fSteps" style="min-height:65px" placeholder="Distance covered depends on speed and time&#10;Speed is distance divided by time&#10;v = d / t"></textarea><label class="input-label" for="fExample">Worked example</label><textarea id="fExample" style="min-height:55px" placeholder="A car covers 100 km in 2 hours, so v = 100 / 2 = 50 km/h."></textarea><div id="formulaErr"></div><div class="card" style="margin-top:12px"><h3>📅 Scheduled formula reviews</h3><p class="helper">Saved on this device. Load a formula to practise it again when it is due.</p><div id="formulaDueList"><p class="small muted">No formula reviews scheduled yet.</p></div></div><div class="row"><button class="btn green" onclick="buildFormulaFromInputs()">Start Formula Quest</button><button class="btn yellow" onclick="loadFormulaDemo()">Load Demo</button><button class="btn ghost" onclick="goTo('screen-home')">Back</button></div></section>
 
     <section class="screen" id="screen-formula-meaning"><span class="pill teal">Formula Lab · Meaning</span><h2 style="margin-top:10px">Match each symbol</h2><div id="symbolPool"></div><div id="meaningZones"></div><div class="row"><button class="btn" onclick="checkMeaning()">Check Meanings</button></div><div id="meaningResult"></div></section>
     <section class="screen" id="screen-formula-derive"><span class="pill">Formula Lab · Logic</span><h2 style="margin-top:10px">Put the reasoning in order</h2><div id="stepPool"></div><div id="stepZone" class="dropzone"></div><div class="row"><button class="btn" onclick="checkDerivation()">Check Logic</button></div><div id="deriveResult"></div></section>
@@ -208,17 +270,105 @@ function loadLogo(){const img=document.getElementById('medhaLogo');let i=0;img.o
 loadLogo();
 
 const TIPS_DATA={
- "Before You Start Reading":["Look at the cover and predict what the book may teach.","Read the table of contents to see the book's skeleton.","Ask: Why am I reading this, and what must I remember?","Preview headings, diagrams, pictures, and summary boxes first.","Set a small goal such as remembering three central ideas.","Choose a quiet, comfortable place before starting.","Keep a pencil or notes tool ready for key ideas.","Take three calm breaths before a difficult reading task.","Decide a focused reading time before you begin.","Break a large book into manageable reading missions."],
- "While You Read":["Pause after a section and ask: What did I just learn?","Turn headings into questions and read to answer them.","Underline only key words, not whole paragraphs.","Visualise the information as a scene, map, or diagram.","Slow down for complex ideas; move faster through familiar parts.","Say a difficult word or concept aloud once.","Link new information to something you already know.","Notice bold, italic, and repeated words.","Use context before stopping for every unfamiliar word.","Finish one small section before jumping to another."],
- "After Reading":["Close the book and recall the main message aloud.","List the headings from memory before checking the page.","Explain the section to a friend, sibling, or imaginary student.","Write three key points without looking.","Ask one why or how question about the reading.","Check your memory and reread only what you missed.","Recall the order of ideas, not only isolated facts.","Draw a simple picture or symbol for the main idea.","Walk while recalling if sitting makes you restless.","If you forget, peek briefly and try again."],
- "Memory Tools":["Turn a list into a funny connected story.","Use first letters to make a useful acronym.","Place ideas in familiar rooms in a memory palace.","Make a rhyme for difficult facts.","Use a vivid, unusual mental image.","Chunk long information into groups of three or four.","Use colours to separate categories.","Turn facts into a rhythmic chant or song.","Imagine a comic strip for a complex process.","Connect a new fact to a memorable personal example."],
- "Spacing & Review":["Review a new topic the next day.","Try a 1-day, 3-day, 7-day, and 30-day review pattern.","Mix older and newer topics during revision.","Test yourself before rereading.","Review difficult topics more frequently.","Use a calendar to mark future review days.","Avoid leaving all revision for the night before an exam.","Rotate focus: structure one day, details the next.","Finish each study day with a two-minute recall.","Use your mistakes to plan the next review."],
- "Focus & Wellbeing":["Turn off notifications during a focused study block.","Keep your study area reasonably clear.","Study one subject at a time when possible.","Use a timer with brief breaks.","Keep water nearby.","Tell people when you need a short uninterrupted study time.","Keep your phone away when it distracts you.","Use low-distraction instrumental sound only if it helps.","Take a short break after 25–30 minutes of effort.","Sleep, movement, food, and calm routines support learning."],
- "Mindset & Creativity":["Memory grows through practice and review.","Celebrate small improvements.","Treat mistakes as information, not failure.","Compare your progress with your own earlier performance.","Set a realistic streak goal.","Connect a topic to a personal goal or curiosity.","Create your own quiz questions.","Stay curious: What else does this connect to?","Restart gently after a missed study day.","Picture yourself explaining the idea confidently."],
- "Music & Teach-Back":["Turn a sequence into a beat or rhythm.","Teach the chapter to a younger learner.","Record a short explanation and listen back.","Create a small skit for a concept.","Make one thoughtful question for a friend.","Create your own flashcards.","Draw a concept map connecting chapter ideas.","Have a friendly recall challenge.","Keep a journal of your learning wins.","Revisit an old topic monthly to keep it alive."]
+ "Before You Start Reading": [
+  "Look at the cover and the title, and guess what the book will teach you.",
+  "Read the contents page first. It is the whole book's skeleton on one page.",
+  "Ask yourself why you are reading this, and what you must remember afterwards.",
+  "Flick through the headings, pictures and summary boxes before you read a word.",
+  "Set one small goal, such as remembering three main ideas.",
+  "Check how long the chapter is. Knowing it is eight pages stops it feeling endless.",
+  "Read the first and last paragraph of a chapter before the middle. They often carry the whole argument.",
+  "Decide how long you will read before you open the book. Twenty minutes is plenty.",
+  "Split a big book into small missions of a chapter or two.",
+  "Keep a pen and paper beside you before you start."
+ ],
+ "While You Read": [
+  "Stop at the end of each section and ask: what did I just learn?",
+  "Turn each heading into a question, then read to answer it.",
+  "Underline only the key words, never a whole paragraph.",
+  "Picture the idea as a scene, a map or a diagram in your head.",
+  "Slow down where it is hard. Speed up where you already know it.",
+  "Say a hard word or idea out loud once. Your ears help your memory.",
+  "Tie every new fact to something you already know.",
+  "Watch for bold and italic words, and for anything repeated. The writer is pointing at it.",
+  "Do not stop at every word you do not know. Guess it from the sentence and keep going.",
+  "When a paragraph makes no sense, read the next one. The explanation often comes after.",
+  "With a diagram or a table, work out what one row or one line means before reading the whole thing.",
+  "Finish one section before you start another."
+ ],
+ "After Reading": [
+  "Shut the book and say the main idea out loud.",
+  "List the headings from memory, then check the page.",
+  "Write three key points without looking.",
+  "Ask one why or how question about what you read.",
+  "Find what you missed, then reread only that.",
+  "Recall the order the ideas came in, not just separate facts.",
+  "Draw one simple picture or symbol for the main idea.",
+  "Write one sentence that a friend who has not read it would understand.",
+  "Draw a concept map joining the chapter's ideas together.",
+  "If you forget, peek for a second and try again. Peeking is fine. Giving up is not."
+ ],
+ "Memory Tools": [
+  "Turn a list into one silly story that joins the items together.",
+  "Make a word from the first letters. VIBGYOR gives you the colours of the rainbow.",
+  "Put ideas in the rooms of a house you know well, then walk through it in your mind. This is called a memory palace.",
+  "Make a rhyme for a fact that will not stick.",
+  "Build a picture that is strange or funny. Odd pictures stay. Dull ones fade.",
+  "Break a long string into groups of three or four. A phone number is easier that way.",
+  "Give each category its own colour.",
+  "Turn facts into a chant or a song.",
+  "Imagine a process as a comic strip, one box for each step.",
+  "Tie a new fact to something that actually happened to you.",
+  "Make your own flashcards. Making them is half the learning."
+ ],
+ "Spacing & Review": [
+  "Review a new topic the next day.",
+  "Then review it again after 3 days, 7 days and 30 days.",
+  "Mix old topics with new ones when you revise.",
+  "Test yourself before you reread. Testing teaches you. Rereading only feels as if it does.",
+  "Review the hard topics more often than the easy ones.",
+  "Mark your review days on a calendar so you do not have to remember them.",
+  "Spread revision across weeks. The night before an exam is for sleeping.",
+  "Finish every study day with two minutes of recall.",
+  "Let your mistakes decide what you review next.",
+  "Come back to an old topic once a month to keep it alive."
+ ],
+ "Focus & Wellbeing": [
+  "Turn off notifications and put the phone in another room.",
+  "Study one subject at a time.",
+  "Work for 25 minutes, then take a real five-minute break away from the screen.",
+  "Tell the people around you when you need an uninterrupted half hour.",
+  "If you want sound, choose something without words. Lyrics compete with reading.",
+  "When your mind wanders, note where it went on a scrap of paper and come back. Do not fight it.",
+  "Stop at a point where you know what comes next. Starting again is much easier.",
+  "Walk around while you recall if sitting still makes you restless.",
+  "Sleep before an exam is worth more than one more hour of revision."
+ ],
+ "Mindset & Creativity": [
+  "Treat a mistake as information about what to study next, not as failure.",
+  "Compare yourself with where you were last month, not with the person sitting next to you.",
+  "Set a streak you can actually keep, even if it is ten minutes a day.",
+  "Link the topic to something you already care about.",
+  "Write your own quiz questions. Writing a good question is harder than answering one.",
+  "Keep asking what else this connects to.",
+  "Missed a day? Start again today. One day only matters if it becomes a week.",
+  "Picture yourself explaining the idea clearly to someone else.",
+  "Keep a short note each week of what went well.",
+  "Difficult is not the same as failing. The topics that feel hard are usually the ones teaching you most."
+ ],
+ "Teach It Back": [
+  "Teach the chapter to someone younger than you.",
+  "Record yourself explaining it, then listen back. You will hear the gaps.",
+  "Explain it to someone who knows nothing about the subject.",
+  "Act out a concept as a short scene.",
+  "Turn a sequence into a beat or a rhythm you can tap.",
+  "Write the question you would ask someone else about this chapter, then answer it yourself.",
+  "Teach it from your book map, not from the book.",
+  "If you cannot say it in your own words, you have not learned it yet. Go back to that part."
+ ]
 };
 
-const LEVELS={1:{label:'50-Page Explorer',chapters:10,pages:5,sample:5,matchSample:4},2:{label:'150-Page Voyager',chapters:12,pages:12,sample:6,matchSample:5},3:{label:'300-Page Master',chapters:28,pages:11,sample:8,matchSample:6}};
+const LEVELS={1:{label:'Up to 199 pages · Explorer',sample:5,matchSample:4},2:{label:'200–299 pages · Voyager',sample:6,matchSample:5},3:{label:'300+ pages · Master',sample:8,matchSample:6}};
 let currentLevel=1,book=null,sessionScore=0,sessionMax=0,sampledIdx=[],testedChapters={},mcqQueue=[],currentApplication=null,activeFocusMode='mixed';
 let stats={order:{hit:0,total:0},match:{hit:0,total:0},idea:{hit:0,total:0}};
 let dragState=null;
@@ -242,37 +392,338 @@ function toggleLargeText(v){const s=getSettings();s.largeText=v;saveSettings(s);
 function toggleTapMove(v){const s=getSettings();s.tapMove=v;saveSettings(s);applySettings();toast('Tap-to-move setting saved. It will apply to new cards.')}
 applySettings();
 
-function selectLevel(lv){currentLevel=lv;document.getElementById('setupLevelTag').textContent=`Level ${lv} · ${LEVELS[lv].label}`;document.getElementById('setupErr').innerHTML='';goTo('screen-setup')}
-function fillDemoStructure(){const L=LEVELS[currentLevel];const topics=['Foundations','Core Concepts','Building Blocks','Key Principles','Structures','Applications','Patterns','Advanced Ideas','Connections','Real-World Use','Deeper Layers','Synthesis','Refinement','Mastery','Extensions','New Frontiers','Case Studies','Review Ground','Cross Links','Big Picture','Fine Detail','Practice Zone','Challenge Set','Wrap-Up A','Wrap-Up B','Final Concepts','Capstone','Summary Path'];const lines=[];for(let c=0;c<L.chapters;c++){const topic=topics[c%topics.length];const points=[];for(let p=0;p<L.pages;p++)points.push(`${topic} · Point ${p+1}`);lines.push(`Chapter ${c+1}: ${topic} :: ${points.join(';')} :: The central idea of ${topic} is understanding how it connects to the larger subject.`)}document.getElementById('bookTitle').value=`Demo Learning Book · Level ${currentLevel}`;document.getElementById('bulkInput').value=lines.join('\n');toast('Demo book loaded. You can edit it before starting.')}
-function loadMiniLesson(){document.getElementById('bookTitle').value='Mini Lesson: Learning How to Learn';document.getElementById('bulkInput').value=`Chapter 1: Set a Purpose :: ask why;choose a goal;preview headings :: Purpose gives your reading attention and direction.\nChapter 2: Build a Map :: notice headings;group ideas;write the main message :: A visible structure helps the brain organise information.\nChapter 3: Recall and Review :: close the book;explain it;review later :: Active recall and spaced review strengthen learning over time.`;toast('A short guided lesson is ready.')}
-function buildBookFromBulk(){const err=document.getElementById('setupErr');err.innerHTML='';const title=document.getElementById('bookTitle').value.trim();const lines=document.getElementById('bulkInput').value.split('\n').map(x=>x.trim()).filter(Boolean);if(!title){err.innerHTML='<div class="err">Please enter a book or topic title.</div>';return}const sections=[],bad=[];lines.forEach((line,i)=>{const parts=line.split('::').map(x=>x.trim());if(parts.length>=3&&parts[0]&&parts[1]&&parts[2]){const subs=parts[1].split(';').map(x=>x.trim()).filter(Boolean);if(subs.length)sections.push({heading:parts[0],subs,idea:parts.slice(2).join('::')});else bad.push(i+1)}else bad.push(i+1)});if(sections.length<3){err.innerHTML='<div class="err">Please add at least 3 valid chapters. Use the mini lesson or demo to see the exact format.</div>';return}book={title,sections,levelKey:currentLevel};testedChapters={};goTo('screen-explore');renderExplore();if(bad.length)toast(`Started with ${sections.length} valid chapters. ${bad.length} line(s) were skipped.`)}
+let svLeft=600,svTick=null;
+function svPaint(){const el=document.getElementById('svClock');if(!el)return;const m=Math.floor(svLeft/60),sec=svLeft%60;el.textContent=m+':'+String(sec).padStart(2,'0');el.classList.toggle('done',svLeft<=0)}
+function toggleSurveyTimer(){const btn=document.getElementById('svBtn');
+if(svTick){clearInterval(svTick);svTick=null;btn.textContent='Carry on';return}
+if(svLeft<=0)svLeft=600;
+btn.textContent='Pause';
+svTick=setInterval(()=>{svLeft--;svPaint();if(svLeft<=0){clearInterval(svTick);svTick=null;btn.textContent='Start the 10 minutes';toast('Ten minutes up. What is this book about, roughly?')}},1000);svPaint()}
+function resetSurveyTimer(){if(svTick){clearInterval(svTick);svTick=null}svLeft=600;const b=document.getElementById('svBtn');if(b)b.textContent='Start the 10 minutes';svPaint()}
+/* Hand aids: the four motions taught on paper, with a guide to follow with a finger. */
+const HAND_MOTIONS={
+ underline:{name:'The underline',
+  how:'Run one finger along under each line, left to right, and lift it back to the start of the next. The oldest and plainest of the four.',
+  why:'Keeps your place on dense text and stops your eye sliding back to a line you have already read.'},
+ snake:{name:'The snake',
+  how:'Sweep under the first line left to right, then back under the next line right to left, without lifting. Your hand makes an S down the page.',
+  why:'No wasted return journey, so it suits wide pages. Reading a line backwards takes practice.'},
+ loop:{name:'The loop',
+  how:'Draw a loose oval over two or three lines at a time, moving steadily down the page.',
+  why:'For skimming only. You are deliberately not reading every word, so use it to find what matters, not to study.'},
+ card:{name:'The card',
+  how:'Hold a card or your hand just above the line you are on and slide it down, covering what you have already read.',
+  why:'The firmest way to stop yourself going back. Also the most costly if the text is hard.'}
+};
+let handMotion='underline',handTimer=null;
+
+function setHandMotion(m,el){handMotion=m;
+ [...document.querySelectorAll('#handPick .btn')].forEach(b=>b.classList.toggle('ghost',b!==el));
+ renderHandHelp()}
+function renderHandPicker(){
+ const p=document.getElementById('handPick');if(!p)return;
+ p.innerHTML=Object.keys(HAND_MOTIONS).map(k=>`<button class="btn${k===handMotion?'':' ghost'}" onclick="setHandMotion('${k}',this)">${esc(HAND_MOTIONS[k].name)}</button>`).join('');
+ renderHandHelp()}
+function renderHandHelp(){
+ const el=document.getElementById('handHelp');if(!el)return;
+ const m=HAND_MOTIONS[handMotion];
+ el.innerHTML=`<div class="hand-help"><div class="hand-art">${handArt(handMotion)}</div><div><strong>${esc(m.name)}</strong><p>${esc(m.how)}</p><p class="hand-why">${esc(m.why)}</p></div></div>`}
+function handArt(kind){
+ const lines=[0,1,2,3].map(i=>`<rect x="6" y="${10+i*15}" width="${[86,78,88,64][i]}" height="4" rx="2" fill="#dcd8f0"/>`).join('');
+ let path='';
+ if(kind==='underline')path='<path d="M6 19 H92 M6 34 H84 M6 49 H94" stroke="#6b4fd8" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-dasharray="3 4"/><circle cx="92" cy="19" r="3.4" fill="#6b4fd8"/>';
+ else if(kind==='snake')path='<path d="M6 19 H92 Q98 26 92 34 H6 Q0 41 6 49 H94" stroke="#6b4fd8" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="94" cy="49" r="3.4" fill="#6b4fd8"/>';
+ else if(kind==='loop')path='<path d="M10 16 C40 8 70 30 90 20 C70 34 30 30 10 40 C40 48 72 44 92 50" stroke="#6b4fd8" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="92" cy="50" r="3.4" fill="#6b4fd8"/>';
+ else path='<rect x="2" y="6" width="100" height="22" rx="3" fill="#6b4fd8" opacity=".17"/><path d="M2 29 H102" stroke="#6b4fd8" stroke-width="3" stroke-linecap="round"/><path d="M52 36 v9 M46 42 l6 6 6-6" stroke="#6b4fd8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
+ return `<svg viewBox="0 0 104 70" width="104" height="70" aria-hidden="true">${lines}${path}</svg>`}
+
+function startHandDrill(words,msPerWord,done){
+ const per=11;const lines=[];
+ for(let i=0;i<words.length;i+=per)lines.push(words.slice(i,i+per));
+ const stage=document.getElementById('drillStage');
+ stage.innerHTML=`<div class="drill-box hand-box"><div class="hl-wrap" id="hlWrap">`+
+  lines.map(l=>`<div class="hl-line"><span>${esc(l.join(' '))}</span></div>`).join('')+
+  `<div class="hl-guide" id="hlGuide"></div><div class="hl-card" id="hlCard"></div></div></div>`+
+  `<div class="progress-outer"><div class="progress-inner" id="drillBar" style="width:0%"></div></div>`+
+  `<p class="helper">Follow the guide with your finger on the screen. Do not go back.</p>`;
+ const wrap=document.getElementById('hlWrap'),guide=document.getElementById('hlGuide'),card=document.getElementById('hlCard');
+ const lineEls=[...wrap.querySelectorAll('.hl-line')];
+ if(handMotion==='card'){guide.style.display='none';card.style.display='block'}else{card.style.display='none'}
+ let i=0;
+ const step=()=>{
+  if(i>=lines.length){clearInterval(handTimer);handTimer=null;done();return}
+  const el=lineEls[i],top=el.offsetTop,h=el.offsetHeight;
+  const span=el.querySelector('span'),textW=span?span.offsetWidth:el.offsetWidth;
+  const dur=(lines[i].length*msPerWord);
+  document.getElementById('drillBar').style.width=Math.round(i/lines.length*100)+'%';
+  if(handMotion==='card'){
+   card.style.transition='none';card.style.height=(top+h)+'px';
+   setTimeout(()=>{card.style.transition=`height ${dur}ms linear`;card.style.height=(top+h+h)+'px'},16);
+  } else if(handMotion==='loop'){
+   guide.className='hl-guide loop';guide.style.transition='none';
+   guide.style.top=top+'px';guide.style.height=(h*2-4)+'px';guide.style.left='-6px';guide.style.width=(textW+12)+'px';
+  } else {
+   const rtl=(handMotion==='snake'&&i%2===1);
+   guide.className='hl-guide bar';guide.style.transition='none';
+   guide.style.top=(top+h-5)+'px';guide.style.height='4px';
+   guide.style.left='0';guide.style.width=textW+'px';
+   guide.style.transformOrigin=rtl?'right center':'left center';
+   guide.style.transform='scaleX(0)';
+   setTimeout(()=>{guide.style.transition=`transform ${dur}ms linear`;guide.style.transform='scaleX(1)'},16);
+  }
+  i++;
+  if(handTimer)clearInterval(handTimer);
+  handTimer=setInterval(step,dur);
+ };
+ step();
+}
+function stopHand(){if(handTimer){clearInterval(handTimer);handTimer=null}}
+/* Reading drills: the exercises speed-reading courses sell, each followed by a
+   comprehension check so the reader sees what the speed actually costs them. */
+const DRILL_TEXTS=[
+{title:'How a suspension bridge holds itself up',
+ text:`A suspension bridge carries its road deck on cables rather than on columns underneath. Two tall towers rise from the riverbed, and a thick main cable is slung over the top of each one. The ends of that cable are buried in huge blocks of concrete on the banks, called anchorages. From the main cable, hundreds of thin vertical wires called hangers drop down and hold the deck.
+
+The clever part is where the weight goes. A car on the deck pulls down on a hanger. The hanger pulls down on the main cable. The cable passes that pull along its own length, up over the towers, and into the anchorages at each end. The towers are squeezed downwards, which stone and steel handle very well, and the anchorages are pulled inwards, which the sheer mass of concrete resists.
+
+This is why suspension bridges can span distances no other design can reach. There are no columns in the water, so a wide channel can be crossed in one leap, and ships pass underneath freely.
+
+The weakness is wind. A deck hanging from cables is light, and a light deck can start to twist. In 1940 the Tacoma Narrows Bridge in Washington State tore itself apart in a moderate wind after the deck began to oscillate. Engineers now test models in wind tunnels, stiffen the deck with trusses, and leave gaps that let air pass through rather than pushing against a solid wall.`,
+ q:[{q:'Where does the weight of a car on the deck finally end up?',a:['In the anchorages at each end','In the river bed below the deck','In the hangers alone','In the road surface'],c:0},
+    {q:'Why can suspension bridges cross very wide channels?',a:['The cables are made of a lighter metal','There are no columns standing in the water','The deck is built in one piece','The towers float on the water'],c:1},
+    {q:'What happened at the Tacoma Narrows Bridge in 1940?',a:['A ship struck one of the towers','An anchorage sank into the riverbed','The deck oscillated in the wind and tore apart','The main cable rusted through'],c:2}]},
+
+{title:'Why the Moon always shows us the same face',
+ text:`The Moon turns on its own axis, but it takes exactly as long to spin once as it does to go once around the Earth: about twenty-seven days. Because those two periods match, the same side faces us all the time. This is called tidal locking, and it is not a coincidence.
+
+The Earth pulls harder on the near side of the Moon than on the far side, because the near side is closer. That difference in pull stretches the Moon very slightly into an egg shape, with the long axis pointing towards us. Billions of years ago the Moon spun faster, and that stretched bulge was dragged out of line with the Earth each time it rotated. The Earth's gravity tugged the bulge back, and that tug acted as a brake. Over a very long time the spin slowed until the bulge stayed pointing at us, and the braking stopped.
+
+The far side is often called the dark side, which is wrong. It gets just as much sunlight as the near side. It is simply hidden from us, and nobody saw it until a Soviet spacecraft photographed it in 1959. Those pictures showed something odd: the far side has far fewer of the smooth dark plains that cover much of the side we know. The crust there is thicker, so less molten rock reached the surface after large impacts.
+
+The same process is slowly lengthening Earth's day, by a few thousandths of a second each century.`,
+ q:[{q:'Why does the Moon keep the same face towards Earth?',a:['It does not rotate at all','Its spin period matches its orbit period','The Earth blocks its rotation','It is held by a magnetic field'],c:1},
+    {q:'What slowed the Moon’s spin over time?',a:['Earth’s gravity tugging on its stretched bulge','Collisions with asteroids','The solar wind','Cooling of its core'],c:0},
+    {q:'What is true of the far side of the Moon?',a:['It never receives sunlight','It has more smooth dark plains than the near side','It has a thicker crust and fewer dark plains','It was photographed first in 1969'],c:2}]},
+
+{title:'How a vaccine teaches the immune system',
+ text:`The immune system learns. When a virus gets into the body for the first time, white blood cells take several days to work out what they are dealing with and build antibodies that match it. During those days the person is ill. Once the infection is beaten, a small population of memory cells stays behind, carrying the pattern. If the same virus returns, the response is far quicker and the person may not notice at all.
+
+A vaccine gives the immune system that pattern without the illness. Different vaccines do it in different ways. Some contain a virus that has been killed, or weakened so it cannot multiply properly. Some contain only a single protein from the surface of the virus. Messenger RNA vaccines carry instructions that make a person's own cells manufacture that surface protein for a short time. In every case the immune system meets something that looks like the virus, responds to it, and keeps the memory.
+
+Protection is not only personal. When enough people in a population are immune, a virus struggles to find anyone to infect, and chains of transmission break. Those who cannot be vaccinated, such as newborn babies or people having cancer treatment, are protected by the people around them. The proportion needed depends on how easily the disease spreads: measles is so contagious that roughly ninety-five per cent of a population must be immune before outbreaks stop.`,
+ q:[{q:'Why is someone ill the first time they meet a new virus?',a:['Vaccines wear off after a year','The virus destroys all white blood cells','The immune system needs days to build matching antibodies','Memory cells attack the body itself'],c:2},
+    {q:'What do messenger RNA vaccines contain?',a:['A weakened live virus','Instructions for the body to make a viral surface protein','Antibodies taken from another person','A killed virus and an antibiotic'],c:1},
+    {q:'Why does a high proportion of immunity protect people who cannot be vaccinated?',a:['Chains of transmission break, so the virus struggles to spread','Their immune systems are stronger','The virus mutates into a harmless form','Antibodies pass through the air'],c:0}]}
+];
+
+let drillMode='pointer',drillWpm=300,drillTimer=null,drillPassage=null,drillStart=0,drillUsed=[];
+const DRILL_LOG='medhaDrillLog';
+
+function openDrills(){renderDrillPicker();renderDrillLog();goTo('screen-drills')}
+function setDrillMode(m,el){drillMode=m;[...document.querySelectorAll('#drillPick .btn')].forEach(b=>b.classList.toggle('ghost',b!==el));
+const h=document.getElementById('handOpts');if(h)h.classList.toggle('hidden',m!=='hand')}
+function setDrillWpm(w,el){drillWpm=w;[...document.querySelectorAll('#drillSpeed .btn')].forEach(b=>b.classList.toggle('ghost',b!==el))}
+function syncHandOpts(){const h=document.getElementById('handOpts');if(h)h.classList.toggle('hidden',drillMode!=='hand')}
+function renderDrillPicker(){
+ const p=document.getElementById('drillPick');
+ p.innerHTML=[['pointer','Pointer pacing'],['hand','Hand aids'],['groups','Word groups'],['plain','Just read faster']]
+  .map(([m,label])=>`<button class="btn${m===drillMode?'':' ghost'}" onclick="setDrillMode('${m}',this)">${label}</button>`).join('');
+ const s=document.getElementById('drillSpeed');
+ s.innerHTML=[200,300,450,600].map(w=>`<button class="btn${w===drillWpm?'':' ghost'}" onclick="setDrillWpm(${w},this)">${w} wpm</button>`).join('');
+ renderHandPicker();syncHandOpts();
+}
+function drillWordsOf(t){return t.replace(/\s+/g,' ').trim().split(' ')}
+
+function startDrill(){
+ const avail=DRILL_TEXTS.map((_,i)=>i).filter(i=>!drillUsed.includes(i));
+ const idx=(avail.length?avail:DRILL_TEXTS.map((_,i)=>i))[Math.floor(Math.random()*(avail.length||DRILL_TEXTS.length))];
+ if(!avail.length)drillUsed=[];
+ drillUsed.push(idx);
+ drillPassage=DRILL_TEXTS[idx];
+ document.getElementById('drillResult').innerHTML='';
+ const stage=document.getElementById('drillStage');
+ const words=drillWordsOf(drillPassage.text);
+ const msPerWord=60000/drillWpm;
+ drillStart=Date.now();
+ if(drillMode==='hand'){
+  startHandDrill(words,msPerWord,askDrillQuestions);
+ } else if(drillMode==='groups'){
+  stage.innerHTML=`<div class="drill-box"><div class="drill-group" id="drillGroup"></div></div><p class="helper">Keep your eyes still and let the words come to you.</p>`;
+  let i=0;const size=3;const el=document.getElementById('drillGroup');
+  const step=()=>{if(i>=words.length){clearInterval(drillTimer);drillTimer=null;askDrillQuestions();return}
+   el.textContent=words.slice(i,i+size).join(' ');i+=size};
+  step();drillTimer=setInterval(step,msPerWord*size);
+ } else {
+  const html=words.map((w,i)=>`<span class="dw" data-i="${i}">${esc(w)}</span>`).join(' ');
+  stage.innerHTML=`<div class="drill-box"><div class="drill-text" id="drillText">${html}</div></div><div class="progress-outer"><div class="progress-inner" id="drillBar" style="width:0%"></div></div><p class="helper" id="drillHint"></p>`;
+  const hint=document.getElementById('drillHint');
+  if(drillMode==='pointer'){
+   hint.textContent='Follow the shaded band with your eyes. Do not go back.';
+   let i=0;const win=6;
+   const step=()=>{
+    document.querySelectorAll('#drillText .dw.lit').forEach(e=>e.classList.remove('lit'));
+    for(let k=i;k<Math.min(i+win,words.length);k++){const e=document.querySelector(`#drillText .dw[data-i="${k}"]`);if(e)e.classList.add('lit')}
+    document.getElementById('drillBar').style.width=Math.round(i/words.length*100)+'%';
+    i+=win;
+    if(i>=words.length+win){clearInterval(drillTimer);drillTimer=null;askDrillQuestions()}};
+   step();drillTimer=setInterval(step,msPerWord*win);
+  } else {
+   const total=Math.round(words.length/drillWpm*60);
+   let left=total;
+   hint.textContent=`Read it all before the bar runs out: ${total} seconds.`;
+   drillTimer=setInterval(()=>{left--;document.getElementById('drillBar').style.width=Math.round((total-left)/total*100)+'%';
+    hint.textContent=left>0?`${left} seconds left.`:'Time up.';
+    if(left<=0){clearInterval(drillTimer);drillTimer=null;askDrillQuestions()}},1000);
+  }
+ }
+ document.getElementById('drillStage').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function stopDrill(){if(drillTimer){clearInterval(drillTimer);drillTimer=null}stopHand();document.getElementById('drillStage').innerHTML='';document.getElementById('drillResult').innerHTML=''}
+
+function askDrillQuestions(){
+ const secs=Math.max(1,(Date.now()-drillStart)/1000);
+ const words=drillWordsOf(drillPassage.text).length;
+ const actual=Math.round(words/secs*60);
+ const stage=document.getElementById('drillStage');
+ stage.innerHTML=`<div class="activity-banner"><strong>${esc(drillPassage.title)}</strong><p>The text is hidden now. Answer from memory.</p></div>`+
+  drillPassage.q.map((q,qi)=>`<div class="card" style="margin-bottom:10px"><p style="font-weight:800;margin:0 0 8px;font-size:.9rem">${esc(q.q)}</p>`+
+   q.a.map((a,ai)=>`<button class="btn ghost drill-ans" style="text-align:left;margin-bottom:6px" data-q="${qi}" data-a="${ai}" onclick="pickDrillAnswer(this)">${esc(a)}</button>`).join('')+`</div>`).join('')+
+  `<div class="row"><button class="btn green" onclick="scoreDrill(${actual})">See how I did</button><button class="btn ghost" onclick="stopDrill()">Stop</button></div>`;
+ stage.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function pickDrillAnswer(btn){const q=btn.dataset.q;
+ document.querySelectorAll(`.drill-ans[data-q="${q}"]`).forEach(b=>b.classList.add('ghost'));
+ btn.classList.remove('ghost')}
+function scoreDrill(actual){
+ let score=0;const picked=[];
+ drillPassage.q.forEach((q,qi)=>{const sel=document.querySelector(`.drill-ans[data-q="${qi}"]:not(.ghost)`);
+  const ai=sel?+sel.dataset.a:-1;picked.push(ai);if(ai===q.c)score++});
+ if(picked.includes(-1)){toast('Answer every question first.');return}
+ const total=drillPassage.q.length;
+ let log=[];try{log=JSON.parse(localStorage.getItem(DRILL_LOG))||[]}catch(e){}
+ log.push({mode:drillMode,motion:drillMode==='hand'?handMotion:null,set:drillWpm,wpm:actual,score,total,when:Date.now()});
+ log=log.slice(-12);
+ try{localStorage.setItem(DRILL_LOG,JSON.stringify(log))}catch(e){}
+ const modeName=drillMode==='hand'?('Hand aids \u2014 '+HAND_MOTIONS[handMotion].name.toLowerCase()):{pointer:'Pointer pacing',groups:'Word groups',plain:'Just read faster'}[drillMode];
+ document.getElementById('drillStage').innerHTML='';
+ document.getElementById('drillResult').innerHTML=
+  `<div class="pdf-ok"><b>${modeName} at about ${actual} words a minute.</b><br>You answered ${score} of ${total} correctly.</div>`+
+  drillPassage.q.map((q,qi)=>{const ok=picked[qi]===q.c;
+   return `<p class="helper" style="margin:7px 0">${ok?'✓':'✗'} ${esc(q.q)} — ${esc(q.a[q.c])}</p>`}).join('');
+ renderDrillLog();
+ document.getElementById('drillResult').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function renderDrillLog(){
+ let log=[];try{log=JSON.parse(localStorage.getItem(DRILL_LOG))||[]}catch(e){}
+ const el=document.getElementById('drillLog');if(!el)return;
+ if(!log.length){el.innerHTML='';return}
+ const rows=log.slice().reverse().map(r=>`<tr><td>${esc(r.mode==='hand'?('Hand \u00b7 '+((HAND_MOTIONS[r.motion]||{name:''}).name.replace(/^The /,'')||'')):({pointer:'Pointer',groups:'Groups',plain:'Plain'}[r.mode]||r.mode))}</td><td>${r.wpm} wpm</td><td>${r.score}/${r.total}</td></tr>`).join('');
+ const fast=log.filter(r=>r.wpm>=400),slow=log.filter(r=>r.wpm<400);
+ const avg=a=>a.length?(a.reduce((n,r)=>n+r.score/r.total,0)/a.length*100).toFixed(0)+'%':null;
+ let verdict='';
+ if(fast.length>=2&&slow.length>=2){const f=avg(fast),s=avg(slow);
+  verdict=`<p class="helper" style="margin-top:9px">Above 400 words a minute you are scoring ${f}. Below it, ${s}. That gap is the trade-off these techniques cannot remove — it is the thing to watch, not the speed.</p>`}
+ el.innerHTML=`<h3 style="margin-top:18px">Your attempts</h3><table class="drill-log"><thead><tr><th>Drill</th><th>Speed</th><th>Understood</th></tr></thead><tbody>${rows}</tbody></table>${verdict}`;
+}
+function choosePdf(){const el=document.getElementById('pdfFile');if(!el){toast('The PDF chooser is not available here.');return}el.value='';el.click()}
+function setPdfProgress(msg,pct){const w=document.getElementById('pdfProgress');if(w)w.classList.remove('hidden');const b=document.getElementById('pdfBar');if(b)b.style.width=Math.max(0,Math.min(100,pct||0))+'%';const m=document.getElementById('pdfMsg');if(m)m.textContent=msg||''}
+function pdfNote(cls,html){const r=document.getElementById('pdfResult');if(r)r.innerHTML='<div class="'+cls+'" style="margin-top:10px">'+html+'</div>'}
+let pdfFound=null;
+async function onPdfChosen(input){
+ const file=input&&input.files&&input.files[0];if(!file)return;
+ const r=document.getElementById('pdfResult');if(r)r.innerHTML='';
+ const pk=document.getElementById('pdfPicker');if(pk){pk.innerHTML='';pk.classList.add('hidden')}
+ pdfFound=null;
+ if(!/\.pdf$/i.test(file.name)&&file.type!=='application/pdf'){pdfNote('err','Please choose a PDF file.');input.value='';return}
+ const fromRaw=document.getElementById('pdfFrom').value.trim(),toRaw=document.getElementById('pdfTo').value.trim();
+ const fromPage=fromRaw?Number(fromRaw):null,toPage=toRaw?Number(toRaw):null;
+ if((fromPage!==null&&(!Number.isInteger(fromPage)||fromPage<1))||(toPage!==null&&(!Number.isInteger(toPage)||toPage<1))||(fromPage!==null&&toPage!==null&&toPage<fromPage)){pdfNote('err','Enter valid positive page numbers. The ending page must be the same as or later than the starting page.');return}
+ if(!window.MedhaPdf){pdfNote('err','PDF reading could not start in this browser. You can still type the chapters in yourself.');return}
+ const opts={fromPage:fromRaw,toPage:toRaw};
+ setPdfProgress('Opening '+file.name+'…',2);let res;
+ try{res=await window.MedhaPdf.readChapters(file,(m,pc)=>setPdfProgress(m,pc),opts)}catch(e){res={ok:false,message:'Something went wrong while reading this PDF. Try another PDF or type the chapters in yourself.'}}
+ const w=document.getElementById('pdfProgress');if(w)w.classList.add('hidden');
+ if(!res||!res.ok){pdfNote('err',esc((res&&res.message)||'This PDF could not be read.'));return}
+ if(!Array.isArray(res.chapters)||!res.chapters.length){pdfNote('err','No chapter headings were detected in this PDF. You can still add the chapters manually.');return}
+ res.fileName=file.name;pdfFound=res;
+ const tops=res.chapters.filter(c=>c.depth===0);
+ if(!tops.length){pdfNote('err','The PDF was opened, but no top-level chapter headings were detected. You can add chapters manually.');pdfFound=null;return}
+ res.chapters.forEach(c=>{c._on=(c.depth===0&&tops.length<=8)});
+ pdfNote('pdf-ok','<b>'+tops.length+' chapters found.</b> '+esc(res.note||'Select the chapters you want to use.'));
+ renderPdfPicker();toast('Pick the chapters you want to work on.')
+}
+
+function pdfPagesLong(c){if(!c.fromPage)return '';return (c.toPage&&c.toPage>c.fromPage)?('Pages '+c.fromPage+'\u2013'+c.toPage):('Page '+c.fromPage)}
+function pdfPagesLabel(c){if(!c.fromPage)return '';return (c.toPage&&c.toPage>c.fromPage)?('p. '+c.fromPage+'\u2013'+c.toPage):('p. '+c.fromPage)}
+function renderPdfPicker(){if(!pdfFound)return;const box=document.getElementById('pdfPicker');
+const rows=pdfFound.chapters.map((c,i)=>`<label class="pick-row${c.depth?' sub':''}"><input type="checkbox" class="pick-box" data-i="${i}" onchange="onPickChange(this)"${c._on?' checked':''}><span class="pick-title">${esc(c.title)}</span><span class="pick-pages">${pdfPagesLabel(c)}${c.words?` \u00b7 ${Math.max(1,Math.round(c.words/230))} min`:''}</span></label>`).join('');
+box.innerHTML=`<div><b>Which chapters do you want to work on?</b><p class="helper" style="margin-top:3px">Tick a chapter, or open just one topic inside it. You can always add more later.</p><div class="row left"><button class="btn ghost" onclick="pickAll(true)">Tick all chapters</button><button class="btn ghost" onclick="pickAll(false)">Clear</button></div></div><div class="pick-list">${rows}</div><div class="row left" style="align-items:center"><button class="btn green" onclick="addPickedChapters()">Add the ticked ones \u2192</button><span class="pick-count" id="pickCount"></span></div>`;
+box.classList.remove('hidden');updatePickCount()}
+function onPickChange(el){const i=+el.dataset.i;if(pdfFound&&pdfFound.chapters[i])pdfFound.chapters[i]._on=el.checked;updatePickCount()}
+function pickAll(on){if(!pdfFound)return;pdfFound.chapters.forEach(c=>{c._on=on&&c.depth===0});document.querySelectorAll('#pdfPicker .pick-box').forEach(b=>{b.checked=!!pdfFound.chapters[+b.dataset.i]._on});updatePickCount()}
+function updatePickCount(){const el=document.getElementById('pickCount');if(!el||!pdfFound)return;const n=pdfFound.chapters.filter(c=>c._on).length;el.textContent=n?(n+' ticked'):'none ticked yet'}
+function addPickedChapters(){if(!pdfFound)return;const picked=pdfFound.chapters.filter(c=>c._on);
+if(!picked.length){toast('Tick at least one chapter first.');return}
+if(picked.length>40){toast('That is a lot at once. Please tick 40 or fewer.');return}
+const items=picked.map(c=>({heading:c.title,subs:[],idea:'',terms:c.terms||[],pages:pdfPagesLong(c),words:c.words||0,blocks:c.blocks||[]}));
+renderChapterRows(items);
+const t=document.getElementById('bookTitle');if(t&&!t.value.trim())t.value=pdfFound.docTitle||String(pdfFound.fileName||'').replace(/\.pdf$/i,'').replace(/[_-]+/g,' ').trim();
+document.getElementById('setupErr').innerHTML='';
+pdfNote('pdf-ok','<b>'+picked.length+' chapter'+(picked.length>1?'s':'')+' added below.</b><br>Now read each one and write its key points and the one-sentence idea.');
+const pk=document.getElementById('pdfPicker');if(pk)pk.classList.add('hidden');
+toast(picked.length+' chapter title'+(picked.length>1?'s':'')+' filled in. Add the key points as you read.');
+const first=document.querySelector('#chapterList .chapter-row');if(first)first.scrollIntoView({behavior:'smooth',block:'center'})}
+const rqBlocks=[];
+function readPanelHTML(d){if(d._bi===undefined||d._bi===null)return '';
+return `<details class="read-panel" data-bi="${d._bi}" ontoggle="fillReadPanel(this)"><summary>\u{1F4D6} Read these pages${d.pages?`<span class="rp-pages">${esc(d.pages)}</span>`:''}</summary><div class="read-body">Opening\u2026</div></details>`}
+function fillReadPanel(el){if(!el.open||el.dataset.done)return;el.dataset.done='1';
+const body=el.querySelector('.read-body');const blocks=rqBlocks[+el.dataset.bi];
+try{body.innerHTML=(window.MedhaPdf&&window.MedhaPdf.blocksToHtml)?window.MedhaPdf.blocksToHtml(blocks):'<p class="rb-empty">The pages could not be shown.</p>'}
+catch(e){body.innerHTML='<p class="rb-empty">The pages could not be shown.</p>'}}
+function lengthLabel(w){if(!w)return '';const mins=Math.max(1,Math.round(w/230));return w.toLocaleString()+' words · about '+mins+' min';}
+function vocabHTML(d){if(!d.terms||!d.terms.length)return '';
+const chips=d.terms.map(t=>`<button type="button" class="vchip" onclick="toggleVocab(this)">${esc(t)}</button>`).join('');
+return `<div class="vocab"><p class="helper">Words you will meet in these pages. Tap any you do not know yet.</p><div class="vocab-chips">${chips}</div><p class="helper vocab-out"></p></div>`}
+function toggleVocab(btn){btn.classList.toggle('unknown');const wrap=btn.closest('.vocab');const un=[...wrap.querySelectorAll('.vchip.unknown')].map(b=>b.textContent);
+const out=wrap.querySelector('.vocab-out');
+out.textContent=un.length?('Look these up before you read: '+un.join(', ')):''}
+function chapterRowHTML(n,d){d=d||{};return `<div class="ch-head"><span class="ch-num"><span class="ch-n">Chapter ${n}</span>${d.pages?`<span class="ch-pages">${esc(d.pages)}</span>`:''}${d.words?`<span class="ch-len">${esc(lengthLabel(d.words))}</span>`:''}</span><button type="button" class="ch-del" onclick="removeChapterRow(this)">Remove</button></div><label class="input-label" style="margin-top:2px">Chapter title</label><input type="text" class="ch-title" placeholder="The chapter’s title" value="${esc(d.heading||'')}">${readPanelHTML(d)}<div class="ch-stage"><div class="stage-label">Before you read</div><label class="input-label" style="margin-top:0">What question should this chapter answer?</label><input type="text" class="ch-question" placeholder="Turn the title into a question" value="${esc(d.question||'')}">${vocabHTML(d)}</div><div class="ch-stage"><div class="stage-label stage-after">After you read</div><label class="input-label" style="margin-top:0">Key points <span class="muted" style="font-weight:600">— one short point per line</span></label><textarea class="ch-points" placeholder="One short point per line">${esc((d.subs||[]).join('\n'))}</textarea><label class="input-label">In one sentence, this chapter is mainly about…</label><textarea class="ch-idea" style="min-height:48px" placeholder="Write it in your own words, in one sentence">${esc(d.idea||'')}</textarea></div>`}
+function renumberChapterRows(){document.querySelectorAll('#chapterList .chapter-row').forEach((r,i)=>{const n=r.querySelector('.ch-n');if(n)n.textContent='Chapter '+(i+1)})}
+function addChapterRow(d){const list=document.getElementById('chapterList');if(!list)return null;d=d||{};if(d.blocks&&d.blocks.length){d._bi=rqBlocks.push(d.blocks)-1}const div=document.createElement('div');div.className='chapter-row';div.innerHTML=chapterRowHTML(list.children.length+1,d);list.appendChild(div);return div}
+function removeChapterRow(btn){const list=document.getElementById('chapterList');if(!list)return;if(list.children.length<=1){toast('Keep at least one chapter box.');return}btn.closest('.chapter-row').remove();renumberChapterRows()}
+function renderChapterRows(items){const list=document.getElementById('chapterList');if(!list)return;list.innerHTML='';rqBlocks.length=0;const data=(items&&items.length)?items:[{},{},{}];data.forEach(d=>addChapterRow(d))}
+function ensureChapterRows(){const list=document.getElementById('chapterList');if(list&&!list.children.length)renderChapterRows([])}
+function collectChapters(){const out=[];document.querySelectorAll('#chapterList .chapter-row').forEach(r=>{const heading=r.querySelector('.ch-title').value.trim();const subs=r.querySelector('.ch-points').value.split(/[\n;]/).map(x=>x.trim()).filter(Boolean);const idea=r.querySelector('.ch-idea').value.trim();const q=(r.querySelector('.ch-question')||{value:''}).value.trim();const lookup=[...r.querySelectorAll('.vchip.unknown')].map(b=>b.textContent);if(heading||subs.length||idea)out.push({heading,subs,idea,question:q,lookup})});return out}
+function buildBookFromRows(){const err=document.getElementById('setupErr');err.innerHTML='';const title=document.getElementById('bookTitle').value.trim();if(!title){err.innerHTML='<div class="err">Please give your book or topic a title.</div>';toast('Please give your book or topic a title first.');document.getElementById('bookTitle').focus();return}const filled=collectChapters();const good=[],missing=[];filled.forEach((c,i)=>{if(c.heading&&c.subs.length&&c.idea)good.push(c);else missing.push(i+1)});if(good.length<3){let msg='Please complete at least 3 chapters. Each one needs a title, at least one key point, and the one-sentence idea.';if(missing.length)msg+=' Chapter '+missing.slice(0,4).join(', ')+' still needs something.';err.innerHTML='<div class="err">'+msg+'</div>';toast('You need 3 complete chapters to start.');err.scrollIntoView({behavior:'smooth',block:'center'});return}book={title,sections:good,levelKey:currentLevel,purpose:(document.getElementById('bookPurpose')||{value:''}).value.trim()};testedChapters={};saveBookState();renderSavedBookCard();goTo('screen-explore');renderExplore();if(missing.length)toast('Started with '+good.length+' chapters. '+missing.length+' unfinished one(s) were left out.')}
+function importBulkToRows(){const box=document.getElementById('bulkInput');const lines=box.value.split('\n').map(x=>x.trim()).filter(Boolean);const items=[];let bad=0;lines.forEach(line=>{const parts=line.split('::').map(x=>x.trim());if(parts.length>=3&&parts[0]){items.push({heading:parts[0],subs:parts[1].split(';').map(x=>x.trim()).filter(Boolean),idea:parts.slice(2).join('::')})}else bad++});if(!items.length){toast('Nothing could be read from that text. Check the format shown above.');return}renderChapterRows(items);toast('Filled '+items.length+' chapter(s)'+(bad?'; '+bad+' line(s) skipped':'')+'.')}
+function selectLevel(lv){currentLevel=lv;document.getElementById('setupLevelTag').textContent=LEVELS[lv].label;document.getElementById('setupErr').innerHTML='';ensureChapterRows();goTo('screen-setup')}
 function renderExplore(){if(!book)return;document.getElementById('exploreTitle').textContent=`${book.title} · Book Map`;const count=Object.keys(testedChapters).length;const pct=Math.round(count/book.sections.length*100);document.getElementById('exploreCoverage').textContent=`Recall coverage: ${count} of ${book.sections.length} chapters (${pct}%)`;document.getElementById('coverageBar').style.width=pct+'%';document.getElementById('exploreGrid').innerHTML=book.sections.map((s,i)=>`<button class="chapter ${testedChapters[i]?'tested':''}" onclick="peekChapter(${i})" aria-label="Preview ${esc(s.heading)}">${i+1}. ${esc(s.heading)}</button>`).join('')}
 function peekChapter(i){const s=book.sections[i];const text=`${s.heading}. Important points: ${s.subs.join(', ')}. Core idea: ${s.idea}`;popup(esc(s.heading),`<p><b>Important points:</b> ${s.subs.map(esc).join(' · ')}</p><p><b>Core idea:</b> ${esc(s.idea)}</p><div class="row"><button class="btn audio" onclick='speak(${JSON.stringify(text)})'>🔊 Listen</button></div>`)}
 
 function startRecallRound(mode){if(!book){popup('No book loaded','<p>Choose a level and build a book map first.</p>');return}activeFocusMode=mode||'mixed';const L=LEVELS[book.levelKey]||LEVELS[1],all=book.sections.map((_,i)=>i),untested=all.filter(i=>!testedChapters[i]);let size=L.sample;if(mode==='checkpoint')size=Math.min(book.sections.length,L.sample+4);const pool=mode==='checkpoint'?all:(untested.length>=size?untested:all);sampledIdx=shuffle(pool).slice(0,Math.min(size,book.sections.length));sessionScore=0;sessionMax=0;stats={order:{hit:0,total:0},match:{hit:0,total:0},idea:{hit:0,total:0}};document.getElementById('orderSampleNote').textContent=`You are recalling ${sampledIdx.length} chapters. Focus on the order in which the ideas were built.`;if(mode==='match'){goTo('screen-recall-match');setupMatchRecall(true);return}goTo('screen-recall-order');setupOrderRecall(mode==='order')}
 function enableDrag(tile){tile.addEventListener('pointerdown',e=>{if(e.target.closest('.alt-move'))return;e.preventDefault();dragState={tile,originParent:tile.parentNode,originNext:tile.nextSibling};tile.classList.add('dragging');const ghost=document.createElement('div');ghost.className='drag-ghost';ghost.textContent=tile.firstChild.textContent||tile.textContent;ghost.style.left=e.clientX+'px';ghost.style.top=e.clientY+'px';document.body.appendChild(ghost);function move(ev){ghost.style.left=ev.clientX+'px';ghost.style.top=ev.clientY+'px';document.querySelectorAll('.dropzone').forEach(z=>z.classList.remove('dragover'));const under=document.elementFromPoint(ev.clientX,ev.clientY);const zone=under&&under.closest('.dropzone');if(zone)zone.classList.add('dragover')}function up(ev){document.removeEventListener('pointermove',move);document.removeEventListener('pointerup',up);ghost.remove();tile.classList.remove('dragging');document.querySelectorAll('.dropzone').forEach(z=>z.classList.remove('dragover'));const under=document.elementFromPoint(ev.clientX,ev.clientY);const zone=under&&under.closest('.dropzone');if(zone){tile.classList.add('placed');zone.appendChild(tile)}else{tile.classList.remove('placed');dragState.originParent.insertBefore(tile,dragState.originNext)}dragState=null}document.addEventListener('pointermove',move);document.addEventListener('pointerup',up)})}
 function addTile(parent,text,data={}){const t=document.createElement('div');t.className='tile';t.tabIndex=0;t.dataset.idx=data.idx??'';t.dataset.chapter=data.chapter??'';t.textContent=text;if(getSettings().tapMove){const b=document.createElement('button');b.className='alt-move';b.textContent='Move';b.type='button';b.setAttribute('aria-label',`Move ${text}`);b.onclick=e=>{e.stopPropagation();moveTileWithTap(t)};t.appendChild(b)}enableDrag(t);parent.appendChild(t);return t}
-function moveTileWithTap(tile){const target=activeFocusMode==='match'||document.getElementById('screen-recall-match').classList.contains('active')?document.querySelector('#matchZones .dropzone'):document.querySelector('#orderZone,.dropzone');if(!target){toast('Choose a destination first.');return}tile.classList.add('placed');target.appendChild(tile);toast('Card moved. You can move it again if needed.')}
-function setupOrderRecall(orderOnly){const pool=document.getElementById('orderPool'),zone=document.getElementById('orderZone');pool.innerHTML='';zone.innerHTML='';document.getElementById('orderResult').innerHTML='';const correct=[...sampledIdx].sort((a,b)=>a-b);shuffle(correct).forEach(i=>addTile(pool,book.sections[i].heading,{idx:i}));window.orderCorrect=correct;window.orderOnly=!!orderOnly}
+function moveTileWithTap(tile){const inMatch=document.getElementById('screen-recall-match').classList.contains('active');const zones=inMatch?[...document.querySelectorAll('#matchZones .dropzone')]:[document.getElementById('orderZone')].filter(Boolean);if(!zones.length){toast('No destination is available.');return}const current=zones.indexOf(tile.parentElement);const nextIndex=current<0?0:(current+1)%zones.length;const target=zones[nextIndex];tile.classList.add('placed');target.appendChild(tile);const heading=target.previousElementSibling;const label=inMatch&&heading?heading.textContent.trim():'the answer area';const moveButton=tile.querySelector('.alt-move');if(moveButton){const following=zones.length>1?zones[(nextIndex+1)%zones.length].previousElementSibling?.textContent.trim():'';moveButton.textContent=following?'Move → '+following:'Move';}toast('Moved to '+label+'. Tap Move again to change destination.')}
+function setupOrderRecall(orderOnly){const pool=document.getElementById('orderPool'),zone=document.getElementById('orderZone');pool.innerHTML='';zone.innerHTML='';document.getElementById('orderResult').innerHTML='';window.orderChecked=false;const correct=[...sampledIdx].sort((a,b)=>a-b);shuffle(correct).forEach(i=>addTile(pool,book.sections[i].heading,{idx:i}));window.orderCorrect=correct;window.orderOnly=!!orderOnly}
 function returnTiles(kind){if(kind==='order'){const pool=document.getElementById('orderPool'),zone=document.getElementById('orderZone');[...zone.children].forEach(x=>{x.classList.remove('placed');pool.appendChild(x)})}else{const pool=document.getElementById('matchPool');document.querySelectorAll('#matchZones .dropzone').forEach(z=>[...z.children].forEach(x=>{x.classList.remove('placed');pool.appendChild(x)}))}toast('Cards returned. Try again!')}
-function checkOrder(){const ids=[...document.getElementById('orderZone').children].map(c=>parseInt(c.dataset.idx,10));let hit=0;ids.forEach((id,pos)=>{if(window.orderCorrect[pos]===id)hit++});stats.order={hit,total:window.orderCorrect.length};sessionScore+=hit;sessionMax+=window.orderCorrect.length;document.getElementById('orderResult').innerHTML=`<div class="card center">You placed <b>${hit} / ${window.orderCorrect.length}</b> chapters in the exact order.</div>`;setTimeout(()=>{if(window.orderOnly){sampledIdx.forEach(i=>testedChapters[i]=true);startApplication()}else{goTo('screen-recall-match');setupMatchRecall(false)}},1000)}
-function setupMatchRecall(matchOnly){const L=LEVELS[book.levelKey]||LEVELS[1],matchIdx=shuffle(sampledIdx).slice(0,Math.min(L.matchSample,sampledIdx.length)),pool=document.getElementById('matchPool'),zones=document.getElementById('matchZones');pool.innerHTML='';zones.innerHTML='';document.getElementById('matchResult').innerHTML='';const all=[];matchIdx.forEach(i=>{zones.insertAdjacentHTML('beforeend',`<h3 style="margin-top:13px">${esc(book.sections[i].heading)}</h3><div class="dropzone" data-chapter="${i}" aria-label="Drop zone for ${esc(book.sections[i].heading)}"></div>`);shuffle(book.sections[i].subs.slice(0,2)).forEach(pg=>all.push({pg,chapter:i}))});shuffle(all).forEach(x=>addTile(pool,x.pg,{chapter:x.chapter}));window.matchOnly=!!matchOnly}
-function checkMatch(){let hit=0,total=0;document.querySelectorAll('#matchZones .dropzone').forEach(z=>{const ch=z.dataset.chapter;[...z.children].forEach(t=>{total++;if(t.dataset.chapter===ch)hit++})});stats.match={hit,total};sessionScore+=hit;sessionMax+=total||1;document.getElementById('matchResult').innerHTML=`<div class="card center">You matched <b>${hit} / ${total}</b> details correctly.</div>`;setTimeout(()=>{if(window.matchOnly){sampledIdx.forEach(i=>testedChapters[i]=true);startApplication()}else{mcqQueue=[...sampledIdx];runNextMcq()}},1000)}
-function runNextMcq(){if(!mcqQueue.length){sampledIdx.forEach(i=>testedChapters[i]=true);startApplication();return}goTo('screen-mcq');const idx=mcqQueue.shift(),sec=book.sections[idx];window.currentMcq={idx,sec};document.getElementById('mcqHeading').textContent=sec.heading;const distractors=book.sections.filter((_,i)=>i!==idx).map(s=>s.idea);const options=shuffle([sec.idea,...shuffle(distractors).slice(0,2)]);const box=document.getElementById('mcqChoices');box.innerHTML='';document.getElementById('mcqNextBtn').classList.add('hidden');options.forEach(opt=>{const b=document.createElement('button');b.className='choice';b.textContent=opt;b.onclick=()=>{document.querySelectorAll('#mcqChoices .choice').forEach(x=>x.onclick=null);sessionMax++;stats.idea.total++;if(opt===sec.idea){b.classList.add('correct');sessionScore++;stats.idea.hit++}else{b.classList.add('wrong');document.querySelectorAll('#mcqChoices .choice').forEach(x=>{if(x.textContent===sec.idea)x.classList.add('correct')})}document.getElementById('mcqNextBtn').classList.remove('hidden')};box.appendChild(b)})}
+function checkOrder(){if(window.orderChecked)return;window.orderChecked=true;const ids=[...document.getElementById('orderZone').children].map(c=>parseInt(c.dataset.idx,10));let hit=0;ids.forEach((id,pos)=>{if(window.orderCorrect[pos]===id)hit++});stats.order={hit,total:window.orderCorrect.length};sessionScore+=hit;sessionMax+=window.orderCorrect.length;document.getElementById('orderResult').innerHTML=`<div class="card center">You placed <b>${hit} / ${window.orderCorrect.length}</b> chapters in the exact order.</div>`;setTimeout(()=>{if(window.orderOnly){sampledIdx.forEach(i=>testedChapters[i]=true);saveBookState();startApplication()}else{goTo('screen-recall-match');setupMatchRecall(false)}},1000)}
+function setupMatchRecall(matchOnly){const L=LEVELS[book.levelKey]||LEVELS[1],matchIdx=shuffle(sampledIdx).slice(0,Math.min(L.matchSample,sampledIdx.length)),pool=document.getElementById('matchPool'),zones=document.getElementById('matchZones');pool.innerHTML='';zones.innerHTML='';document.getElementById('matchResult').innerHTML='';const all=[];matchIdx.forEach(i=>{zones.insertAdjacentHTML('beforeend',`<h3 style="margin-top:13px">${esc(book.sections[i].heading)}</h3><div class="dropzone" data-chapter="${i}" aria-label="Drop zone for ${esc(book.sections[i].heading)}"></div>`);shuffle(book.sections[i].subs.slice(0,2)).forEach(pg=>all.push({pg,chapter:i}))});window.matchExpected=all.length;window.matchChecked=false;window.matchChapterIndices=matchIdx;shuffle(all).forEach(x=>addTile(pool,x.pg,{chapter:x.chapter}));window.matchOnly=!!matchOnly}
+function checkMatch(){if(window.matchChecked)return;window.matchChecked=true;let hit=0;document.querySelectorAll('#matchZones .dropzone').forEach(z=>{const ch=z.dataset.chapter;[...z.children].forEach(t=>{if(t.dataset.chapter===ch)hit++})});const total=window.matchExpected||0;stats.match={hit,total};sessionScore+=hit;sessionMax+=total;document.getElementById('matchResult').innerHTML=`<div class="card center">You matched <b>${hit} / ${total}</b> details correctly. Unplaced or misplaced cards count as incorrect.</div>`;setTimeout(()=>{if(window.matchOnly){(window.matchChapterIndices||sampledIdx).forEach(i=>testedChapters[i]=true);saveBookState();startApplication()}else{mcqQueue=[...sampledIdx];runNextMcq()}},1000)}
+function runNextMcq(){if(!mcqQueue.length){sampledIdx.forEach(i=>testedChapters[i]=true);saveBookState();startApplication();return}goTo('screen-mcq');const idx=mcqQueue.shift(),sec=book.sections[idx];window.currentMcq={idx,sec};document.getElementById('mcqHeading').textContent=sec.heading;const distractors=book.sections.filter((_,i)=>i!==idx).map(s=>s.idea);const options=shuffle([sec.idea,...shuffle(distractors).slice(0,2)]);const box=document.getElementById('mcqChoices');box.innerHTML='';document.getElementById('mcqNextBtn').classList.add('hidden');options.forEach(opt=>{const b=document.createElement('button');b.className='choice';b.textContent=opt;b.onclick=()=>{document.querySelectorAll('#mcqChoices .choice').forEach(x=>x.onclick=null);sessionMax++;stats.idea.total++;if(opt===sec.idea){b.classList.add('correct');sessionScore++;stats.idea.hit++}else{b.classList.add('wrong');document.querySelectorAll('#mcqChoices .choice').forEach(x=>{if(x.textContent===sec.idea)x.classList.add('correct')})}document.getElementById('mcqNextBtn').classList.remove('hidden')};box.appendChild(b)})}
 function afterMcq(){runNextMcq()}
 function startApplication(){currentApplication=book.sections[sampledIdx[Math.floor(Math.random()*sampledIdx.length)]];document.getElementById('applicationPrompt').textContent=`Choose the chapter “${currentApplication.heading}”. In your own words: What is its main message, why does it matter, or where could you use it?`;document.getElementById('applicationAnswer').value='';document.getElementById('applicationHint').innerHTML='';goTo('screen-application')}
 function showCoreIdeaHint(){document.getElementById('applicationHint').innerHTML=`<div class="recommendation"><b>Core-idea hint:</b> ${esc(currentApplication.idea)}</div>`}
 function finishApplication(){const answer=document.getElementById('applicationAnswer').value.trim();if(answer.length>0)localStorage.setItem('medhaLastReflection',JSON.stringify({book:book.title,chapter:currentApplication.heading,answer,date:new Date().toLocaleDateString()}));showResults()}
 function pct(x){return x.total?Math.round(x.hit/x.total*100):0}
 function showResults(){const score=sessionMax?Math.round(sessionScore/sessionMax*100):0;try{if(window.BhavaSession&&typeof BhavaSession.end==='function')BhavaSession.end(score);}catch(e){}const pieces=[stats.order.total?pct(stats.order):null,stats.match.total?pct(stats.match):null,stats.idea.total?pct(stats.idea):null].filter(x=>x!==null);const weakest=pieces.length?Math.min(...pieces):0;let badge='🌱',title='A good start—build the habit.',text='You completed a recall cycle. The most useful next step is to review the parts that felt difficult, not simply repeat everything.';if(score>=85){badge='🌟';title='Excellent retrieval strength!';text='You recalled structure, details, and main ideas with strong accuracy. Try explaining the chapter to someone else or apply it to a new situation.'}else if(score>=65){badge='🚀';title='You are building reliable memory.';text='Your understanding is taking shape. A short review tomorrow can make this recall much stronger.'}else if(stats.order.total&&pct(stats.order)<pct(stats.match)){title='Focus on the book structure.';text='You may remember isolated details better than the overall sequence. Preview headings and create a chapter map before your next round.'}else if(stats.match.total&&pct(stats.match)<pct(stats.idea)){title='Focus on supporting details.';text='You understand the broad message, but details need another pass. Try grouping each chapter into two or three meaningful points.'}else if(stats.idea.total&&pct(stats.idea)<55){title='Focus on the main message.';text='Before remembering details, pause after each chapter and say its central idea in one sentence.'}
- document.getElementById('resultBadge').textContent=badge;document.getElementById('resultText').textContent=`Round score: ${score}% · You practised active recall, not passive rereading.`;document.getElementById('resultBar').style.width='0%';document.getElementById('statStructure').textContent=stats.order.total?pct(stats.order)+'%':'—';document.getElementById('statDetails').textContent=stats.match.total?pct(stats.match)+'%':'—';document.getElementById('statIdeas').textContent=stats.idea.total?pct(stats.idea)+'%':'—';document.getElementById('diagnosisTitle').textContent=title;document.getElementById('diagnosisText').textContent=text;document.getElementById('recommendation').innerHTML=`<b>Next Medhā move:</b> ${getRecommendation()}`;const covered=Math.round(Object.keys(testedChapters).length/book.sections.length*100);document.getElementById('coverageText').textContent=`Book-map coverage: ${covered}% · ${Object.keys(testedChapters).length}/${book.sections.length} chapters practised.`;window.lastResult={book:book.title,level:book.levelKey,pct:score,coveredPct:covered,date:new Date().toLocaleDateString(),structure:stats.order.total?pct(stats.order):null,details:stats.match.total?pct(stats.match):null,ideas:stats.idea.total?pct(stats.idea):null};goTo('screen-results');setTimeout(()=>document.getElementById('resultBar').style.width=score+'%',120);if(score>=80)launchConfetti();markTodayDone(score)}
+ document.getElementById('resultBadge').textContent=badge;document.getElementById('resultText').textContent=`Round score: ${score}% · You practised active recall, not passive rereading.`;document.getElementById('resultBar').style.width='0%';document.getElementById('statStructure').textContent=stats.order.total?pct(stats.order)+'%':'—';document.getElementById('statDetails').textContent=stats.match.total?pct(stats.match)+'%':'—';document.getElementById('statIdeas').textContent=stats.idea.total?pct(stats.idea)+'%':'—';document.getElementById('diagnosisTitle').textContent=title;document.getElementById('diagnosisText').textContent=text;document.getElementById('recommendation').innerHTML=`<b>Next Medhā move:</b> ${getRecommendation()}`;const covered=Math.round(Object.keys(testedChapters).length/book.sections.length*100);document.getElementById('coverageText').textContent=`Book-map coverage: ${covered}% · ${Object.keys(testedChapters).length}/${book.sections.length} chapters practised.`;window.lastResult={book:book.title,level:book.levelKey,pct:score,coveredPct:covered,date:new Date().toLocaleDateString(),structure:stats.order.total?pct(stats.order):null,details:stats.match.total?pct(stats.match):null,ideas:stats.idea.total?pct(stats.idea):null};window.lastResultSaved=false;saveBookState();goTo('screen-results');setTimeout(()=>document.getElementById('resultBar').style.width=score+'%',120);if(score>=80)launchConfetti();markTodayDone(score)}
 function getRecommendation(){if(stats.order.total&&pct(stats.order)<60)return 'Open the Book Map, speak the chapter titles in order, then replay an Order round tomorrow.';if(stats.match.total&&pct(stats.match)<60)return 'Review the two most important points under each chapter, then try a Detail Match round.';if(stats.idea.total&&pct(stats.idea)<60)return 'Write one “This chapter is mainly about…” sentence for every chapter before the next round.';return 'Use the 30-Day Path tomorrow. Spaced review is where today’s learning becomes more stable.'}
 function launchConfetti(){if(document.body.classList.contains('reduce-motion'))return;const colors=['#6c5ce7','#00cec9','#fd79a8','#fdcb6e','#00b894'];for(let i=0;i<44;i++){const p=document.createElement('div');p.style.cssText=`position:fixed;top:-20px;left:${Math.random()*100}vw;width:${6+Math.random()*7}px;height:${6+Math.random()*10}px;background:${colors[Math.floor(Math.random()*colors.length)]};z-index:250;border-radius:2px;pointer-events:none;animation:fall ${2+Math.random()*2}s linear forwards`;document.body.appendChild(p);setTimeout(()=>p.remove(),4400)}}
 const style=document.createElement('style');style.textContent='@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.15}}';document.head.appendChild(style);
 function anotherRound(){goTo('screen-explore');renderExplore();setTimeout(()=>{if(activeFocusMode==='order')startRecallRound('order');else if(activeFocusMode==='match')startRecallRound('match');else startRecallRound('mixed')},120)}
-function saveAndGoHome(){let history=[];try{history=JSON.parse(localStorage.getItem('medhaReadingHistory'))||[]}catch(e){}if(window.lastResult)history.push(window.lastResult);localStorage.setItem('medhaReadingHistory',JSON.stringify(history));toast('Progress saved on this device.');goTo('screen-home')}
-function renderProgress(){let h=[];try{h=JSON.parse(localStorage.getItem('medhaReadingHistory'))||[]}catch(e){}const summary=document.getElementById('progressSummary'),list=document.getElementById('progressList');if(!h.length){summary.innerHTML='';list.innerHTML='<div class="card"><p class="sub">Complete and save a reading round to see your learning pattern here.</p></div>';return}const avg=Math.round(h.reduce((a,x)=>a+x.pct,0)/h.length),best=Math.max(...h.map(x=>x.pct));summary.innerHTML=`<div class="report-grid"><div class="mini-stat"><b>${h.length}</b><span>Saved rounds</span></div><div class="mini-stat"><b>${avg}%</b><span>Average score</span></div><div class="mini-stat"><b>${best}%</b><span>Best score</span></div></div>`;list.innerHTML=h.slice().reverse().map(x=>`<div class="card"><b>${esc(x.book)}</b><br><span class="small muted">${esc(x.date)} · Level ${x.level}</span><div class="progress-outer"><div class="progress-inner" style="width:${x.pct}%"></div></div><span class="small">Round: <b>${x.pct}%</b> · Coverage: <b>${x.coveredPct}%</b>${x.structure!==null?` · Structure ${x.structure}%`:''}${x.details!==null?` · Details ${x.details}%`:''}${x.ideas!==null?` · Ideas ${x.ideas}%`:''}</span></div>`).join('')}
-function clearStoredData(){if(confirm('Clear Medhā Reading Quest progress, review dates, reflections, and settings from this browser?')){['medhaReadingHistory','medhaMasteryPath','medhaFormulaDue','medhaLastReflection','medhaSettings'].forEach(k=>localStorage.removeItem(k));applySettings();renderProgress();toast('This device data was cleared.')}}
+function saveAndGoHome(){let history=[];try{history=JSON.parse(localStorage.getItem('medhaReadingHistory'))||[]}catch(e){}if(window.lastResult&&!window.lastResultSaved){history.push(window.lastResult);localStorage.setItem('medhaReadingHistory',JSON.stringify(history));window.lastResultSaved=true}saveBookState();renderSavedBookCard();toast('Progress saved on this device.');goTo('screen-home')}
+function renderProgress(){let h=[];try{h=JSON.parse(localStorage.getItem('medhaReadingHistory'))||[]}catch(e){}const summary=document.getElementById('progressSummary'),list=document.getElementById('progressList');if(!h.length){summary.innerHTML='';list.innerHTML='<div class="card"><p class="sub">Complete and save a reading round to see your learning pattern here.</p></div>';return}const avg=Math.round(h.reduce((a,x)=>a+x.pct,0)/h.length),best=Math.max(...h.map(x=>x.pct));summary.innerHTML=`<div class="report-grid"><div class="mini-stat"><b>${h.length}</b><span>Saved rounds</span></div><div class="mini-stat"><b>${avg}%</b><span>Average score</span></div><div class="mini-stat"><b>${best}%</b><span>Best score</span></div></div>`;list.innerHTML=h.slice().reverse().map(x=>`<div class="card"><b>${esc(x.book)}</b><br><span class="small muted">${esc(x.date)} · Level ${x.level}</span><div class="progress-outer"><div class="progress-inner" style="width:${x.pct}%"></div></div><span class="small">Round: <b>${x.pct}%</b> · Coverage: <b>${x.coveredPct}%</b>${x.structure!=null?` · Structure ${x.structure}%`:''}${x.details!=null?` · Details ${x.details}%`:''}${x.ideas!=null?` · Ideas ${x.ideas}%`:''}</span></div>`).join('')}
+function clearStoredData(){if(confirm('Clear Medhā Reading Quest progress, review dates, reflections, and settings from this browser?')){['medhaReadingHistory','medhaMasteryPath','medhaFormulaDue','medhaLastReflection','medhaSettings','medhaSavedBook'].forEach(k=>localStorage.removeItem(k));book=null;testedChapters={};applySettings();renderProgress();renderSavedBookCard();renderFormulaDue();toast('This device data was cleared.')}}
 function exportReport(){if(!window.lastResult){toast('Complete a round first.');return}const r=window.lastResult;const reflection=JSON.parse(localStorage.getItem('medhaLastReflection')||'null');const text=`MEDHĀ READING QUEST REPORT\n\nBook: ${r.book}\nLevel: ${r.level}\nDate: ${r.date}\nOverall recall score: ${r.pct}%\nBook-map coverage: ${r.coveredPct}%\nStructure recall: ${r.structure??'Not tested'}\nDetail recall: ${r.details??'Not tested'}\nMain-idea recall: ${r.ideas??'Not tested'}\n\nSuggested next step:\n${getRecommendation()}\n${reflection?`\nStudent reflection (${reflection.chapter}):\n${reflection.answer}`:''}\n\nNote: This is a practice report, not an IQ score or clinical assessment.`;const blob=new Blob([text],{type:'text/plain'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='medha-reading-quest-report.txt';a.click();URL.revokeObjectURL(url);toast('Learning report exported.')}
 
 function dayTheme(d){if([3,7,14,30].includes(d))return{label:'Checkpoint · Cumulative Recall',mode:'checkpoint',checkpoint:true};if([14,20].includes(d))return{label:'Light day · Explore and explain',mode:'rest'};const pos=(d-1)%6;const labels=['Chapter order','Details and subheadings','Formula or principle','Details and subheadings','Explain why/how','Mixed review'];const modes=['order','match','formula','match','mixed','mixed'];return{label:labels[pos],mode:modes[pos]}}
@@ -280,11 +731,11 @@ function getMastery(){try{const m=JSON.parse(localStorage.getItem('medhaMasteryP
 function saveMastery(m){localStorage.setItem('medhaMasteryPath',JSON.stringify(m))}
 function currentDayNumber(m){const diff=Math.floor((new Date()-new Date(m.startDate))/(86400000))+1;return Math.max(1,Math.min(30,diff))}
 function openCalendar(){const m=getMastery(),today=currentDayNumber(m),theme=dayTheme(today);document.getElementById('streakCount').textContent=m.streak||0;document.getElementById('todayThemeLabel').textContent=`Day ${today}: ${theme.label}`;const grid=document.getElementById('calGrid');grid.innerHTML='';for(let d=1;d<=30;d++){const t=dayTheme(d),classes=['cal-day'];if(d===today)classes.push('today');if(m.doneDays&&m.doneDays[d])classes.push('done');if(t.checkpoint)classes.push('checkpoint');grid.insertAdjacentHTML('beforeend',`<div class="${classes.join(' ')}" title="Day ${d}: ${t.label}"><span class="num">${d}</span>${t.mode==='rest'?'☕':t.checkpoint?'🏆':'🎯'}</div>`)}goTo('screen-calendar')}
-function startTodayChallenge(){if(!book){popup('First build a book map','<p>Choose a reading level and load a mini lesson, demo book, or your own chapters first.</p>');return}const m=getMastery(),today=currentDayNumber(m),theme=dayTheme(today);if(theme.mode==='rest'){popup('Light exploration day','<p>Today, open your book map, preview a few chapters, and explain one idea aloud. No score is needed.</p>');goTo('screen-explore');renderExplore();return}if(theme.mode==='formula'){goTo('screen-formula-setup');toast('Formula Lab is today’s focus.');return}startRecallRound(theme.mode)}
+function startTodayChallenge(){if(!book){popup('First build a book map','<p>Choose a reading mission, then add your chapters \u2014 from a PDF or typed in yourself.</p>');return}const m=getMastery(),today=currentDayNumber(m),theme=dayTheme(today);if(theme.mode==='rest'){popup('Light exploration day','<p>Today, open your book map, preview a few chapters, and explain one idea aloud. No score is needed.</p>');goTo('screen-explore');renderExplore();return}if(theme.mode==='formula'){goTo('screen-formula-setup');toast('Formula Lab is today’s focus.');return}startRecallRound(theme.mode)}
 function markTodayDone(score){const m=getMastery(),today=currentDayNumber(m),todayStr=new Date().toDateString();if(m.lastDoneDate!==todayStr){const y=new Date();y.setDate(y.getDate()-1);m.streak=m.lastDoneDate===y.toDateString()?m.streak+1:1;m.lastDoneDate=todayStr;m.doneDays=m.doneDays||{};m.doneDays[today]={score,date:todayStr};saveMastery(m)}}
 
 function openTips(){const cats=Object.keys(TIPS_DATA),tabs=document.getElementById('tipTabs');tabs.innerHTML='';const total=cats.reduce((n,c)=>n+TIPS_DATA[c].length,0);document.getElementById('tipCount').textContent=`${total} practical tips · Choose one category and use one idea today.`;cats.forEach((c,i)=>{const b=document.createElement('button');b.className='tip-tab'+(i===0?' active':'');b.textContent=c;b.onclick=()=>{document.querySelectorAll('.tip-tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderTipList(c)};tabs.appendChild(b)});renderTipList(cats[0]);goTo('screen-tips')}
-function renderTipList(cat){const list=document.getElementById('tipList');list.innerHTML='';TIPS_DATA[cat].forEach((tip,i)=>{const el=document.createElement('div');el.className='tip-item';el.innerHTML=`<div class="tip-number">${i+1}</div><div class="tip-text">${esc(tip)}</div><button class="btn audio" aria-label="Listen to tip ${i+1}" onclick='speak(${JSON.stringify(tip)})'>🔊</button>`;list.appendChild(el)})}
+function renderTipList(cat){const list=document.getElementById('tipList');list.innerHTML='';list.scrollTop=0;TIPS_DATA[cat].forEach((tip,i)=>{const el=document.createElement('div');el.className='tip-item';el.innerHTML=`<div class="tip-number">${i+1}</div><div class="tip-text">${esc(tip)}</div><button class="btn audio" aria-label="Listen to tip ${i+1}" onclick='speak(${JSON.stringify(tip)})'>🔊</button>`;list.appendChild(el)})}
 
 let formula=null,clozeQueue=[],currentCloze=null;
 function loadFormulaDemo(){document.getElementById('fName').value='Speed';document.getElementById('fExpr').value='v = d / t';document.getElementById('fSymbols').value='v = velocity\nd = distance\nt = time';document.getElementById('fSteps').value='Distance covered depends on speed and time\nSpeed compares distance with time\nv = d / t';document.getElementById('fExample').value='A car covers 100 km in 2 hours, so v = 100 / 2 = 50 km/h.';buildFormulaFromInputs()}
@@ -295,8 +746,20 @@ function setupDerivation(){const pool=document.getElementById('stepPool'),zone=d
 function checkDerivation(){const user=[...document.getElementById('stepZone').children].map(t=>t.firstChild.textContent.trim());let hit=0;user.forEach((s,i)=>{if(formula.steps[i]===s)hit++});document.getElementById('deriveResult').innerHTML=`<div class="card center">Correct logic sequence: <b>${hit} / ${formula.steps.length}</b></div>`;setTimeout(()=>{goTo('screen-formula-example');document.getElementById('exampleFormula').textContent=formula.expr;document.getElementById('exampleText').textContent=formula.example||'No worked example was entered.'},850)}
 function setupCloze(){clozeQueue=formula.symbols.map(s=>s.sym);runNextCloze()}
 function runNextCloze(){if(!clozeQueue.length){goTo('screen-formula-rate');return}currentCloze=clozeQueue.shift();document.getElementById('clozeFormula').textContent=formula.expr.split(currentCloze).join(' ___ ');const other=formula.symbols.map(s=>s.sym).filter(s=>s!==currentCloze),box=document.getElementById('clozeChoices');box.innerHTML='';shuffle([currentCloze,...shuffle(other).slice(0,2)]).forEach(opt=>{const b=document.createElement('button');b.className='choice';b.textContent=opt;b.onclick=()=>{document.querySelectorAll('#clozeChoices .choice').forEach(x=>x.onclick=null);if(opt===currentCloze)b.classList.add('correct');else b.classList.add('wrong');setTimeout(runNextCloze,650)};box.appendChild(b)})}
-function rateAndSchedule(level){const days=level==='hard'?1:level==='good'?3:7,due=new Date();due.setDate(due.getDate()+days);let all=[];try{all=JSON.parse(localStorage.getItem('medhaFormulaDue'))||[]}catch(e){}all=all.filter(x=>x.name!==formula.name);all.push({name:formula.name,expr:formula.expr,due:due.toLocaleDateString()});localStorage.setItem('medhaFormulaDue',JSON.stringify(all));popup('Formula review scheduled',`<p>Your suggested review date for <b>${esc(formula.name)}</b> is <b>${due.toLocaleDateString()}</b>.</p><p class="small muted">This reminder is stored only in this browser.</p>`);goTo('screen-home')}
+function localDateKey(d){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
+function saveBookState(){try{if(book)localStorage.setItem('medhaSavedBook',JSON.stringify({book,testedChapters}));}catch(e){toast('The book map could not be saved. Browser storage may be full.')}}
+function renderSavedBookCard(){const card=document.getElementById('savedBookCard');if(!card)return;if(!book){card.classList.add('hidden');return}card.classList.remove('hidden');const info=document.getElementById('savedBookInfo');if(info)info.textContent=book.title+' · '+book.sections.length+' chapters · '+Object.keys(testedChapters).length+' chapters practised.'}
+function restoreSavedBook(){try{const raw=localStorage.getItem('medhaSavedBook');if(!raw)return;const saved=JSON.parse(raw);if(!saved||!saved.book||!Array.isArray(saved.book.sections)||!saved.book.sections.length)return;book=saved.book;testedChapters=saved.testedChapters&&typeof saved.testedChapters==='object'?saved.testedChapters:{};currentLevel=Number(book.levelKey)||1;renderSavedBookCard()}catch(e){localStorage.removeItem('medhaSavedBook')}}
+function continueSavedBook(){if(!book){restoreSavedBook()}if(!book){toast('No saved book map was found.');return}renderExplore();goTo('screen-explore')}
+function removeSavedBook(){if(!confirm('Remove the saved book map from this device? Your saved reading-round history will remain.'))return;localStorage.removeItem('medhaSavedBook');book=null;testedChapters={};renderSavedBookCard();toast('Saved book map removed.')}
+function formulaDueDate(item){if(item.dueDate)return new Date(item.dueDate+'T00:00:00');if(item.due){const d=new Date(item.due);if(!Number.isNaN(d.getTime()))return d}return null}
+function renderFormulaDue(){const box=document.getElementById('formulaDueList');if(!box)return;let all=[];try{all=JSON.parse(localStorage.getItem('medhaFormulaDue'))||[]}catch(e){}if(!all.length){box.innerHTML='<p class="small muted">No formula reviews scheduled yet.</p>';return}const today=localDateKey(new Date());box.innerHTML=all.map((item,i)=>{const due=formulaDueDate(item),key=due?localDateKey(due):'',status=!due?'Date unavailable':key<today?'Overdue':key===today?'Due today':'Upcoming';const dueText=due?due.toLocaleDateString():'Date unavailable';return `<div class="chapter-row"><b>${esc(item.name||'Untitled formula')}</b><div class="small muted">${esc(item.expr||'')} · ${esc(dueText)} · ${status}</div><div class="row left"><button class="btn small-btn" onclick="loadFormulaReview(${i})" ${item.symbols&&item.steps?'':'disabled'}>Review now</button><button class="btn ghost small-btn" onclick="removeFormulaReview(${i})">Remove</button></div></div>`}).join('')}
+function loadFormulaReview(i){let all=[];try{all=JSON.parse(localStorage.getItem('medhaFormulaDue'))||[]}catch(e){}const item=all[i];if(!item||!item.symbols||!item.steps){toast('This is an older reminder without a saved formula map. Please recreate the formula in the fields above.');return}document.getElementById('fName').value=item.name||'';document.getElementById('fExpr').value=item.expr||'';document.getElementById('fSymbols').value=item.symbols.map(x=>x.sym+' = '+x.meaning).join('\n');document.getElementById('fSteps').value=item.steps.join('\n');document.getElementById('fExample').value=item.example||'';buildFormulaFromInputs()}
+function removeFormulaReview(i){let all=[];try{all=JSON.parse(localStorage.getItem('medhaFormulaDue'))||[]}catch(e){}all.splice(i,1);localStorage.setItem('medhaFormulaDue',JSON.stringify(all));renderFormulaDue()}
+function rateAndSchedule(level){const days=level==='hard'?1:level==='good'?3:7,due=new Date();due.setDate(due.getDate()+days);let all=[];try{all=JSON.parse(localStorage.getItem('medhaFormulaDue'))||[]}catch(e){}all=all.filter(x=>x.name!==formula.name);all.push({...formula,dueDate:localDateKey(due),scheduledAt:new Date().toISOString()});localStorage.setItem('medhaFormulaDue',JSON.stringify(all));popup('Formula review scheduled',`<p>Your suggested review date for <b>${esc(formula.name)}</b> is <b>${due.toLocaleDateString()}</b>.</p><p class="small muted">This reminder is stored only in this browser. Open Formula Lab to see and start the review.</p>`);goTo('screen-home')}
+restoreSavedBook();
 </script>
+<script type="module" src="_shared/pdf-chapters.js"></script>
 <script src="bhava-bridge.js"></script>
 <script src="bhava-session.js"></script>
 <script src="bhava-game-nav.js"></script>
