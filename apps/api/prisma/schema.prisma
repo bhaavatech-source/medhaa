@@ -43,13 +43,20 @@ enum SubscriptionStatus {
 }
 
 model School {
-  id        String   @id @default(uuid())
-  name      String
-  address   String?
-  createdAt DateTime @default(now())
-  students  Student[]
-  teachers  Teacher[]
-  admins    Admin[]
+  id           String   @id @default(uuid())
+  name         String
+  address      String?
+  academicYear String?
+  joinCode     String?  @unique
+  studentCode  String?  @unique
+  createdAt    DateTime @default(now())
+  students     Student[]
+  teachers     Teacher[]
+  admins       Admin[]
+  rosterTeachers RosterTeacher[]
+  classes        SchoolClass[]
+  rosterStudents RosterStudent[]
+  classActivities ClassActivity[]
 }
 
 model User {
@@ -93,6 +100,7 @@ model Student {
   attempts     GameAttempt[]
   achievements StudentAchievement[]
   coinLedger   CoinTransaction[]
+  rosterEntry  RosterStudent?
 }
 
 model Parent {
@@ -119,6 +127,70 @@ model Admin {
   schoolId String
   school   School  @relation(fields: [schoolId], references: [id])
   fullName String
+}
+
+model RosterTeacher {
+  id        String        @id @default(uuid())
+  schoolId  String
+  school    School        @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+  name      String
+  email     String?
+  roleLabel String        @default("Teacher")
+  createdAt DateTime      @default(now())
+  classes   SchoolClass[]
+
+  @@index([schoolId])
+}
+
+model SchoolClass {
+  id              String          @id @default(uuid())
+  schoolId        String
+  school          School          @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+  grade           String
+  section         String
+  subject         String?
+  rosterTeacherId String?
+  rosterTeacher   RosterTeacher?  @relation(fields: [rosterTeacherId], references: [id], onDelete: SetNull)
+  createdAt       DateTime        @default(now())
+  rosterStudents  RosterStudent[]
+
+  @@unique([schoolId, grade, section])
+  @@index([schoolId])
+}
+
+model RosterStudent {
+  id            String      @id @default(uuid())
+  schoolId      String
+  school        School      @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+  classId       String?
+  class         SchoolClass? @relation(fields: [classId], references: [id], onDelete: SetNull)
+  name          String
+  grade         String?
+  section       String?
+  roll          String?
+  parentContact String?
+  linkCode      String      @unique
+  studentId     String?     @unique
+  student       Student?    @relation(fields: [studentId], references: [id], onDelete: SetNull)
+  createdAt     DateTime    @default(now())
+
+  @@index([schoolId])
+  @@index([classId])
+}
+
+model ClassActivity {
+  id          String   @id @default(uuid())
+  schoolId    String
+  school      School   @relation(fields: [schoolId], references: [id], onDelete: Cascade)
+  name        String
+  gameSlug    String?
+  domain      String?
+  duration    String?
+  classIds    String[]
+  createdById String
+  createdAt   DateTime @default(now())
+
+  @@index([schoolId])
 }
 
 model Game {
