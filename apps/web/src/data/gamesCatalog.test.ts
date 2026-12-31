@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { GAMES_CATALOG } from './gamesCatalog';
@@ -71,6 +71,26 @@ describe('game catalog parity', () => {
     expect(catalogSlugs).toEqual(seedSlugs);
     expect(seededRows.filter((row) => !existsSync(resolve(staticGamesRoot, row.entryPath))).map((row) => row.slug)).toEqual([]);
     expect(new Set(seedSlugs).size).toBe(seedSlugs.length);
+  });
+
+  it('bypasses the legacy guest play limit for open-access game launches', () => {
+    const staticGamesRoot = resolve(process.cwd(), 'public/games-static');
+    const bridgePaths = [
+      resolve(staticGamesRoot, 'bhava-session.js'),
+      ...readdirSync(staticGamesRoot, { withFileTypes: true })
+        .filter((entry) => entry.isDirectory())
+        .map((entry) => resolve(staticGamesRoot, entry.name, 'bhava-session.js')),
+    ].filter(existsSync);
+
+    expect(studentGamesSource).toContain("launchUrl.searchParams.set('openAccess', '1')");
+    expect(bridgePaths.length).toBeGreaterThan(0);
+    for (const bridgePath of bridgePaths) {
+      const bridgeSource = readFileSync(bridgePath, 'utf8');
+      expect(bridgeSource).toContain("params.get('openAccess') === '1'");
+      expect(bridgeSource).toContain(
+        'if (!openAccess && !isDevMode && !loggedIn && played.length >= WEB_PLAY_LIMIT)',
+      );
+    }
   });
 
   it('routes Build Anything and Samskritam Play to their own static games', () => {

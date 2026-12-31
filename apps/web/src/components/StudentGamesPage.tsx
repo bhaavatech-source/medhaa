@@ -1194,6 +1194,10 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
       : entryPath
       ? `/games-static/${entryPath}`
       : folderBasedSlugs.has(slug) ? `/games-static/${slug}/index.html` : `/games-static/${slug}.html`;
+    const launchUrl = new URL(path, window.location.origin);
+    if (OPEN_ACCESS) {
+      launchUrl.searchParams.set('openAccess', '1');
+    }
     if (slug === 'power-on') {
       const tier = ageGroup === '5-9'
         ? 'intermediate'
@@ -1205,10 +1209,9 @@ export function StudentGamesPage({ apiUrl, childStudentId }: StudentGamesPagePro
       } catch (error) {
         console.error('Could not set the Power On profile storage key', error);
       }
-      window.location.href = `${path}?tier=${tier}`;
-      return;
+      launchUrl.searchParams.set('tier', tier);
     }
-    window.location.href = path;
+    window.location.href = `${launchUrl.pathname}${launchUrl.search}${launchUrl.hash}`;
   }
 
   function openAssessment() {

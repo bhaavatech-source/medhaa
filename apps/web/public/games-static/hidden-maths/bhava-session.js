@@ -678,11 +678,13 @@
     var WEB_PLAY_LIMIT = 3;
     var DEV_MODE_KEY   = 'bhava_dev_mode';
 
+    var openAccess = false;
     try {
       var params = new URLSearchParams(window.location.search);
       if (params.get('devmode') === '1') {
         localStorage.setItem(DEV_MODE_KEY, 'true');
       }
+      openAccess = params.get('openAccess') === '1';
     } catch (e) {}
 
     var isDevMode = false;
@@ -709,7 +711,7 @@
     var loggedIn = isWebLoggedIn();
 
     if (played.indexOf(GAME_NAME) === -1) {
-      if (!isDevMode && !loggedIn && played.length >= WEB_PLAY_LIMIT) {
+      if (!openAccess && !isDevMode && !loggedIn && played.length >= WEB_PLAY_LIMIT) {
         window.location.href = '/student?gate=1';
         return;
       }
