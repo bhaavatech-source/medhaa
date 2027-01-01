@@ -405,7 +405,7 @@ export class UIManager {
             ${drawBike(bikeTypeId, new Set(usedParts))}
           </svg>
         </div>
-        ${features.length ? `<p class="bike-features"><strong>Special parts on your cycle:</strong> ${features.join(" \u00b7 ")}</p>` : `<p class="bike-features">A bare, just-movable cycle. Try Level 2 to add handlebars, brakes and more!</p>`}
+        ${features.length ? `<p class="bike-features"><strong>Special parts on your cycle:</strong> ${features.join(" \u00b7 ")}</p>` : `<p class="bike-features">A bare, just-movable cycle. Try Level 2 to add brakes, grips and more!</p>`}
         <h4>Components you used (${usedParts.length})</h4>
         <p class="chip-hint">Tap a part to find it on your cycle \ud83d\udc46</p>
         <div class="used-parts">${usedParts.map(slot => `<button type="button" class="part-chip" data-slot="${slot}" aria-pressed="false">${iconFor(slot)} ${slot.replace(/_/g," ")}</button>`).join("")}</div>

@@ -3,11 +3,13 @@
     "name": "Single Speed Cycle",
     "levels": {
       "1": {
-        "label": "Level 1 \u2014 Just Movable",
-        "description": "Minimum parts needed to make the cycle roll and move.",
+        "label": "Level 1 — Just Movable",
+        "description": "Minimum parts needed to make the cycle roll, steer and move.",
         "requiredSlots": [
           "frame",
           "fork",
+          "stem",
+          "handlebar",
           "front_wheel",
           "rear_wheel",
           "crankset",
@@ -18,7 +20,7 @@
         "optionalSlots": []
       },
       "2": {
-        "label": "Level 2 \u2014 Fully Featured",
+        "label": "Level 2 — Fully Featured",
         "description": "All standard parts and comfort/safety features.",
         "requiredSlots": [
           "frame",
@@ -51,7 +53,7 @@
         ]
       },
       "3": {
-        "label": "Level 3 \u2014 Advanced & Inventive",
+        "label": "Level 3 — Advanced & Inventive",
         "description": "Add advanced or experimental features for extra performance.",
         "requiredSlots": [
           "frame",
@@ -95,11 +97,13 @@
     "name": "Geared Cycle",
     "levels": {
       "1": {
-        "label": "Level 1 \u2014 Just Movable",
-        "description": "Minimum parts for a movable cycle with basic gearing.",
+        "label": "Level 1 — Just Movable",
+        "description": "Minimum parts needed to make the cycle roll, steer and move.",
         "requiredSlots": [
           "frame",
           "fork",
+          "stem",
+          "handlebar",
           "front_wheel",
           "rear_wheel",
           "crankset",
@@ -112,7 +116,7 @@
         "optionalSlots": []
       },
       "2": {
-        "label": "Level 2 \u2014 Fully Featured",
+        "label": "Level 2 — Fully Featured",
         "description": "Complete geared cycle with shifting and braking systems.",
         "requiredSlots": [
           "frame",
@@ -149,7 +153,7 @@
         ]
       },
       "3": {
-        "label": "Level 3 \u2014 Advanced & Inventive",
+        "label": "Level 3 — Advanced & Inventive",
         "description": "Add front derailleur, sensors, or experimental gear tech.",
         "requiredSlots": [
           "frame",
@@ -197,11 +201,13 @@
     "name": "Mountain Cycle",
     "levels": {
       "1": {
-        "label": "Level 1 \u2014 Just Movable",
-        "description": "Basic off-road capable cycle, minimum parts.",
+        "label": "Level 1 — Just Movable",
+        "description": "Minimum parts needed to make the cycle roll, steer and move.",
         "requiredSlots": [
           "frame",
           "fork_suspension",
+          "stem",
+          "handlebar",
           "front_wheel",
           "rear_wheel",
           "tyre_wide",
@@ -215,7 +221,7 @@
         "optionalSlots": []
       },
       "2": {
-        "label": "Level 2 \u2014 Fully Featured",
+        "label": "Level 2 — Fully Featured",
         "description": "Full trail-ready cycle with disc brakes and suspension.",
         "requiredSlots": [
           "frame",
@@ -252,7 +258,7 @@
         ]
       },
       "3": {
-        "label": "Level 3 \u2014 Advanced & Inventive",
+        "label": "Level 3 — Advanced & Inventive",
         "description": "Full suspension, dropper post, advanced trail tech.",
         "requiredSlots": [
           "frame",
@@ -298,11 +304,13 @@
     "name": "Road Cycle",
     "levels": {
       "1": {
-        "label": "Level 1 \u2014 Just Movable",
-        "description": "Lightweight minimum-parts road cycle.",
+        "label": "Level 1 — Just Movable",
+        "description": "Minimum parts needed to make the cycle roll, steer and move.",
         "requiredSlots": [
           "frame_carbon_ok",
           "fork_rigid",
+          "stem",
+          "handlebar_drop",
           "front_wheel_700c",
           "rear_wheel_700c",
           "crankset",
@@ -315,7 +323,7 @@
         "optionalSlots": []
       },
       "2": {
-        "label": "Level 2 \u2014 Fully Featured",
+        "label": "Level 2 — Fully Featured",
         "description": "Complete road cycle with drop bars and gearing.",
         "requiredSlots": [
           "frame_carbon_ok",
@@ -348,7 +356,7 @@
         ]
       },
       "3": {
-        "label": "Level 3 \u2014 Advanced & Inventive",
+        "label": "Level 3 — Advanced & Inventive",
         "description": "Aero components, power meters, race-level tech.",
         "requiredSlots": [
           "frame_carbon_ok",
@@ -390,11 +398,13 @@
     "name": "BMX",
     "levels": {
       "1": {
-        "label": "Level 1 \u2014 Just Movable",
-        "description": "Minimum sturdy BMX for basic riding.",
+        "label": "Level 1 — Just Movable",
+        "description": "Minimum parts needed to make the cycle roll, steer and move.",
         "requiredSlots": [
           "frame_bmx",
           "fork_rigid",
+          "stem",
+          "handlebar_bmx",
           "front_wheel_20",
           "rear_wheel_20",
           "crankset",
@@ -406,7 +416,7 @@
         "optionalSlots": []
       },
       "2": {
-        "label": "Level 2 \u2014 Fully Featured",
+        "label": "Level 2 — Fully Featured",
         "description": "Complete BMX with brakes and stunt-ready parts.",
         "requiredSlots": [
           "frame_bmx",
@@ -432,7 +442,7 @@
         ]
       },
       "3": {
-        "label": "Level 3 \u2014 Advanced & Inventive",
+        "label": "Level 3 — Advanced & Inventive",
         "description": "Freestyle-tuned BMX with trick features.",
         "requiredSlots": [
           "frame_bmx",
@@ -467,11 +477,13 @@
     "name": "Electric Cycle",
     "levels": {
       "1": {
-        "label": "Level 1 \u2014 Just Movable",
-        "description": "Minimum electric-assist cycle that can move.",
+        "label": "Level 1 — Just Movable",
+        "description": "Minimum parts needed to make the cycle roll, steer and move.",
         "requiredSlots": [
           "frame_reinforced",
           "fork",
+          "stem",
+          "handlebar",
           "front_wheel",
           "rear_wheel_motor_compatible",
           "crankset",
@@ -486,7 +498,7 @@
         "optionalSlots": []
       },
       "2": {
-        "label": "Level 2 \u2014 Fully Featured",
+        "label": "Level 2 — Fully Featured",
         "description": "Full electric cycle with gearing, brakes, display.",
         "requiredSlots": [
           "frame_reinforced",
@@ -524,7 +536,7 @@
         ]
       },
       "3": {
-        "label": "Level 3 \u2014 Advanced & Inventive",
+        "label": "Level 3 — Advanced & Inventive",
         "description": "Smart sensors, long-range battery, app-connected tech.",
         "requiredSlots": [
           "frame_reinforced",
