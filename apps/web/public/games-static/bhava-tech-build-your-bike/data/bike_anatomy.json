@@ -12,6 +12,14 @@
         "why": "Connects the front wheel to the frame and allows steering."
       },
       {
+        "slot": "stem",
+        "why": "Joins the handlebar to the fork so they turn together."
+      },
+      {
+        "slot": "handlebar",
+        "why": "Turns the fork and front wheel so the rider can steer and balance."
+      },
+      {
         "slot": "front_wheel",
         "why": "Rolls to reduce friction versus dragging on the ground."
       },
@@ -189,6 +197,7 @@
       "description": "The absolute minimum parts needed so the cycle can roll and be pedaled. Great for understanding the core mechanics.",
       "focus": [
         "frame",
+        "handlebar",
         "wheels",
         "crankset",
         "pedals",

@@ -21,7 +21,23 @@ const PART_ICONS = {
   brake_rim_or_disc:"\ud83d\uded1", brake_rear_optional:"\ud83d\uded1", pegs:"\ud83e\udea2", gyro_cable:"\ud83e\udea2"
 };
 
-function iconFor(slot) { return PART_ICONS[slot] || "\ud83d\udd27"; }
+// Line drawings for parts that have no matching emoji, so the picture shows the real part.
+const svgIcon = (body) => `<svg class="part-svg" viewBox="0 0 24 24" width="1.2em" height="1.2em" aria-hidden="true" style="vertical-align:-.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round">${body}</svg>`;
+const PART_DRAWINGS = {
+  frame: svgIcon('<path d="M8 7 L18 7 L12 18 Z M8 7 L2 18 H12 M17 4 L19 10"/>'),
+  fork: svgIcon('<path d="M12 2 V8 M7 21 V11 Q7 8 12 8 Q17 8 17 11 V21"/>'),
+  stem: svgIcon('<path d="M6 21 V9 M6 12 L16 8" stroke-width="3"/><circle cx="18.5" cy="7" r="3"/>'),
+  handlebar: svgIcon('<path d="M12 20 V10 M6 8 Q9 10 12 10 Q15 10 18 8"/><path d="M2 7 L6 8 M22 7 L18 8" stroke-width="4"/>'),
+  handlebar_drop: svgIcon('<path d="M12 20 V7 M5 7 H19 M5 7 Q1 7 1 11 Q1 15 6 15 M19 7 Q23 7 23 11 Q23 15 18 15"/>'),
+  handlebar_bmx: svgIcon('<path d="M12 21 V17 M9 17 H15 M9 17 L6 5 H2 M15 17 L18 5 H22 M7.5 11 H16.5"/>'),
+  pedals: svgIcon('<rect x="8" y="7" width="14" height="10" rx="2"/><path d="M2 12 H8 M12 10.5 H18 M12 13.5 H18"/>'),
+  seat: svgIcon('<path d="M2 7 Q8 4 13 8 L21 8 Q23 9 21 10 L13 11 Q9 14 5 13 Q2 11 2 7 Z" fill="currentColor"/><path d="M10 13 V21"/>'),
+};
+const PART_FAMILY = {
+  frame_carbon_ok:"frame", frame_bmx:"frame", frame_reinforced:"frame", fork_rigid:"fork",
+};
+
+function iconFor(slot) { return PART_DRAWINGS[slot] || PART_DRAWINGS[PART_FAMILY[slot]] || PART_ICONS[slot] || "\ud83d\udd27"; }
 function prettySlot(slot) { return slot.replace(/_/g, " "); }
 
 const MENTOR_QUESTIONS = {
@@ -126,7 +142,7 @@ export class UIManager {
     wrap.className = "glass-panel fade-in";
     wrap.style.padding = "1.4rem";
     wrap.innerHTML = `
-      <h2>\ud83e\udea8 ${anatomy.intro?.title?.replace(/Bike|Bicycle/g, "Cycle") || "Cycle Anatomy"}</h2>
+      <h2>\ud83d\udd0d ${anatomy.intro?.title?.replace(/Bike|Bicycle/g, "Cycle") || "Cycle Anatomy"}</h2>
       <p style="color:var(--text-1)">${anatomy.intro?.subtitle || ""}</p>
       <div class="anatomy-hero">
         <div>
